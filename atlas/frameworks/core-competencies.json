@@ -1,0 +1,298 @@
+{
+ "id": "core-competencies",
+ "title": "中国学生发展核心素养（2016）",
+ "source": {
+  "doc": "中国学生发展核心素养",
+  "publisher": "核心素养研究课题组（教育部委托北京师范大学牵头，林崇德为课题组负责人）",
+  "nature": "课题研究成果，经教育部基础教育课程教材专家工作委员会审议；不是教育部正式发文",
+  "date": "2016-09-13（北京师范大学成果发布会）",
+  "firstPrint": "核心素养研究课题组．中国学生发展核心素养．中国教育学刊，2016（10）：1-3",
+  "urls": [
+   {
+    "url": "http://edu.people.com.cn/n1/2016/0914/c1053-28714231.html",
+    "type": "二手·权威媒体（人民日报 2016-09-14）",
+    "used_for": "发布时间、委托关系、3 个方面 6 大素养 18 个基本要点的总体结构"
+   },
+   {
+    "url": "http://www.jyqz.net/policy-navigation/jiaoyulei/862/8449.html",
+    "type": "二手·《中国教育学刊》2016年第10期转录",
+    "used_for": "总述原文、发布会信息、审议程序"
+   },
+   {
+    "url": "https://mus.cug.edu.cn/info/1082/1973.htm",
+    "type": "二手·全文转录",
+    "used_for": "18 个基本要点名称与「重点是」表述"
+   },
+   {
+    "url": "https://www.cnki.com.cn/Article/CJFDTotal-ZJYX201610003.htm",
+    "type": "一手刊物页面，仅见检索摘要，未能打开",
+    "used_for": "首发出处"
+   }
+  ]
+ },
+ "summaryQuote": "中国学生发展核心素养，以科学性、时代性和民族性为基本原则，以培养“全面发展的人”为核心，分为文化基础、自主发展、社会参与三个方面。综合表现为人文底蕴、科学精神、学会学习、健康生活、责任担当、实践创新六大素养，具体细化为国家认同等十八个基本要点。",
+ "summaryQuoteSource": "《中国教育学刊》2016年第10期转录件（jyqz.net），与人民日报报道一致",
+ "verificationNote": "名称与结构有两处以上二手来源一致，判为已核实；一手全文（知网）未能打开，故每条 evidence 写明「二手」。",
+ "usage": "跨学科的总框架。学科核心素养、五育、发展维度都可以向它对齐；它本身不直接挂能力点。",
+ "items": [
+  {
+   "id": "CC.1",
+   "level": "方面",
+   "name": "文化基础",
+   "parent": null,
+   "verified": true,
+   "evidence": "二手（人民日报报道与《中国教育学刊》转录一致）"
+  },
+  {
+   "id": "CC.1.1",
+   "level": "素养",
+   "name": "人文底蕴",
+   "parent": "CC.1",
+   "verified": true,
+   "evidence": "二手（人民日报报道与《中国教育学刊》转录一致）"
+  },
+  {
+   "id": "CC.1.1.1",
+   "level": "基本要点",
+   "name": "人文积淀",
+   "parent": "CC.1.1",
+   "focus": "具有古今中外人文领域基本知识和成果的积累",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.1.1.2",
+   "level": "基本要点",
+   "name": "人文情怀",
+   "parent": "CC.1.1",
+   "focus": "具有以人为本的意识，尊重、维护人的尊严和价值",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.1.1.3",
+   "level": "基本要点",
+   "name": "审美情趣",
+   "parent": "CC.1.1",
+   "focus": "具有艺术知识、技能与方法的积累",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.1.2",
+   "level": "素养",
+   "name": "科学精神",
+   "parent": "CC.1",
+   "verified": true,
+   "evidence": "二手（人民日报报道与《中国教育学刊》转录一致）"
+  },
+  {
+   "id": "CC.1.2.1",
+   "level": "基本要点",
+   "name": "理性思维",
+   "parent": "CC.1.2",
+   "focus": "崇尚真知，能理解和掌握基本的科学原理和方法",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.1.2.2",
+   "level": "基本要点",
+   "name": "批判质疑",
+   "parent": "CC.1.2",
+   "focus": "具有问题意识；能独立思考、独立判断",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.1.2.3",
+   "level": "基本要点",
+   "name": "勇于探究",
+   "parent": "CC.1.2",
+   "focus": "具有好奇心和想象力",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.2",
+   "level": "方面",
+   "name": "自主发展",
+   "parent": null,
+   "verified": true,
+   "evidence": "二手（人民日报报道与《中国教育学刊》转录一致）"
+  },
+  {
+   "id": "CC.2.1",
+   "level": "素养",
+   "name": "学会学习",
+   "parent": "CC.2",
+   "verified": true,
+   "evidence": "二手（人民日报报道与《中国教育学刊》转录一致）"
+  },
+  {
+   "id": "CC.2.1.1",
+   "level": "基本要点",
+   "name": "乐学善学",
+   "parent": "CC.2.1",
+   "focus": "能正确认识和理解学习的价值，具有积极的学习态度和浓厚的学习兴趣",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.2.1.2",
+   "level": "基本要点",
+   "name": "勤于反思",
+   "parent": "CC.2.1",
+   "focus": "具有对自己的学习状态进行审视的意识和习惯，善于总结经验",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.2.1.3",
+   "level": "基本要点",
+   "name": "信息意识",
+   "parent": "CC.2.1",
+   "focus": "能自觉、有效地获取、评估、鉴别、使用信息",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.2.2",
+   "level": "素养",
+   "name": "健康生活",
+   "parent": "CC.2",
+   "verified": true,
+   "evidence": "二手（人民日报报道与《中国教育学刊》转录一致）"
+  },
+  {
+   "id": "CC.2.2.1",
+   "level": "基本要点",
+   "name": "珍爱生命",
+   "parent": "CC.2.2",
+   "focus": "理解生命意义和人生价值；具有安全意识与自我保护能力",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.2.2.2",
+   "level": "基本要点",
+   "name": "健全人格",
+   "parent": "CC.2.2",
+   "focus": "具有积极的心理品质，自信自爱，坚韧乐观",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.2.2.3",
+   "level": "基本要点",
+   "name": "自我管理",
+   "parent": "CC.2.2",
+   "focus": "能正确认识与评估自我；依据自身个性和潜质选择适合的发展方向",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.3",
+   "level": "方面",
+   "name": "社会参与",
+   "parent": null,
+   "verified": true,
+   "evidence": "二手（人民日报报道与《中国教育学刊》转录一致）"
+  },
+  {
+   "id": "CC.3.1",
+   "level": "素养",
+   "name": "责任担当",
+   "parent": "CC.3",
+   "verified": true,
+   "evidence": "二手（人民日报报道与《中国教育学刊》转录一致）"
+  },
+  {
+   "id": "CC.3.1.1",
+   "level": "基本要点",
+   "name": "社会责任",
+   "parent": "CC.3.1",
+   "focus": "自尊自律，文明礼貌，诚信友善，宽和待人",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.3.1.2",
+   "level": "基本要点",
+   "name": "国家认同",
+   "parent": "CC.3.1",
+   "focus": "具有国家意识，了解国情历史，认同国民身份",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.3.1.3",
+   "level": "基本要点",
+   "name": "国际理解",
+   "parent": "CC.3.1",
+   "focus": "具有全球意识和开放的心态",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.3.2",
+   "level": "素养",
+   "name": "实践创新",
+   "parent": "CC.3",
+   "verified": true,
+   "evidence": "二手（人民日报报道与《中国教育学刊》转录一致）"
+  },
+  {
+   "id": "CC.3.2.1",
+   "level": "基本要点",
+   "name": "劳动意识",
+   "parent": "CC.3.2",
+   "focus": "尊重劳动，具有积极的劳动态度和良好的劳动习惯",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.3.2.2",
+   "level": "基本要点",
+   "name": "问题解决",
+   "parent": "CC.3.2",
+   "focus": "善于发现和提出问题，有解决问题的兴趣和热情",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）"
+  },
+  {
+   "id": "CC.3.2.3",
+   "level": "基本要点",
+   "name": "技术运用",
+   "parent": "CC.3.2",
+   "focus": "理解技术与人类文明的有机联系",
+   "focusNote": "「重点是」后的第一个分句，原文更长",
+   "verified": true,
+   "evidence": "二手（两处转录件一致；未见一手全文）",
+   "note": "要点标题作「技术运用」，同一转录件中「实践创新」的定义句作「技术应用」；原刊用词待对照知网原文"
+  }
+ ],
+ "schemaVersion": "0.1.0",
+ "accessed": "2026-11-27",
+ "counts": {
+  "items": 27,
+  "unverified": 0
+ }
+}

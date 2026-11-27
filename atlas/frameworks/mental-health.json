@@ -1,0 +1,517 @@
+{
+ "id": "mental-health",
+ "title": "中小学心理健康教育指导纲要（2012年修订）",
+ "source": {
+  "doc": "中小学心理健康教育指导纲要（2012年修订）",
+  "publisher": "中华人民共和国教育部",
+  "docNo": "教基一〔2012〕15号",
+  "date": "2012-12-07（通知落款）；官网发布 2012-12-17",
+  "url": "http://www.moe.gov.cn/srcsite/A06/s3325/201212/t20121211_145679.html",
+  "type": "一手（教育部官网全文）",
+  "structure": "一、指导思想和基本原则（第1–2条）；二、目标与任务（第3–4条）；三、主要内容（第5–6条）；四、途径和方法（第7–11条）；五、组织实施（第12–17条）"
+ },
+ "cautions": [
+  {
+   "quote": "心理健康教育要防止学科化的倾向",
+   "section": "四、途径和方法 第8条"
+  },
+  {
+   "quote": "谨慎使用心理测试量表或其他测试手段，不能强迫学生接受心理测试，禁止使用可能损害学生心理健康的仪器，要防止心理健康教育医学化的倾向",
+   "section": "四、途径和方法 第9条"
+  }
+ ],
+ "usage": "发展来源「社会情感」「身心健康」的政策依据；也是心理健康能力点补建草稿的唯一依据。按纲要第8、9条，本框架只用于设计教育活动，不用于给学生做心理测评或分类。",
+ "items": [
+  {
+   "id": "MH.GOAL.0",
+   "level": "总目标",
+   "name": "心理健康教育的总目标",
+   "parent": null,
+   "section": "二、目标与任务 第3条",
+   "verified": true,
+   "quote": "提高全体学生的心理素质，培养他们积极乐观、健康向上的心理品质，充分开发他们的心理潜能，促进学生身心和谐可持续发展，为他们健康成长和幸福生活奠定基础。"
+  },
+  {
+   "id": "MH.GOAL.1",
+   "level": "具体目标",
+   "name": "心理健康教育的具体目标",
+   "parent": "MH.GOAL.0",
+   "section": "二、目标与任务 第3条",
+   "verified": true,
+   "quote": "使学生学会学习和生活，正确认识自我，提高自主自助和自我教育能力，增强调控情绪、承受挫折、适应环境的能力，培养学生健全的人格和良好的个性心理品质；对有心理困扰或心理问题的学生，进行科学有效的心理辅导，及时给予必要的危机干预，提高其心理健康水平。"
+  },
+  {
+   "id": "MH.CONTENT",
+   "level": "主要内容",
+   "name": "心理健康教育的主要内容",
+   "parent": null,
+   "section": "三、主要内容 第5条",
+   "verified": true,
+   "quote": "心理健康教育的主要内容包括：普及心理健康知识，树立心理健康意识，了解心理调节方法，认识心理异常现象，掌握心理保健常识和技能。其重点是认识自我、学会学习、人际交往、情绪调适、升学择业以及生活和社会适应等方面的内容。"
+  },
+  {
+   "id": "MH.F.SELF",
+   "level": "内容重点",
+   "name": "认识自我",
+   "parent": "MH.CONTENT",
+   "section": "三、主要内容 第5条",
+   "verified": true
+  },
+  {
+   "id": "MH.F.LEARN",
+   "level": "内容重点",
+   "name": "学会学习",
+   "parent": "MH.CONTENT",
+   "section": "三、主要内容 第5条",
+   "verified": true
+  },
+  {
+   "id": "MH.F.REL",
+   "level": "内容重点",
+   "name": "人际交往",
+   "parent": "MH.CONTENT",
+   "section": "三、主要内容 第5条",
+   "verified": true
+  },
+  {
+   "id": "MH.F.EMO",
+   "level": "内容重点",
+   "name": "情绪调适",
+   "parent": "MH.CONTENT",
+   "section": "三、主要内容 第5条",
+   "verified": true
+  },
+  {
+   "id": "MH.F.CAREER",
+   "level": "内容重点",
+   "name": "升学择业",
+   "parent": "MH.CONTENT",
+   "section": "三、主要内容 第5条",
+   "verified": true
+  },
+  {
+   "id": "MH.F.ADAPT",
+   "level": "内容重点",
+   "name": "生活和社会适应",
+   "parent": "MH.CONTENT",
+   "section": "三、主要内容 第5条",
+   "verified": true
+  },
+  {
+   "id": "MH.P1",
+   "level": "学段",
+   "name": "小学低年级",
+   "parent": null,
+   "section": "三、主要内容 第6条",
+   "grades": {
+    "from": 1,
+    "to": 2
+   },
+   "gradesNote": "纲要只写「小学低年级」等，不写具体年级；年级对应为本项目约定",
+   "verified": true
+  },
+  {
+   "id": "MH.P1.1",
+   "level": "分学段内容",
+   "name": "帮助学生认识班级、学校、日常学习生活环境和基本规则",
+   "parent": "MH.P1",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.ADAPT"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P1.2",
+   "level": "分学段内容",
+   "name": "初步感受学习知识的乐趣，重点是学习习惯的培养与训练",
+   "parent": "MH.P1",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.LEARN"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P1.3",
+   "level": "分学段内容",
+   "name": "培养学生礼貌友好的交往品质，乐于与老师、同学交往，在谦让、友善的交往中感受友情",
+   "parent": "MH.P1",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.REL"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P1.4",
+   "level": "分学段内容",
+   "name": "使学生有安全感和归属感，初步学会自我控制",
+   "parent": "MH.P1",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.EMO",
+    "MH.F.ADAPT"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P1.5",
+   "level": "分学段内容",
+   "name": "帮助学生适应新环境、新集体和新的学习生活，树立纪律意识、时间意识和规则意识",
+   "parent": "MH.P1",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.ADAPT"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P2",
+   "level": "学段",
+   "name": "小学中年级",
+   "parent": null,
+   "section": "三、主要内容 第6条",
+   "grades": {
+    "from": 3,
+    "to": 4
+   },
+   "gradesNote": "纲要只写「小学低年级」等，不写具体年级；年级对应为本项目约定",
+   "verified": true
+  },
+  {
+   "id": "MH.P2.1",
+   "level": "分学段内容",
+   "name": "帮助学生了解自我，认识自我",
+   "parent": "MH.P2",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.SELF"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P2.2",
+   "level": "分学段内容",
+   "name": "初步培养学生的学习能力，激发学习兴趣和探究精神，树立自信，乐于学习",
+   "parent": "MH.P2",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.LEARN"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P2.3",
+   "level": "分学段内容",
+   "name": "树立集体意识，善于与同学、老师交往，培养自主参与各种活动的能力，以及开朗、合群、自立的健康人格",
+   "parent": "MH.P2",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.REL",
+    "MH.F.SELF"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P2.4",
+   "level": "分学段内容",
+   "name": "引导学生在学习生活中感受解决困难的快乐，学会体验情绪并表达自己的情绪",
+   "parent": "MH.P2",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.EMO"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P2.5",
+   "level": "分学段内容",
+   "name": "帮助学生建立正确的角色意识，培养学生对不同社会角色的适应",
+   "parent": "MH.P2",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.ADAPT"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P2.6",
+   "level": "分学段内容",
+   "name": "增强时间管理意识，帮助学生正确处理学习与兴趣、娱乐之间的矛盾",
+   "parent": "MH.P2",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.LEARN",
+    "MH.F.ADAPT"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P3",
+   "level": "学段",
+   "name": "小学高年级",
+   "parent": null,
+   "section": "三、主要内容 第6条",
+   "grades": {
+    "from": 5,
+    "to": 6
+   },
+   "gradesNote": "纲要只写「小学低年级」等，不写具体年级；年级对应为本项目约定",
+   "verified": true
+  },
+  {
+   "id": "MH.P3.1",
+   "level": "分学段内容",
+   "name": "帮助学生正确认识自己的优缺点和兴趣爱好，在各种活动中悦纳自己",
+   "parent": "MH.P3",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.SELF"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P3.2",
+   "level": "分学段内容",
+   "name": "着力培养学生的学习兴趣和学习能力，端正学习动机，调整学习心态，正确对待成绩，体验学习成功的乐趣",
+   "parent": "MH.P3",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.LEARN"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P3.3",
+   "level": "分学段内容",
+   "name": "开展初步的青春期教育，引导学生进行恰当的异性交往，建立和维持良好的异性同伴关系，扩大人际交往的范围",
+   "parent": "MH.P3",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.REL",
+    "MH.F.SELF"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P3.4",
+   "level": "分学段内容",
+   "name": "帮助学生克服学习困难，正确面对厌学等负面情绪，学会恰当地、正确地体验情绪和表达情绪",
+   "parent": "MH.P3",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.EMO",
+    "MH.F.LEARN"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P3.5",
+   "level": "分学段内容",
+   "name": "积极促进学生的亲社会行为，逐步认识自己与社会、国家和世界的关系",
+   "parent": "MH.P3",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.ADAPT"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.P3.6",
+   "level": "分学段内容",
+   "name": "培养学生分析问题和解决问题的能力，为初中阶段学习生活做好准备",
+   "parent": "MH.P3",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.ADAPT",
+    "MH.F.LEARN"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.J",
+   "level": "学段",
+   "name": "初中年级",
+   "parent": null,
+   "section": "三、主要内容 第6条",
+   "grades": {
+    "from": 7,
+    "to": 9
+   },
+   "gradesNote": "纲要只写「小学低年级」等，不写具体年级；年级对应为本项目约定",
+   "verified": true
+  },
+  {
+   "id": "MH.J.1",
+   "level": "分学段内容",
+   "name": "帮助学生加强自我认识，客观地评价自己，认识青春期的生理特征和心理特征",
+   "parent": "MH.J",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.SELF"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.J.2",
+   "level": "分学段内容",
+   "name": "适应中学阶段的学习环境和学习要求，培养正确的学习观念，发展学习能力，改善学习方法，提高学习效率",
+   "parent": "MH.J",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.LEARN"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.J.3",
+   "level": "分学段内容",
+   "name": "积极与老师及父母进行沟通，把握与异性交往的尺度，建立良好的人际关系",
+   "parent": "MH.J",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.REL"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.J.4",
+   "level": "分学段内容",
+   "name": "鼓励学生进行积极的情绪体验与表达，并对自己的情绪进行有效管理，正确处理厌学心理，抑制冲动行为",
+   "parent": "MH.J",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.EMO"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.J.5",
+   "level": "分学段内容",
+   "name": "把握升学选择的方向，培养职业规划意识，树立早期职业发展目标",
+   "parent": "MH.J",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.CAREER"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.J.6",
+   "level": "分学段内容",
+   "name": "逐步适应生活和社会的各种变化，着重培养应对失败和挫折的能力",
+   "parent": "MH.J",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.ADAPT",
+    "MH.F.EMO"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.S",
+   "level": "学段",
+   "name": "高中年级",
+   "parent": null,
+   "section": "三、主要内容 第6条",
+   "grades": {
+    "from": 10,
+    "to": 12
+   },
+   "gradesNote": "纲要只写「小学低年级」等，不写具体年级；年级对应为本项目约定",
+   "verified": true
+  },
+  {
+   "id": "MH.S.1",
+   "level": "分学段内容",
+   "name": "帮助学生确立正确的自我意识，树立人生理想和信念，形成正确的世界观、人生观和价值观",
+   "parent": "MH.S",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.SELF"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.S.2",
+   "level": "分学段内容",
+   "name": "培养创新精神和创新能力，掌握学习策略，开发学习潜能，提高学习效率，积极应对考试压力，克服考试焦虑",
+   "parent": "MH.S",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.LEARN",
+    "MH.F.EMO"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.S.3",
+   "level": "分学段内容",
+   "name": "正确认识自己的人际关系状况，培养人际沟通能力，促进人际间的积极情感反应和体验，正确对待和异性同伴的交往，知道友谊和爱情的界限",
+   "parent": "MH.S",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.REL"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.S.4",
+   "level": "分学段内容",
+   "name": "帮助学生进一步提高承受失败和应对挫折的能力，形成良好的意志品质",
+   "parent": "MH.S",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.EMO",
+    "MH.F.ADAPT"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  },
+  {
+   "id": "MH.S.5",
+   "level": "分学段内容",
+   "name": "在充分了解自己的兴趣、能力、性格、特长和社会需要的基础上，确立自己的职业志向，培养职业道德意识，进行升学就业的选择和准备，培养担当意识和社会责任感",
+   "parent": "MH.S",
+   "section": "三、主要内容 第6条",
+   "focus": [
+    "MH.F.CAREER"
+   ],
+   "focusNote": "内容重点归类为本项目标注，原文未逐条归类",
+   "verified": true
+  }
+ ],
+ "schemaVersion": "0.1.0",
+ "accessed": "2026-11-27",
+ "counts": {
+  "items": 42,
+  "unverified": 0
+ }
+}

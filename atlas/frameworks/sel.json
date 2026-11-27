@@ -1,0 +1,346 @@
+{
+ "id": "sel",
+ "title": "社会情感学习（SEL）维度",
+ "primary": "SEL.CN",
+ "sources": {
+  "SEL.CN": {
+   "doc": "教育部-联合国儿童基金会社会情感学习项目系列资源：《社会情感学习教师指导手册》《社会情感学习课堂教学材料（一年级）》",
+   "publisher": "教育部教师工作司、联合国儿童基金会（手册由教育部小学校长培训中心牵头的项目国家级专家团队开发）",
+   "year": "项目自 2011—2015 周期起；手册序文落款 2016-08",
+   "urls": [
+    {
+     "url": "https://www.unicef.cn/media/14946/file/%E7%A4%BE%E4%BC%9A%E6%83%85%E6%84%9F%E5%AD%A6%E4%B9%A0%E6%95%99%E5%B8%88%E6%8C%87%E5%AF%BC%E6%89%8B%E5%86%8C.pdf",
+     "type": "一手（UNICEF 中国官网项目手册 PDF）"
+    },
+    {
+     "url": "https://www.unicef.cn/media/14916/file/%E7%A4%BE%E4%BC%9A%E6%83%85%E6%84%9F%E5%AD%A6%E4%B9%A0%E8%AF%BE%E5%A0%82%E6%95%99%E5%AD%A6%E6%9D%90%E6%96%99%EF%BC%88%E4%B8%80%E5%B9%B4%E7%BA%A7%EF%BC%89.pdf",
+     "type": "一手（UNICEF 中国官网课堂教学材料 PDF）"
+    }
+   ],
+   "section": "一年级课堂教学材料「表1：社会情感学习六个维度」及定义",
+   "definitionQuote": "帮助学生在学校、家庭和社会生活中获得发展所必需的对自我、对他人、对集体的认知与管理意识以及知识和能力",
+   "note": "教育部官网未检索到正式发文；项目合作方是教师工作司而非基础教育司。另有报道称 2013 年启动，与手册「2011—2015 周期」不一致，以手册为准。"
+  },
+  "CASEL": {
+   "doc": "CASEL'S SEL FRAMEWORK: What Are the Core Competence Areas and Where Are They Promoted?",
+   "publisher": "CASEL（Collaborative for Academic, Social, and Emotional Learning）",
+   "year": "页面与 PDF 未标版本年份；PDF 网址含 11-2020，推断为 2020 年 11 月版",
+   "urls": [
+    {
+     "url": "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/",
+     "type": "一手（官网）"
+    },
+    {
+     "url": "https://casel.org/casel-sel-framework-11-2020/?view=1",
+     "type": "一手（官方 PDF）"
+    }
+   ]
+  }
+ },
+ "structureNote": "中国项目的六维度按「自我／他人／集体」×「认知／管理」排成表1；原文没有用「三个领域」一词。",
+ "usage": "发展来源「社会情感」的主框架，优先用 SEL.CN；需要与国际文献对话时用 CASEL 编号。只用来描述任务对社会情感的要求，不给孩子打分。",
+ "items": [
+  {
+   "id": "SEL.CN",
+   "level": "框架",
+   "name": "教育部-联合国儿童基金会社会情感学习项目六维度",
+   "parent": null,
+   "verified": true
+  },
+  {
+   "id": "CASEL",
+   "level": "框架",
+   "name": "CASEL 5",
+   "parent": null,
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.SA",
+   "level": "维度",
+   "name": "自我认知",
+   "object": "自我",
+   "aspect": "认知",
+   "parent": "SEL.CN",
+   "verified": true,
+   "casel": [
+    "CASEL.SA"
+   ],
+   "caselNote": "与 CASEL 的对应为本项目建议，非官方",
+   "note": "一年级材料正文一处作「自我认识」，表1与定义、教师手册均作「自我认知」，取「自我认知」"
+  },
+  {
+   "id": "SEL.CN.SA.1",
+   "level": "表现项",
+   "name": "自知",
+   "parent": "SEL.CN.SA",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.SA.2",
+   "level": "表现项",
+   "name": "自信",
+   "parent": "SEL.CN.SA",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.SA.3",
+   "level": "表现项",
+   "name": "自尊",
+   "parent": "SEL.CN.SA",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.SM",
+   "level": "维度",
+   "name": "自我管理",
+   "object": "自我",
+   "aspect": "管理",
+   "parent": "SEL.CN",
+   "verified": true,
+   "casel": [
+    "CASEL.SM"
+   ],
+   "caselNote": "与 CASEL 的对应为本项目建议，非官方"
+  },
+  {
+   "id": "SEL.CN.SM.1",
+   "level": "表现项",
+   "name": "调适",
+   "parent": "SEL.CN.SM",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.SM.2",
+   "level": "表现项",
+   "name": "反省",
+   "parent": "SEL.CN.SM",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.SM.3",
+   "level": "表现项",
+   "name": "坚韧",
+   "parent": "SEL.CN.SM",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.SM.4",
+   "level": "表现项",
+   "name": "进取",
+   "parent": "SEL.CN.SM",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.OA",
+   "level": "维度",
+   "name": "他人认知",
+   "object": "他人",
+   "aspect": "认知",
+   "parent": "SEL.CN",
+   "verified": true,
+   "casel": [
+    "CASEL.SOA"
+   ],
+   "caselNote": "与 CASEL 的对应为本项目建议，非官方"
+  },
+  {
+   "id": "SEL.CN.OA.1",
+   "level": "表现项",
+   "name": "共情",
+   "parent": "SEL.CN.OA",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.OA.2",
+   "level": "表现项",
+   "name": "尊重",
+   "parent": "SEL.CN.OA",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.OA.3",
+   "level": "表现项",
+   "name": "亲和",
+   "parent": "SEL.CN.OA",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.OM",
+   "level": "维度",
+   "name": "他人管理",
+   "object": "他人",
+   "aspect": "管理",
+   "parent": "SEL.CN",
+   "verified": true,
+   "casel": [
+    "CASEL.RS"
+   ],
+   "caselNote": "与 CASEL 的对应为本项目建议，非官方"
+  },
+  {
+   "id": "SEL.CN.OM.1",
+   "level": "表现项",
+   "name": "理解与包容",
+   "parent": "SEL.CN.OM",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.OM.2",
+   "level": "表现项",
+   "name": "化解冲突",
+   "parent": "SEL.CN.OM",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.OM.3",
+   "level": "表现项",
+   "name": "处理人际关系",
+   "parent": "SEL.CN.OM",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.CA",
+   "level": "维度",
+   "name": "集体认知",
+   "object": "集体",
+   "aspect": "认知",
+   "parent": "SEL.CN",
+   "verified": true,
+   "casel": [
+    "CASEL.SOA"
+   ],
+   "caselNote": "与 CASEL 的对应为本项目建议，非官方"
+  },
+  {
+   "id": "SEL.CN.CA.1",
+   "level": "表现项",
+   "name": "集体意识",
+   "parent": "SEL.CN.CA",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.CA.2",
+   "level": "表现项",
+   "name": "亲社会性意识",
+   "parent": "SEL.CN.CA",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.CM",
+   "level": "维度",
+   "name": "集体管理",
+   "object": "集体",
+   "aspect": "管理",
+   "parent": "SEL.CN",
+   "verified": true,
+   "casel": [
+    "CASEL.RS",
+    "CASEL.RDM"
+   ],
+   "caselNote": "与 CASEL 的对应为本项目建议，非官方"
+  },
+  {
+   "id": "SEL.CN.CM.1",
+   "level": "表现项",
+   "name": "融入集体",
+   "parent": "SEL.CN.CM",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.CM.2",
+   "level": "表现项",
+   "name": "维护荣誉",
+   "parent": "SEL.CN.CM",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.CM.3",
+   "level": "表现项",
+   "name": "遵守规范",
+   "parent": "SEL.CN.CM",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.CM.4",
+   "level": "表现项",
+   "name": "合作",
+   "parent": "SEL.CN.CM",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.CM.5",
+   "level": "表现项",
+   "name": "领导力",
+   "parent": "SEL.CN.CM",
+   "verified": true
+  },
+  {
+   "id": "SEL.CN.CM.6",
+   "level": "表现项",
+   "name": "亲社会能力",
+   "parent": "SEL.CN.CM",
+   "verified": true
+  },
+  {
+   "id": "CASEL.SA",
+   "level": "CASEL 能力维度",
+   "name": "Self-awareness",
+   "nameZh": "自我意识",
+   "nameZhNote": "中文译名为本项目译法",
+   "definitionQuote": "The abilities to understand one’s own emotions, thoughts, and values and how they influence behavior across contexts.",
+   "definitionNote": "官网定义句开头部分，部分截断",
+   "parent": "CASEL",
+   "verified": true
+  },
+  {
+   "id": "CASEL.SM",
+   "level": "CASEL 能力维度",
+   "name": "Self-management",
+   "nameZh": "自我管理",
+   "nameZhNote": "中文译名为本项目译法",
+   "definitionQuote": "The abilities to manage one’s emotions, thoughts, and behaviors effectively in different situations",
+   "definitionNote": "官网定义句开头部分，部分截断",
+   "parent": "CASEL",
+   "verified": true
+  },
+  {
+   "id": "CASEL.SOA",
+   "level": "CASEL 能力维度",
+   "name": "Social awareness",
+   "nameZh": "社会意识",
+   "nameZhNote": "中文译名为本项目译法",
+   "definitionQuote": "The abilities to understand the perspectives of and empathize with others",
+   "definitionNote": "官网定义句开头部分，部分截断",
+   "parent": "CASEL",
+   "verified": true
+  },
+  {
+   "id": "CASEL.RS",
+   "level": "CASEL 能力维度",
+   "name": "Relationship skills",
+   "nameZh": "人际关系技能",
+   "nameZhNote": "中文译名为本项目译法",
+   "definitionQuote": "The abilities to establish and maintain healthy and supportive relationships",
+   "definitionNote": "官网定义句开头部分，部分截断",
+   "parent": "CASEL",
+   "verified": true
+  },
+  {
+   "id": "CASEL.RDM",
+   "level": "CASEL 能力维度",
+   "name": "Responsible decision-making",
+   "nameZh": "负责任的决策",
+   "nameZhNote": "中文译名为本项目译法",
+   "definitionQuote": "The abilities to make caring and constructive choices about personal behavior and social interactions",
+   "definitionNote": "官网定义句开头部分，部分截断",
+   "parent": "CASEL",
+   "verified": true
+  }
+ ],
+ "schemaVersion": "0.1.0",
+ "accessed": "2026-11-27",
+ "counts": {
+  "items": 34,
+  "unverified": 0
+ }
+}
