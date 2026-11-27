@@ -184,16 +184,40 @@ def parse_frameworks(fw_json, mapping_rows):
                 break
         if not cid:
             continue
-        # 目标字段名没定稿：行里任何一个值（或列表里的值、对象的 id）只要是框架节点编号，就算映射到它
-        for v in r.values():
-            for t in (v if isinstance(v, list) else [v]):
-                if isinstance(t, dict):
-                    t = t.get('id') or t.get('code')
-                if isinstance(t, str) and t in nodes:
-                    target[t].add(cid)
+        # 目标字段名没定稿：行里任何位置（含嵌套，如 reading.dims）出现的框架节点编号，都算映射到它
+        def scan(v):
+            if isinstance(v, dict):
+                for x in v.values():
+                    scan(x)
+            elif isinstance(v, list):
+                for x in v:
+                    scan(x)
+            elif isinstance(v, str) and v in nodes:
+                target[v].add(cid)
+        for k, v in r.items():
+            if k != cid:
+                scan(v)
+    # 阅读理解过程用中文名；区域抽测常用提法（如春芽所在区的「作出评价」）不是国家监测正式维度，
+    # 这里把它们挂到对应的 PIRLS 2021 理解过程上，单独成组并写明出处口径。
+    zh = {'READ.PIRLS21.P1': '提取明确陈述的信息（PIRLS P1）', 'READ.PIRLS21.P2': '直接推论（PIRLS P2）',
+          'READ.PIRLS21.P3': '解释和整合观点与信息（PIRLS P3）', 'READ.PIRLS21.P4': '检视、评价内容和文本（PIRLS P4）'}
+    for k, v in zh.items():
+        if k in nodes:
+            nodes[k]['name'] = v
+    alias = {'READ.UNV.1': ['READ.PIRLS21.P1'], 'READ.UNV.2': ['READ.PIRLS21.P2', 'READ.PIRLS21.P3'],
+             'READ.UNV.3': ['READ.PIRLS21.P3'], 'READ.UNV.4': ['READ.PIRLS21.P4']}
+    if any(a in nodes for a in alias):
+        nodes['READ.UNV'] = {'id': 'READ.UNV', 'name': '语文阅读 · 区域抽测常用提法（非国家监测正式维度，按 PIRLS 2021 理解过程对应）',
+                             'desc': '', 'subject': '语文', 'level': None}
+        for a, srcs in alias.items():
+            if a in nodes:
+                parent[a] = 'READ.UNV'
+                nodes[a]['desc'] = '区域抽测中的常用提法；对应 ' + '、'.join(zh[x] for x in srcs)
+                for x in srcs:
+                    target[a] |= target.get(x, set())
     groups = collections.OrderedDict()
     for nid, n in nodes.items():
-        if not target.get(nid):
+        if not target.get(nid) or nid == 'READ.PIRLS21':  # 框架根节点本身不作为可选维度
             continue
         top, chain = nid, [nid]
         while top in parent and parent[top] in nodes and parent[top] not in chain:
