@@ -1,0 +1,39 @@
+# /etc/systemd/system/k12-atlas-feedback.service —— 能力档案页「这一条有问题」收集服务
+# 代码：/opt/k12-atlas/feedback_server.py（来自 tools/atlas/feedback_server.py）
+# 数据：/var/lib/k12-atlas/feedback.jsonl（StateDirectory，动态用户，只有 root 能读）
+# 只听 127.0.0.1:28741，nginx /atlas-feedback/ 反代过来。发布见 deploy/chaoneng/deploy-pages.sh。
+[Unit]
+Description=K12 Atlas feedback collector (127.0.0.1:28741)
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -I /opt/k12-atlas/feedback_server.py --host 127.0.0.1 --port 28741 --out /var/lib/k12-atlas/feedback.jsonl --pages /var/www/k12-atlas/atlas
+Environment=PYTHONUNBUFFERED=1
+DynamicUser=yes
+StateDirectory=k12-atlas
+StateDirectoryMode=0750
+UMask=0027
+Restart=on-failure
+RestartSec=3
+
+MemoryMax=64M
+MemoryHigh=48M
+TasksMax=32
+CPUQuota=25%
+
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+LockPersonality=yes
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target
