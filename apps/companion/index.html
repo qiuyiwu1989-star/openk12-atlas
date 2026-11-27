@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<title>学伴接入说明 · 中国 K12 素养图谱</title>
+<meta name="description" content="给 AI 学伴的接入文档：孩子卡在某个能力点时，怎样沿前置往回找，怎样用能力点自带的提问和孩子对话。">
+<link rel="stylesheet" href="../assets/app.css?v=__V__"></head><body>
+<header class="top"><div class="w"><a class="brand" href="/apps/">中国 K12 素养图谱 · 应用</a><nav><a href="/apps/teacher/">教师工作台</a><a href="/apps/monitoring/">监测翻译器</a><a href="/apps/portfolio/">成长档案</a><a class="on" href="/apps/companion/">学伴接入</a></nav></div></header>
+<main class="w">
+<div><span class="badge">AI 共创版</span></div>
+<h1>学伴接入说明</h1>
+<p class="lede">写给「超能同学」这类 AI 学伴的开发者。孩子卡在某一步时，学伴不急着给答案，而是沿着图谱往回找：先会什么、才能会这个；再用每个能力点自带的提问，一层一层确认孩子已经会到哪里。</p>
+
+<section>
+<h2>先说规矩</h2>
+<ul class="plain">
+<li><b>只做建议和记录，判断留给老师。</b>学伴发现孩子卡在哪一层，告诉孩子下一步可以练什么，同时把记录交给老师；是否补、怎么补，由老师决定。参照 2025 年《中小学生成式人工智能使用指南》。</li>
+<li><b>不给孩子贴标签。</b>说「这一步还没做到」，不说「你基础差」。不排名，不和别的孩子比。</li>
+<li><b>学生数据不回传图谱。</b>图谱接口是只读的公开数据，调用时不要带学生姓名、学号或作答内容。</li>
+<li><b>标明来源。</b>图谱是 AI 共创版，尚未经过教研审定。引用课标时用 <code>standard.text</code> 原文和页码。</li>
+</ul>
+</section>
+
+<section>
+<h2>三步：定位 → 往回找 → 提问</h2>
+<ol class="steps">
+<li><b>定位孩子卡住的能力点</b>
+用关键词检索：静态接口 <code>/api/v1/search.json</code>（全部能力点的编号、说法、学科、年级），或 MCP 工具 <code>search_capabilities</code>（可按学科、年级过滤）。拿到编号，形如 <code>ca_juXGkySv</code>。</li>
+<li><b>往回找前置</b>
+<p>取 <code>/api/v1/capabilities/&lt;编号&gt;.json</code>，看 <code>prerequisites</code>：每条有 <code>strength</code>（<code>hard</code> 必须先会，<code>soft</code> 最好先会）、<code>kind</code>、<code>reason</code>。先看 hard；<code>kind</code> 为 <code>convention</code> 的是教材惯例，不是真依赖，放最后。要再往回一层，对前置的编号重复这一步。</p>
+<p>也可以一次取回：MCP 工具 <code>get_prerequisites(id, depth)</code>，最多 3 层，分成 <code>mustKnowFirst</code>（必须先会）和 <code>betterKnowFirst</code>（最好先会），每条附理由。</p></li>
+<li><b>用能力点自带的提问和孩子对话</b>
+<p>每个能力点有 <code>assess.prompt</code>（一句可以直接问的话，里面的 <code>{{name}}</code> 换成孩子的称呼或「你」）和 <code>assess.evidence</code>（学会了的样子）。从卡住的那一条往回问：答得上，就回到上一层；答不上，就再往回一层。找到「会」和「不会」的分界，就是该练的地方。</p>
+<p>已有三级量规的能力点，可以用第 1 级「正在形成」、第 2 级「基本达到」的描述判断这一次的回答落在哪一步，给孩子的反馈指向下一级。</p></li>
+</ol>
+</section>
+
+<section>
+<h2>调用示例</h2>
+<h3>静态接口（无需密钥，允许跨域）</h3>
+<pre><code>const base = 'https://k12.chaoneng.net/api/v1';
+const cap = await (await fetch(`${base}/capabilities/ca_juXGkySv.json`)).json();
+const pre = cap.prerequisites
+  .sort((a, b) => (a.strength === 'hard' ? 0 : 1) - (b.strength === 'hard' ? 0 : 1));
+const ask = cap.assess.prompt.replaceAll('{{name}}', '你');
+// pre[0].id 再取一次，就是往回第二层</code></pre>
+<h3>MCP（远程，只读）</h3>
+<p>地址 <code>https://k12.chaoneng.net/mcp</code>，6 个只读工具：<code>list_subjects</code>、<code>search_capabilities</code>、<code>list_capabilities</code>、<code>get_capability</code>、<code>get_prerequisites</code>、<code>get_standard_source</code>。</p>
+<pre><code>curl -s https://k12.chaoneng.net/mcp \
+  -H 'content-type: application/json' -H 'accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call",
+       "params":{"name":"get_prerequisites","arguments":{"id":"ca_juXGkySv","depth":2}}}'</code></pre>
+<h3>返回里学伴要用的字段</h3>
+<div class="scroll"><table class="tbl">
+<tr><th>字段</th><th>用来做什么</th></tr>
+<tr><td><code>statement</code></td><td>这一步要会什么（课标语言），可以说给孩子听</td></tr>
+<tr><td><code>assess.prompt</code></td><td>直接问孩子的一句话，<code>{{name}}</code> 换成称呼</td></tr>
+<tr><td><code>assess.evidence</code></td><td>做到什么就算会，用来判断回答</td></tr>
+<tr><td><code>prerequisites[].strength</code></td><td><code>hard</code> 先问，<code>soft</code> 后问</td></tr>
+<tr><td><code>prerequisites[].reason</code></td><td>为什么要先会它，可以转述给孩子：「我们先看看……」</td></tr>
+<tr><td><code>next</code></td><td>孩子会了以后往前走的方向</td></tr>
+<tr><td><code>standard.text / page</code></td><td>课标原文和页码，给老师看的出处</td></tr>
+</table></div>
+</section>
+
+<section id="demo">
+<h2>试一试</h2>
+<p class="sub">选一个能力点，看学伴会怎样往回找、每一步问什么。默认是五年级数学「会计算平行四边形的面积」。</p>
+<div class="row">
+<label class="f" style="flex:3 1 260px">搜能力点<input id="q" type="search" placeholder="比如：平行四边形、评价人物、分数" autocomplete="off"></label>
+<label class="f">孩子的称呼<input id="name" type="text" value="你" maxlength="10"></label>
+</div>
+<div class="hits" id="hits" style="max-height:220px"></div>
+<div id="path" class="stack" style="margin-top:14px"></div>
+</section>
+</main>
+<footer class="w"><p>浙江大学人工智能学院团队 × 超能教育 · 共创试点 杭州春芽实验学校</p><p class="sub">当前为 AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定。演示只读取公开的图谱数据，不保存任何输入。</p></footer>
+<script src="../assets/atlas.js?v=__V__"></script>
+<script src="companion.js?v=__V__"></script>
+</body></html>

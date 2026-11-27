@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<title>教师工作台 · 中国 K12 素养图谱</title>
+<meta name="description" content="选一个能力点，看课标原文、三级量规和常见卡点，按「先定证据再设计任务」设计一节课，并在本机记录课堂证据。">
+<link rel="stylesheet" href="../assets/app.css?v=__V__"></head><body class="has-print">
+<header class="top"><div class="w"><a class="brand" href="/apps/">中国 K12 素养图谱 · 应用</a><nav><a class="on" href="/apps/teacher/">教师工作台</a><a href="/apps/monitoring/">监测翻译器</a><a href="/apps/portfolio/">成长档案</a><a href="/apps/companion/">学伴接入</a></nav></div></header>
+<main class="w">
+<div><span class="badge">AI 共创版</span></div>
+<h1>教师工作台</h1>
+<p class="lede">选一个能力点，看清课标要什么、学到哪一步算会；先定证据，再设计任务；课上随手记下学生这一次做到第几级。</p>
+<p class="privacy"><b>数据只保存在你的电脑上。</b>你写的任务设计和课堂记录只存在这个浏览器里，不会上传到任何服务器。换电脑或清理浏览器数据会丢失，请定期导出。</p>
+
+<section id="pick">
+<h2>① 选能力点</h2>
+<div class="row">
+<label class="f">学科<select id="subject"><option value="">全部学科</option></select></label>
+<label class="f">年级<select id="grade"><option value="">全部年级</option></select></label>
+<label class="f" style="flex:2 1 240px">搜索<input id="q" type="search" placeholder="关键词或编号，比如：评价人物、平行四边形" autocomplete="off"></label>
+</div>
+<p class="hint" id="count"></p>
+<div class="hits" id="hits"></div>
+</section>
+
+<div id="work" class="hidden">
+<section class="cap" id="capbox"></section>
+
+<section id="design">
+<h2>② 设计任务 <span class="n">先定证据，再设计任务</span></h2>
+<ol class="steps">
+<li><b>目标：这节课要学生学会什么？</b><p class="hint">默认用课标语言，可以改成本课的说法。</p><textarea id="d-goal" rows="2"></textarea></li>
+<li><b>证据：学生做出什么，你就能判断他达到了第 2 级「基本达到」？</b><p class="hint">写看得见的表现：说出、写出、找出、算出……点下面的建议可以直接填入。</p><div id="d-sugg"></div><textarea id="d-evidence" rows="3"></textarea></li>
+<li id="d-task-li" class="locked"><b>任务：设计一个能让学生拿出这份证据的课堂任务</b><p class="hint" id="d-task-hint">先写好第 2 步的证据，这里才会打开。</p><textarea id="d-task" rows="3" disabled placeholder="课堂任务"></textarea>
+<h3>作业</h3><textarea id="d-homework" rows="2" disabled placeholder="课后作业：同一份证据，换一个情境再做一次"></textarea></li>
+</ol>
+<p class="hint" id="d-saved"></p>
+<div class="btns"><button class="btn primary" id="print-btn" type="button">打印「本课目标与量规」</button></div>
+</section>
+
+<section id="evidence">
+<h2>③ 课堂证据</h2>
+<p class="hint">记的是<b>这一次的表现</b>落在第几级，不是给孩子定性。建议用学号或代号，不写全名。</p>
+<div class="row">
+<label class="f">学生（学号或代号）<input id="e-student" type="text" maxlength="20" list="e-students" autocomplete="off" placeholder="比如 05 号"></label>
+<datalist id="e-students"></datalist>
+<label class="f" style="flex:2 1 260px">一句话备注<input id="e-note" type="text" maxlength="60" autocomplete="off" placeholder="比如：能引用原文，但还没说清为什么"></label>
+</div>
+<div class="levels" id="e-levels"></div>
+<div class="btns"><button class="btn primary" id="e-add" type="button">记一条</button><span class="hint" id="e-msg" role="status"></span></div>
+<div class="scroll"><table class="tbl" id="e-table"></table></div>
+<h3>全部记录</h3>
+<p class="hint" id="e-total"></p>
+<div class="btns">
+<button class="btn" id="exp-json" type="button">导出（JSON，可用于成长档案）</button>
+<button class="btn" id="exp-csv" type="button">导出（表格 CSV）</button>
+<button class="btn danger" id="clear" type="button">清空本机全部数据</button>
+</div>
+</section>
+</div>
+</main>
+<div id="print"></div>
+<footer class="w"><p>浙江大学人工智能学院团队 × 超能教育 · 共创试点 杭州春芽实验学校</p><p class="sub">当前为 AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定。AI 只做建议和记录，判断留给老师（参照 2025 年《中小学生成式人工智能使用指南》）。</p></footer>
+<script src="../assets/atlas.js?v=__V__"></script>
+<script src="teacher.js?v=__V__"></script>
+</body></html>
