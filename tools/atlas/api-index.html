@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>开放接口 · 中国 K12 素养图谱</title>
+<style>
+:root{--ink:#1d1d1f;--sub:#5b5b60;--line:#e6e2da;--bg:#faf8f4;--card:#fff;--accent:#c2410c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.w{max-width:980px;margin:0 auto;padding:0 24px}
+header{padding:56px 0 24px}h1{font-size:34px;line-height:1.35;margin:0 0 10px}
+.lede{color:var(--sub);font-size:17px;max-width:40em;margin:0}
+.note{margin:18px 0 0;padding:12px 16px;border-left:3px solid var(--accent);background:#fff7ed;border-radius:0 10px 10px 0;font-size:15px}
+h2{font-size:22px;margin:44px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--sub);font-size:15px}
+code,pre{font:13.5px/1.6 ui-monospace,Menlo,Consolas,monospace}
+pre{background:#1f1f22;color:#f4f4f5;padding:14px 16px;border-radius:12px;overflow:auto;margin:10px 0 0}
+.ep{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px 18px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.ep code{color:var(--accent);word-break:break-all}
+#q{width:100%;padding:14px 16px;font-size:17px;border:1px solid var(--line);border-radius:12px;background:#fff}
+#res{margin-top:12px}.hit{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:8px;cursor:pointer}
+.hit:hover{border-color:var(--accent)}.meta{color:var(--sub);font-size:13.5px}
+#detail{margin-top:16px}.pre li{margin:4px 0}.tag{display:inline-block;padding:0 8px;border-radius:999px;font-size:12.5px;border:1px solid var(--line);margin-left:6px;color:var(--sub)}
+.tag.hard{border-color:var(--accent);color:var(--accent)}
+footer{color:var(--sub);font-size:14px;padding:48px 0 64px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.ep{grid-template-columns:1fr}}
+</style></head><body>
+<header class="w">
+ <h1>开放接口</h1>
+ <p class="lede">中国 K12 素养图谱把课标逐字拆成能力点，写清楚学到什么程度算会、学之前要先会什么。下面三种取法，任何学校、平台和教育 AI 都可以免费使用。</p>
+ <p class="note" id="status">当前为 <b>AI 共创版</b>：由团队与 AI 共同起草和复核，尚未经过教研审定，请勿作为唯一依据。</p>
+</header>
+<main class="w">
+ <h2>三种取法</h2>
+ <div class="grid">
+  <div class="card"><h3>数据下载</h3><p>全部能力档案和关系，按学科分文件，适合研究和平台导入。</p><p style="margin-top:8px"><a href="v1/download/manifest.json">清单</a> · <a href="v1/download/relations.jsonl">关系</a></p></div>
+  <div class="card"><h3>网络接口</h3><p>按编号、学科、年级取数据，返回 JSON，允许跨域调用。</p></div>
+  <div class="card"><h3>AI 工具接口</h3><p>让大模型在讲题、出题、评价时引用真实课标。建设中，12 月上线。</p></div>
+ </div>
+
+ <h2>试一试</h2>
+ <input id="q" placeholder="输入关键词，例如：分数、评价人物、浮力" autocomplete="off">
+ <div id="res"></div><div id="detail"></div>
+
+ <h2>接口地址</h2>
+ <div class="ep"><code>/api/v1/index.json</code><span>总览：版本、数量、学科列表</span></div>
+ <div class="ep"><code>/api/v1/capabilities/{编号}.json</code><span>单个能力点：课标出处、表现证据、直接前置和后继</span></div>
+ <div class="ep"><code>/api/v1/subjects/{学科}.json</code><span>某学科全部能力点，学科代号见总览</span></div>
+ <div class="ep"><code>/api/v1/grades/{1-12}.json</code><span>某年级适用的全部能力点</span></div>
+ <div class="ep"><code>/api/v1/search.json</code><span>检索索引，可在浏览器里本地检索</span></div>
+ <pre>curl https://k12.chaoneng.net/api/v1/capabilities/ca_26TqD3kA.json</pre>
+
+ <h2>使用约定</h2>
+ <div class="ep"><span>编号</span><span>发布后永不改变、永不复用；被替代的能力点会标出替代编号。</span></div>
+ <div class="ep"><span>出处</span><span>每个能力点都注明课标文件、页码和原文。</span></div>
+ <div class="ep"><span>边界</span><span>图谱只描述学习目标和一般规律，不包含任何学生数据，不用于给学生打分排名。</span></div>
+ <div class="ep"><span>许可</span><span id="lic">—</span></div>
+</main>
+<footer class="w">浙江大学人工智能学院团队 × 超能教育 · 共创试点：杭州春芽实验学校</footer>
+<script>
+var IDX=null, R=null;
+fetch('v1/index.json').then(function(r){return r.json()}).then(function(i){
+  IDX=i; document.getElementById('lic').textContent=i.license;
+  document.getElementById('status').innerHTML='版本 '+i.version+' · <b>'+i.status+'</b> · 在用能力点 '+i.capabilities.live+' 个，关系 '+i.relations.total+' 条。'+i.note;
+});
+function grade(f,t){return f? (t&&t!==f? f+'–'+t+' 年级': f+' 年级'):''}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+document.getElementById('q').addEventListener('input',function(e){
+  var q=e.target.value.trim(); var box=document.getElementById('res'); document.getElementById('detail').innerHTML='';
+  if(!q){box.innerHTML='';return}
+  var go=function(){var hits=R.rows.filter(function(x){return !x[5]&&x[1].indexOf(q)>=0}).slice(0,12);
+    box.innerHTML=hits.length? hits.map(function(x){return '<div class="hit" data-id="'+x[0]+'">'+esc(x[1])+'<div class="meta">'+esc(x[2])+' · '+grade(x[3],x[4])+' · '+x[0]+'</div></div>'}).join(''):'<p class="meta">没有找到。</p>'};
+  if(R) go(); else fetch('v1/search.json').then(function(r){return r.json()}).then(function(j){R=j;go()});
+});
+document.getElementById('res').addEventListener('click',function(e){
+  var h=e.target.closest('.hit'); if(!h) return;
+  fetch('v1/capabilities/'+h.dataset.id+'.json').then(function(r){return r.json()}).then(function(c){
+    var s=c.standard||{}; var li=function(arr){return arr.length? '<ul class="pre">'+arr.map(function(p){return '<li>'+esc(p.statement)+'<span class="tag'+(p.strength==='hard'?' hard':'')+'">'+(p.strength==='hard'?'必须先会':'最好先会')+'</span><div class="meta">'+esc(p.subject)+' · '+grade(p.grades.from,p.grades.to)+(p.reason? ' · '+esc(p.reason):'')+'</div></li>'}).join('')+'</ul>':'<p class="meta">暂无</p>'};
+    document.getElementById('detail').innerHTML='<div class="card"><h3>'+esc(c.statement)+'</h3><p>'+esc(c.subject)+' · '+grade(c.grades.from,c.grades.to)+' · '+esc(c.kind)+'</p>'
+      +'<p style="margin-top:10px"><b>课标出处</b>：'+esc(s.doc)+(s.page? ' 第 '+s.page+' 页':'')+'<br><span class="meta">'+esc(s.text)+'</span></p>'
+      +'<p style="margin-top:10px"><b>学会了的样子</b></p><ul>'+(c.assess.evidence||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'
+      +'<p><b>学之前要先会</b></p>'+li(c.prerequisites)+'<p><b>学会之后可以学</b></p>'+li(c.next)+'</div>';
+  });
+});
+</script>
+</body></html>

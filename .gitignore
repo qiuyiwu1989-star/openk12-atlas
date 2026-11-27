@@ -42,3 +42,6 @@ dist/
 # 和 dist/ 同一个道理：构建产物不进 git，可重建。
 data/graph-data.js
 bench/.cache/
+
+# 2.0 接口生成物
+build/

@@ -1,0 +1,121 @@
+#!/usr/bin/env python3
+"""build_api.py — 从能力档案（atlas/）生成公开接口：全是静态 JSON，部署到 /api/v1/。
+
+  /api/v1/index.json                    总览：版本、数量、学科、所有地址
+  /api/v1/capabilities/<编号>.json       单个能力点：档案 + 直接前置 + 直接后继
+  /api/v1/subjects/<学科>.json           某学科全部能力点（精简）
+  /api/v1/grades/<1-12>.json             某年级适用的全部能力点（精简）
+  /api/v1/search.json                    检索索引：[编号, 说法, 学科, 起始年级, 结束年级, 是否弃用]
+  /api/v1/download/...                   原始数据：能力档案、关系、清单
+
+用法：python3 tools/atlas/build_api.py [输出目录，默认 build/atlas-api]
+"""
+import collections
+import glob
+import json
+import os
+import shutil
+import sys
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+A = os.path.join(ROOT, 'atlas')
+OUT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(ROOT, 'build', 'atlas-api')
+V1 = os.path.join(OUT, 'v1')
+BASE = '/api/v1'
+
+
+def rows(path):
+    with open(path, encoding='utf-8') as fh:
+        return [json.loads(l) for l in fh if l.strip()]
+
+
+def put(rel, obj):
+    p = os.path.join(V1, rel)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, 'w', encoding='utf-8') as fh:
+        json.dump(obj, fh, ensure_ascii=False, separators=(',', ':'))
+
+
+def main():
+    manifest = json.load(open(os.path.join(A, 'manifest.json'), encoding='utf-8'))
+    slug_files = manifest['files']['capabilities']
+    caps, slug_of = [], {}
+    for slug, rel in slug_files.items():
+        for c in rows(os.path.join(A, rel)):
+            caps.append(c)
+            slug_of[c['subject']] = slug
+    by_id = {c['id']: c for c in caps}
+    rels = rows(os.path.join(A, 'relations.jsonl'))
+    pre, nxt = collections.defaultdict(list), collections.defaultdict(list)
+
+    def brief(c):
+        return {'id': c['id'], 'statement': c['statement'], 'subject': c['subject'], 'grades': c['grades']}
+
+    for r in rels:
+        link = {'strength': r['strength'], 'kind': r['kind'], 'reason': r['reason'], 'crossSubject': r['crossSubject']}
+        pre[r['to']].append(dict(brief(by_id[r['from']]), **link))
+        nxt[r['from']].append(dict(brief(by_id[r['to']]), **link))
+
+    if os.path.exists(OUT):
+        shutil.rmtree(OUT)
+
+    for c in caps:
+        put('capabilities/%s.json' % c['id'], dict(c, prerequisites=pre[c['id']], next=nxt[c['id']],
+                                                    version=manifest['version']))
+
+    def light(c):
+        return {'id': c['id'], 'statement': c['statement'], 'grades': c['grades'], 'kind': c['kind'],
+                'domain': c['domain'], 'deprecated': c['status']['deprecated'], 'subject': c['subject']}
+
+    by_subj = collections.defaultdict(list)
+    by_grade = collections.defaultdict(list)
+    for c in caps:
+        by_subj[slug_of[c['subject']]].append(light(c))
+        g0, g1 = c['grades']['from'], c['grades']['to'] or c['grades']['from']
+        if not c['status']['deprecated'] and g0:
+            for g in range(g0, g1 + 1):
+                by_grade[g].append(light(c))
+    subjects = []
+    for slug, items in sorted(by_subj.items()):
+        items.sort(key=lambda x: (x['grades']['from'] or 0, x['id']))
+        put('subjects/%s.json' % slug, {'subject': items[0]['subject'], 'count': len(items), 'items': items})
+        live = [x for x in items if not x['deprecated']]
+        subjects.append({'slug': slug, 'name': items[0]['subject'], 'live': len(live),
+                         'url': '%s/subjects/%s.json' % (BASE, slug)})
+    for g, items in sorted(by_grade.items()):
+        items.sort(key=lambda x: (x['subject'], x['id']))
+        put('grades/%d.json' % g, {'grade': g, 'count': len(items), 'items': items})
+
+    put('search.json', {'fields': ['id', 'statement', 'subject', 'from', 'to', 'deprecated'],
+                        'rows': [[c['id'], c['statement'], c['subject'], c['grades']['from'], c['grades']['to'],
+                                  c['status']['deprecated']] for c in caps]})
+
+    dl = os.path.join(V1, 'download')
+    os.makedirs(os.path.join(dl, 'capabilities'), exist_ok=True)
+    for slug, rel in slug_files.items():
+        shutil.copy(os.path.join(A, rel), os.path.join(dl, 'capabilities', slug + '.jsonl'))
+    shutil.copy(os.path.join(A, 'relations.jsonl'), os.path.join(dl, 'relations.jsonl'))
+    shutil.copy(os.path.join(A, 'manifest.json'), os.path.join(dl, 'manifest.json'))
+
+    put('index.json', {
+        'name': manifest['name'], 'version': manifest['version'], 'status': manifest['status'],
+        'note': '当前为 AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定，请勿作为唯一依据。',
+        'capabilities': manifest['capabilities'], 'relations': manifest['relations'],
+        'subjects': subjects,
+        'endpoints': {
+            'capability': BASE + '/capabilities/{id}.json',
+            'subject': BASE + '/subjects/{slug}.json',
+            'grade': BASE + '/grades/{1-12}.json',
+            'search': BASE + '/search.json',
+            'download': BASE + '/download/',
+        },
+        'license': '数据 CC BY 4.0（2.0 正式发布时生效；此前沿用 ODbL 1.0 + CC BY-SA 4.0）',
+    })
+    shutil.copy(os.path.join(os.path.dirname(__file__), 'api-index.html'), os.path.join(OUT, 'index.html'))
+    n = sum(len(fs) for _, _, fs in os.walk(V1))
+    size = sum(os.path.getsize(os.path.join(d, f)) for d, _, fs in os.walk(V1) for f in fs)
+    print('✓ 接口文件 %d 个，%.1f MB → %s' % (n, size / 1e6, OUT))
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,70 @@
+{
+  "name": "中国 K12 素养图谱 · OpenK12 Atlas",
+  "version": "2.0.0-dev",
+  "status": "AI 共创版",
+  "capabilities": {
+    "total": 5990,
+    "live": 5349,
+    "deprecated": 641
+  },
+  "relations": {
+    "total": 6635,
+    "hard": 655,
+    "soft": 5980
+  },
+  "subjects": {
+    "语文": 444,
+    "数学": 498,
+    "英语": 301,
+    "日语": 77,
+    "俄语": 77,
+    "德语": 79,
+    "法语": 49,
+    "西班牙语": 254,
+    "科学": 383,
+    "物理": 338,
+    "化学": 463,
+    "生物学": 189,
+    "地理": 232,
+    "历史": 419,
+    "道德与法治": 65,
+    "思想政治": 145,
+    "体育与健康": 244,
+    "艺术": 276,
+    "音乐": 132,
+    "美术": 77,
+    "劳动": 48,
+    "信息科技": 88,
+    "信息技术": 115,
+    "通用技术": 356
+  },
+  "files": {
+    "capabilities": {
+      "arts": "capabilities/arts.jsonl",
+      "biology": "capabilities/biology.jsonl",
+      "chemistry": "capabilities/chemistry.jsonl",
+      "chinese": "capabilities/chinese.jsonl",
+      "english": "capabilities/english.jsonl",
+      "fine-arts": "capabilities/fine-arts.jsonl",
+      "french": "capabilities/french.jsonl",
+      "general-tech": "capabilities/general-tech.jsonl",
+      "geography": "capabilities/geography.jsonl",
+      "german": "capabilities/german.jsonl",
+      "history": "capabilities/history.jsonl",
+      "info-tech": "capabilities/info-tech.jsonl",
+      "info-tech-hs": "capabilities/info-tech-hs.jsonl",
+      "japanese": "capabilities/japanese.jsonl",
+      "labor": "capabilities/labor.jsonl",
+      "math": "capabilities/math.jsonl",
+      "morality-law": "capabilities/morality-law.jsonl",
+      "music": "capabilities/music.jsonl",
+      "pe-health": "capabilities/pe-health.jsonl",
+      "physics": "capabilities/physics.jsonl",
+      "politics": "capabilities/politics.jsonl",
+      "russian": "capabilities/russian.jsonl",
+      "science": "capabilities/science.jsonl",
+      "spanish": "capabilities/spanish.jsonl"
+    },
+    "relations": "relations.jsonl"
+  }
+}
