@@ -75,19 +75,18 @@ goal('G2', '课标来源可追溯', '页码 100%，原文摘录能补的补齐',
 
 # G3 教材来源
 tb_files = glob.glob(os.path.join(A, 'textbooks', '*.json'))
-vols = chapters = 0
+vols = 0
 for f in tb_files:
     try:
         d = json.load(open(f, encoding='utf-8'))
     except ValueError:
         continue
-    for v in d.get('volumes', d if isinstance(d, list) else []):
-        vols += 1
-        chapters += len(v.get('units') or v.get('chapters') or [])
+    vols += sum(1 for v in (d.get('volumes') or []) if isinstance(d, dict) and isinstance(v, dict) and v.get('id'))
 tmap = rows(os.path.join(A, 'mappings', 'textbook-chapters.jsonl'))
-tmapped = sum(1 for r in tmap if (r.get('capabilities') or r.get('matches')))
+chapters = len(tmap)
+tmapped = sum(1 for r in tmap if len(r.get('capabilities') or []) >= 3)
 goal('G3', '接上教材', '人教版数学 1–9 年级、初中物理：每章都能列出对应能力点',
-     '%d 册、%d 章；已对照 %d 章' % (vols, chapters, tmapped), pct(tmapped, chapters) if chapters else 0)
+     '%d 册、%d 个单元或章；能对上至少 3 个能力点的 %d 章' % (vols, chapters, tmapped), pct(tmapped, chapters) if chapters else 0)
 
 # G4 发展来源
 fw = [f for f in glob.glob(os.path.join(A, 'frameworks', '*.json'))]
@@ -109,14 +108,20 @@ goal('G5', '「评」可用', '义务段数学、语文三级量规 100%；对�
                                           pct(len(mon_ids & {c['id'] for c in compulsory}), len(compulsory))),
      pct(len(rub & target_ids), len(target_ids)) * 0.7 + pct(len(mon_ids & {c['id'] for c in compulsory}), len(compulsory)) * 0.3)
 
-# G6 学可用
+# G6 学可用（两项分开看：前置宁缺毋滥；关联含「同主题相关」）
 iso = sum(1 for c in compulsory if deg[c['id']] == 0)
 iso_rate = pct(iso, len(compulsory))
-prop = rows(os.path.join(A, 'proposals', 'relations-isolated.jsonl'))
-goal('G6', '「学」可用', '义务段没有任何关系的能力点降到 25% 以下',
-     '现在 %.1f%%（%d / %d）；待审的关系建议 %d 条' % (iso_rate, iso, len(compulsory), len(prop)),
-     100 if iso_rate <= 25 else max(0, (36.1 - iso_rate) / (36.1 - 25) * 100),
-     '基线 11 月 27 日：义务段 36.1%，其中语文 75%')
+related_rows = rows(os.path.join(A, 'related.jsonl'))
+deg2 = collections.Counter(deg)
+for r in related_rows:
+    deg2[r['a']] += 1
+    deg2[r['b']] += 1
+iso2 = sum(1 for c in compulsory if deg2[c['id']] == 0)
+iso2_rate = pct(iso2, len(compulsory))
+goal('G6', '「学」可用', '义务段没有任何前置或相关的能力点降到 25% 以下；前置关系只收交叉审定成立的',
+     '没有前置 %.1f%%；没有前置也没有相关 %.1f%%（%d / %d）；同主题相关 %d 条' % (iso_rate, iso2_rate, iso2, len(compulsory), len(related_rows)),
+     100 if iso2_rate <= 25 else max(0, (36.1 - iso2_rate) / (36.1 - 25) * 100),
+     '基线 11 月 27 日：义务段 36.1%（语文 75%）。AI 批量提出的前置，交叉审定只有 14% 成立，所以前置不追数量')
 
 # G7 出口和应用
 outlets = [

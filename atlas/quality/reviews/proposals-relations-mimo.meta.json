@@ -1,0 +1,21 @@
+{
+ "batch": "proposals-relations-mimo",
+ "model": "mimo-v2.6-pro",
+ "promptVersion": "xr-2026-11-27",
+ "source": "proposals",
+ "at": "2026-11-27T12:00:53",
+ "stats": {
+  "calls": 527,
+  "retries": 15,
+  "ok": 512,
+  "failed": 0,
+  "prompt_tokens": 307028,
+  "completion_tokens": 521755,
+  "reasoning_tokens": 413125,
+  "seconds": 1691,
+  "cost": null
+ },
+ "failures": [],
+ "maxTokens": 4000,
+ "temperature": 0.2
+}

@@ -142,6 +142,16 @@ def source_block(items):
     return '<ul>%s</ul>' % ''.join(out)
 
 
+def related_block(c, items, by_id):
+    if not items:
+        return ''
+    out = ''.join('<li><a href="%s/%s/">%s</a><div class="meta">%s · %s</div></li>' % (
+        BASE, o, e(by_id[o]['statement']), e(by_id[o]['subject']), grade_text(by_id[o]['grades']))
+        for o, _ in items if o in by_id)
+    return ('<section><h2>同主题相关</h2><ul class="rels">%s</ul>'
+            '<p class="muted small">有关联，但没有先学后学的要求（AI 共创版，已交叉审定）。</p></section>' % out)
+
+
 def feedback_block(c):
     radios = ''.join('<label class="opt"><input type="radio" name="type" value="%s"%s> %s</label>' % (
         v, ' required' if i == 0 else '', t) for i, (v, t) in enumerate(ISSUE_TYPES))
@@ -165,7 +175,7 @@ def feedback_block(c):
             '</details></section>') % (FEEDBACK_URL, c['id'], c['id'], radios, e(issue))
 
 
-def profile_page(c, by_id, pre, nxt, slug_of):
+def profile_page(c, by_id, pre, nxt, slug_of, rel=None):
     s = c.get('standard') or {}
     a = c.get('assess') or {}
     st = c['status']
@@ -245,6 +255,7 @@ def profile_page(c, by_id, pre, nxt, slug_of):
         '<section><h2>可以这样问孩子</h2>%s</section>' % ask_html,
         '<section><h2>学之前要先会</h2>%s</section>' % relation_list(pre.get(c['id'], []), by_id, 'from', '暂无记录的前置。'),
         '<section><h2>学会之后可以学</h2>%s</section>' % relation_list(nxt.get(c['id'], []), by_id, 'to', '暂无记录的后续。'),
+        related_block(c, (rel or {}).get(c['id'], []), by_id),
         '<section><h2>教材、发展与监测</h2><dl class="facts"><div><dt>教材里在哪</dt><dd>%s</dd></div>'
         '<div><dt>对孩子的发展要求</dt><dd>%s</dd></div>'
         '<div><dt>对应的监测领域</dt><dd>%s</dd></div></dl>'
@@ -489,6 +500,10 @@ def main():
             slug_of[c['subject']] = slug
     by_id = {c['id']: c for c in caps}
     rels = rows(os.path.join(A, 'relations.jsonl'))
+    related = collections.defaultdict(list)
+    for r in rows(os.path.join(A, 'related.jsonl')):
+        related[r['a']].append((r['b'], r))
+        related[r['b']].append((r['a'], r))
     pre, nxt = collections.defaultdict(list), collections.defaultdict(list)
     for r in rels:
         if r['from'] in by_id and r['to'] in by_id:
@@ -502,7 +517,7 @@ def main():
     write('assets/atlas.js', JS.strip() + '\n')
 
     for c in caps:
-        write('%s/index.html' % c['id'], profile_page(c, by_id, pre, nxt, slug_of))
+        write('%s/index.html' % c['id'], profile_page(c, by_id, pre, nxt, slug_of, related))
 
     # 学科顺序跟 manifest 里的学科顺序走（语文、数学、英语……）
     subject_order = [s for s in manifest.get('subjects', {})] or sorted(slug_of)

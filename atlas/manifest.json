@@ -8,9 +8,9 @@
     "deprecated": 641
   },
   "relations": {
-    "total": 6635,
+    "total": 6708,
     "hard": 655,
-    "soft": 5980
+    "soft": 6053
   },
   "subjects": {
     "语文": 444,
@@ -65,6 +65,11 @@
       "science": "capabilities/science.jsonl",
       "spanish": "capabilities/spanish.jsonl"
     },
-    "relations": "relations.jsonl"
+    "relations": "relations.jsonl",
+    "related": "related.jsonl"
+  },
+  "related": {
+    "total": 274,
+    "file": "related.jsonl"
   }
 }

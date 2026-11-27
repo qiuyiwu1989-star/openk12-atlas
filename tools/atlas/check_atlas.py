@@ -43,6 +43,11 @@ if bad:
 print('2 必填      缺项 %d 条；没有课标页码和原文的 %d 条（只提示）' % (len(bad), no_src))
 
 rels = rows(os.path.join(A, 'relations.jsonl'))
+_rp = os.path.join(A, 'related.jsonl')
+_rel = rows(_rp) if os.path.exists(_rp) else []
+_rbad = [r for r in _rel if r['a'] not in by_id or r['b'] not in by_id or r['a'] == r['b']]
+if _rbad:
+    fail.append('同主题相关里有 %d 条两端不存在或自指' % len(_rbad))
 dang = [r for r in rels if r['from'] not in by_id or r['to'] not in by_id]
 selfl = [r for r in rels if r['from'] == r['to']]
 dup = [k for k, v in collections.Counter((r['from'], r['to']) for r in rels).items() if v > 1]

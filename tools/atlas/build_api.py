@@ -46,6 +46,11 @@ def main():
             slug_of[c['subject']] = slug
     by_id = {c['id']: c for c in caps}
     rels = rows(os.path.join(A, 'relations.jsonl'))
+    relp = os.path.join(A, 'related.jsonl')
+    rel_of = collections.defaultdict(list)
+    for r in (rows(relp) if os.path.exists(relp) else []):
+        rel_of[r['a']].append(r['b'])
+        rel_of[r['b']].append(r['a'])
     pre, nxt = collections.defaultdict(list), collections.defaultdict(list)
 
     def brief(c):
@@ -61,6 +66,7 @@ def main():
 
     for c in caps:
         put('capabilities/%s.json' % c['id'], dict(c, prerequisites=pre[c['id']], next=nxt[c['id']],
+                                                    related=[brief(by_id[x]) for x in rel_of[c['id']] if x in by_id],
                                                     version=manifest['version']))
 
     def light(c):
@@ -95,6 +101,8 @@ def main():
     for slug, rel in slug_files.items():
         shutil.copy(os.path.join(A, rel), os.path.join(dl, 'capabilities', slug + '.jsonl'))
     shutil.copy(os.path.join(A, 'relations.jsonl'), os.path.join(dl, 'relations.jsonl'))
+    if os.path.exists(relp):
+        shutil.copy(relp, os.path.join(dl, 'related.jsonl'))
     shutil.copy(os.path.join(A, 'manifest.json'), os.path.join(dl, 'manifest.json'))
 
     put('index.json', {
