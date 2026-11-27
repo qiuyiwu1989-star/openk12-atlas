@@ -92,19 +92,20 @@ goal('G3', '接上教材', '人教版数学 1–9 年级、初中物理：每章
 fw = [f for f in glob.glob(os.path.join(A, 'frameworks', '*.json'))]
 dev = rows(os.path.join(A, 'mappings', 'development-pilot.jsonl'))
 pilot = [c for c in live if c['subject'] in ('数学', '语文') and (c['grades']['from'] or 99) <= 6]
-dev_ids = {r.get('id') for r in dev}
+dev_ids = {r.get('id') for r in dev if r.get('demands')}
 goal('G4', '接上发展维度', '7 个框架入库；小学数学、语文完成发展标注',
      '框架 %d / 7；小学数学和语文标注 %d / %d' % (len(fw), len(dev_ids & {c['id'] for c in pilot}), len(pilot)),
      (min(len(fw), 7) / 7 * 50) + pct(len(dev_ids & {c['id'] for c in pilot}), len(pilot)) / 2)
 
 # G5 评可用
 target_ids = {c['id'] for c in compulsory if c['subject'] in ('数学', '语文')}
-rub = {r['id'] for f in glob.glob(os.path.join(A, 'rubrics', '*.jsonl')) for r in rows(f) if r.get('levels')}
+rub = {r['id'] for f in glob.glob(os.path.join(A, 'rubrics', '*.jsonl')) for r in rows(f)
+       if r.get('levels') and r.get('status') in ('AI 共创版', 'AI 共创版·已交叉审定')}  # 草稿不算
 rub |= {c['id'] for c in live if c['assess'].get('levels')}
 mon = rows(os.path.join(A, 'mappings', 'monitoring-domains.jsonl'))
-mon_ids = {r.get('id') for r in mon}
+mon_ids = {r.get('id') for r in mon if r.get('domain')}
 goal('G5', '「评」可用', '义务段数学、语文三级量规 100%；对上国家监测 9 个领域',
-     '量规 %d / %d；监测对照覆盖义务段 %.0f%%' % (len(rub & target_ids), len(target_ids),
+     '已审定修订的量规 %d / %d；监测对照覆盖义务段 %.0f%%' % (len(rub & target_ids), len(target_ids),
                                           pct(len(mon_ids & {c['id'] for c in compulsory}), len(compulsory))),
      pct(len(rub & target_ids), len(target_ids)) * 0.7 + pct(len(mon_ids & {c['id'] for c in compulsory}), len(compulsory)) * 0.3)
 
