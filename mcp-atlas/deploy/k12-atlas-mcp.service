@@ -1,0 +1,30 @@
+# /etc/systemd/system/k12-atlas-mcp.service —— https://k12.chaoneng.net/mcp 背后的进程
+# 由 deploy/chaoneng/deploy-mcp.sh 安装。只监听 127.0.0.1，nginx 反代；临时用户运行，只读文件系统。
+[Unit]
+Description=OpenK12 Atlas MCP server (public, read-only) for k12.chaoneng.net/mcp
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -I /opt/k12-atlas-mcp/app/server.py --atlas /opt/k12-atlas-mcp/atlas --host 127.0.0.1 --port 18700
+Environment=PYTHONDONTWRITEBYTECODE=1
+Restart=always
+RestartSec=2
+MemoryMax=256M
+TasksMax=128
+DynamicUser=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+LockPersonality=yes
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

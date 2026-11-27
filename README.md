@@ -46,7 +46,8 @@
    GET https://k12.chaoneng.net/api/v1/subjects/{学科}.json         某学科
    GET https://k12.chaoneng.net/api/v1/grades/{1-12}.json           某年级
    ```
-3. **AI 工具接口**：让大模型在讲题、出题、评价时引用真实课标（12 月上线）
+3. **AI 工具接口**：让大模型在讲题、出题、评价时引用真实课标（已上线，只读，免密钥）
+   连接地址 `https://k12.chaoneng.net/mcp`（远程 MCP，Streamable HTTP）；Claude Code：`claude mcp add --transport http openk12-atlas https://k12.chaoneng.net/mcp`
 
 ## 仓库结构
 

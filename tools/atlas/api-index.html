@@ -34,7 +34,7 @@ footer{color:var(--sub);font-size:14px;padding:48px 0 64px}
  <div class="grid">
   <div class="card"><h3>数据下载</h3><p>全部能力档案和关系，按学科分文件，适合研究和平台导入。</p><p style="margin-top:8px"><a href="v1/download/manifest.json">清单</a> · <a href="v1/download/relations.jsonl">关系</a></p></div>
   <div class="card"><h3>网络接口</h3><p>按编号、学科、年级取数据，返回 JSON，允许跨域调用。</p></div>
-  <div class="card"><h3>AI 工具接口</h3><p>让大模型在讲题、出题、评价时引用真实课标。建设中，12 月上线。</p></div>
+  <div class="card"><h3>AI 工具接口</h3><p>让大模型在讲题、出题、评价时引用真实课标。已上线：在支持 MCP 的客户端里添加远程服务器 <code>https://k12.chaoneng.net/mcp</code>。</p><p style="margin-top:8px"><a href="#mcp">连接方法与工具</a></p></div>
  </div>
 
  <h2>试一试</h2>
@@ -48,6 +48,25 @@ footer{color:var(--sub);font-size:14px;padding:48px 0 64px}
  <div class="ep"><code>/api/v1/grades/{1-12}.json</code><span>某年级适用的全部能力点</span></div>
  <div class="ep"><code>/api/v1/search.json</code><span>检索索引，可在浏览器里本地检索</span></div>
  <pre>curl https://k12.chaoneng.net/api/v1/capabilities/ca_26TqD3kA.json</pre>
+ <h3 id="mcp" style="margin:32px 0 6px;font-size:18px">AI 工具接口（MCP）</h3>
+ <div class="ep"><code>https://k12.chaoneng.net/mcp</code><span>远程 MCP 服务，Streamable HTTP 传输，无需注册和密钥。只读；每个 IP 每分钟 60 次；不记访问日志，不存任何学生数据。</span></div>
+ <p class="meta" style="margin:12px 0 0">Claude Code 一行接上：</p>
+ <pre>claude mcp add --transport http openk12-atlas https://k12.chaoneng.net/mcp</pre>
+ <p class="meta" style="margin:12px 0 0">其他支持远程 MCP 的客户端（Claude Desktop、Cursor、Cherry Studio 等），在配置里加：</p>
+ <pre>{
+  "mcpServers": {
+    "openk12-atlas": { "type": "http", "url": "https://k12.chaoneng.net/mcp" }
+  }
+}</pre>
+ <p class="meta" style="margin:12px 0 0">六个工具，返回 JSON，每个返回都带版本号和「AI 共创版，尚未教研审定」标注，单次不超过 64KB：</p>
+ <div class="ep"><code>list_subjects()</code><span>全部学科：中文名、代号、在用能力点数、年级范围</span></div>
+ <div class="ep"><code>search_capabilities(query, subject?, grade?, limit≤20)</code><span>关键词检索能力点，可按学科、年级过滤</span></div>
+ <div class="ep"><code>list_capabilities(subject, grade?, limit≤100, offset?)</code><span>列出某学科（某年级）的在用能力点，可翻页</span></div>
+ <div class="ep"><code>get_capability(id)</code><span>能力点档案：课标出处、学会了的样子，加直接前置和后继</span></div>
+ <div class="ep"><code>get_prerequisites(id, depth≤3)</code><span>往回追溯前置，分「必须先会」和「最好先会」，附理由</span></div>
+ <div class="ep"><code>get_standard_source(id)</code><span>课标文件、页码、学段和逐字原文</span></div>
+ <pre>curl https://k12.chaoneng.net/mcp -H 'Content-Type: application/json' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_standard_source","arguments":{"id":"ca_26TqD3kA"}}}'</pre>
 
  <h2>使用约定</h2>
  <div class="ep"><span>编号</span><span>发布后永不改变、永不复用；被替代的能力点会标出替代编号。</span></div>
