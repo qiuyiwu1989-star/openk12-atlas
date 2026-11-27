@@ -1,0 +1,2204 @@
+{
+ "id": "subject-literacy",
+ "title": "学科课程标准核心素养规范名（义务教育2022版 / 普通高中2017年版2020年修订）",
+ "sources": {
+  "CE": {
+   "doc": "义务教育课程方案和课程标准（2022年版）",
+   "publisher": "中华人民共和国教育部",
+   "docNo": "教材〔2022〕2号",
+   "date": "2022-03-25（落款）；2022-04-21 官网发布",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html",
+   "type": "一手（官网附件 PDF 为扫描件，经 OCR 并对照页面图像校对）",
+   "note": "数学 PDF 为 2022-05-09 替换版；日语、化学 PDF 为官网 2023-06 替换版"
+  },
+  "HS": {
+   "doc": "普通高中课程方案和语文等学科课程标准（2017年版2020年修订）",
+   "publisher": "中华人民共和国教育部",
+   "docNo": "教材〔2020〕3号",
+   "date": "2020-05-11（落款）；2020-06-03 官网发布",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html",
+   "textUrl": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/",
+   "type": "一手（教育部通知页核实文号；全文取自人民教育出版社官网 PDF，提取文字逐字比对）",
+   "note": "检索见到 2025 年前后「日常修订版（2017年版2025年修订）」的报道，未读到通知原文，本文件不收录，待核实"
+  }
+ },
+ "usage": "能力点 standard.literacy 的封闭词表。规范化时按能力点所在课标（doc 字段）选对应一套，数学义务教育段再按年级选小学或初中的「主要表现」。",
+ "warnings": [
+  "义务教育与高中同一学科名称可能不同（如语文：文化自信 vs 文化传承与理解），不能跨套混用",
+  "高中各科总述句 2020 修订版统一作「正确价值观、必备品格和关键能力」，2017 版作「正确价值观念」；引用以 2020 版为准"
+ ],
+ "subjects": [
+  {
+   "id": "SL.CE.CHN",
+   "stage": "义务教育",
+   "subject": "语文",
+   "doc": "义务教育语文课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵",
+   "page": "PDF第11页/书印第4页",
+   "quote": "义务教育语文课程培养的核心素养，……是文化自信和语言运用、思维能力、审美创造的综合体现。",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582344386456.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.ENG",
+   "stage": "义务教育",
+   "subject": "英语",
+   "doc": "义务教育英语课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵",
+   "page": "PDF第11页/书印第4页",
+   "quote": "英语课程要培养的学生核心素养包括语言能力、文化意识、思维品质和学习能力等方面。",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582349487953.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.JPN",
+   "stage": "义务教育",
+   "subject": "日语",
+   "doc": "义务教育日语课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵",
+   "page": "PDF第11页/书印第4页",
+   "quote": "日语课程要培养的学生核心素养，主要包括语言能力、文化意识、思维品质、学习能力等方面。",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020230605524874315398.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.RUS",
+   "stage": "义务教育",
+   "subject": "俄语",
+   "doc": "义务教育俄语课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵",
+   "page": "PDF第11页/书印第4页",
+   "quote": "俄语课程要培养的学生核心素养，主要包括语言能力、文化意识、思维品质和学习能力等方面。",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582353002089.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MOR",
+   "stage": "义务教育",
+   "subject": "道德与法治",
+   "doc": "义务教育道德与法治课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵",
+   "page": "PDF第12页/书印第5页",
+   "quote": "道德与法治课程要培养的核心素养，主要包括政治认同、道德修养、法治观念、健全人格、责任意识。",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582343475848.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.HIS",
+   "stage": "义务教育",
+   "subject": "历史",
+   "doc": "义务教育历史课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵",
+   "page": "PDF第11页/书印第4页",
+   "quote": "历史课程要培养的核心素养，主要包括唯物史观、时空观念、史料实证、历史解释、家国情怀五个方面。",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582345700037.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.GEO",
+   "stage": "义务教育",
+   "subject": "地理",
+   "doc": "义务教育地理课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵",
+   "page": "PDF第11页/书印第4页",
+   "quote": "地理课程要培育的核心素养，主要包括人地协调观、综合思维、区域认知和地理实践力等",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582354066450.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.SCI",
+   "stage": "义务教育",
+   "subject": "科学",
+   "doc": "义务教育科学课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵",
+   "page": "PDF第11页/书印第4页",
+   "quote": "科学课程要培养的学生核心素养，……包括科学观念、科学思维、探究实践、态度责任等方面。",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582355009892.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.PHY",
+   "stage": "义务教育",
+   "subject": "物理",
+   "doc": "义务教育物理课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵",
+   "page": "PDF第11页/书印第4页",
+   "quote": "物理课程要培养的核心素养，主要包括物理观念、科学思维、科学探究、科学态度与责任。",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.CHE",
+   "stage": "义务教育",
+   "subject": "化学",
+   "doc": "义务教育化学课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵",
+   "page": "PDF第12页/书印第5页",
+   "quote": "化学课程要培养的核心素养，主要包括化学观念、科学思维、科学探究与实践、科学态度与责任",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020230605524875861384.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.BIO",
+   "stage": "义务教育",
+   "subject": "生物学",
+   "doc": "义务教育生物学课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵",
+   "page": "PDF第11页/书印第4页",
+   "quote": "生物学课程要培养的核心素养，……主要包括生命观念、科学思维、探究实践、态度责任。",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582359998122.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.IT",
+   "stage": "义务教育",
+   "subject": "信息科技",
+   "doc": "义务教育信息科技课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵",
+   "page": "PDF第11页/书印第4页",
+   "quote": "信息科技课程要培养的核心素养，主要包括信息意识、计算思维、数字化学习与创新、信息社会责任。",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582361024968.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.PE",
+   "stage": "义务教育",
+   "subject": "体育与健康",
+   "doc": "义务教育体育与健康课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵",
+   "page": "PDF第12页/书印第5页",
+   "quote": "体育与健康课程要培养的核心素养，……包括运动能力、健康行为和体育品德等方面。",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582362336303.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.ART",
+   "stage": "义务教育",
+   "subject": "艺术",
+   "doc": "义务教育艺术课程标准（2022年版）",
+   "section": "四、课程目标（一）核心素养内涵（艺术多一章「三、设计思路」）",
+   "page": "PDF第12页/书印第5页",
+   "quote": "艺术课程要培养的核心素养主要包括审美感知、艺术表现、创意实践、文化理解等。",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582364678888.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.LAB",
+   "stage": "义务教育",
+   "subject": "劳动",
+   "doc": "义务教育劳动课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵",
+   "page": "PDF第12页/书印第4页",
+   "quote": "劳动课程要培养的核心素养，即劳动素养，……主要包括劳动观念、劳动能力、劳动习惯和品质、劳动精神。",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582367012450.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH",
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "section": "三、课程目标（一）核心素养内涵：1. 核心素养的构成；2. 在小学与初中阶段的主要表现",
+   "page": "PDF第12–14页/书印第5–7页",
+   "quote": "数学课程要培养的学生核心素养，主要包括以下三个方面。",
+   "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220510531636118932.pdf",
+   "verified": true,
+   "note": "数学的核心素养是「三会」；能力点里常写的数感、运算能力等是三会在小学/初中阶段的「主要表现」，规范化时以主要表现为标准名，并挂到所属的「会」"
+  },
+  {
+   "id": "SL.HS.CHN",
+   "stage": "普通高中",
+   "subject": "语文",
+   "doc": "普通高中语文课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "主要包括“语言建构与运用”“思维发展与提升”“审美鉴赏与创造”“文化传承与理解”四个方面。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522412911080.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.MATH",
+   "stage": "普通高中",
+   "subject": "数学",
+   "doc": "普通高中数学课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "数学学科核心素养包括：数学抽象、逻辑推理、数学建模、直观想象、数学运算和数据分析。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517519489596282.pdf",
+   "verified": true,
+   "note": "PDF 中章名一行无法提取文字，「（一）学科核心素养」节标题可读；章名按其他学科推断"
+  },
+  {
+   "id": "SL.HS.ENG",
+   "stage": "普通高中",
+   "subject": "英语",
+   "doc": "普通高中英语课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "英语学科核心素养主要包括语言能力、文化意识、思维品质和学习能力。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.JPN",
+   "stage": "普通高中",
+   "subject": "日语",
+   "doc": "普通高中日语课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "日语学科核心素养由语言能力、文化意识、思维品质、学习能力组成",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517518796185803.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.RUS",
+   "stage": "普通高中",
+   "subject": "俄语",
+   "doc": "普通高中俄语课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "俄语学科核心素养包括语言能力、文化意识、思维品质和学习能力",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517517065940620.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GER",
+   "stage": "普通高中",
+   "subject": "德语",
+   "doc": "普通高中德语课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "德语学科核心素养主要包括“语言能力”“文化意识”“思维品质”和“学习能力”。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517516321579367.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.FRA",
+   "stage": "普通高中",
+   "subject": "法语",
+   "doc": "普通高中法语课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "法语学科核心素养主要包括语言能力、思维品质、文化意识和学习能力",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517517384841139.pdf",
+   "verified": true,
+   "note": "法语的排列顺序与其他外语不同：语言能力、思维品质、文化意识、学习能力"
+  },
+  {
+   "id": "SL.HS.SPA",
+   "stage": "普通高中",
+   "subject": "西班牙语",
+   "doc": "普通高中西班牙语课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "西班牙语学科核心素养主要包括“语言能力”“文化意识”“思维品质”和“学习能力”。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520908798310.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.POL",
+   "stage": "普通高中",
+   "subject": "思想政治",
+   "doc": "普通高中思想政治课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "思想政治学科核心素养，主要包括政治认同、科学精神、法治意识和公共参与。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517519869509154.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.HIS",
+   "stage": "普通高中",
+   "subject": "历史",
+   "doc": "普通高中历史课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "历史学科核心素养包括唯物史观、时空观念、史料实证、历史解释、家国情怀五个方面。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517518171679768.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GEO",
+   "stage": "普通高中",
+   "subject": "地理",
+   "doc": "普通高中地理课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第3页",
+   "quote": "地理学科核心素养主要包括人地协调观、综合思维、区域认知和地理实践力",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517516728907929.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.PHY",
+   "stage": "普通高中",
+   "subject": "物理",
+   "doc": "普通高中物理课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "物理学科核心素养主要包括“物理观念”“科学思维”“科学探究”“科学态度与责任”四个方面。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520664858048.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.CHE",
+   "stage": "普通高中",
+   "subject": "化学",
+   "doc": "普通高中化学课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第3页",
+   "quote": "化学学科核心素养包括“宏观辨识与微观探析”“变化观念与平衡思想”“证据推理与模型认知”“科学探究与创新意识”“科学态度与社会责任”5个方面。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517517668288401.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.BIO",
+   "stage": "普通高中",
+   "subject": "生物学",
+   "doc": "普通高中生物学课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "生物学学科核心素养包括生命观念、科学思维、科学探究和社会责任。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517519140545267.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.ITH",
+   "stage": "普通高中",
+   "subject": "信息技术",
+   "doc": "普通高中信息技术课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第5页",
+   "quote": "高中信息技术学科核心素养由信息意识、计算思维、数字化学习与创新、信息社会责任四个核心要素组成。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517521187437000.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GT",
+   "stage": "普通高中",
+   "subject": "通用技术",
+   "doc": "普通高中通用技术课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "通用技术学科核心素养主要包括技术意识、工程思维、创新设计、图样表达、物化能力五个方面。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.ART",
+   "stage": "普通高中",
+   "subject": "艺术",
+   "doc": "普通高中艺术课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "艺术学科核心素养主要包括四个方面：艺术感知、创意表达、审美情趣、文化理解。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517521458591016.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.MUS",
+   "stage": "普通高中",
+   "subject": "音乐",
+   "doc": "普通高中音乐课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第5页",
+   "quote": "音乐学科核心素养，主要包括以下三个方面。（名称取自其后小标题 1. 审美感知 2. 艺术表现 3. 文化理解）",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517521792634168.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.FA",
+   "stage": "普通高中",
+   "subject": "美术",
+   "doc": "普通高中美术课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第4页",
+   "quote": "美术学科核心素养，主要包括图像识读、美术表现、审美判断、创意实践和文化理解。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517518487651706.pdf",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.PE",
+   "stage": "普通高中",
+   "subject": "体育与健康",
+   "doc": "普通高中体育与健康课程标准（2017年版2020年修订）",
+   "section": "二、学科核心素养与课程目标（一）学科核心素养",
+   "page": "书第5页",
+   "quote": "体育与健康学科核心素养主要包括运动能力、健康行为和体育品德。",
+   "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520130143580.pdf",
+   "verified": true
+  }
+ ],
+ "items": [
+  {
+   "id": "SL.CE.CHN.1",
+   "level": "核心素养",
+   "name": "文化自信",
+   "parent": "SL.CE.CHN",
+   "stage": "义务教育",
+   "subject": "语文",
+   "doc": "义务教育语文课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.CHN.2",
+   "level": "核心素养",
+   "name": "语言运用",
+   "parent": "SL.CE.CHN",
+   "stage": "义务教育",
+   "subject": "语文",
+   "doc": "义务教育语文课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.CHN.3",
+   "level": "核心素养",
+   "name": "思维能力",
+   "parent": "SL.CE.CHN",
+   "stage": "义务教育",
+   "subject": "语文",
+   "doc": "义务教育语文课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.CHN.4",
+   "level": "核心素养",
+   "name": "审美创造",
+   "parent": "SL.CE.CHN",
+   "stage": "义务教育",
+   "subject": "语文",
+   "doc": "义务教育语文课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.ENG.1",
+   "level": "核心素养",
+   "name": "语言能力",
+   "parent": "SL.CE.ENG",
+   "stage": "义务教育",
+   "subject": "英语",
+   "doc": "义务教育英语课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.ENG.2",
+   "level": "核心素养",
+   "name": "文化意识",
+   "parent": "SL.CE.ENG",
+   "stage": "义务教育",
+   "subject": "英语",
+   "doc": "义务教育英语课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.ENG.3",
+   "level": "核心素养",
+   "name": "思维品质",
+   "parent": "SL.CE.ENG",
+   "stage": "义务教育",
+   "subject": "英语",
+   "doc": "义务教育英语课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.ENG.4",
+   "level": "核心素养",
+   "name": "学习能力",
+   "parent": "SL.CE.ENG",
+   "stage": "义务教育",
+   "subject": "英语",
+   "doc": "义务教育英语课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.JPN.1",
+   "level": "核心素养",
+   "name": "语言能力",
+   "parent": "SL.CE.JPN",
+   "stage": "义务教育",
+   "subject": "日语",
+   "doc": "义务教育日语课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.JPN.2",
+   "level": "核心素养",
+   "name": "文化意识",
+   "parent": "SL.CE.JPN",
+   "stage": "义务教育",
+   "subject": "日语",
+   "doc": "义务教育日语课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.JPN.3",
+   "level": "核心素养",
+   "name": "思维品质",
+   "parent": "SL.CE.JPN",
+   "stage": "义务教育",
+   "subject": "日语",
+   "doc": "义务教育日语课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.JPN.4",
+   "level": "核心素养",
+   "name": "学习能力",
+   "parent": "SL.CE.JPN",
+   "stage": "义务教育",
+   "subject": "日语",
+   "doc": "义务教育日语课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.RUS.1",
+   "level": "核心素养",
+   "name": "语言能力",
+   "parent": "SL.CE.RUS",
+   "stage": "义务教育",
+   "subject": "俄语",
+   "doc": "义务教育俄语课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.RUS.2",
+   "level": "核心素养",
+   "name": "文化意识",
+   "parent": "SL.CE.RUS",
+   "stage": "义务教育",
+   "subject": "俄语",
+   "doc": "义务教育俄语课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.RUS.3",
+   "level": "核心素养",
+   "name": "思维品质",
+   "parent": "SL.CE.RUS",
+   "stage": "义务教育",
+   "subject": "俄语",
+   "doc": "义务教育俄语课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.RUS.4",
+   "level": "核心素养",
+   "name": "学习能力",
+   "parent": "SL.CE.RUS",
+   "stage": "义务教育",
+   "subject": "俄语",
+   "doc": "义务教育俄语课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MOR.1",
+   "level": "核心素养",
+   "name": "政治认同",
+   "parent": "SL.CE.MOR",
+   "stage": "义务教育",
+   "subject": "道德与法治",
+   "doc": "义务教育道德与法治课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MOR.2",
+   "level": "核心素养",
+   "name": "道德修养",
+   "parent": "SL.CE.MOR",
+   "stage": "义务教育",
+   "subject": "道德与法治",
+   "doc": "义务教育道德与法治课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MOR.3",
+   "level": "核心素养",
+   "name": "法治观念",
+   "parent": "SL.CE.MOR",
+   "stage": "义务教育",
+   "subject": "道德与法治",
+   "doc": "义务教育道德与法治课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MOR.4",
+   "level": "核心素养",
+   "name": "健全人格",
+   "parent": "SL.CE.MOR",
+   "stage": "义务教育",
+   "subject": "道德与法治",
+   "doc": "义务教育道德与法治课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MOR.5",
+   "level": "核心素养",
+   "name": "责任意识",
+   "parent": "SL.CE.MOR",
+   "stage": "义务教育",
+   "subject": "道德与法治",
+   "doc": "义务教育道德与法治课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.HIS.1",
+   "level": "核心素养",
+   "name": "唯物史观",
+   "parent": "SL.CE.HIS",
+   "stage": "义务教育",
+   "subject": "历史",
+   "doc": "义务教育历史课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.HIS.2",
+   "level": "核心素养",
+   "name": "时空观念",
+   "parent": "SL.CE.HIS",
+   "stage": "义务教育",
+   "subject": "历史",
+   "doc": "义务教育历史课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.HIS.3",
+   "level": "核心素养",
+   "name": "史料实证",
+   "parent": "SL.CE.HIS",
+   "stage": "义务教育",
+   "subject": "历史",
+   "doc": "义务教育历史课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.HIS.4",
+   "level": "核心素养",
+   "name": "历史解释",
+   "parent": "SL.CE.HIS",
+   "stage": "义务教育",
+   "subject": "历史",
+   "doc": "义务教育历史课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.HIS.5",
+   "level": "核心素养",
+   "name": "家国情怀",
+   "parent": "SL.CE.HIS",
+   "stage": "义务教育",
+   "subject": "历史",
+   "doc": "义务教育历史课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.GEO.1",
+   "level": "核心素养",
+   "name": "人地协调观",
+   "parent": "SL.CE.GEO",
+   "stage": "义务教育",
+   "subject": "地理",
+   "doc": "义务教育地理课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.GEO.2",
+   "level": "核心素养",
+   "name": "综合思维",
+   "parent": "SL.CE.GEO",
+   "stage": "义务教育",
+   "subject": "地理",
+   "doc": "义务教育地理课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.GEO.3",
+   "level": "核心素养",
+   "name": "区域认知",
+   "parent": "SL.CE.GEO",
+   "stage": "义务教育",
+   "subject": "地理",
+   "doc": "义务教育地理课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.GEO.4",
+   "level": "核心素养",
+   "name": "地理实践力",
+   "parent": "SL.CE.GEO",
+   "stage": "义务教育",
+   "subject": "地理",
+   "doc": "义务教育地理课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.SCI.1",
+   "level": "核心素养",
+   "name": "科学观念",
+   "parent": "SL.CE.SCI",
+   "stage": "义务教育",
+   "subject": "科学",
+   "doc": "义务教育科学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.SCI.2",
+   "level": "核心素养",
+   "name": "科学思维",
+   "parent": "SL.CE.SCI",
+   "stage": "义务教育",
+   "subject": "科学",
+   "doc": "义务教育科学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.SCI.3",
+   "level": "核心素养",
+   "name": "探究实践",
+   "parent": "SL.CE.SCI",
+   "stage": "义务教育",
+   "subject": "科学",
+   "doc": "义务教育科学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.SCI.4",
+   "level": "核心素养",
+   "name": "态度责任",
+   "parent": "SL.CE.SCI",
+   "stage": "义务教育",
+   "subject": "科学",
+   "doc": "义务教育科学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.PHY.1",
+   "level": "核心素养",
+   "name": "物理观念",
+   "parent": "SL.CE.PHY",
+   "stage": "义务教育",
+   "subject": "物理",
+   "doc": "义务教育物理课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.PHY.2",
+   "level": "核心素养",
+   "name": "科学思维",
+   "parent": "SL.CE.PHY",
+   "stage": "义务教育",
+   "subject": "物理",
+   "doc": "义务教育物理课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.PHY.3",
+   "level": "核心素养",
+   "name": "科学探究",
+   "parent": "SL.CE.PHY",
+   "stage": "义务教育",
+   "subject": "物理",
+   "doc": "义务教育物理课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.PHY.4",
+   "level": "核心素养",
+   "name": "科学态度与责任",
+   "parent": "SL.CE.PHY",
+   "stage": "义务教育",
+   "subject": "物理",
+   "doc": "义务教育物理课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.CHE.1",
+   "level": "核心素养",
+   "name": "化学观念",
+   "parent": "SL.CE.CHE",
+   "stage": "义务教育",
+   "subject": "化学",
+   "doc": "义务教育化学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.CHE.2",
+   "level": "核心素养",
+   "name": "科学思维",
+   "parent": "SL.CE.CHE",
+   "stage": "义务教育",
+   "subject": "化学",
+   "doc": "义务教育化学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.CHE.3",
+   "level": "核心素养",
+   "name": "科学探究与实践",
+   "parent": "SL.CE.CHE",
+   "stage": "义务教育",
+   "subject": "化学",
+   "doc": "义务教育化学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.CHE.4",
+   "level": "核心素养",
+   "name": "科学态度与责任",
+   "parent": "SL.CE.CHE",
+   "stage": "义务教育",
+   "subject": "化学",
+   "doc": "义务教育化学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.BIO.1",
+   "level": "核心素养",
+   "name": "生命观念",
+   "parent": "SL.CE.BIO",
+   "stage": "义务教育",
+   "subject": "生物学",
+   "doc": "义务教育生物学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.BIO.2",
+   "level": "核心素养",
+   "name": "科学思维",
+   "parent": "SL.CE.BIO",
+   "stage": "义务教育",
+   "subject": "生物学",
+   "doc": "义务教育生物学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.BIO.3",
+   "level": "核心素养",
+   "name": "探究实践",
+   "parent": "SL.CE.BIO",
+   "stage": "义务教育",
+   "subject": "生物学",
+   "doc": "义务教育生物学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.BIO.4",
+   "level": "核心素养",
+   "name": "态度责任",
+   "parent": "SL.CE.BIO",
+   "stage": "义务教育",
+   "subject": "生物学",
+   "doc": "义务教育生物学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.IT.1",
+   "level": "核心素养",
+   "name": "信息意识",
+   "parent": "SL.CE.IT",
+   "stage": "义务教育",
+   "subject": "信息科技",
+   "doc": "义务教育信息科技课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.IT.2",
+   "level": "核心素养",
+   "name": "计算思维",
+   "parent": "SL.CE.IT",
+   "stage": "义务教育",
+   "subject": "信息科技",
+   "doc": "义务教育信息科技课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.IT.3",
+   "level": "核心素养",
+   "name": "数字化学习与创新",
+   "parent": "SL.CE.IT",
+   "stage": "义务教育",
+   "subject": "信息科技",
+   "doc": "义务教育信息科技课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.IT.4",
+   "level": "核心素养",
+   "name": "信息社会责任",
+   "parent": "SL.CE.IT",
+   "stage": "义务教育",
+   "subject": "信息科技",
+   "doc": "义务教育信息科技课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.PE.1",
+   "level": "核心素养",
+   "name": "运动能力",
+   "parent": "SL.CE.PE",
+   "stage": "义务教育",
+   "subject": "体育与健康",
+   "doc": "义务教育体育与健康课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.PE.2",
+   "level": "核心素养",
+   "name": "健康行为",
+   "parent": "SL.CE.PE",
+   "stage": "义务教育",
+   "subject": "体育与健康",
+   "doc": "义务教育体育与健康课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.PE.3",
+   "level": "核心素养",
+   "name": "体育品德",
+   "parent": "SL.CE.PE",
+   "stage": "义务教育",
+   "subject": "体育与健康",
+   "doc": "义务教育体育与健康课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.ART.1",
+   "level": "核心素养",
+   "name": "审美感知",
+   "parent": "SL.CE.ART",
+   "stage": "义务教育",
+   "subject": "艺术",
+   "doc": "义务教育艺术课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.ART.2",
+   "level": "核心素养",
+   "name": "艺术表现",
+   "parent": "SL.CE.ART",
+   "stage": "义务教育",
+   "subject": "艺术",
+   "doc": "义务教育艺术课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.ART.3",
+   "level": "核心素养",
+   "name": "创意实践",
+   "parent": "SL.CE.ART",
+   "stage": "义务教育",
+   "subject": "艺术",
+   "doc": "义务教育艺术课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.ART.4",
+   "level": "核心素养",
+   "name": "文化理解",
+   "parent": "SL.CE.ART",
+   "stage": "义务教育",
+   "subject": "艺术",
+   "doc": "义务教育艺术课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.LAB.1",
+   "level": "核心素养",
+   "name": "劳动观念",
+   "parent": "SL.CE.LAB",
+   "stage": "义务教育",
+   "subject": "劳动",
+   "doc": "义务教育劳动课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.LAB.2",
+   "level": "核心素养",
+   "name": "劳动能力",
+   "parent": "SL.CE.LAB",
+   "stage": "义务教育",
+   "subject": "劳动",
+   "doc": "义务教育劳动课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.LAB.3",
+   "level": "核心素养",
+   "name": "劳动习惯和品质",
+   "parent": "SL.CE.LAB",
+   "stage": "义务教育",
+   "subject": "劳动",
+   "doc": "义务教育劳动课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.LAB.4",
+   "level": "核心素养",
+   "name": "劳动精神",
+   "parent": "SL.CE.LAB",
+   "stage": "义务教育",
+   "subject": "劳动",
+   "doc": "义务教育劳动课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.1",
+   "level": "核心素养",
+   "name": "会用数学的眼光观察现实世界",
+   "parent": "SL.CE.MATH",
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "quote": "在义务教育阶段，数学眼光主要表现为：抽象能力（包括数感、量感、符号意识）、几何直观、空间观念与创新意识。",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.2",
+   "level": "核心素养",
+   "name": "会用数学的思维思考现实世界",
+   "parent": "SL.CE.MATH",
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "quote": "在义务教育阶段，数学思维主要表现为：运算能力、推理意识或推理能力。",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.3",
+   "level": "核心素养",
+   "name": "会用数学的语言表达现实世界",
+   "parent": "SL.CE.MATH",
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "quote": "在义务教育阶段，数学语言主要表现为：数据意识或数据观念、模型意识或模型观念、应用意识。",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.P01",
+   "level": "主要表现（小学）",
+   "name": "数感",
+   "parent": "SL.CE.MATH.1",
+   "grades": {
+    "from": 1,
+    "to": 6
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true,
+   "quote": "小学阶段，核心素养主要表现为：数感、量感、符号意识、运算能力、几何直观、空间观念、推理意识、数据意识、模型意识、应用意识、创新意识。"
+  },
+  {
+   "id": "SL.CE.MATH.P02",
+   "level": "主要表现（小学）",
+   "name": "量感",
+   "parent": "SL.CE.MATH.1",
+   "grades": {
+    "from": 1,
+    "to": 6
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.P03",
+   "level": "主要表现（小学）",
+   "name": "符号意识",
+   "parent": "SL.CE.MATH.1",
+   "grades": {
+    "from": 1,
+    "to": 6
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.P04",
+   "level": "主要表现（小学）",
+   "name": "运算能力",
+   "parent": "SL.CE.MATH.2",
+   "grades": {
+    "from": 1,
+    "to": 6
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.P05",
+   "level": "主要表现（小学）",
+   "name": "几何直观",
+   "parent": "SL.CE.MATH.1",
+   "grades": {
+    "from": 1,
+    "to": 6
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.P06",
+   "level": "主要表现（小学）",
+   "name": "空间观念",
+   "parent": "SL.CE.MATH.1",
+   "grades": {
+    "from": 1,
+    "to": 6
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.P07",
+   "level": "主要表现（小学）",
+   "name": "推理意识",
+   "parent": "SL.CE.MATH.2",
+   "grades": {
+    "from": 1,
+    "to": 6
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.P08",
+   "level": "主要表现（小学）",
+   "name": "数据意识",
+   "parent": "SL.CE.MATH.3",
+   "grades": {
+    "from": 1,
+    "to": 6
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.P09",
+   "level": "主要表现（小学）",
+   "name": "模型意识",
+   "parent": "SL.CE.MATH.3",
+   "grades": {
+    "from": 1,
+    "to": 6
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.P10",
+   "level": "主要表现（小学）",
+   "name": "应用意识",
+   "parent": "SL.CE.MATH.3",
+   "grades": {
+    "from": 1,
+    "to": 6
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.P11",
+   "level": "主要表现（小学）",
+   "name": "创新意识",
+   "parent": "SL.CE.MATH.1",
+   "grades": {
+    "from": 1,
+    "to": 6
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.J01",
+   "level": "主要表现（初中）",
+   "name": "抽象能力",
+   "parent": "SL.CE.MATH.1",
+   "grades": {
+    "from": 7,
+    "to": 9
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true,
+   "quote": "初中阶段，核心素养主要表现为：抽象能力、运算能力、几何直观、空间观念、推理能力、数据观念、模型观念、应用意识、创新意识。"
+  },
+  {
+   "id": "SL.CE.MATH.J02",
+   "level": "主要表现（初中）",
+   "name": "运算能力",
+   "parent": "SL.CE.MATH.2",
+   "grades": {
+    "from": 7,
+    "to": 9
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.J03",
+   "level": "主要表现（初中）",
+   "name": "几何直观",
+   "parent": "SL.CE.MATH.1",
+   "grades": {
+    "from": 7,
+    "to": 9
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.J04",
+   "level": "主要表现（初中）",
+   "name": "空间观念",
+   "parent": "SL.CE.MATH.1",
+   "grades": {
+    "from": 7,
+    "to": 9
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.J05",
+   "level": "主要表现（初中）",
+   "name": "推理能力",
+   "parent": "SL.CE.MATH.2",
+   "grades": {
+    "from": 7,
+    "to": 9
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.J06",
+   "level": "主要表现（初中）",
+   "name": "数据观念",
+   "parent": "SL.CE.MATH.3",
+   "grades": {
+    "from": 7,
+    "to": 9
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.J07",
+   "level": "主要表现（初中）",
+   "name": "模型观念",
+   "parent": "SL.CE.MATH.3",
+   "grades": {
+    "from": 7,
+    "to": 9
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.J08",
+   "level": "主要表现（初中）",
+   "name": "应用意识",
+   "parent": "SL.CE.MATH.3",
+   "grades": {
+    "from": 7,
+    "to": 9
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.CE.MATH.J09",
+   "level": "主要表现（初中）",
+   "name": "创新意识",
+   "parent": "SL.CE.MATH.1",
+   "grades": {
+    "from": 7,
+    "to": 9
+   },
+   "stage": "义务教育",
+   "subject": "数学",
+   "doc": "义务教育数学课程标准（2022年版）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.CHN.1",
+   "level": "核心素养",
+   "name": "语言建构与运用",
+   "parent": "SL.HS.CHN",
+   "stage": "普通高中",
+   "subject": "语文",
+   "doc": "普通高中语文课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.CHN.2",
+   "level": "核心素养",
+   "name": "思维发展与提升",
+   "parent": "SL.HS.CHN",
+   "stage": "普通高中",
+   "subject": "语文",
+   "doc": "普通高中语文课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.CHN.3",
+   "level": "核心素养",
+   "name": "审美鉴赏与创造",
+   "parent": "SL.HS.CHN",
+   "stage": "普通高中",
+   "subject": "语文",
+   "doc": "普通高中语文课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.CHN.4",
+   "level": "核心素养",
+   "name": "文化传承与理解",
+   "parent": "SL.HS.CHN",
+   "stage": "普通高中",
+   "subject": "语文",
+   "doc": "普通高中语文课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.MATH.1",
+   "level": "核心素养",
+   "name": "数学抽象",
+   "parent": "SL.HS.MATH",
+   "stage": "普通高中",
+   "subject": "数学",
+   "doc": "普通高中数学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.MATH.2",
+   "level": "核心素养",
+   "name": "逻辑推理",
+   "parent": "SL.HS.MATH",
+   "stage": "普通高中",
+   "subject": "数学",
+   "doc": "普通高中数学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.MATH.3",
+   "level": "核心素养",
+   "name": "数学建模",
+   "parent": "SL.HS.MATH",
+   "stage": "普通高中",
+   "subject": "数学",
+   "doc": "普通高中数学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.MATH.4",
+   "level": "核心素养",
+   "name": "直观想象",
+   "parent": "SL.HS.MATH",
+   "stage": "普通高中",
+   "subject": "数学",
+   "doc": "普通高中数学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.MATH.5",
+   "level": "核心素养",
+   "name": "数学运算",
+   "parent": "SL.HS.MATH",
+   "stage": "普通高中",
+   "subject": "数学",
+   "doc": "普通高中数学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.MATH.6",
+   "level": "核心素养",
+   "name": "数据分析",
+   "parent": "SL.HS.MATH",
+   "stage": "普通高中",
+   "subject": "数学",
+   "doc": "普通高中数学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.ENG.1",
+   "level": "核心素养",
+   "name": "语言能力",
+   "parent": "SL.HS.ENG",
+   "stage": "普通高中",
+   "subject": "英语",
+   "doc": "普通高中英语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.ENG.2",
+   "level": "核心素养",
+   "name": "文化意识",
+   "parent": "SL.HS.ENG",
+   "stage": "普通高中",
+   "subject": "英语",
+   "doc": "普通高中英语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.ENG.3",
+   "level": "核心素养",
+   "name": "思维品质",
+   "parent": "SL.HS.ENG",
+   "stage": "普通高中",
+   "subject": "英语",
+   "doc": "普通高中英语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.ENG.4",
+   "level": "核心素养",
+   "name": "学习能力",
+   "parent": "SL.HS.ENG",
+   "stage": "普通高中",
+   "subject": "英语",
+   "doc": "普通高中英语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.JPN.1",
+   "level": "核心素养",
+   "name": "语言能力",
+   "parent": "SL.HS.JPN",
+   "stage": "普通高中",
+   "subject": "日语",
+   "doc": "普通高中日语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.JPN.2",
+   "level": "核心素养",
+   "name": "文化意识",
+   "parent": "SL.HS.JPN",
+   "stage": "普通高中",
+   "subject": "日语",
+   "doc": "普通高中日语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.JPN.3",
+   "level": "核心素养",
+   "name": "思维品质",
+   "parent": "SL.HS.JPN",
+   "stage": "普通高中",
+   "subject": "日语",
+   "doc": "普通高中日语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.JPN.4",
+   "level": "核心素养",
+   "name": "学习能力",
+   "parent": "SL.HS.JPN",
+   "stage": "普通高中",
+   "subject": "日语",
+   "doc": "普通高中日语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.RUS.1",
+   "level": "核心素养",
+   "name": "语言能力",
+   "parent": "SL.HS.RUS",
+   "stage": "普通高中",
+   "subject": "俄语",
+   "doc": "普通高中俄语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.RUS.2",
+   "level": "核心素养",
+   "name": "文化意识",
+   "parent": "SL.HS.RUS",
+   "stage": "普通高中",
+   "subject": "俄语",
+   "doc": "普通高中俄语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.RUS.3",
+   "level": "核心素养",
+   "name": "思维品质",
+   "parent": "SL.HS.RUS",
+   "stage": "普通高中",
+   "subject": "俄语",
+   "doc": "普通高中俄语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.RUS.4",
+   "level": "核心素养",
+   "name": "学习能力",
+   "parent": "SL.HS.RUS",
+   "stage": "普通高中",
+   "subject": "俄语",
+   "doc": "普通高中俄语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GER.1",
+   "level": "核心素养",
+   "name": "语言能力",
+   "parent": "SL.HS.GER",
+   "stage": "普通高中",
+   "subject": "德语",
+   "doc": "普通高中德语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GER.2",
+   "level": "核心素养",
+   "name": "文化意识",
+   "parent": "SL.HS.GER",
+   "stage": "普通高中",
+   "subject": "德语",
+   "doc": "普通高中德语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GER.3",
+   "level": "核心素养",
+   "name": "思维品质",
+   "parent": "SL.HS.GER",
+   "stage": "普通高中",
+   "subject": "德语",
+   "doc": "普通高中德语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GER.4",
+   "level": "核心素养",
+   "name": "学习能力",
+   "parent": "SL.HS.GER",
+   "stage": "普通高中",
+   "subject": "德语",
+   "doc": "普通高中德语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.FRA.1",
+   "level": "核心素养",
+   "name": "语言能力",
+   "parent": "SL.HS.FRA",
+   "stage": "普通高中",
+   "subject": "法语",
+   "doc": "普通高中法语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.FRA.2",
+   "level": "核心素养",
+   "name": "思维品质",
+   "parent": "SL.HS.FRA",
+   "stage": "普通高中",
+   "subject": "法语",
+   "doc": "普通高中法语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.FRA.3",
+   "level": "核心素养",
+   "name": "文化意识",
+   "parent": "SL.HS.FRA",
+   "stage": "普通高中",
+   "subject": "法语",
+   "doc": "普通高中法语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.FRA.4",
+   "level": "核心素养",
+   "name": "学习能力",
+   "parent": "SL.HS.FRA",
+   "stage": "普通高中",
+   "subject": "法语",
+   "doc": "普通高中法语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.SPA.1",
+   "level": "核心素养",
+   "name": "语言能力",
+   "parent": "SL.HS.SPA",
+   "stage": "普通高中",
+   "subject": "西班牙语",
+   "doc": "普通高中西班牙语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.SPA.2",
+   "level": "核心素养",
+   "name": "文化意识",
+   "parent": "SL.HS.SPA",
+   "stage": "普通高中",
+   "subject": "西班牙语",
+   "doc": "普通高中西班牙语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.SPA.3",
+   "level": "核心素养",
+   "name": "思维品质",
+   "parent": "SL.HS.SPA",
+   "stage": "普通高中",
+   "subject": "西班牙语",
+   "doc": "普通高中西班牙语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.SPA.4",
+   "level": "核心素养",
+   "name": "学习能力",
+   "parent": "SL.HS.SPA",
+   "stage": "普通高中",
+   "subject": "西班牙语",
+   "doc": "普通高中西班牙语课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.POL.1",
+   "level": "核心素养",
+   "name": "政治认同",
+   "parent": "SL.HS.POL",
+   "stage": "普通高中",
+   "subject": "思想政治",
+   "doc": "普通高中思想政治课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.POL.2",
+   "level": "核心素养",
+   "name": "科学精神",
+   "parent": "SL.HS.POL",
+   "stage": "普通高中",
+   "subject": "思想政治",
+   "doc": "普通高中思想政治课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.POL.3",
+   "level": "核心素养",
+   "name": "法治意识",
+   "parent": "SL.HS.POL",
+   "stage": "普通高中",
+   "subject": "思想政治",
+   "doc": "普通高中思想政治课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.POL.4",
+   "level": "核心素养",
+   "name": "公共参与",
+   "parent": "SL.HS.POL",
+   "stage": "普通高中",
+   "subject": "思想政治",
+   "doc": "普通高中思想政治课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.HIS.1",
+   "level": "核心素养",
+   "name": "唯物史观",
+   "parent": "SL.HS.HIS",
+   "stage": "普通高中",
+   "subject": "历史",
+   "doc": "普通高中历史课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.HIS.2",
+   "level": "核心素养",
+   "name": "时空观念",
+   "parent": "SL.HS.HIS",
+   "stage": "普通高中",
+   "subject": "历史",
+   "doc": "普通高中历史课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.HIS.3",
+   "level": "核心素养",
+   "name": "史料实证",
+   "parent": "SL.HS.HIS",
+   "stage": "普通高中",
+   "subject": "历史",
+   "doc": "普通高中历史课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.HIS.4",
+   "level": "核心素养",
+   "name": "历史解释",
+   "parent": "SL.HS.HIS",
+   "stage": "普通高中",
+   "subject": "历史",
+   "doc": "普通高中历史课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.HIS.5",
+   "level": "核心素养",
+   "name": "家国情怀",
+   "parent": "SL.HS.HIS",
+   "stage": "普通高中",
+   "subject": "历史",
+   "doc": "普通高中历史课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GEO.1",
+   "level": "核心素养",
+   "name": "人地协调观",
+   "parent": "SL.HS.GEO",
+   "stage": "普通高中",
+   "subject": "地理",
+   "doc": "普通高中地理课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GEO.2",
+   "level": "核心素养",
+   "name": "综合思维",
+   "parent": "SL.HS.GEO",
+   "stage": "普通高中",
+   "subject": "地理",
+   "doc": "普通高中地理课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GEO.3",
+   "level": "核心素养",
+   "name": "区域认知",
+   "parent": "SL.HS.GEO",
+   "stage": "普通高中",
+   "subject": "地理",
+   "doc": "普通高中地理课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GEO.4",
+   "level": "核心素养",
+   "name": "地理实践力",
+   "parent": "SL.HS.GEO",
+   "stage": "普通高中",
+   "subject": "地理",
+   "doc": "普通高中地理课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.PHY.1",
+   "level": "核心素养",
+   "name": "物理观念",
+   "parent": "SL.HS.PHY",
+   "stage": "普通高中",
+   "subject": "物理",
+   "doc": "普通高中物理课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.PHY.2",
+   "level": "核心素养",
+   "name": "科学思维",
+   "parent": "SL.HS.PHY",
+   "stage": "普通高中",
+   "subject": "物理",
+   "doc": "普通高中物理课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.PHY.3",
+   "level": "核心素养",
+   "name": "科学探究",
+   "parent": "SL.HS.PHY",
+   "stage": "普通高中",
+   "subject": "物理",
+   "doc": "普通高中物理课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.PHY.4",
+   "level": "核心素养",
+   "name": "科学态度与责任",
+   "parent": "SL.HS.PHY",
+   "stage": "普通高中",
+   "subject": "物理",
+   "doc": "普通高中物理课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.CHE.1",
+   "level": "核心素养",
+   "name": "宏观辨识与微观探析",
+   "parent": "SL.HS.CHE",
+   "stage": "普通高中",
+   "subject": "化学",
+   "doc": "普通高中化学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.CHE.2",
+   "level": "核心素养",
+   "name": "变化观念与平衡思想",
+   "parent": "SL.HS.CHE",
+   "stage": "普通高中",
+   "subject": "化学",
+   "doc": "普通高中化学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.CHE.3",
+   "level": "核心素养",
+   "name": "证据推理与模型认知",
+   "parent": "SL.HS.CHE",
+   "stage": "普通高中",
+   "subject": "化学",
+   "doc": "普通高中化学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.CHE.4",
+   "level": "核心素养",
+   "name": "科学探究与创新意识",
+   "parent": "SL.HS.CHE",
+   "stage": "普通高中",
+   "subject": "化学",
+   "doc": "普通高中化学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.CHE.5",
+   "level": "核心素养",
+   "name": "科学态度与社会责任",
+   "parent": "SL.HS.CHE",
+   "stage": "普通高中",
+   "subject": "化学",
+   "doc": "普通高中化学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.BIO.1",
+   "level": "核心素养",
+   "name": "生命观念",
+   "parent": "SL.HS.BIO",
+   "stage": "普通高中",
+   "subject": "生物学",
+   "doc": "普通高中生物学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.BIO.2",
+   "level": "核心素养",
+   "name": "科学思维",
+   "parent": "SL.HS.BIO",
+   "stage": "普通高中",
+   "subject": "生物学",
+   "doc": "普通高中生物学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.BIO.3",
+   "level": "核心素养",
+   "name": "科学探究",
+   "parent": "SL.HS.BIO",
+   "stage": "普通高中",
+   "subject": "生物学",
+   "doc": "普通高中生物学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.BIO.4",
+   "level": "核心素养",
+   "name": "社会责任",
+   "parent": "SL.HS.BIO",
+   "stage": "普通高中",
+   "subject": "生物学",
+   "doc": "普通高中生物学课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.ITH.1",
+   "level": "核心素养",
+   "name": "信息意识",
+   "parent": "SL.HS.ITH",
+   "stage": "普通高中",
+   "subject": "信息技术",
+   "doc": "普通高中信息技术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.ITH.2",
+   "level": "核心素养",
+   "name": "计算思维",
+   "parent": "SL.HS.ITH",
+   "stage": "普通高中",
+   "subject": "信息技术",
+   "doc": "普通高中信息技术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.ITH.3",
+   "level": "核心素养",
+   "name": "数字化学习与创新",
+   "parent": "SL.HS.ITH",
+   "stage": "普通高中",
+   "subject": "信息技术",
+   "doc": "普通高中信息技术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.ITH.4",
+   "level": "核心素养",
+   "name": "信息社会责任",
+   "parent": "SL.HS.ITH",
+   "stage": "普通高中",
+   "subject": "信息技术",
+   "doc": "普通高中信息技术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GT.1",
+   "level": "核心素养",
+   "name": "技术意识",
+   "parent": "SL.HS.GT",
+   "stage": "普通高中",
+   "subject": "通用技术",
+   "doc": "普通高中通用技术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GT.2",
+   "level": "核心素养",
+   "name": "工程思维",
+   "parent": "SL.HS.GT",
+   "stage": "普通高中",
+   "subject": "通用技术",
+   "doc": "普通高中通用技术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GT.3",
+   "level": "核心素养",
+   "name": "创新设计",
+   "parent": "SL.HS.GT",
+   "stage": "普通高中",
+   "subject": "通用技术",
+   "doc": "普通高中通用技术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GT.4",
+   "level": "核心素养",
+   "name": "图样表达",
+   "parent": "SL.HS.GT",
+   "stage": "普通高中",
+   "subject": "通用技术",
+   "doc": "普通高中通用技术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.GT.5",
+   "level": "核心素养",
+   "name": "物化能力",
+   "parent": "SL.HS.GT",
+   "stage": "普通高中",
+   "subject": "通用技术",
+   "doc": "普通高中通用技术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.ART.1",
+   "level": "核心素养",
+   "name": "艺术感知",
+   "parent": "SL.HS.ART",
+   "stage": "普通高中",
+   "subject": "艺术",
+   "doc": "普通高中艺术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.ART.2",
+   "level": "核心素养",
+   "name": "创意表达",
+   "parent": "SL.HS.ART",
+   "stage": "普通高中",
+   "subject": "艺术",
+   "doc": "普通高中艺术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.ART.3",
+   "level": "核心素养",
+   "name": "审美情趣",
+   "parent": "SL.HS.ART",
+   "stage": "普通高中",
+   "subject": "艺术",
+   "doc": "普通高中艺术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.ART.4",
+   "level": "核心素养",
+   "name": "文化理解",
+   "parent": "SL.HS.ART",
+   "stage": "普通高中",
+   "subject": "艺术",
+   "doc": "普通高中艺术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.MUS.1",
+   "level": "核心素养",
+   "name": "审美感知",
+   "parent": "SL.HS.MUS",
+   "stage": "普通高中",
+   "subject": "音乐",
+   "doc": "普通高中音乐课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.MUS.2",
+   "level": "核心素养",
+   "name": "艺术表现",
+   "parent": "SL.HS.MUS",
+   "stage": "普通高中",
+   "subject": "音乐",
+   "doc": "普通高中音乐课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.MUS.3",
+   "level": "核心素养",
+   "name": "文化理解",
+   "parent": "SL.HS.MUS",
+   "stage": "普通高中",
+   "subject": "音乐",
+   "doc": "普通高中音乐课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.FA.1",
+   "level": "核心素养",
+   "name": "图像识读",
+   "parent": "SL.HS.FA",
+   "stage": "普通高中",
+   "subject": "美术",
+   "doc": "普通高中美术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.FA.2",
+   "level": "核心素养",
+   "name": "美术表现",
+   "parent": "SL.HS.FA",
+   "stage": "普通高中",
+   "subject": "美术",
+   "doc": "普通高中美术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.FA.3",
+   "level": "核心素养",
+   "name": "审美判断",
+   "parent": "SL.HS.FA",
+   "stage": "普通高中",
+   "subject": "美术",
+   "doc": "普通高中美术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.FA.4",
+   "level": "核心素养",
+   "name": "创意实践",
+   "parent": "SL.HS.FA",
+   "stage": "普通高中",
+   "subject": "美术",
+   "doc": "普通高中美术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.FA.5",
+   "level": "核心素养",
+   "name": "文化理解",
+   "parent": "SL.HS.FA",
+   "stage": "普通高中",
+   "subject": "美术",
+   "doc": "普通高中美术课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.PE.1",
+   "level": "核心素养",
+   "name": "运动能力",
+   "parent": "SL.HS.PE",
+   "stage": "普通高中",
+   "subject": "体育与健康",
+   "doc": "普通高中体育与健康课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.PE.2",
+   "level": "核心素养",
+   "name": "健康行为",
+   "parent": "SL.HS.PE",
+   "stage": "普通高中",
+   "subject": "体育与健康",
+   "doc": "普通高中体育与健康课程标准（2017年版2020年修订）",
+   "verified": true
+  },
+  {
+   "id": "SL.HS.PE.3",
+   "level": "核心素养",
+   "name": "体育品德",
+   "parent": "SL.HS.PE",
+   "stage": "普通高中",
+   "subject": "体育与健康",
+   "doc": "普通高中体育与健康课程标准（2017年版2020年修订）",
+   "verified": true
+  }
+ ],
+ "schemaVersion": "0.1.0",
+ "accessed": "2026-11-27",
+ "counts": {
+  "items": 168,
+  "unverified": 0
+ }
+}

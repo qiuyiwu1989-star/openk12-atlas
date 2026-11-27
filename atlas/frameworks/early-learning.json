@@ -1,0 +1,577 @@
+{
+ "id": "early-learning",
+ "title": "3-6岁儿童学习与发展指南（2012）",
+ "source": {
+  "doc": "3-6岁儿童学习与发展指南",
+  "publisher": "中华人民共和国教育部",
+  "docNo": "教基二〔2012〕4号",
+  "date": "2012-10-09（通知落款）；附件封面作「教育部 2012年9月」；官网发布 2012-10-15",
+  "urls": [
+   {
+    "url": "http://www.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html",
+    "type": "一手（教育部官网通知）"
+   },
+   {
+    "url": "http://www.moe.gov.cn/srcsite/A06/s3327/201210/W020261120502917064739.doc",
+    "type": "一手（官网附件全文）"
+   }
+  ]
+ },
+ "structure": "5 个领域、11 个子领域（原文称「方面」）、32 个目标；每个目标下分 3～4岁、4～5岁、5～6岁三个年龄段的典型表现（本文件未收录典型表现原文）",
+ "ageQuote": "目标部分分别对3～4岁、4～5岁、5～6岁三个年龄段末期幼儿应该知道什么、能做什么，大致可以达到什么发展水平提出了合理期望",
+ "cautionQuote": "要充分理解和尊重幼儿发展进程中的个别差异，……切忌用一把“尺子”衡量所有幼儿。",
+ "cautionSource": "《指南》说明 第四条第2点「尊重幼儿发展的个体差异」",
+ "usage": "幼小衔接：一年级能力点的前置可以落到这里的目标编号（如数学认知 → 一年级数与运算）。只作「这项任务建立在哪些学前经验上」的参照，不用于入学筛查。",
+ "items": [
+  {
+   "id": "EL.HEA",
+   "level": "领域",
+   "name": "健康",
+   "parent": null,
+   "section": "一、健康",
+   "verified": true
+  },
+  {
+   "id": "EL.HEA.1",
+   "level": "子领域",
+   "name": "身心状况",
+   "parent": "EL.HEA",
+   "section": "一、健康（一）身心状况",
+   "verified": true
+  },
+  {
+   "id": "EL.HEA.1.1",
+   "level": "目标",
+   "name": "具有健康的体态",
+   "label": "目标1",
+   "parent": "EL.HEA.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.HEA.1.2",
+   "level": "目标",
+   "name": "情绪安定愉快",
+   "label": "目标2",
+   "parent": "EL.HEA.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.HEA.1.3",
+   "level": "目标",
+   "name": "具有一定的适应能力",
+   "label": "目标3",
+   "parent": "EL.HEA.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.HEA.2",
+   "level": "子领域",
+   "name": "动作发展",
+   "parent": "EL.HEA",
+   "section": "一、健康（二）动作发展",
+   "verified": true
+  },
+  {
+   "id": "EL.HEA.2.1",
+   "level": "目标",
+   "name": "具有一定的平衡能力，动作协调、灵敏",
+   "label": "目标1",
+   "parent": "EL.HEA.2",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.HEA.2.2",
+   "level": "目标",
+   "name": "具有一定的力量和耐力",
+   "label": "目标2",
+   "parent": "EL.HEA.2",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.HEA.2.3",
+   "level": "目标",
+   "name": "手的动作灵活协调",
+   "label": "目标3",
+   "parent": "EL.HEA.2",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.HEA.3",
+   "level": "子领域",
+   "name": "生活习惯与生活能力",
+   "parent": "EL.HEA",
+   "section": "一、健康（三）生活习惯与生活能力",
+   "verified": true
+  },
+  {
+   "id": "EL.HEA.3.1",
+   "level": "目标",
+   "name": "具有良好的生活与卫生习惯",
+   "label": "目标1",
+   "parent": "EL.HEA.3",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.HEA.3.2",
+   "level": "目标",
+   "name": "具有基本的生活自理能力",
+   "label": "目标2",
+   "parent": "EL.HEA.3",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.HEA.3.3",
+   "level": "目标",
+   "name": "具备基本的安全知识和自我保护能力",
+   "label": "目标3",
+   "parent": "EL.HEA.3",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.LAN",
+   "level": "领域",
+   "name": "语言",
+   "parent": null,
+   "section": "二、语言",
+   "verified": true
+  },
+  {
+   "id": "EL.LAN.1",
+   "level": "子领域",
+   "name": "倾听与表达",
+   "parent": "EL.LAN",
+   "section": "二、语言（一）倾听与表达",
+   "verified": true
+  },
+  {
+   "id": "EL.LAN.1.1",
+   "level": "目标",
+   "name": "认真听并能听懂常用语言",
+   "label": "目标1",
+   "parent": "EL.LAN.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.LAN.1.2",
+   "level": "目标",
+   "name": "愿意讲话并能清楚地表达",
+   "label": "目标2",
+   "parent": "EL.LAN.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.LAN.1.3",
+   "level": "目标",
+   "name": "具有文明的语言习惯",
+   "label": "目标3",
+   "parent": "EL.LAN.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.LAN.2",
+   "level": "子领域",
+   "name": "阅读与书写准备",
+   "parent": "EL.LAN",
+   "section": "二、语言（二）阅读与书写准备",
+   "verified": true
+  },
+  {
+   "id": "EL.LAN.2.1",
+   "level": "目标",
+   "name": "喜欢听故事，看图书",
+   "label": "目标1",
+   "parent": "EL.LAN.2",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.LAN.2.2",
+   "level": "目标",
+   "name": "具有初步的阅读理解能力",
+   "label": "目标2",
+   "parent": "EL.LAN.2",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.LAN.2.3",
+   "level": "目标",
+   "name": "具有书面表达的愿望和初步技能",
+   "label": "目标3",
+   "parent": "EL.LAN.2",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.SOC",
+   "level": "领域",
+   "name": "社会",
+   "parent": null,
+   "section": "三、社会",
+   "verified": true
+  },
+  {
+   "id": "EL.SOC.1",
+   "level": "子领域",
+   "name": "人际交往",
+   "parent": "EL.SOC",
+   "section": "三、社会（一）人际交往",
+   "verified": true
+  },
+  {
+   "id": "EL.SOC.1.1",
+   "level": "目标",
+   "name": "愿意与人交往",
+   "label": "目标1",
+   "parent": "EL.SOC.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.SOC.1.2",
+   "level": "目标",
+   "name": "能与同伴友好相处",
+   "label": "目标2",
+   "parent": "EL.SOC.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.SOC.1.3",
+   "level": "目标",
+   "name": "具有自尊、自信、自主的表现",
+   "label": "目标3",
+   "parent": "EL.SOC.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.SOC.1.4",
+   "level": "目标",
+   "name": "关心尊重他人",
+   "label": "目标4",
+   "parent": "EL.SOC.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.SOC.2",
+   "level": "子领域",
+   "name": "社会适应",
+   "parent": "EL.SOC",
+   "section": "三、社会（二）社会适应",
+   "verified": true
+  },
+  {
+   "id": "EL.SOC.2.1",
+   "level": "目标",
+   "name": "喜欢并适应群体生活",
+   "label": "目标1",
+   "parent": "EL.SOC.2",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.SOC.2.2",
+   "level": "目标",
+   "name": "遵守基本的行为规范",
+   "label": "目标2",
+   "parent": "EL.SOC.2",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.SOC.2.3",
+   "level": "目标",
+   "name": "具有初步的归属感",
+   "label": "目标3",
+   "parent": "EL.SOC.2",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.SCI",
+   "level": "领域",
+   "name": "科学",
+   "parent": null,
+   "section": "四、科学",
+   "verified": true
+  },
+  {
+   "id": "EL.SCI.1",
+   "level": "子领域",
+   "name": "科学探究",
+   "parent": "EL.SCI",
+   "section": "四、科学（一）科学探究",
+   "verified": true
+  },
+  {
+   "id": "EL.SCI.1.1",
+   "level": "目标",
+   "name": "亲近自然，喜欢探究",
+   "label": "目标1",
+   "parent": "EL.SCI.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.SCI.1.2",
+   "level": "目标",
+   "name": "具有初步的探究能力",
+   "label": "目标2",
+   "parent": "EL.SCI.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.SCI.1.3",
+   "level": "目标",
+   "name": "在探究中认识周围事物和现象",
+   "label": "目标3",
+   "parent": "EL.SCI.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.SCI.2",
+   "level": "子领域",
+   "name": "数学认知",
+   "parent": "EL.SCI",
+   "section": "四、科学（二）数学认知",
+   "verified": true
+  },
+  {
+   "id": "EL.SCI.2.1",
+   "level": "目标",
+   "name": "初步感知生活中数学的有用和有趣",
+   "label": "目标1",
+   "parent": "EL.SCI.2",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.SCI.2.2",
+   "level": "目标",
+   "name": "感知和理解数、量及数量关系",
+   "label": "目标2",
+   "parent": "EL.SCI.2",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.SCI.2.3",
+   "level": "目标",
+   "name": "感知形状与空间关系",
+   "label": "目标3",
+   "parent": "EL.SCI.2",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.ART",
+   "level": "领域",
+   "name": "艺术",
+   "parent": null,
+   "section": "五、艺术",
+   "verified": true
+  },
+  {
+   "id": "EL.ART.1",
+   "level": "子领域",
+   "name": "感受与欣赏",
+   "parent": "EL.ART",
+   "section": "五、艺术（一）感受与欣赏",
+   "verified": true
+  },
+  {
+   "id": "EL.ART.1.1",
+   "level": "目标",
+   "name": "喜欢自然界与生活中美的事物",
+   "label": "目标1",
+   "parent": "EL.ART.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.ART.1.2",
+   "level": "目标",
+   "name": "喜欢欣赏多种多样的艺术形式和作品",
+   "label": "目标2",
+   "parent": "EL.ART.1",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.ART.2",
+   "level": "子领域",
+   "name": "表现与创造",
+   "parent": "EL.ART",
+   "section": "五、艺术（二）表现与创造",
+   "verified": true
+  },
+  {
+   "id": "EL.ART.2.1",
+   "level": "目标",
+   "name": "喜欢进行艺术活动并大胆表现",
+   "label": "目标1",
+   "parent": "EL.ART.2",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  },
+  {
+   "id": "EL.ART.2.2",
+   "level": "目标",
+   "name": "具有初步的艺术表现与创造能力",
+   "label": "目标2",
+   "parent": "EL.ART.2",
+   "ageBands": [
+    "3～4岁",
+    "4～5岁",
+    "5～6岁"
+   ],
+   "verified": true
+  }
+ ],
+ "schemaVersion": "0.1.0",
+ "accessed": "2026-11-27",
+ "counts": {
+  "items": 48,
+  "unverified": 0
+ }
+}

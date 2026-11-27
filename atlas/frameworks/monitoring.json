@@ -1,0 +1,482 @@
+{
+ "id": "monitoring",
+ "title": "国家义务教育质量监测（2021年修订版）与阅读认知维度",
+ "source": {
+  "doc": "国家义务教育质量监测方案（2021年修订版）",
+  "publisher": "中华人民共和国教育部",
+  "docNo": "教督〔2021〕2号",
+  "date": "2021-09-15（落款）；官网发布 2021-09-27",
+  "url": "http://www.moe.gov.cn/srcsite/A11/moe_1789/202109/t20210926_567095.html",
+  "type": "一手（教育部官网全文）",
+  "qa": "http://www.moe.gov.cn/jyb_xwfb/s271/202109/t20210926_567084.html",
+  "supersedes": "《国家义务教育质量监测方案》（国教督办〔2015〕4号）"
+ },
+ "readingSources": {
+  "READ.PIRLS21": {
+   "doc": "PIRLS 2021 Assessment Frameworks",
+   "publisher": "IEA（TIMSS & PIRLS International Study Center, Boston College）",
+   "editors": "Mullis, I.V.S., & Martin, M.O. (Eds.)",
+   "year": 2019,
+   "section": "Reading Assessment Framework, Exhibit 2（第8页）",
+   "url": "https://pirls2021.org/wp-content/uploads/sites/2/2019/04/P21_Frameworks.pdf",
+   "type": "一手"
+  }
+ },
+ "changesFrom2015": {
+  "quote": "《方案》总体沿用2015年版监测方案的内容及架构，主要有四个方面突破：一是拓展学科领域……增加劳动教育领域；……增加心理健康领域；……增加英语学科",
+  "source": "教育部教育督导局负责人答记者问（2021-09-27）",
+  "url": "http://www.moe.gov.cn/jyb_xwfb/s271/202109/t20210926_567084.html",
+  "2015": "6 个学科领域（语文、数学、科学、体育、艺术、德育），每年监测两个学科领域，问卷为学生、教师、校长三种"
+ },
+ "resultUse": {
+  "quote": "监测结果直接应用于督导评估工作，作为县域义务教育优质均衡发展督导评估、义务教育质量评价等工作的重要参考。",
+  "section": "六、主要环节（七）结果运用"
+ },
+ "usage": "评：能力点 → 监测学科领域（atlas/mappings/monitoring-domains.jsonl），便于和国家监测、区域抽测结果对照。监测只覆盖四、八年级，结果到区县层面，不到个体。",
+ "items": [
+  {
+   "id": "MON.D.MORAL",
+   "level": "监测学科领域",
+   "name": "德育",
+   "parent": null,
+   "year": 3,
+   "section": "三、学科领域及周期；五、监测内容（一）学生发展质量监测",
+   "quote": "德育主要监测学生的理想信念、道德行为规范以及基本国情常识掌握情况等。",
+   "verified": true
+  },
+  {
+   "id": "MON.D.CHN",
+   "level": "监测学科领域",
+   "name": "语文",
+   "parent": null,
+   "year": 2,
+   "section": "三、学科领域及周期；五、监测内容（一）学生发展质量监测",
+   "quote": "语文主要监测学生掌握语文基础知识情况、阅读能力和书面表达能力等。",
+   "verified": true
+  },
+  {
+   "id": "MON.D.MATH",
+   "level": "监测学科领域",
+   "name": "数学",
+   "parent": null,
+   "year": 1,
+   "section": "三、学科领域及周期；五、监测内容（一）学生发展质量监测",
+   "quote": "数学主要监测学生掌握数学基础知识和思维方法情况、运算能力、问题解决能力等。",
+   "verified": true
+  },
+  {
+   "id": "MON.D.ENG",
+   "level": "监测学科领域",
+   "name": "英语",
+   "parent": null,
+   "year": 2,
+   "section": "三、学科领域及周期；五、监测内容（一）学生发展质量监测",
+   "quote": "英语主要监测学生掌握英语基础知识情况，阅读、写作等综合语言运用能力等。",
+   "verified": true,
+   "newIn2021": true
+  },
+  {
+   "id": "MON.D.SCI",
+   "level": "监测学科领域",
+   "name": "科学",
+   "parent": null,
+   "year": 3,
+   "section": "三、学科领域及周期；五、监测内容（一）学生发展质量监测",
+   "quote": "科学主要监测学生掌握科学基础知识和思维方法情况、科学探究能力等。",
+   "verified": true
+  },
+  {
+   "id": "MON.D.PE",
+   "level": "监测学科领域",
+   "name": "体育与健康",
+   "parent": null,
+   "year": 1,
+   "section": "三、学科领域及周期；五、监测内容（一）学生发展质量监测",
+   "quote": "体育与健康主要监测学生身体形态、机能、体能状况以及健康生活习惯等。",
+   "verified": true
+  },
+  {
+   "id": "MON.D.ART",
+   "level": "监测学科领域",
+   "name": "艺术",
+   "parent": null,
+   "year": 2,
+   "section": "三、学科领域及周期；五、监测内容（一）学生发展质量监测",
+   "quote": "艺术主要监测学生掌握艺术基础知识情况，通过艺术作品和活动感受美、表达美的能力，审美趣味和审美格调。",
+   "verified": true
+  },
+  {
+   "id": "MON.D.LAB",
+   "level": "监测学科领域",
+   "name": "劳动",
+   "parent": null,
+   "year": 3,
+   "section": "三、学科领域及周期；五、监测内容（一）学生发展质量监测",
+   "quote": "劳动主要监测学生劳动观念、劳动知识和能力、劳动习惯和品质等。",
+   "verified": true,
+   "newIn2021": true
+  },
+  {
+   "id": "MON.D.MH",
+   "level": "监测学科领域",
+   "name": "心理健康",
+   "parent": null,
+   "year": 1,
+   "section": "三、学科领域及周期；五、监测内容（一）学生发展质量监测",
+   "quote": "心理健康主要监测学生情绪、人际交往等发展状况以及常见的心理行为问题等。",
+   "verified": true,
+   "newIn2021": true,
+   "note": "监测对象为学生群体状况，不是个体诊断"
+  },
+  {
+   "id": "MON.SCOPE.GRADES",
+   "level": "监测对象",
+   "name": "四年级和八年级",
+   "grades": [
+    4,
+    8
+   ],
+   "parent": null,
+   "section": "四、监测对象",
+   "verified": true,
+   "quote": "监测对象为义务教育阶段四年级和八年级学生。"
+  },
+  {
+   "id": "MON.SCOPE.CYCLE",
+   "level": "监测周期",
+   "name": "三年一周期，每年三个领域",
+   "parent": null,
+   "section": "三、学科领域及周期",
+   "verified": true,
+   "quote": "每个监测周期为三年，每年监测三个学科领域。第一年度监测数学、体育与健康、心理健康，第二年度监测语文、艺术、英语，第三年度监测德育、科学、劳动。"
+  },
+  {
+   "id": "MON.SCOPE.TIME",
+   "level": "测试安排",
+   "name": "每年5月下旬，总时长一天半",
+   "parent": null,
+   "section": "六、主要环节（三）现场测试",
+   "verified": true,
+   "quote": "测试总时长为一天半。……原则上每年测试时间安排在5月下旬。"
+  },
+  {
+   "id": "MON.SCOPE.PERF",
+   "level": "表现性测试",
+   "name": "体育与健康、科学、艺术的表现性测试",
+   "parent": null,
+   "section": "六、主要环节（一）工具研制",
+   "verified": true,
+   "quote": "表现性测试工具用于体育与健康、科学、艺术等学科领域，通过学生现场项目参与和演示，监测运动、操作、演唱能力等。"
+  },
+  {
+   "id": "MON.F",
+   "level": "相关影响因素",
+   "name": "相关影响因素监测",
+   "parent": null,
+   "section": "五、监测内容（二）相关影响因素监测",
+   "verified": true,
+   "quote": "调查影响学生发展质量的相关因素，如各学科领域的课程或教育活动开设、学生学业负担、教学条件保障、教师配备、教育教学、学校管理以及区域教育管理情况等。"
+  },
+  {
+   "id": "MON.F.1",
+   "level": "因素类别",
+   "name": "各学科领域的课程或教育活动开设",
+   "parent": "MON.F",
+   "verified": true
+  },
+  {
+   "id": "MON.F.2",
+   "level": "因素类别",
+   "name": "学生学业负担",
+   "parent": "MON.F",
+   "verified": true
+  },
+  {
+   "id": "MON.F.3",
+   "level": "因素类别",
+   "name": "教学条件保障",
+   "parent": "MON.F",
+   "verified": true
+  },
+  {
+   "id": "MON.F.4",
+   "level": "因素类别",
+   "name": "教师配备",
+   "parent": "MON.F",
+   "verified": true
+  },
+  {
+   "id": "MON.F.5",
+   "level": "因素类别",
+   "name": "教育教学",
+   "parent": "MON.F",
+   "verified": true
+  },
+  {
+   "id": "MON.F.6",
+   "level": "因素类别",
+   "name": "学校管理",
+   "parent": "MON.F",
+   "verified": true
+  },
+  {
+   "id": "MON.F.7",
+   "level": "因素类别",
+   "name": "区域教育管理情况",
+   "parent": "MON.F",
+   "verified": true
+  },
+  {
+   "id": "MON.Q.1",
+   "level": "问卷",
+   "name": "学生问卷",
+   "parent": "MON.F",
+   "section": "六、主要环节（一）工具研制",
+   "verified": true
+  },
+  {
+   "id": "MON.Q.2",
+   "level": "问卷",
+   "name": "教师问卷",
+   "parent": "MON.F",
+   "section": "六、主要环节（一）工具研制",
+   "verified": true
+  },
+  {
+   "id": "MON.Q.3",
+   "level": "问卷",
+   "name": "校长问卷",
+   "parent": "MON.F",
+   "section": "六、主要环节（一）工具研制",
+   "verified": true
+  },
+  {
+   "id": "MON.Q.4",
+   "level": "问卷",
+   "name": "区县教育管理者问卷",
+   "parent": "MON.F",
+   "section": "六、主要环节（一）工具研制",
+   "verified": true,
+   "newIn2021": true
+  },
+  {
+   "id": "MON.L.4",
+   "level": "学业表现水平",
+   "name": "水平Ⅳ（优秀）",
+   "parent": null,
+   "section": "六、主要环节（四）水平划定",
+   "verified": true
+  },
+  {
+   "id": "MON.L.3",
+   "level": "学业表现水平",
+   "name": "水平Ⅲ（良好）",
+   "parent": null,
+   "section": "六、主要环节（四）水平划定",
+   "verified": true
+  },
+  {
+   "id": "MON.L.2",
+   "level": "学业表现水平",
+   "name": "水平Ⅱ（中等）",
+   "parent": null,
+   "section": "六、主要环节（四）水平划定",
+   "verified": true
+  },
+  {
+   "id": "MON.L.1",
+   "level": "学业表现水平",
+   "name": "水平Ⅰ（待提高）",
+   "parent": null,
+   "section": "六、主要环节（四）水平划定",
+   "verified": true
+  },
+  {
+   "id": "READ.PIRLS21",
+   "level": "阅读框架",
+   "name": "PIRLS 2021 理解过程",
+   "parent": null,
+   "verified": true,
+   "note": "本项目语文阅读能力点细分采用此框架（国家监测语文的认知维度未找到一手公开文本）"
+  },
+  {
+   "id": "READ.PIRLS21.P1",
+   "level": "理解过程",
+   "name": "Focus on and Retrieve Explicitly Stated Information",
+   "nameZh": "关注并提取明确陈述的信息",
+   "nameZhNote": "中文为本项目译法",
+   "weightPIRLS": 20,
+   "parent": "READ.PIRLS21",
+   "verified": true
+  },
+  {
+   "id": "READ.PIRLS21.P2",
+   "level": "理解过程",
+   "name": "Make Straightforward Inferences",
+   "nameZh": "作出直接推论",
+   "nameZhNote": "中文为本项目译法",
+   "weightPIRLS": 30,
+   "parent": "READ.PIRLS21",
+   "verified": true
+  },
+  {
+   "id": "READ.PIRLS21.P3",
+   "level": "理解过程",
+   "name": "Interpret and Integrate Ideas and Information",
+   "nameZh": "解释并整合观点和信息",
+   "nameZhNote": "中文为本项目译法",
+   "weightPIRLS": 30,
+   "parent": "READ.PIRLS21",
+   "verified": true
+  },
+  {
+   "id": "READ.PIRLS21.P4",
+   "level": "理解过程",
+   "name": "Evaluate and Critique Content and Textual Elements",
+   "nameZh": "评价和批判内容及文本要素",
+   "nameZhNote": "中文为本项目译法",
+   "weightPIRLS": 20,
+   "parent": "READ.PIRLS21",
+   "verified": true
+  },
+  {
+   "id": "READ.PIRLS21.LIT",
+   "level": "阅读目的",
+   "name": "Literary Experience",
+   "weightPIRLS": 50,
+   "parent": "READ.PIRLS21",
+   "verified": true
+  },
+  {
+   "id": "READ.PIRLS21.INF",
+   "level": "阅读目的",
+   "name": "Acquire and Use Information",
+   "weightPIRLS": 50,
+   "parent": "READ.PIRLS21",
+   "verified": true
+  },
+  {
+   "id": "READ.MON2015",
+   "level": "阅读框架",
+   "name": "国家义务教育质量监测语文（2015版方案）认知层面",
+   "parent": null,
+   "verified": true,
+   "quote": "语文重点测查语文基础、文本阅读、书面表达，识别与推论、整合与解释、评价与鉴赏，学习兴趣、学习信心和学习习惯等。",
+   "source": {
+    "doc": "教育部 2015-04-15 新闻发布会散发材料一（国家义务教育质量监测方案介绍）",
+    "type": "一手（原页已 404，读 web.archive.org 2025-07-20 快照）",
+    "url": "http://web.archive.org/web/20250720070714/http://www.moe.gov.cn/jyb_xwfb/xw_fbh/moe_2069/xwfbh_2015n/xwfb_150415/150415_sfcl/201504/t20150415_187149.html"
+   },
+   "note": "对应已废止的 2015 版方案；2021 版方案只写「阅读能力」，未公开认知维度"
+  },
+  {
+   "id": "READ.MON2015.1",
+   "level": "认知层面",
+   "name": "识别与推论",
+   "parent": "READ.MON2015",
+   "verified": true,
+   "crosswalk": [
+    "READ.PIRLS21.P1",
+    "READ.PIRLS21.P2"
+   ],
+   "crosswalkNote": "与 PIRLS 的对应为本项目建议"
+  },
+  {
+   "id": "READ.MON2015.2",
+   "level": "认知层面",
+   "name": "整合与解释",
+   "parent": "READ.MON2015",
+   "verified": true,
+   "crosswalk": [
+    "READ.PIRLS21.P3"
+   ],
+   "crosswalkNote": "与 PIRLS 的对应为本项目建议"
+  },
+  {
+   "id": "READ.MON2015.3",
+   "level": "认知层面",
+   "name": "评价与鉴赏",
+   "parent": "READ.MON2015",
+   "verified": true,
+   "crosswalk": [
+    "READ.PIRLS21.P4"
+   ],
+   "crosswalkNote": "与 PIRLS 的对应为本项目建议"
+  },
+  {
+   "id": "READ.PISA18",
+   "level": "阅读框架",
+   "name": "PISA 2018 阅读认知过程（报告子量表）",
+   "parent": null,
+   "verified": true,
+   "source": {
+    "doc": "PISA 2018 Assessment and Analytical Framework, Chapter 2 Reading Framework",
+    "publisher": "OECD",
+    "year": 2019,
+    "doi": "10.1787/b25efab8-en",
+    "url": "https://www.oecd.org/en/publications/pisa-2018-assessment-and-analytical-framework_b25efab8-en/full-report/component-3.html",
+    "type": "一手"
+   },
+   "note": "仅作参照，PISA 对象为15岁学生"
+  },
+  {
+   "id": "READ.PISA18.1",
+   "level": "认知过程",
+   "name": "Locating information",
+   "parent": "READ.PISA18",
+   "verified": true
+  },
+  {
+   "id": "READ.PISA18.2",
+   "level": "认知过程",
+   "name": "Understanding",
+   "parent": "READ.PISA18",
+   "verified": true
+  },
+  {
+   "id": "READ.PISA18.3",
+   "level": "认知过程",
+   "name": "Evaluating and reflecting",
+   "parent": "READ.PISA18",
+   "verified": true
+  },
+  {
+   "id": "READ.UNV.1",
+   "level": "待核实提法",
+   "name": "提取信息",
+   "parent": null,
+   "verified": false,
+   "reason": "常见于各地阅读测评说明，但在教育部、教育部基础教育质量监测中心、北师大相关公开材料中未检索到作为国家监测框架的一手出处；不作为映射目标"
+  },
+  {
+   "id": "READ.UNV.2",
+   "level": "待核实提法",
+   "name": "形成解释和推断",
+   "parent": null,
+   "verified": false,
+   "reason": "常见于各地阅读测评说明，但在教育部、教育部基础教育质量监测中心、北师大相关公开材料中未检索到作为国家监测框架的一手出处；不作为映射目标"
+  },
+  {
+   "id": "READ.UNV.3",
+   "level": "待核实提法",
+   "name": "整体感知",
+   "parent": null,
+   "verified": false,
+   "reason": "常见于各地阅读测评说明，但在教育部、教育部基础教育质量监测中心、北师大相关公开材料中未检索到作为国家监测框架的一手出处；不作为映射目标"
+  },
+  {
+   "id": "READ.UNV.4",
+   "level": "待核实提法",
+   "name": "作出评价",
+   "parent": null,
+   "verified": false,
+   "reason": "常见于各地阅读测评说明，但在教育部、教育部基础教育质量监测中心、北师大相关公开材料中未检索到作为国家监测框架的一手出处；不作为映射目标"
+  }
+ ],
+ "schemaVersion": "0.1.0",
+ "accessed": "2026-11-27",
+ "counts": {
+  "items": 48,
+  "unverified": 4
+ }
+}

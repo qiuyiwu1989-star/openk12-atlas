@@ -1,0 +1,382 @@
+{
+ "id": "task-demands",
+ "title": "发展维度任务要求词表（本项目编制）",
+ "nature": "本项目自己的词表，不是外部权威框架。每个任务要求通过 anchors 挂到有出处的框架编号；verified 为 null 表示「不适用核实」。",
+ "principle": "只描述「这项任务需要什么」，不描述、不评定孩子。不得用于给孩子贴标签、筛选或分班。",
+ "usage": "atlas/mappings/development-pilot.jsonl 的标注词表。",
+ "items": [
+  {
+   "id": "DIAMOND2013",
+   "level": "外部框架",
+   "name": "执行功能（Diamond, 2013）",
+   "parent": null,
+   "verified": true,
+   "source": {
+    "doc": "Executive Functions",
+    "author": "Diamond, A.",
+    "journal": "Annual Review of Psychology, 64, 135–168",
+    "year": 2013,
+    "doi": "10.1146/annurev-psych-113011-143750",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4084861",
+    "type": "一手（PMC 作者稿）",
+    "used_for": "执行功能三项核心成分：抑制控制、工作记忆、认知灵活性"
+   }
+  },
+  {
+   "id": "DIAMOND2013.WM",
+   "level": "核心成分",
+   "name": "Working memory 工作记忆",
+   "parent": "DIAMOND2013",
+   "verified": true,
+   "nameZhNote": "中文为本项目译法"
+  },
+  {
+   "id": "DIAMOND2013.IC",
+   "level": "核心成分",
+   "name": "Inhibitory control 抑制控制",
+   "parent": "DIAMOND2013",
+   "verified": true,
+   "nameZhNote": "中文为本项目译法"
+  },
+  {
+   "id": "DIAMOND2013.CF",
+   "level": "核心成分",
+   "name": "Cognitive flexibility 认知灵活性",
+   "parent": "DIAMOND2013",
+   "verified": true,
+   "nameZhNote": "中文为本项目译法"
+  },
+  {
+   "id": "DEV.COG",
+   "level": "发展维度",
+   "name": "认知与语言",
+   "parent": null,
+   "verified": null,
+   "basis": "本项目「发展来源」五维度（项目自定，不是外部权威框架）"
+  },
+  {
+   "id": "DEV.EF",
+   "level": "发展维度",
+   "name": "执行功能与学习品质",
+   "parent": null,
+   "verified": null,
+   "basis": "本项目「发展来源」五维度（项目自定，不是外部权威框架）"
+  },
+  {
+   "id": "DEV.SE",
+   "level": "发展维度",
+   "name": "社会情感",
+   "parent": null,
+   "verified": null,
+   "basis": "本项目「发展来源」五维度（项目自定，不是外部权威框架）"
+  },
+  {
+   "id": "DEV.CR",
+   "level": "发展维度",
+   "name": "创造与实践",
+   "parent": null,
+   "verified": null,
+   "basis": "本项目「发展来源」五维度（项目自定，不是外部权威框架）"
+  },
+  {
+   "id": "DEV.PH",
+   "level": "发展维度",
+   "name": "身心健康",
+   "parent": null,
+   "verified": null,
+   "basis": "本项目「发展来源」五维度（项目自定，不是外部权威框架）"
+  },
+  {
+   "id": "TD.COG.WM",
+   "level": "任务要求",
+   "name": "工作记忆负荷",
+   "describes": "任务要求在头脑中同时保持并加工多条信息（如多步运算的中间结果、长句中的多个信息点）",
+   "parent": "DEV.COG",
+   "anchors": [
+    "DIAMOND2013.WM"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.COG.SYM",
+   "level": "任务要求",
+   "name": "符号与抽象表征",
+   "describes": "任务要求脱离实物，用数字、符号、字母或图式表示数量和关系",
+   "parent": "DEV.COG",
+   "anchors": [
+    "SL.CE.MATH.P03",
+    "SL.CE.MATH.J01",
+    "CC.1.2.1"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.COG.REASON",
+   "level": "任务要求",
+   "name": "多步推理",
+   "describes": "任务要求依据条件进行有条理的推理或说明理由",
+   "parent": "DEV.COG",
+   "anchors": [
+    "SL.CE.MATH.P07",
+    "SL.CE.MATH.J05",
+    "CC.1.2.1"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.COG.SPATIAL",
+   "level": "任务要求",
+   "name": "空间表征",
+   "describes": "任务要求在头脑中表征、想象或转换图形与位置关系",
+   "parent": "DEV.COG",
+   "anchors": [
+    "SL.CE.MATH.P06",
+    "EL.SCI.2.3"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.COG.QUANT",
+   "level": "任务要求",
+   "name": "数量与量感",
+   "describes": "任务要求估计、比较或换算数量与计量单位",
+   "parent": "DEV.COG",
+   "anchors": [
+    "SL.CE.MATH.P01",
+    "SL.CE.MATH.P02",
+    "EL.SCI.2.2"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.COG.LANGIN",
+   "level": "任务要求",
+   "name": "语言理解负荷",
+   "describes": "任务要求理解较长或较复杂的口头/书面语言材料",
+   "parent": "DEV.COG",
+   "anchors": [
+    "EL.LAN.1.1",
+    "EL.LAN.2.2",
+    "READ.PIRLS21.P3"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.COG.INFER",
+   "level": "任务要求",
+   "name": "文本推断",
+   "describes": "任务要求根据文本线索推出没有明说的信息",
+   "parent": "DEV.COG",
+   "anchors": [
+    "READ.PIRLS21.P2",
+    "READ.PIRLS21.P3"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.COG.EXPR",
+   "level": "任务要求",
+   "name": "组织表达",
+   "describes": "任务要求把想法组织成连贯的口头或书面表达",
+   "parent": "DEV.COG",
+   "anchors": [
+    "EL.LAN.1.2",
+    "EL.LAN.2.3"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.EF.INHIB",
+   "level": "任务要求",
+   "name": "抑制控制",
+   "describes": "任务要求压住直觉答案、习惯反应或干扰信息",
+   "parent": "DEV.EF",
+   "anchors": [
+    "DIAMOND2013.IC"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.EF.SHIFT",
+   "level": "任务要求",
+   "name": "认知灵活性",
+   "describes": "任务要求在不同表征、策略或视角之间切换",
+   "parent": "DEV.EF",
+   "anchors": [
+    "DIAMOND2013.CF"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.EF.META",
+   "level": "任务要求",
+   "name": "元认知监控",
+   "describes": "任务要求检查、反思、修正自己的过程或结果",
+   "parent": "DEV.EF",
+   "anchors": [
+    "CC.2.1.2"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.EF.SUSTAIN",
+   "level": "任务要求",
+   "name": "持续注意与坚持",
+   "describes": "任务时间较长或需要反复练习，要求保持注意、坚持完成",
+   "parent": "DEV.EF",
+   "anchors": [
+    "SEL.CN.SM.3",
+    "MH.P1.2"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.EF.PLAN",
+   "level": "任务要求",
+   "name": "计划与组织",
+   "describes": "任务要求事先安排步骤、时间或材料",
+   "parent": "DEV.EF",
+   "anchors": [
+    "DIAMOND2013",
+    "MH.P2.6"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.SE.PERSP",
+   "level": "任务要求",
+   "name": "观点采择",
+   "describes": "任务要求站在作者、人物或他人的立场理解想法和感受",
+   "parent": "DEV.SE",
+   "anchors": [
+    "SEL.CN.OA.1",
+    "CASEL.SOA"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.SE.COLLAB",
+   "level": "任务要求",
+   "name": "合作与沟通",
+   "describes": "任务要求与同伴分工、讨论、倾听和回应",
+   "parent": "DEV.SE",
+   "anchors": [
+    "SEL.CN.CM.4",
+    "CASEL.RS",
+    "EL.SOC.1.2"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.SE.EMOREG",
+   "level": "任务要求",
+   "name": "情绪调节",
+   "describes": "任务可能带来挫败、紧张或需要面对他人评价，要求调节情绪",
+   "parent": "DEV.SE",
+   "anchors": [
+    "SEL.CN.SM.1",
+    "MH.F.EMO"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.SE.VALUE",
+   "level": "任务要求",
+   "name": "价值与情感体验",
+   "describes": "任务要求体会、表达情感态度或价值判断",
+   "parent": "DEV.SE",
+   "anchors": [
+    "CC.1.1.2",
+    "SL.CE.CHN.1"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.CR.GEN",
+   "level": "任务要求",
+   "name": "发散生成",
+   "describes": "任务要求提出多种想法、方案或新的表达",
+   "parent": "DEV.CR",
+   "anchors": [
+    "CC.1.2.3",
+    "SL.CE.MATH.P11"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.CR.INQ",
+   "level": "任务要求",
+   "name": "探究与实践",
+   "describes": "任务要求观察、测量、调查或动手验证",
+   "parent": "DEV.CR",
+   "anchors": [
+    "CC.3.2.2",
+    "EL.SCI.1.2"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.CR.APPLY",
+   "level": "任务要求",
+   "name": "联系真实情境",
+   "describes": "任务要求把所学用于生活中的真实问题",
+   "parent": "DEV.CR",
+   "anchors": [
+    "SL.CE.MATH.P10",
+    "CC.3.2.2"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.PH.FINE",
+   "level": "任务要求",
+   "name": "精细动作",
+   "describes": "任务要求书写、画图、使用工具等手部精细控制",
+   "parent": "DEV.PH",
+   "anchors": [
+    "EL.HEA.2.3"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  },
+  {
+   "id": "TD.PH.GROSS",
+   "level": "任务要求",
+   "name": "大动作与体能",
+   "describes": "任务要求身体活动、平衡或力量",
+   "parent": "DEV.PH",
+   "anchors": [
+    "EL.HEA.2.1",
+    "EL.HEA.2.2"
+   ],
+   "verified": null,
+   "basis": "本项目编制；anchors 指向有出处的框架条目"
+  }
+ ],
+ "schemaVersion": "0.1.0",
+ "accessed": "2026-11-27",
+ "counts": {
+  "items": 31,
+  "unverified": 0
+ }
+}
