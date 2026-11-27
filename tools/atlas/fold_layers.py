@@ -54,6 +54,9 @@ for ch in rows(os.path.join(A, 'mappings', 'textbook-chapters.jsonl')):
         tb[m['id']].append({'book': short_book(v.get('title') or ch.get('volume') or ''), 'unit': unit.strip(),
                             'chapter': ch['chapter'], 'confidence': m.get('confidence')})
 
+ZH = {'READ.PIRLS21.P1': '提取明确陈述的信息（PIRLS P1）', 'READ.PIRLS21.P2': '直接推论（PIRLS P2）',
+      'READ.PIRLS21.P3': '解释和整合观点与信息（PIRLS P3）', 'READ.PIRLS21.P4': '检视、评价内容和文本（PIRLS P4）'}
+
 # ── 发展 ──
 names = {}
 for f in glob.glob(os.path.join(A, 'frameworks', '*.json')):
@@ -91,7 +94,7 @@ for r in rows(os.path.join(A, 'mappings', 'monitoring-domains.jsonl')):
     item = {'domain': names.get(r['domain'], r['domain']), 'confidence': r.get('confidence')}
     rd = r.get('reading') or {}
     if rd.get('dims'):
-        item['reading'] = [names.get(x, x) for x in rd['dims']]
+        item['reading'] = [ZH.get(x) or names.get(x, x) for x in rd['dims']]
     mon[r['id']] = item
 
 # ── 量规 ──
