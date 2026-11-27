@@ -28,7 +28,7 @@ A = os.path.join(ROOT, 'atlas')
 OUT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(ROOT, 'build', 'atlas-site')
 SITE = os.path.join(OUT, 'atlas')
 BASE = '/atlas'
-REPO = 'qiuyiwu1989-star/k12-knowledge-substrate'
+REPO = 'qiuyiwu1989-star/openk12-atlas'
 FEEDBACK_URL = '/atlas-feedback/'
 
 CREDIT = '浙江大学人工智能学院团队 × 超能教育 · 共创试点 杭州春芽实验学校'
@@ -87,7 +87,7 @@ def page(title, body, desc='', canonical='', extra_head=''):
             '<title>%s</title>%s%s'
             '<link rel="stylesheet" href="%s/assets/atlas.css?v=%s">%s</head><body>\n'
             '<header class="top"><div class="w"><a class="brand" href="%s/">中国 K12 素养图谱</a>'
-            '<nav><a href="%s/">浏览</a><a href="/api/">开放接口</a></nav></div></header>\n'
+            '<nav><a href="%s/">浏览</a><a href="/apps/">应用</a><a href="/api/">开放接口</a><a href="/atlas/status/">2.0 进度</a></nav></div></header>\n'
             '<main class="w">\n%s\n</main>\n'
             '<footer class="w"><p>%s</p><p class="sub">当前为 AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定，请勿作为唯一依据。'
             '图谱只描述学习任务和一般规律，不包含任何学生数据。</p></footer>\n'

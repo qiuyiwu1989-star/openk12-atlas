@@ -27,6 +27,7 @@ cd "$ROOT"
 echo "── 1. 检查并生成"
 python3 tools/atlas/check_atlas.py | tail -1
 python3 tools/atlas/build_pages.py
+python3 tools/atlas/build_status.py   # 2.0 目标看板 /atlas/status/
 N=$(find build/atlas-site/atlas -type f | wc -l | tr -d ' ')
 INFRA=build/atlas-site/infra
 rm -rf "$INFRA" && mkdir -p "$INFRA"
