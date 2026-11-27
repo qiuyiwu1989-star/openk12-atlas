@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<title>成长档案示例 · 中国 K12 素养图谱</title>
+<meta name="description" content="用课标语言写的一页成长档案：会了什么、正在学什么、下一步学什么。示例为虚构学生。">
+<link rel="stylesheet" href="../assets/app.css?v=__V__"></head><body>
+<header class="top"><div class="w"><a class="brand" href="/apps/">中国 K12 素养图谱 · 应用</a><nav><a href="/apps/teacher/">教师工作台</a><a href="/apps/monitoring/">监测翻译器</a><a class="on" href="/apps/portfolio/">成长档案</a><a href="/apps/companion/">学伴接入</a></nav></div></header>
+<main class="w">
+<div><span class="badge">AI 共创版</span><span class="badge demo">示例，非真实学生</span></div>
+<h1>成长档案示例</h1>
+<p class="lede">不打分、不排名，用课标的话说清楚三件事：已经会了什么、正在学什么、下一步学什么。每一条都能点开看课标原文。</p>
+
+<div id="sheet"></div>
+
+<section id="how" class="noprint">
+<h2>学校怎样生成这样一页</h2>
+<ol class="steps">
+<li><b>老师在课上记</b><a href="/apps/teacher/">教师工作台</a>里选能力点，给学生记下这一次做到第几级，写一句备注。记录只存在老师自己的浏览器里。</li>
+<li><b>老师导出</b>在工作台点「导出（JSON）」，得到一个文件，保存在学校规定的地方。</li>
+<li><b>在本页生成</b>在下面选这个文件，再选一名学生。文件只在你的浏览器里读取，<b>不会上传</b>。</li>
+<li><b>老师看过再给家长</b>生成的是草稿。老师核对、改写后，打印或存成 PDF 交给家长。</li>
+</ol>
+<p class="hint">归类规则：同一个能力点取最近一次记录；第 2、3 级算「会了」，第 1 级算「正在学」；「下一步」取图谱里接在这些内容后面、还没有记录的能力点。</p>
+</section>
+
+<section id="gen" class="noprint">
+<h2>用导出文件生成</h2>
+<p class="privacy small">文件只在这个页面里读取，不上传到任何服务器；关掉页面就没有了。</p>
+<div class="row">
+<label class="f">工作台导出的文件<input id="file" type="file" accept=".json,application/json"></label>
+<label class="f">学生<select id="who" disabled><option>先选文件</option></select></label>
+</div>
+<p class="hint" id="genmsg" role="status"></p>
+<div class="btns"><button class="btn" id="back" type="button">回到示例</button><button class="btn" type="button" onclick="window.print()">打印这一页</button></div>
+</section>
+</main>
+<footer class="w"><p>浙江大学人工智能学院团队 × 超能教育 · 共创试点 杭州春芽实验学校</p><p class="sub">当前为 AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定。档案只描述学到了哪一步，不给孩子贴标签；最终内容由老师判断。</p></footer>
+<script src="../assets/atlas.js?v=__V__"></script>
+<script src="portfolio.js?v=__V__"></script>
+</body></html>
