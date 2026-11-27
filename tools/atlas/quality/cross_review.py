@@ -19,6 +19,7 @@
     同一个 --batch 再跑一次就是断点续跑：已经有结论的条目跳过，只补没做完的。
 """
 import argparse
+import glob
 import datetime
 import json
 import os
@@ -156,7 +157,17 @@ def load_items(args):
                               'A': cap_brief(caps[r['from']]), 'B': cap_brief(caps[r['to']])})
     else:
         caps = load_caps()
-        items = [{'qid': cid, 'type': 'capability', 'cap': cap_brief(c)} for cid, c in sorted(caps.items())
+        # 2026-11 由 Claude 从课标原件誊录补抽的能力点（过程记录里有 gapfill 字段），起草者记为 claude
+        claude_ids = set()
+        for pf in glob.glob(os.path.join(os.path.dirname(QDIR), 'process', '*.jsonl')):
+            with open(pf, encoding='utf-8') as fh:
+                for line in fh:
+                    if '"gapfill"' in line:
+                        claude_ids.add(json.loads(line)['id'])
+        if args.claude_only:
+            caps = {k: v for k, v in caps.items() if k in claude_ids}
+        items = [{'qid': cid, 'type': 'capability', 'cap': cap_brief(c),
+                  'generatedBy': 'claude' if cid in claude_ids else 'legacy'} for cid, c in sorted(caps.items())
                  if (not args.subject or c['subject'] == args.subject) and (not args.stage or stage(c['grades']) == args.stage)]
     if args.only:
         want = set(args.only.split(','))
@@ -281,6 +292,7 @@ def blocked_reason(model, base, generated_by=None):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--source', choices=('gold', 'relations', 'capabilities', 'proposals'), default='gold')
+    ap.add_argument('--claude-only', action='store_true', help='--source capabilities 时：只审 Claude 补抽的能力点')
     ap.add_argument('--file', help='--source proposals 时：建议文件路径（如 atlas/proposals/relations-isolated.jsonl）')
     ap.add_argument('--sample', default=os.path.join(QDIR, 'gold-sample.json'))
     ap.add_argument('--strength', choices=('hard', 'soft'))
@@ -307,7 +319,7 @@ def main():
             x for x in (args.source, args.strength, args.subject, args.stage) if x)
 
     items = load_items(args)
-    gen = {i.get('generatedBy') for i in items if i.get('generatedBy')} if args.source == 'proposals' else None
+    gen = {i.get('generatedBy') for i in items if i.get('generatedBy')} if args.source in ('proposals', 'capabilities') else None
     out_path = os.path.join(REVIEW_DIR, args.batch + '.jsonl')
     done = set()
     if os.path.exists(out_path):
