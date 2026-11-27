@@ -100,7 +100,7 @@ goal('G4', '接上发展维度', '7 个框架入库；小学数学、语文完�
 # G5 评可用
 target_ids = {c['id'] for c in compulsory if c['subject'] in ('数学', '语文')}
 rub = {r['id'] for f in glob.glob(os.path.join(A, 'rubrics', '*.jsonl')) for r in rows(f)
-       if r.get('levels') and r.get('status') in ('AI 共创版', 'AI 共创版·已交叉审定')}  # 草稿不算
+       if r.get('levels') and r.get('status') in ('AI 共创版', 'AI 共创版·已交叉审定', 'AI 共创版·已按审定修订')}  # 草稿、待审不算
 rub |= {c['id'] for c in live if c['assess'].get('levels')}
 mon = rows(os.path.join(A, 'mappings', 'monitoring-domains.jsonl'))
 mon_ids = {r.get('id') for r in mon if r.get('domain')}

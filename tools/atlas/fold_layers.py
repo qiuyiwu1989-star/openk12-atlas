@@ -19,7 +19,7 @@ import sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 A = os.path.join(ROOT, 'atlas')
 WRITE = '--write' in sys.argv
-READY_RUBRIC = ('AI 共创版', 'AI 共创版·已交叉审定')
+READY_RUBRIC = ('AI 共创版', 'AI 共创版·已交叉审定', 'AI 共创版·已按审定修订')
 
 
 def rows(path):
