@@ -131,6 +131,20 @@ def load_items(args):
     if args.source == 'gold':
         with open(args.sample, encoding='utf-8') as fh:
             items = json.load(fh)['items']
+    elif args.source == 'proposals':
+        # 这次新写的关系建议（atlas/proposals/*.jsonl，proposedBy 标明起草模型）
+        caps = load_caps()
+        items = []
+        with open(args.file, encoding='utf-8') as fh:
+            for line in fh:
+                if not line.strip():
+                    continue
+                r = json.loads(line)
+                if r['from'] in caps and r['to'] in caps and (not args.subject or caps[r['to']]['subject'] == args.subject):
+                    items.append({'qid': '%s>%s' % (r['from'], r['to']), 'type': 'relation', 'strength': r['strength'],
+                                  'claim': '必须先会' if r['strength'] == 'hard' else '最好先会',
+                                  'A': cap_brief(caps[r['from']]), 'B': cap_brief(caps[r['to']]),
+                                  'generatedBy': r.get('proposedBy', '')})
     elif args.source == 'relations':
         caps = load_caps()
         items = []
@@ -252,7 +266,12 @@ def review(it, env, args, stats, lock):
 
 
 # ---------------------------------------------------------------- 主流程
-def blocked_reason(model, base):
+def blocked_reason(model, base, generated_by=None):
+    """审稿人不能和起草模型同一家。审这次 Claude 新写的建议时，只拦 Claude（MiMo 等没参与起草）；
+    审 1.x 旧数据时，起草和复审过的四家都拦。"""
+    if generated_by and set(generated_by) <= {'claude'}:
+        rx, why = BLOCKED[0]
+        return why if (rx.search(model or '') or rx.search(base or '')) else None
     for rx, why in BLOCKED:
         if rx.search(model or '') or rx.search(base or ''):
             return why
@@ -261,7 +280,8 @@ def blocked_reason(model, base):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
-    ap.add_argument('--source', choices=('gold', 'relations', 'capabilities'), default='gold')
+    ap.add_argument('--source', choices=('gold', 'relations', 'capabilities', 'proposals'), default='gold')
+    ap.add_argument('--file', help='--source proposals 时：建议文件路径（如 atlas/proposals/relations-isolated.jsonl）')
     ap.add_argument('--sample', default=os.path.join(QDIR, 'gold-sample.json'))
     ap.add_argument('--strength', choices=('hard', 'soft'))
     ap.add_argument('--subject')
@@ -287,6 +307,7 @@ def main():
             x for x in (args.source, args.strength, args.subject, args.stage) if x)
 
     items = load_items(args)
+    gen = {i.get('generatedBy') for i in items if i.get('generatedBy')} if args.source == 'proposals' else None
     out_path = os.path.join(REVIEW_DIR, args.batch + '.jsonl')
     done = set()
     if os.path.exists(out_path):
@@ -310,7 +331,7 @@ def main():
         print('接口：%s/chat/completions  模型：%s  max_tokens=%d  temperature=%s%s' % (
             (env[0] or '<ATLAS_REVIEW_BASE_URL 未设置>').rstrip('/'), env[2] or '<ATLAS_REVIEW_MODEL 未设置>',
             args.max_tokens, args.temperature, '  response_format=json_object' if args.json_mode else ''))
-        why = blocked_reason(env[2], env[0])
+        why = blocked_reason(env[2], env[0], gen)
         if why:
             print('注意：当前模型属于 %s，正式运行会被拦下。' % why)
         for t in ('relation', 'capability'):
@@ -330,7 +351,7 @@ def main():
                  '  ATLAS_REVIEW_API_KEY   密钥\n'
                  '  ATLAS_REVIEW_MODEL     模型名（不能是 Claude，也不能是 MiMo、DeepSeek、豆包）\n'
                  '只想看会发什么，加 --dry-run。' % '、'.join(missing))
-    why = blocked_reason(env[2], env[0])
+    why = blocked_reason(env[2], env[0], gen)
     if why:
         sys.exit('不能用这个模型审：%s。\n规矩是「换一家模型来审，和生成模型不是同一家」，请换一家再跑。' % why)
     if args.budget is not None and cost is not None and cost > args.budget:
