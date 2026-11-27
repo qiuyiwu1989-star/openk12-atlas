@@ -1,0 +1,21 @@
+{
+ "batch": "proposals-gapfill2-mimo",
+ "model": "mimo-v2.6-pro",
+ "promptVersion": "xr-2026-11-27",
+ "source": "proposals",
+ "at": "2026-11-27T13:05:44",
+ "stats": {
+  "calls": 152,
+  "retries": 4,
+  "ok": 148,
+  "failed": 0,
+  "prompt_tokens": 81876,
+  "completion_tokens": 171448,
+  "reasoning_tokens": 139084,
+  "seconds": 732,
+  "cost": null
+ },
+ "failures": [],
+ "maxTokens": 4000,
+ "temperature": 0.2
+}
