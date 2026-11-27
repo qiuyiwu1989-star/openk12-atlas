@@ -46,10 +46,38 @@ rels = rows(os.path.join(A, 'relations.jsonl'))
 dang = [r for r in rels if r['from'] not in by_id or r['to'] not in by_id]
 selfl = [r for r in rels if r['from'] == r['to']]
 dup = [k for k, v in collections.Counter((r['from'], r['to']) for r in rels).items() if v > 1]
-for name, xs in (('悬空', dang), ('自指', selfl), ('重复', dup)):
+
+# 成环检测：前置关系必须是有向无环图（A 要先会 B、B 又要先会 A 就无从开始）
+graph = collections.defaultdict(list)
+for r in rels:
+    if r['from'] in by_id and r['to'] in by_id:
+        graph[r['from']].append(r['to'])
+WHITE, GREY, BLACK = 0, 1, 2
+color = collections.defaultdict(int)
+cycle = []
+for start in list(graph):
+    if color[start] != WHITE or cycle:
+        continue
+    stack = [(start, iter(graph[start]))]
+    color[start] = GREY
+    path = [start]
+    while stack and not cycle:
+        node, it = stack[-1]
+        nxt = next(it, None)
+        if nxt is None:
+            color[node] = BLACK
+            stack.pop()
+            path.pop()
+        elif color[nxt] == GREY:
+            cycle = path[path.index(nxt):] + [nxt]
+        elif color[nxt] == WHITE:
+            color[nxt] = GREY
+            stack.append((nxt, iter(graph[nxt])))
+            path.append(nxt)
+for name, xs in (('悬空', dang), ('自指', selfl), ('重复', dup), ('成环', cycle)):
     if xs:
-        fail.append('关系%s %d 条' % (name, len(xs)))
-print('3 关系      %d 条，悬空 %d，自指 %d，重复 %d' % (len(rels), len(dang), len(selfl), len(dup)))
+        fail.append('关系%s %d 条%s' % (name, len(xs), '：' + ' → '.join(cycle) if name == '成环' else ''))
+print('3 关系      %d 条，悬空 %d，自指 %d，重复 %d，成环 %s' % (len(rels), len(dang), len(selfl), len(dup), '有' if cycle else '无'))
 
 hard_bad = [r for r in rels if r['strength'] == 'hard' and not (
     by_id[r['to']]['subject'] in ('数学', '物理') and by_id[r['from']]['subject'] == by_id[r['to']]['subject'])]
