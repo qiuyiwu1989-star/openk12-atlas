@@ -3,7 +3,7 @@
 
 1 编号    每条的 id 都在 atlas/capabilities 里，且学科对得上文件；不重复
 2 覆盖    试点范围（数学、语文，grades.from ≤ 9，未弃用）每条都有量规
-3 结构    三级齐全且顺序固定：正在形成 → 基本达到 → 熟练运用；卡点 1–2 条；有依据；状态是「AI 草稿·待审」
+3 结构    三级齐全且顺序固定：正在形成 → 基本达到 → 熟练运用；卡点 1–2 条；有依据；状态是允许的几种之一（草稿·待审、已交叉审定、已按审定修订等）
 4 长度    每级 12–80 字，卡点 12–90 字，三级不能互相重复
 5 用词    不出现标签词（差生、笨……），见 LABEL_WORDS
 6 年级    小学条目（grades.to ≤ 6）里不出现初中课文、初中术语；3–4 年级条目不出现第三学段内容；
@@ -25,7 +25,7 @@ CAP = os.path.join(ROOT, 'atlas', 'capabilities')
 RUB = os.path.join(ROOT, 'atlas', 'rubrics')
 PILOT = {'math': '数学', 'chinese': '语文'}
 LABELS = ['正在形成', '基本达到', '熟练运用']
-STATUS = 'AI 草稿·待审'
+STATUS = ('AI 草稿·待审', 'AI 共创版·待审', 'AI 共创版·已按审定修订', 'AI 共创版·已交叉审定', 'AI 共创版')
 LEVEL_LEN = (12, 80)
 PIT_LEN = (12, 90)
 
@@ -137,7 +137,7 @@ def main():
             fail.append('%s 卡点应为 1–2 条，现在 %d 条' % (rid, len(pits))); n_struct += 1
         if not (r.get('basis') or '').strip():
             fail.append('%s 缺依据 basis' % rid); n_struct += 1
-        if r.get('status') != STATUS:
+        if r.get('status') not in STATUS:
             fail.append('%s 状态应为「%s」' % (rid, STATUS)); n_struct += 1
         texts = [x.get('text', '') for x in lv]
         for i, t in enumerate(texts):
