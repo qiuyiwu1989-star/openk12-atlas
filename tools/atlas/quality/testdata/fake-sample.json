@@ -1,0 +1,280 @@
+{
+ "sampleId": "fake-sample",
+ "items": [
+  {
+   "qid": "R01",
+   "type": "relation",
+   "claim": "必须先会",
+   "stratum": "测试·硬"
+  },
+  {
+   "qid": "R02",
+   "type": "relation",
+   "claim": "必须先会",
+   "stratum": "测试·硬"
+  },
+  {
+   "qid": "R03",
+   "type": "relation",
+   "claim": "必须先会",
+   "stratum": "测试·硬"
+  },
+  {
+   "qid": "R04",
+   "type": "relation",
+   "claim": "必须先会",
+   "stratum": "测试·硬"
+  },
+  {
+   "qid": "R05",
+   "type": "relation",
+   "claim": "必须先会",
+   "stratum": "测试·硬"
+  },
+  {
+   "qid": "R06",
+   "type": "relation",
+   "claim": "必须先会",
+   "stratum": "测试·硬"
+  },
+  {
+   "qid": "R07",
+   "type": "relation",
+   "claim": "必须先会",
+   "stratum": "测试·硬"
+  },
+  {
+   "qid": "R08",
+   "type": "relation",
+   "claim": "必须先会",
+   "stratum": "测试·硬"
+  },
+  {
+   "qid": "R09",
+   "type": "relation",
+   "claim": "必须先会",
+   "stratum": "测试·硬"
+  },
+  {
+   "qid": "R10",
+   "type": "relation",
+   "claim": "必须先会",
+   "stratum": "测试·硬"
+  },
+  {
+   "qid": "R11",
+   "type": "relation",
+   "claim": "必须先会",
+   "stratum": "测试·硬"
+  },
+  {
+   "qid": "R12",
+   "type": "relation",
+   "claim": "必须先会",
+   "stratum": "测试·硬"
+  },
+  {
+   "qid": "R13",
+   "type": "relation",
+   "claim": "最好先会",
+   "stratum": "测试·软"
+  },
+  {
+   "qid": "R14",
+   "type": "relation",
+   "claim": "最好先会",
+   "stratum": "测试·软"
+  },
+  {
+   "qid": "R15",
+   "type": "relation",
+   "claim": "最好先会",
+   "stratum": "测试·软"
+  },
+  {
+   "qid": "R16",
+   "type": "relation",
+   "claim": "最好先会",
+   "stratum": "测试·软"
+  },
+  {
+   "qid": "R17",
+   "type": "relation",
+   "claim": "最好先会",
+   "stratum": "测试·软"
+  },
+  {
+   "qid": "R18",
+   "type": "relation",
+   "claim": "最好先会",
+   "stratum": "测试·软"
+  },
+  {
+   "qid": "R19",
+   "type": "relation",
+   "claim": "最好先会",
+   "stratum": "测试·软"
+  },
+  {
+   "qid": "R20",
+   "type": "relation",
+   "claim": "最好先会",
+   "stratum": "测试·软"
+  },
+  {
+   "qid": "R21",
+   "type": "relation",
+   "claim": "最好先会",
+   "stratum": "测试·软"
+  },
+  {
+   "qid": "R22",
+   "type": "relation",
+   "claim": "最好先会",
+   "stratum": "测试·软"
+  },
+  {
+   "qid": "R23",
+   "type": "relation",
+   "claim": "最好先会",
+   "stratum": "测试·软"
+  },
+  {
+   "qid": "R24",
+   "type": "relation",
+   "claim": "最好先会",
+   "stratum": "测试·软"
+  },
+  {
+   "qid": "R25",
+   "type": "relation",
+   "claim": "最好先会",
+   "stratum": "测试·软"
+  },
+  {
+   "qid": "C01",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C02",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C03",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C04",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C05",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C06",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C07",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C08",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C09",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C10",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C11",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C12",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C13",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C14",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C15",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C16",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C17",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C18",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C19",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C20",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C21",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C22",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C23",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C24",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  },
+  {
+   "qid": "C25",
+   "type": "capability",
+   "stratum": "测试·能力点"
+  }
+ ]
+}
