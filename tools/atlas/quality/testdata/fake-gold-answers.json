@@ -1,0 +1,418 @@
+{
+ "kind": "atlas-gold-answers",
+ "sampleId": "fake-sample",
+ "exportedAt": "2026-11-27T12:00:00Z",
+ "answered": 49,
+ "total": 50,
+ "answers": [
+  {
+   "qid": "R01",
+   "type": "relation",
+   "id": "fa01→fb01",
+   "verdict": "成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R02",
+   "type": "relation",
+   "id": "fa02→fb02",
+   "verdict": "过强",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R03",
+   "type": "relation",
+   "id": "fa03→fb03",
+   "verdict": "成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R04",
+   "type": "relation",
+   "id": "fa04→fb04",
+   "verdict": "不成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R05",
+   "type": "relation",
+   "id": "fa05→fb05",
+   "verdict": "成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R06",
+   "type": "relation",
+   "id": "fa06→fb06",
+   "verdict": "成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R07",
+   "type": "relation",
+   "id": "fa07→fb07",
+   "verdict": "不成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R08",
+   "type": "relation",
+   "id": "fa08→fb08",
+   "verdict": "过强",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R09",
+   "type": "relation",
+   "id": "fa09→fb09",
+   "verdict": "成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R10",
+   "type": "relation",
+   "id": "fa10→fb10",
+   "verdict": "成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R11",
+   "type": "relation",
+   "id": "fa11→fb11",
+   "verdict": "过强",
+   "aspects": [],
+   "note": "拿不准"
+  },
+  {
+   "qid": "R12",
+   "type": "relation",
+   "id": "fa12→fb12",
+   "verdict": "成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R13",
+   "type": "relation",
+   "id": "fa13→fb13",
+   "verdict": "成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R14",
+   "type": "relation",
+   "id": "fa14→fb14",
+   "verdict": "不成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R15",
+   "type": "relation",
+   "id": "fa15→fb15",
+   "verdict": "过强",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R16",
+   "type": "relation",
+   "id": "fa16→fb16",
+   "verdict": "成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R17",
+   "type": "relation",
+   "id": "fa17→fb17",
+   "verdict": "成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R18",
+   "type": "relation",
+   "id": "fa18→fb18",
+   "verdict": "过强",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R19",
+   "type": "relation",
+   "id": "fa19→fb19",
+   "verdict": "成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R20",
+   "type": "relation",
+   "id": "fa20→fb20",
+   "verdict": "成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R21",
+   "type": "relation",
+   "id": "fa21→fb21",
+   "verdict": "不成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R22",
+   "type": "relation",
+   "id": "fa22→fb22",
+   "verdict": "成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R23",
+   "type": "relation",
+   "id": "fa23→fb23",
+   "verdict": "过强",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R24",
+   "type": "relation",
+   "id": "fa24→fb24",
+   "verdict": "成立",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "R25",
+   "type": "relation",
+   "id": "fa25→fb25",
+   "verdict": null,
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C01",
+   "type": "capability",
+   "id": "fc01",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C02",
+   "type": "capability",
+   "id": "fc02",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C03",
+   "type": "capability",
+   "id": "fc03",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C04",
+   "type": "capability",
+   "id": "fc04",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C05",
+   "type": "capability",
+   "id": "fc05",
+   "verdict": "有问题",
+   "aspects": [
+    "年级"
+   ],
+   "note": ""
+  },
+  {
+   "qid": "C06",
+   "type": "capability",
+   "id": "fc06",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C07",
+   "type": "capability",
+   "id": "fc07",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C08",
+   "type": "capability",
+   "id": "fc08",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C09",
+   "type": "capability",
+   "id": "fc09",
+   "verdict": "有问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C10",
+   "type": "capability",
+   "id": "fc10",
+   "verdict": "有问题",
+   "aspects": [
+    "年级",
+    "证据"
+   ],
+   "note": ""
+  },
+  {
+   "qid": "C11",
+   "type": "capability",
+   "id": "fc11",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C12",
+   "type": "capability",
+   "id": "fc12",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C13",
+   "type": "capability",
+   "id": "fc13",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C14",
+   "type": "capability",
+   "id": "fc14",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C15",
+   "type": "capability",
+   "id": "fc15",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C16",
+   "type": "capability",
+   "id": "fc16",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C17",
+   "type": "capability",
+   "id": "fc17",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C18",
+   "type": "capability",
+   "id": "fc18",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C19",
+   "type": "capability",
+   "id": "fc19",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C20",
+   "type": "capability",
+   "id": "fc20",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C21",
+   "type": "capability",
+   "id": "fc21",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C22",
+   "type": "capability",
+   "id": "fc22",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C23",
+   "type": "capability",
+   "id": "fc23",
+   "verdict": "有问题",
+   "aspects": [
+    "说法"
+   ],
+   "note": ""
+  },
+  {
+   "qid": "C24",
+   "type": "capability",
+   "id": "fc24",
+   "verdict": "没问题",
+   "aspects": [],
+   "note": ""
+  },
+  {
+   "qid": "C25",
+   "type": "capability",
+   "id": "fc25",
+   "verdict": "有问题",
+   "aspects": [
+    "证据"
+   ],
+   "note": ""
+  }
+ ]
+}
