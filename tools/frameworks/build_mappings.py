@@ -43,6 +43,8 @@ CAPS = list(caps())
 
 
 def stage_of(doc):
+    if "心理健康教育指导纲要" in doc:  # 心理健康能力点只收了小学和初中
+        return "CE"
     if doc.startswith("义务教育"):
         return "CE"
     if doc.startswith("普通高中"):
@@ -51,6 +53,8 @@ def stage_of(doc):
 
 
 def subject_of(doc):
+    if "心理健康教育指导纲要" in doc:
+        return "心理健康"
     m = re.match(r"(义务教育|普通高中)(.+?)课程标准", doc)
     return m.group(2) if m else None
 
@@ -261,6 +265,7 @@ DOMAIN_RULE = {  # 义务教育学科 -> (监测领域ID, 置信度, 说明)
     "体育与健康": ("MON.D.PE", "high", "同名学科领域"),
     "艺术": ("MON.D.ART", "high", "同名学科领域"),
     "劳动": ("MON.D.LAB", "high", "同名学科领域"),
+    "心理健康": ("MON.D.MH", "high", "同名监测领域（依据中小学心理健康教育指导纲要）"),
 }
 NO_DOMAIN = {"历史": "方案九个学科领域未列历史；德育含「基本国情常识」，部分能力点可能相关，未自动映射",
              "信息科技": "方案九个学科领域未列信息科技"}

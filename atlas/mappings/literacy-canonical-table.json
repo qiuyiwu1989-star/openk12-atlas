@@ -4,9 +4,9 @@
  "distinctVariants": 91,
  "variantsByDoc": 149,
  "stats": {
-  "capabilities": 7168,
+  "capabilities": 7200,
   "withLiteracy": 5041,
-  "noLiteracy": 2127,
+  "noLiteracy": 2159,
   "fullyMapped": 5031,
   "coverageOfCapsWithLiteracy": 0.998,
   "literacyValues": 6748,
@@ -17,6 +17,10 @@
   }
  },
  "perDoc": {
+  "中小学心理健康教育指导纲要（2012年修订）": {
+   "caps": 32,
+   "noLiteracy": 32
+  },
   "义务教育体育与健康课程标准（2022年版）": {
    "caps": 280,
    "noLiteracy": 38,
