@@ -1,0 +1,209 @@
+{
+ "model": "mimo-v2.6-pro",
+ "items": 600,
+ "answered": 600,
+ "overall_main": {
+  "n": 450,
+  "correct": 315,
+  "acc": 0.7
+ },
+ "overall_all": {
+  "n": 600,
+  "correct": 405,
+  "acc": 0.675
+ },
+ "by_type": {
+  "literacy": {
+   "n": 150,
+   "correct": 122,
+   "acc": 0.8133
+  },
+  "prereq": {
+   "n": 150,
+   "correct": 90,
+   "acc": 0.6
+  },
+  "source": {
+   "n": 150,
+   "correct": 106,
+   "acc": 0.7067
+  },
+  "stage": {
+   "n": 150,
+   "correct": 87,
+   "acc": 0.58
+  }
+ },
+ "prereq_by_subtype": {
+  "hard": {
+   "n": 75,
+   "correct": 15,
+   "acc": 0.2
+  },
+  "reversed": {
+   "n": 30,
+   "correct": 30,
+   "acc": 1.0
+  },
+  "control": {
+   "n": 45,
+   "correct": 45,
+   "acc": 1.0
+  }
+ },
+ "by_subject_main": {
+  "体育与健康": {
+   "n": 28,
+   "correct": 12,
+   "acc": 0.4286
+  },
+  "俄语": {
+   "n": 5,
+   "correct": 4,
+   "acc": 0.8
+  },
+  "信息技术": {
+   "n": 14,
+   "correct": 8,
+   "acc": 0.5714
+  },
+  "信息科技": {
+   "n": 29,
+   "correct": 28,
+   "acc": 0.9655
+  },
+  "劳动": {
+   "n": 28,
+   "correct": 19,
+   "acc": 0.6786
+  },
+  "化学": {
+   "n": 24,
+   "correct": 18,
+   "acc": 0.75
+  },
+  "历史": {
+   "n": 24,
+   "correct": 17,
+   "acc": 0.7083
+  },
+  "地理": {
+   "n": 23,
+   "correct": 16,
+   "acc": 0.6957
+  },
+  "德语": {
+   "n": 5,
+   "correct": 3,
+   "acc": 0.6
+  },
+  "思想政治": {
+   "n": 13,
+   "correct": 11,
+   "acc": 0.8462
+  },
+  "数学": {
+   "n": 40,
+   "correct": 31,
+   "acc": 0.775
+  },
+  "日语": {
+   "n": 4,
+   "correct": 3,
+   "acc": 0.75
+  },
+  "法语": {
+   "n": 4,
+   "correct": 4,
+   "acc": 1.0
+  },
+  "物理": {
+   "n": 22,
+   "correct": 14,
+   "acc": 0.6364
+  },
+  "生物学": {
+   "n": 22,
+   "correct": 20,
+   "acc": 0.9091
+  },
+  "科学": {
+   "n": 27,
+   "correct": 19,
+   "acc": 0.7037
+  },
+  "美术": {
+   "n": 12,
+   "correct": 5,
+   "acc": 0.4167
+  },
+  "艺术": {
+   "n": 28,
+   "correct": 18,
+   "acc": 0.6429
+  },
+  "英语": {
+   "n": 29,
+   "correct": 13,
+   "acc": 0.4483
+  },
+  "西班牙语": {
+   "n": 4,
+   "correct": 4,
+   "acc": 1.0
+  },
+  "语文": {
+   "n": 32,
+   "correct": 24,
+   "acc": 0.75
+  },
+  "通用技术": {
+   "n": 12,
+   "correct": 8,
+   "acc": 0.6667
+  },
+  "道德与法治": {
+   "n": 21,
+   "correct": 16,
+   "acc": 0.7619
+  }
+ },
+ "by_band_main": {
+  "1–2年级": {
+   "n": 45,
+   "correct": 36,
+   "acc": 0.8
+  },
+  "3–4年级": {
+   "n": 48,
+   "correct": 30,
+   "acc": 0.625
+  },
+  "5–6年级": {
+   "n": 53,
+   "correct": 37,
+   "acc": 0.6981
+  },
+  "初中": {
+   "n": 110,
+   "correct": 95,
+   "acc": 0.8636
+  },
+  "高中": {
+   "n": 189,
+   "correct": 114,
+   "acc": 0.6032
+  },
+  "未定": {
+   "n": 5,
+   "correct": 3,
+   "acc": 0.6
+  }
+ },
+ "usage": {
+  "prompt_tokens": 131247,
+  "completion_tokens": 1169373,
+  "reasoning_tokens": 1136810,
+  "calls": 646
+ }
+}

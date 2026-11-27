@@ -1,0 +1,169 @@
+{
+ "model": "mimo-v2.6-flash",
+ "items": 600,
+ "answered": 177,
+ "overall_main": {
+  "n": 177,
+  "correct": 101,
+  "acc": 0.5706
+ },
+ "overall_all": {
+  "n": 177,
+  "correct": 101,
+  "acc": 0.5706
+ },
+ "by_type": {
+  "source": {
+   "n": 27,
+   "correct": 19,
+   "acc": 0.7037
+  },
+  "stage": {
+   "n": 150,
+   "correct": 82,
+   "acc": 0.5467
+  }
+ },
+ "prereq_by_subtype": {
+  "hard": {
+   "n": 0,
+   "correct": 0,
+   "acc": null
+  },
+  "reversed": {
+   "n": 0,
+   "correct": 0,
+   "acc": null
+  },
+  "control": {
+   "n": 0,
+   "correct": 0,
+   "acc": null
+  }
+ },
+ "by_subject_main": {
+  "体育与健康": {
+   "n": 21,
+   "correct": 8,
+   "acc": 0.381
+  },
+  "信息技术": {
+   "n": 2,
+   "correct": 1,
+   "acc": 0.5
+  },
+  "信息科技": {
+   "n": 17,
+   "correct": 11,
+   "acc": 0.6471
+  },
+  "劳动": {
+   "n": 15,
+   "correct": 8,
+   "acc": 0.5333
+  },
+  "化学": {
+   "n": 7,
+   "correct": 4,
+   "acc": 0.5714
+  },
+  "历史": {
+   "n": 6,
+   "correct": 4,
+   "acc": 0.6667
+  },
+  "地理": {
+   "n": 7,
+   "correct": 4,
+   "acc": 0.5714
+  },
+  "思想政治": {
+   "n": 2,
+   "correct": 1,
+   "acc": 0.5
+  },
+  "数学": {
+   "n": 19,
+   "correct": 14,
+   "acc": 0.7368
+  },
+  "物理": {
+   "n": 7,
+   "correct": 5,
+   "acc": 0.7143
+  },
+  "生物学": {
+   "n": 6,
+   "correct": 5,
+   "acc": 0.8333
+  },
+  "科学": {
+   "n": 15,
+   "correct": 9,
+   "acc": 0.6
+  },
+  "美术": {
+   "n": 2,
+   "correct": 2,
+   "acc": 1.0
+  },
+  "艺术": {
+   "n": 12,
+   "correct": 6,
+   "acc": 0.5
+  },
+  "英语": {
+   "n": 13,
+   "correct": 3,
+   "acc": 0.2308
+  },
+  "语文": {
+   "n": 16,
+   "correct": 11,
+   "acc": 0.6875
+  },
+  "通用技术": {
+   "n": 1,
+   "correct": 1,
+   "acc": 1.0
+  },
+  "道德与法治": {
+   "n": 9,
+   "correct": 4,
+   "acc": 0.4444
+  }
+ },
+ "by_band_main": {
+  "1–2年级": {
+   "n": 33,
+   "correct": 23,
+   "acc": 0.697
+  },
+  "3–4年级": {
+   "n": 30,
+   "correct": 10,
+   "acc": 0.3333
+  },
+  "5–6年级": {
+   "n": 30,
+   "correct": 17,
+   "acc": 0.5667
+  },
+  "初中": {
+   "n": 37,
+   "correct": 28,
+   "acc": 0.7568
+  },
+  "高中": {
+   "n": 47,
+   "correct": 23,
+   "acc": 0.4894
+  }
+ },
+ "usage": {
+  "prompt_tokens": 53670,
+  "completion_tokens": 877768,
+  "reasoning_tokens": 0,
+  "calls": 259
+ }
+}
