@@ -1,0 +1,22 @@
+name: 共建申请
+description: 学校、区域、研究机构、教育产品团队申请成为试点或共建单位
+title: "[共建] "
+labels: ["共建"]
+body:
+  - type: input
+    id: org
+    attributes: { label: 单位名称 }
+    validations: { required: true }
+  - type: dropdown
+    id: role
+    attributes:
+      label: 希望参与的方式
+      multiple: true
+      options: [试点学校, 区域场景, 学科审定, 学术研究, 产品接入, 其他]
+  - type: textarea
+    id: plan
+    attributes: { label: 想一起做什么, description: 场景、学科、时间都可以写 }
+    validations: { required: true }
+  - type: input
+    id: contact
+    attributes: { label: 联系方式（选填，公开可见，请勿填写个人隐私） }

@@ -1,0 +1,22 @@
+name: 能力点有问题
+description: 年级不对、说法不准、前置不对、证据不合适……
+title: "[能力点] "
+labels: ["内容反馈"]
+body:
+  - type: input
+    id: cid
+    attributes: { label: 能力点编号, description: "例如 ca_26TqD3kA，在能力点网页或接口里可以看到", placeholder: ca_ }
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      options: [年级不对, 说法不准, 前置关系不对, 表现证据不合适, 课标出处有误, 其他]
+    validations: { required: true }
+  - type: textarea
+    id: detail
+    attributes: { label: 具体说明, description: 哪里不对、应该是什么、依据是什么（课标页码、教材章节都可以） }
+    validations: { required: true }
+  - type: input
+    id: who
+    attributes: { label: 你的身份（选填）, placeholder: 例如：小学数学老师、教研员、开发者 }

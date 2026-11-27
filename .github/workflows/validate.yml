@@ -7,6 +7,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
-      # 唯一门禁：过滤器自测 + 校验器自测 + 全量校验。
-      # 校验器自身没被验证过就等于没有校验器，所以 selftest 也在 CI 里。
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      # 2.0 能力档案（atlas/ 是唯一源头）的五道检查
+      - run: python3 tools/atlas/check_atlas.py
+      # 1.x 历史数据的检查。构建日期固定为清单里的日期：数据没变就不该因为「今天跑」而改日期，
+      # 否则文档日期核对会失败。
+      - run: echo "SOURCE_DATE=$(node -p "require('./manifest.json').generatedAt")" >> "$GITHUB_ENV"
       - run: npm run check
