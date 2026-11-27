@@ -8,6 +8,7 @@
 {"a": "ca_3P38eEX7", "b": "ca_Ue6FL796", "reason": "传统工艺制作常用刻刀等工具，先要会安全使用工具和材料", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_3uPzzvHd", "b": "ca_SePVymuZ", "reason": "先会用具体事例说明主权独立和领土完整遭破坏，才能逐条分析《辛丑条约》的条款损害了哪方面主权", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_43JQQ5wK", "b": "ca_xqSiX5Yb", "reason": "用三球仪演示地球公转，是解释节气与公转关系的工具", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_47gaCvYg", "b": "ca_pkZ6bM8z", "reason": "电功率计算常要结合欧姆定律求电流或电压", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_4LL4dCBV", "b": "ca_xkGGKVxb", "reason": "讲杰出人物的故事要用到先讲清一个简单小故事的本领（按顺序交代人物和事件）", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_4QuHmnJb", "b": "ca_QQVrIxV7", "reason": "五六年级设计简单的活动方案，建立在三四年级参与活动策划、组织的经验上", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_4Rj3vE85", "b": "ca_LU6V9y5y", "reason": "先了解音乐与舞蹈、戏剧、影视在表现形式上的区别联系，再比较听觉艺术与视觉艺术", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
@@ -23,12 +24,14 @@
 {"a": "ca_5n94PBsP", "b": "ca_wqGzJN7Z", "reason": "列举生活中的音乐现象并交流看法，靠的是平时观察和参与音乐活动", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_5zBfheNC", "b": "ca_Y2JBxDAV", "reason": "等高线地形图就是把三维地形画成二维图，先会用二维表达三维物体", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_6e6Ghayy", "b": "ca_VZEe3kfP", "reason": "先观察对比过不同环境中植物的形态，再分析形态对生存的作用", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_6imQ2ZBH", "b": "ca_TSRnWFFJ", "reason": "理解 Q=cmΔt 中 c 大则 Δt 小，才能解释温差", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_6kLb5kYy", "b": "ca_ipAFj2JC", "reason": "运用材料作推断时，要先判断这些材料是否真实可信", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_6mLFDoy2", "b": "ca_9bhDZfj2", "reason": "说明三国两晋南北朝科技成就“继承前代”，要先知道战国至秦汉的医学等科技成就作参照", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_76AhhG9F", "b": "ca_4YLih2Re", "reason": "小学科学已知道地球是太阳系中的一颗行星，初中地理说出地球在宇宙中的位置以此为基础。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_7BQtknDQ", "b": "ca_hCNVD2rG", "reason": "先探究得到电流与电压、电阻的关系，再用欧姆定律解释电学问题", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_7EzUvHTB", "b": "ca_eCSua4Ai", "reason": "能举例说明南北朝民族交融及其对中华民族发展的作用，是高中认识北方少数民族政权作用的基础", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_7J6zuftI", "b": "ca_d9ZKsu9v", "reason": "识别结构层次要从“细胞是基本单位”这一层开始往上推。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_7Ki7bP4v", "b": "ca_xY5z6FVZ", "reason": "由菱形对角线求边长要用勾股定理", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_7RyTyDHF", "b": "ca_J3XN36pB", "reason": "列出社会主义扩展到多国的史事，是高中举例说明二战后社会主义国家变化的组成部分", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_7cPdRp8z", "b": "ca_jypx26Qj", "reason": "国际联盟是联合国的前身，先知道国联及其所在的凡尔赛—华盛顿体系，有助于理解联合国的设立与作用", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_7ren5bTP", "b": "ca_mMwvcPm4", "reason": "能举例说明“文化大革命”的危害和教训，是理解社会主义道路探索艰巨曲折的重要事例", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
@@ -42,6 +45,9 @@
 {"a": "ca_9427s3YS", "b": "ca_WXAqiRmy", "reason": "会用线条、图形表示声音，才能用图形谱记录自己编创的作品", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_9427s3YS", "b": "ca_cZG3n5vT", "reason": "用线条、色块表示所听音乐，是后来选用合适方式表示音乐结构的基础", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_9LfvmLBE", "b": "ca_iLjBVDqD", "reason": "用洗手液正确洗手是个人防护的组成部分，先养成科学洗手习惯，公共场所的防护才做得到位。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_9V7W2ZHw", "b": "ca_5hyVdink", "reason": "称重法要先测出物体在空气中的重力", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_9V7W2ZHw", "b": "ca_MZ7JnSJ2", "reason": "水平面上物体对地面的压力常等于重力，要先算重力", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_9zHZtQNV", "b": "ca_CemBdqQh", "reason": "成像规律用特殊光线作图可以解释，先要认识透镜对光的作用和焦点", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_A6TKjuxf", "b": "ca_sMYvzFrd", "reason": "先知道季节变化会影响动物，再比较动物适应季节变化的方式", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_A7UsVMPU", "b": "ca_EPeydzSh", "reason": "先会按小组或班级活动要求创作，再为班级学校活动设计多件作品", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_AA5BbNfT", "b": "ca_HKJadshe", "reason": "先观察过物质溶解形成溶液的现象，再说明溶液的组成与溶解度", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
@@ -49,6 +55,9 @@
 {"a": "ca_AfVHUSP3", "b": "ca_Sg5DJac8", "reason": "用现代媒体工具创作动态美术作品，要用到影视与数字媒体软件的基本操作", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_B78bw9tF", "b": "ca_sx6cYcA2", "reason": "按规则参加比赛，要先能说出比赛的基本规则。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_BBLPb5LA", "b": "ca_bscX5Wv3", "reason": "合理选用数字化工具解决问题，要先会使用常见的数字设备。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_BCyjsvYp", "b": "ca_rttaRHmh", "reason": "知道电流从电源正极流出，才明白电流表要「正进负出」", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_BVSE8GFM", "b": "ca_9zHZtQNV", "reason": "透镜改变光路的原因是光的折射", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_BwUf4nKi", "b": "ca_2LTGUuby", "reason": "切线判定建立在「d=r 时直线与圆相切」的认识上", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_C2tLsEX7", "b": "ca_7GA5cZwn", "reason": "先会画简单统计表和统计图，高年级再按问题需要整理成条形图、折线图更顺。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_DX7omnHJ", "b": "ca_nCpAVCJJ", "reason": "解释火山和地震的成因要用到地球内部圈层的知识", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_DYVeXsYS", "b": "ca_VKfEbZUn", "reason": "种菜要连续照料几周，先有照顾植物的责任心、知道劳动需要长期坚持，才能坚持到收获。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
@@ -57,6 +66,7 @@
 {"a": "ca_DwHhVTUf", "b": "ca_j3MnDYGL", "reason": "书写单词和句子要先能识别并读出 26 个大小写字母", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_EJRB6ve4", "b": "ca_Qj8XukqC", "reason": "先认识到合作学习的愿望是情感管理策略，再理解主动合作、分享资源同属这一策略", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_EPzCzHSz", "b": "ca_u4ff3yER", "reason": "先记录描述过动植物从生到死的过程，再分析各阶段的特点", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_EQYmCTF4", "b": "ca_sQYJnynw", "reason": "化简二次根式要把被开方数中的完全平方因数开出来", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_EbLtPDbe", "b": "ca_kKfvGtUH", "reason": "建构光合作用和呼吸作用模型要用到空气中氧气、二氧化碳等成分", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_EgierWdk", "b": "ca_MUWpKQdN", "reason": "先具备初步比较中外文化异同的能力，再去比较中外传统节日并探讨其文化意义", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_FAmnJBnr", "b": "ca_aGHs4iAJ", "reason": "贺卡、邀请卡由几个简单句组成，先会仿写简单句再仿写卡片", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
@@ -66,13 +76,16 @@
 {"a": "ca_FbCfzdvw", "b": "ca_4NBKDKc6", "reason": "知道战胜国建立的世界秩序有哪些局限，才能把一战后秩序和二战爆发联系成因果", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_FovvY6Ql", "b": "ca_2nabAiUg", "reason": "先知道水上或冰雪运动是什么、在什么环境开展，才能解释其历史文化、特点与价值。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_GNcLkdih", "b": "ca_A7K6xQwm", "reason": "描述体操项目的基本原理，要先熟悉具体动作的技术要领和练习方法。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_GQAuhufy", "b": "ca_4mzDtTAU", "reason": "坐标平移是图形平移在坐标系中的表达", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_GV8TK6tv", "b": "ca_S2PjSSRa", "reason": "战后资本主义国家加强国家干预、建立社会保障，源头在罗斯福新政，先会举新政措施更易说明新特点", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_GzaJAaDT", "b": "ca_AkkBE4ts", "reason": "熟练地用字典独立识字，是在一二年级学会音序、部首检字法的基础上发展起来的", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_GzaJAaDT", "b": "ca_d7cDMEV4", "reason": "遇到字表二中的生字，借助拼音和查字典是自己认读的主要办法", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_GzaJAaDT", "b": "ca_k5uXb2rL", "reason": "用工具书验证对字音字义的推断，要先会查字典", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_H8QXzyjZ", "b": "ca_L4NUEn97", "reason": "漂浮和悬浮时浮力等于重力，依据是二力平衡", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_HGDQgGb9", "b": "ca_FhWzZ54J", "reason": "描述与中外文化有关的图片，常要先认出并说出图中的文化标志物", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_HRdKnswY", "b": "ca_Go3P6uox", "reason": "小型歌舞剧表演要用到情境表演中用动作表现主题和角色的本领", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_HeK34TjU", "b": "ca_SnuChAnW", "reason": "理解近代世界政治、经济、思想文化之间的关系，要先知道英美法革命这些政治变革的进程", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_HuvRTsJ6", "b": "ca_Hzm8Wg2Q", "reason": "化成顶点式后最值和对应的 x 一眼可见；也可以直接用顶点公式", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_IVugiEZh", "b": "ca_2mthGjC6", "reason": "说明唐末五代的社会危机，要以知道开元盛世为参照，才能看出由盛转衰", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_J2438suE", "b": "ca_DpRdKQhF", "reason": "向他人介绍读过的书，要用到用自己的话复述大意的能力", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_JPQfHP42", "b": "ca_iU3r4vmU", "reason": "计算家用电器的能耗，以理解电能转化为其他形式能为基础", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
@@ -86,6 +99,7 @@
 {"a": "ca_Krmjdt2y", "b": "ca_WX73T4nb", "reason": "先有过借助图片和上下文猜生词的经历，才举得出「语境猜测」的具体例子", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_Kv6nKGyM", "b": "ca_3bZNHIV7", "reason": "先了解动物靠吃其他生物获得能量，再理解能量沿食物链流动", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_KzbhtJPw", "b": "ca_YMTUZUNb", "reason": "为舞蹈戏剧选配乐，要先理解音乐在这些艺术中的表现作用", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_L4NUEn97", "b": "ca_GufFJZg4", "reason": "解释潜水艇要比较浮力和重力的大小", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_LY32ryEP", "b": "ca_yMZmW4pR", "reason": "低年级能在学练比赛中保持情绪稳定，是高年级主动运用情绪调控方法的基础。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_LYyihjN0", "b": "ca_HhWgAvS8", "reason": "说明遗传变异导致进化，以知道性状由基因控制为基础", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_LYyihjN0", "b": "ca_j9pFmPVS", "reason": "综合分析遗传、变异和环境因素，要用到性状由基因控制", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
@@ -98,6 +112,7 @@
 {"a": "ca_NZbDrgg9", "b": "ca_ZuwTVkVr", "reason": "按时间顺序列出外交活动并标年份，要用到记录历史年代的基本方式", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_NZrRZvAs", "b": "ca_2PSeTyQj", "reason": "运用文本信息解决现实问题，以尝试用语文学习经验解决日常问题为起点", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_NinXRJme", "b": "ca_dNuPHLY7", "reason": "解释安全知识和恢复方法，要以亲身安全参与过、处理过简单损伤为基础。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_NjGEWCDJ", "b": "ca_krsaZWZT", "reason": "要用图象交点说明方程组的解，得先画出两条直线", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_NuyxDGrZ", "b": "ca_hKdfyRQB", "reason": "运用技战术参与教学比赛，要用到已掌握的组合动作技术和简单技战术配合。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_OXUxu5g4", "b": "ca_svbwh2hU", "reason": "先知道有些疾病由微生物引起，才好归纳传染病的特点", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_Ox8CwWcf", "b": "ca_nBmFz4SC", "reason": "对生物进化的不同观点提出见解，先要知道这些观点分别由谁提出", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
@@ -143,6 +158,7 @@
 {"a": "ca_VMbAxbBH", "b": "ca_nJdEcFF3", "reason": "舞龙的组合动作与战术配合，要用到中华传统体育项目的基本动作和简单组合。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_VMbAxbBH", "b": "ca_tSrMbATG", "reason": "描述动作技术要领，要以亲身做过这些基本动作为基础，才说得出发力和要点。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_VNSEaNew", "b": "ca_DmzZGSjw", "reason": "先理解物联网如何实现“万物互联”，再设计搭建有采集、传输、控制功能的简易系统。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_VZxhfATb", "b": "ca_BkfVckpj", "reason": "角平分线性质定理的证明要用三角形全等", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_Vbg4cv92", "b": "ca_N3KS6mpd", "reason": "水循环由蒸发、凝结等状态变化组成，先知道这些状态变化", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_Vbg4cv92", "b": "ca_hT4FqavQ", "reason": "解释雨、雪、露、霜等天气现象要用到水的状态变化", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_VdRwcZ6j", "b": "ca_UrHFDak5", "reason": "描述球类基本动作要领，要以做过这些基本动作为基础。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
@@ -164,12 +180,17 @@
 {"a": "ca_ZQeaW4XK", "b": "ca_hPfhY4Z7", "reason": "队列变化和造型配合建立在熟练的舞蹈动作组合之上", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_ZR9h6Ecy", "b": "ca_ipAFj2JC", "reason": "运用实证性材料作解释与推断，要先能区分观点与材料", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_ZR9h6Ecy", "b": "ca_zWTWJPum", "reason": "从材料中提炼自己的看法，要先能分清材料和观点", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_Zf9HSyv2", "b": "ca_qKWaqvA5", "reason": "乘法公式是多项式乘法的特例，会展开才容易理解公式从哪里来", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_ZudzfEj3", "b": "ca_7TvgEYiG", "reason": "把思想主张和它所处的社会背景对应起来的方法，在老子孔子处先练过，再用于说明佛教传入、道教产生的时代背景", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_ZvAFsWJc", "b": "ca_mMwvcPm4", "reason": "“大跃进”和人民公社化运动的错误是社会主义道路探索曲折性的典型证据", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_aJunDQ4f", "b": "ca_9N4Zq9q6", "reason": "先在三国两晋南北朝学会“民族交往交流交融”这一概念，再用它分析唐蕃交往更容易", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_aRafSeG9", "b": "ca_TkwJ4tdJ", "reason": "分式乘除常要先把分子分母因式分解再约分", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_aXsWQ2Yu", "b": "ca_tm424hYh", "reason": "亲手画过图象才能从图上读出开口、对称轴和增减性", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_aypyagSL", "b": "ca_kfhbkuGr", "reason": "了解社会主义市场经济体制为什么要建立，最好先知道此前经济建设中“大跃进”等脱离实际的错误", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_bK9tM4NC", "b": "ca_PZ4GewWM", "reason": "制作临时装片并绘图要用到显微镜观察", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_bK9tM4NC", "b": "ca_XTwQG8ia", "reason": "使用过显微镜等工具，才能为观察不同生物选择合适的工具", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_bcuewuRz", "b": "ca_9icSSpdS", "reason": "分析杠杆要画出动力、阻力及力臂", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_biZjaKb7", "b": "ca_FetQnTbF", "reason": "求与 x 轴交点就是解 y=0 时的一元二次方程", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_cAKrcn5C", "b": "ca_tvwLkQxn", "reason": "低年级能与同伴交流交往、适应比赛环境，是高年级融洽相处、善于合作的基础。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_ccxYUKSN", "b": "ca_vgAXZ82W", "reason": "初中能举例说明第二次工业革命成果的社会影响，是高中说明大机器生产等改变劳作和生活方式的基础", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_dnAe83m7", "b": "ca_VDYKAy4k", "reason": "在比赛中正确运用完整动作技术，要以掌握基本动作和组合动作技术为基础。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
@@ -183,6 +204,7 @@
 {"a": "ca_eUiRWbjL", "b": "ca_yhsRhX5z", "reason": "知道肺等主要器官的功能，才能理解吸烟为什么伤害身体。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_eUikVwfY", "b": "ca_kKFiBYez", "reason": "初中认识明清加强皇权带来的弊端，是高中了解明清封建专制发展对中国影响的基础", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_erA2N9Q7", "b": "ca_q6FLBRxx", "reason": "三四年级在习作中运用积累的语言，是一二年级在写话中乐于运用学到的词语的延续", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_f4gwrVvk", "b": "ca_655X43Fx", "reason": "确定自变量范围时常要考虑分母不为零", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_fEqPhPSL", "b": "ca_Go3P6uox", "reason": "小型歌舞剧要多人配合，先能遵守规则、有合作意识才演得下去", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_fMk2GbSr", "b": "ca_RErXcnLV", "reason": "解释气候对生产生活的影响，以先区分天气和气候为基础", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_fVQck8fm", "b": "ca_tMsBEGef", "reason": "向他人讲述叙事性作品的主要内容，以能较完整地讲述一个小故事为基础", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
@@ -216,6 +238,7 @@
 {"a": "ca_nGDgGjdE", "b": "ca_RGG8jDsu", "reason": "先会利用提示预测内容发展，再进一步依据语境推测语篇走向", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_nVsMUWv6", "b": "ca_c2uXsvWR", "reason": "理解 UK、USA 等缩写的含义，要先知道国家名称的完整英文说法", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_nuNiw3Mt", "b": "ca_u8cBCJkk", "reason": "描述田径项目的基本原理，要先熟悉具体动作要领、练习方法和规则。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_pkZ6bM8z", "b": "ca_iBwt5FYr", "reason": "比较额定功率和实际功率要会用 P=UI 计算", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_q0RxiAu7", "b": "ca_UwTUcuaz", "reason": "先认识推力、拉力等常见的力，才好通过实验理解力对物体运动的作用", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_q3dARC9i", "b": "ca_k5uXb2rL", "reason": "根据字形推断字音字义，靠的是对形声字、同部首字等归类规律的认识", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_qKeVekLL", "b": "ca_HKmBkSH6", "reason": "初中知道国民党统治覆灭和解放战争胜利的主要原因，是高中深入分析国民党政权在大陆灭亡原因的基础", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
@@ -243,12 +266,14 @@
 {"a": "ca_tqN8Um4k", "b": "ca_biaChcqn", "reason": "每周用水上或冰雪技能进行课外锻炼，要先会做这些基本动作。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_u4ff3yER", "b": "ca_HNQ5Ptvb", "reason": "先能分析生命周期各阶段特点，再比较不同生物的生殖与发育过程", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_uEOIgP8e", "b": "ca_ya2sWWET", "reason": "变换文章的表达方式进行改写，要先能辨别并选择恰当的表达方式", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_uG8a7PvR", "b": "ca_2teD3iwJ", "reason": "作一个角等于已知角的道理是三边对应相等的三角形全等", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_uKBGDrrA", "b": "ca_JacZcSiD", "reason": "道教尊老子为祖并吸收道家思想，先知道老子的生平与思想，才好理解道教产生的背景", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_ub5qsGEk", "b": "ca_2AdH7Npu", "reason": "社区环境治理（公园优化、设施维护）建立在做过基础的社区环境维护之上，要用到其中的做法和对社区公共空间的了解。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_ufd5aRGQ", "b": "ca_CCKgJz6u", "reason": "做地球圈层模型前要先说得出地球由哪些圈层组成", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_uhGtGD9f", "b": "ca_AvhnKQWG", "reason": "先能安全地参与田径活动、知道哪些环节有风险，才能及时处理跑跳投中的安全问题。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_ui7xikPj", "b": "ca_jTbZaU38", "reason": "为写作收集整理文化知识，要用到从语篇中获取和归纳文化信息的本领", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_vAb4SYxj", "b": "ca_rFsX9pPy", "reason": "说出自己尝试过的学习方法并解释原因，常从已掌握的具体记词方法说起", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_vkkNpdck", "b": "ca_D9EyUddr", "reason": "通电螺线管的磁场和条形磁体相似，先认识磁场和磁极才好判断", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_vnQRDp9r", "b": "ca_2kCUejRW", "reason": "初中能举例说明三大理论成果的指导作用，是高中专门举例说明邓小平理论指导作用的基础", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_w7kdRBLg", "b": "ca_zGcKt25t", "reason": "初中知道西汉由残破到强盛的变化及原因，是高中说明汉朝削藩、开疆拓土、尊崇儒术作用的基础", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_whjNht8G", "b": "ca_MiSxnuRd", "reason": "整理行李箱要用到分类、折叠、分区收纳等基本方法。", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
@@ -258,6 +283,7 @@
 {"a": "ca_xcIuOeCZ", "b": "ca_kH96Lrw4", "reason": "先知道毛泽东思想是马克思主义中国化的第一次飞跃，才好认识它为什么具有重要指导意义", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_xcIuOeCZ", "b": "ca_u2XyfqCj", "reason": "先知道毛泽东思想是什么样的理论成果，才好认识把它确立为党的指导思想的重大意义", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_xcvmCdHs", "b": "ca_jDYk7M5c", "reason": "用测量工具获得并整理数据，以会用简单工具测量距离、时间为基础", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
+{"a": "ca_xe9s6FcL", "b": "ca_BCyjsvYp", "reason": "电流方向按正电荷定向移动的方向规定，先要认识两种电荷", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_xmROhvzD", "b": "ca_bJaNTrqM", "reason": "先知道化学变化有新物质生成，才好区分物质的物理性质和化学性质", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_xzbECV7K", "b": "ca_FehCknHR", "reason": "先能说出空气的形态特点，再用证据说明空气占据空间", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
 {"a": "ca_y3iJdP8v", "b": "ca_EPeydzSh", "reason": "先认识常见标识及其用途，才会为活动设计传达信息的标识", "status": "AI 共创版·同主题相关", "note": "交叉审定认为两者有关联，但谈不上谁要先学", "proposedBy": "claude", "reviewedBy": ["mimo-v2.6-pro"]}
