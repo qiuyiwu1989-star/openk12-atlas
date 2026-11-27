@@ -31,6 +31,7 @@ SLUG = {
     '道德与法治': 'morality-law', '思想政治': 'politics', '体育与健康': 'pe-health', '艺术': 'arts',
     '音乐': 'music', '美术': 'fine-arts', '劳动': 'labor', '信息科技': 'info-tech',
     '信息技术': 'info-tech-hs', '通用技术': 'general-tech',
+    '心理健康': 'mental-health',
 }
 KIND = {
     'CONCEPTUAL': '概念理解', 'KNOWLEDGE': '知识', 'PROCEDURAL': '技能方法',

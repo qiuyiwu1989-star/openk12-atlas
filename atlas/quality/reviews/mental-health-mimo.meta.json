@@ -1,0 +1,30 @@
+{
+ "batch": "mental-health-mimo",
+ "model": "mimo-v2.6-pro",
+ "source": "atlas/proposals/new-capabilities-mental-health.jsonl",
+ "aspects": [
+  "忠于纲要",
+  "措辞不贴标签",
+  "年级",
+  "证据可观察"
+ ],
+ "maxTokens": 6000,
+ "temperature": 0.2,
+ "at": "2026-11-27",
+ "items": 32,
+ "flagged": 27,
+ "aspectCounts": {
+  "证据可观察": 25,
+  "年级": 1,
+  "措辞不贴标签": 2,
+  "忠于纲要": 6
+ },
+ "decisions": {
+  "照改": 21,
+  "无意见": 5,
+  "部分采纳": 5,
+  "不采纳": 1
+ },
+ "general": "MiMo 在多条里指出末条「通过日常观察……不使用心理测试量表」是了解方式而非行为。部分采纳：保留这一条（依据纲要第9条，提醒使用者不做测评，档案结构里没有别的说明栏），改写为「以上表现在……了解」，明确它是对上面各条的说明，不算一条证据",
+ "script": "一次性脚本，调用 tools/atlas/quality/cross_review.py 的 call_once / parse_json"
+}
