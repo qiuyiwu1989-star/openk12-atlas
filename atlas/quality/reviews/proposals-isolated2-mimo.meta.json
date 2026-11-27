@@ -1,0 +1,23 @@
+{
+ "batch": "proposals-isolated2-mimo",
+ "model": "mimo-v2.6-pro",
+ "promptVersion": "xr-2026-11-27",
+ "source": "proposals",
+ "at": "2026-11-27T15:32:37",
+ "stats": {
+  "calls": 169,
+  "retries": 22,
+  "ok": 146,
+  "failed": 1,
+  "prompt_tokens": 89053,
+  "completion_tokens": 262849,
+  "reasoning_tokens": 229490,
+  "seconds": 950,
+  "cost": null
+ },
+ "failures": [
+  "ca_WaXwTAwd>ca_Ku3UtQxd 重试 3 次仍失败：正文里没有 JSON | 正文里没有 JSON | 正文里没有 JSON | 正文里没有 JSON"
+ ],
+ "maxTokens": 4000,
+ "temperature": 0.2
+}
