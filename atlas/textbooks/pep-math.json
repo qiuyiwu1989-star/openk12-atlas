@@ -1,0 +1,5576 @@
+{
+ "series": "pep-math",
+ "subject": "数学",
+ "publisher": "人民教育出版社",
+ "scope": "义务教育 1–9 年级",
+ "retrieved": "2026-11-27",
+ "id_rule": "pep-<学科>-<修订版首个使用学年起始年份|legacy>-g<年级><a上册|b下册|空=全一册>-u<单元或章号>|t<主题活动序号>-s<节序号>",
+ "volumes": [
+  {
+   "id": "pep-math-2024-g1a",
+   "key": "math-g1a",
+   "title": "（根据2022年版课程标准修订）义务教育教科书 · 数学一年级上册",
+   "subject": "数学",
+   "grade": 1,
+   "term": "上册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育数学课程标准（2022年版）",
+    "first_school_year": "2024-2025",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2024-08-06"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ba9d9c0b-2c1c-4bba-84d7-369fb405bb13.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc.pkg/ebook_mapping_1750294113412.txt",
+    "toc_page_images": [
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc.t/zh-CN/1787023025887/transcode/image/5.jpg"
+    ],
+    "platform_updated": "2026-08-18"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5
+    ],
+    "section_granularity": "platform_lesson",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "pep-math-2024-g1a-t1",
+     "no": "",
+     "title": "数学游戏",
+     "kind": "theme",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1a-t1-s1",
+       "title": "在校园里找一找",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-t1-s2",
+       "title": "在操场上玩一玩",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-t1-s3",
+       "title": "在教室里认一认",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-t1-s4",
+       "title": "在教室里玩一玩",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-t1-s5",
+       "title": "学习准备",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g1a-u1",
+     "no": "一",
+     "title": "5以内数的认识和加、减法",
+     "kind": "unit",
+     "page": 12,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1a-u1-s1",
+       "title": "1～5的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u1-s2",
+       "title": "比大小",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u1-s3",
+       "title": "第几",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u1-s4",
+       "title": "分与合",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u1-s5",
+       "title": "1～5的加、减法（加法）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u1-s6",
+       "title": "1～5的加、减法（减法）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u1-s7",
+       "title": "0的认识和加、减法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u1-s8",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g1a-u2",
+     "no": "二",
+     "title": "6～10的认识和加、减法",
+     "kind": "unit",
+     "page": 34,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1a-u2-s1",
+       "title": "6～9的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u2-s2",
+       "title": "6、7的组成",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u2-s3",
+       "title": "8、9的组成",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u2-s4",
+       "title": "6和7的加、减法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u2-s5",
+       "title": "用加法解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u2-s6",
+       "title": "用减法解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u2-s7",
+       "title": "8和9的加、减法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u2-s8",
+       "title": "用加、减法解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u2-s9",
+       "title": "10的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u2-s10",
+       "title": "10的加、减法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u2-s11",
+       "title": "连加、连减 加、减混合",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u2-s12",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g1a-u3",
+     "no": "三",
+     "title": "认识立体图形",
+     "kind": "unit",
+     "page": 67,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1a-u3-s1",
+       "title": "认识立体图形",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u3-s2",
+       "title": "解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u3-s3",
+       "title": "拼一拼",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g1a-u4",
+     "no": "四",
+     "title": "11～20的认识",
+     "kind": "unit",
+     "page": 73,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1a-u4-s1",
+       "title": "10的再认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u4-s2",
+       "title": "11～20 的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u4-s3",
+       "title": "简单加、减法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u4-s4",
+       "title": "解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u4-s5",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g1a-u5",
+     "no": "五",
+     "title": "20以内的进位加法",
+     "kind": "unit",
+     "page": 88,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1a-u5-s1",
+       "title": "9加几",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u5-s2",
+       "title": "8、7、6 加几",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u5-s3",
+       "title": "5、4、3、2 加几",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u5-s4",
+       "title": "解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u5-s5",
+       "title": "逆向用加法解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u5-s6",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g1a-u6",
+     "no": "六",
+     "title": "复习与关联",
+     "kind": "review",
+     "page": 103,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1a-u6-s1",
+       "title": "数与运算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u6-s2",
+       "title": "数量关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1a-u6-s3",
+       "title": "图形的认识",
+       "source": "platform_tree"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pep-math-2024-g1b",
+   "key": "math-g1b",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·数学一年级下册",
+   "subject": "数学",
+   "grade": 1,
+   "term": "下册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育数学课程标准（2022年版）",
+    "first_school_year": "2024-2025",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2025-01-26"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/b4dae36a-0d48-4149-820e-f532dad7607b.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.pkg/ebook_mapping_1750044097273.txt",
+    "toc_page_images": [
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/5.jpg"
+    ],
+    "platform_updated": "2026-03-02"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5
+    ],
+    "section_granularity": "platform_lesson",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "pep-math-2024-g1b-u1",
+     "no": "一",
+     "title": "认识平面图形",
+     "kind": "unit",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1b-u1-s1",
+       "title": "认识平面图形",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u1-s2",
+       "title": "图形的拼组",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u1-s3",
+       "title": "解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u1-s4",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g1b-u2",
+     "no": "二",
+     "title": "20以内的退位减法",
+     "kind": "unit",
+     "page": 8,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1b-u2-s1",
+       "title": "十几减9",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u2-s2",
+       "title": "十几减8、7、6",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u2-s3",
+       "title": "十几减5、4、3、2",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u2-s4",
+       "title": "解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u2-s5",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g1b-u3",
+     "no": "三",
+     "title": "100以内数的认识",
+     "kind": "unit",
+     "page": 23,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1b-u3-s1",
+       "title": "数数、数的组成-不超过100的数数、数的组成",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u3-s2",
+       "title": "读法和写法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u3-s3",
+       "title": "100的认识和写法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u3-s4",
+       "title": "数的顺序",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u3-s5",
+       "title": "比大小",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u3-s6",
+       "title": "用“大得多” “大一些” 说一说",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u3-s7",
+       "title": "100以内简单的加、减法（整十数加减整十数、整十数加一位数和相应的减法）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u3-s8",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g1b-u4",
+     "no": "四",
+     "title": "100以内的口算加、减法",
+     "kind": "unit",
+     "page": 43,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1b-u4-s1",
+       "title": "口算加法-两位数加一位数和整十数（不进位）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u4-s2",
+       "title": "口算加法-两位数加一位数（进位）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u4-s3",
+       "title": "口算减法-两位数减一位数和整十数（不退位）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u4-s4",
+       "title": "口算减法-两位数减一位数（退位）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u4-s5",
+       "title": "用连减解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u4-s6",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g1b-u5",
+     "no": "五",
+     "title": "100以内的笔算加、减法",
+     "kind": "unit",
+     "page": 56,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1b-u5-s1",
+       "title": "笔算加法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u5-s2",
+       "title": "笔算减法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u5-s3",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g1b-u6",
+     "no": "六",
+     "title": "数量间的加减关系",
+     "kind": "unit",
+     "page": 69,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1b-u6-s1",
+       "title": "解决求两数相差几的实际问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u6-s2",
+       "title": "求比一个数多（或少）几的数是多少",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u6-s3",
+       "title": "含相差数量关系的连续两问的问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u6-s4",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g1b-t1",
+     "no": "",
+     "title": "欢乐购物街",
+     "kind": "theme",
+     "page": 77,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1b-t1-s1",
+       "title": "认识人民币-认一认、换一换",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-t1-s2",
+       "title": "买卖我做主",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-t1-s3",
+       "title": "小讲堂",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g1b-u7",
+     "no": "七",
+     "title": "复习与关联",
+     "kind": "review",
+     "page": 83,
+     "sections": [
+      {
+       "id": "pep-math-2024-g1b-u7-s1",
+       "title": "数与运算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u7-s2",
+       "title": "数量关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2024-g1b-u7-s3",
+       "title": "图形的认识",
+       "source": "platform_tree"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pep-math-2025-g2a",
+   "key": "math-g2a",
+   "title": "（根据2022年版课程标准修订）义务教育教科书 · 数学二年级上册",
+   "subject": "数学",
+   "grade": 2,
+   "term": "上册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育数学课程标准（2022年版）",
+    "first_school_year": "2025-2026",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2025-07-29"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8cfc5a2a-425c-4b9a-a97c-e78d4a4c1e3a&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "8cfc5a2a-425c-4b9a-a97c-e78d4a4c1e3a",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/8cfc5a2a-425c-4b9a-a97c-e78d4a4c1e3a.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/f547036d-8c1a-4dca-b8ef-b148a180bac8.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8cfc5a2a-425c-4b9a-a97c-e78d4a4c1e3a.pkg/ebook_mapping_1761702796833.txt",
+    "toc_page_images": [
+     "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8cfc5a2a-425c-4b9a-a97c-e78d4a4c1e3a.t/zh-CN/1787023026468/transcode/image/5.jpg"
+    ],
+    "platform_updated": "2026-08-18"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5
+    ],
+    "section_granularity": "platform_lesson",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "pep-math-2025-g2a-u1",
+     "no": "一",
+     "title": "分类与整理",
+     "kind": "unit",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2a-u1-s1",
+       "title": "按给定标准分类",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u1-s2",
+       "title": "自选标准分类",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u1-s3",
+       "title": "逐层分类",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g2a-u2",
+     "no": "二",
+     "title": "1～6的表内乘法",
+     "kind": "unit",
+     "page": 10,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2a-u2-s1",
+       "title": "乘法的初步认识 例1",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u2-s2",
+       "title": "乘法的初步认识 例2",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u2-s3",
+       "title": "5的乘法口诀",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u2-s4",
+       "title": "2、3、4的乘法口诀",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u2-s5",
+       "title": "乘加、乘减",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u2-s6",
+       "title": "6的乘法口诀",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u2-s7",
+       "title": "选择一种运算解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u2-s8",
+       "title": "用乘法解决购物问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u2-s9",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g2a-u3",
+     "no": "三",
+     "title": "1～6的表内除法",
+     "kind": "unit",
+     "page": 30,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2a-u3-s1",
+       "title": "平均分——包含",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u3-s2",
+       "title": "平均分——等分",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u3-s3",
+       "title": "除法（包含）及算式读法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u3-s4",
+       "title": "除法（均分）及算式各部分名称",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u3-s5",
+       "title": "用2～6的乘法口诀求商（1）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u3-s6",
+       "title": "用2～6的乘法口诀求商（2）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u3-s7",
+       "title": "除法的基本应用",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u3-s8",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g2a-t1",
+     "no": "",
+     "title": "校园小导游",
+     "kind": "theme",
+     "page": 49,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2a-t1-s1",
+       "title": "认识东、南、西、北",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-t1-s2",
+       "title": "设计导游路线",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g2a-u4",
+     "no": "四",
+     "title": "厘米和米",
+     "kind": "unit",
+     "page": 55,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2a-u4-s1",
+       "title": "认识厘米及用厘米量",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u4-s2",
+       "title": "认识米及用米量",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u4-s3",
+       "title": "认识线段",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u4-s4",
+       "title": "用估量解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u4-s5",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g2a-t2",
+     "no": "",
+     "title": "身体上的尺子",
+     "kind": "theme",
+     "page": 68,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2a-t2-s1",
+       "title": "测量一些身体上的长度",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-t2-s2",
+       "title": "寻找、测量、运用身体尺",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g2a-u5",
+     "no": "五",
+     "title": "7～9的表内乘、除法",
+     "kind": "unit",
+     "page": 73,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2a-u5-s1",
+       "title": "7的乘法口诀",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u5-s2",
+       "title": "8的乘法口诀",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u5-s3",
+       "title": "9的乘法口诀",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u5-s4",
+       "title": "用7、8的乘法口诀求商",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u5-s5",
+       "title": "用9的乘法口诀求商",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u5-s6",
+       "title": "解决连续两问的问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u5-s7",
+       "title": "整理和复习（表内乘法）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u5-s8",
+       "title": "整理和复习（表内除法）",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g2a-u6",
+     "no": "六",
+     "title": "复习与关联",
+     "kind": "review",
+     "page": 91,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2a-u6-s1",
+       "title": "数与运算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u6-s2",
+       "title": "数量关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2a-u6-s3",
+       "title": "图形的位置与测量",
+       "source": "platform_tree"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pep-math-2025-g2b",
+   "key": "math-g2b",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·数学二年级下册",
+   "subject": "数学",
+   "grade": 2,
+   "term": "下册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育数学课程标准（2022年版）",
+    "first_school_year": "2025-2026",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2026-03-03"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c1897b18-b302-4e8d-9fd4-40915c4b05c2&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "c1897b18-b302-4e8d-9fd4-40915c4b05c2",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/c1897b18-b302-4e8d-9fd4-40915c4b05c2.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/397e9ca4-1930-4f30-8698-8244f870d9eb.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1897b18-b302-4e8d-9fd4-40915c4b05c2.pkg/ebook_mapping_1782355584054.txt",
+    "toc_page_images": [
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1897b18-b302-4e8d-9fd4-40915c4b05c2.t/zh-CN/1772437368178/transcode/image/5.jpg"
+    ],
+    "platform_updated": "2026-06-25"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5
+    ],
+    "section_granularity": "platform_lesson",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "pep-math-2025-g2b-t1",
+     "no": "",
+     "title": "时间在哪里",
+     "kind": "theme",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2b-t1-s1",
+       "title": "认识时间",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-t1-s2",
+       "title": "我与时间的故事",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-t1-s3",
+       "title": "我的时间小书",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-t1-s4",
+       "title": "小讲堂",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g2b-u1",
+     "no": "一",
+     "title": "有余数的除法",
+     "kind": "unit",
+     "page": 10,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2b-u1-s1",
+       "title": "有余数的除法及余数的含义",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u1-s2",
+       "title": "余数与除数关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u1-s3",
+       "title": "除法竖式及各部分名称",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u1-s4",
+       "title": "有余数除法的试商",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u1-s5",
+       "title": "用“进一法”或“去尾法”解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u1-s6",
+       "title": "用有余数的除法解决周期问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u1-s7",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g2b-u2",
+     "no": "二",
+     "title": "数量间的乘除关系",
+     "kind": "unit",
+     "page": 24,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2b-u2-s1",
+       "title": "数量间的乘除关系、倍的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u2-s2",
+       "title": "求一个数是另一个数的几倍",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u2-s3",
+       "title": "求一个数的几倍是多少",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u2-s4",
+       "title": "已知一个数的几倍是多少，求这个数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u2-s5",
+       "title": "连续两问的实际问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u2-s6",
+       "title": "提问题、补条件",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u2-s7",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g2b-u3",
+     "no": "三",
+     "title": "万以内数的认识",
+     "kind": "unit",
+     "page": 40,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2b-u3-s1",
+       "title": "认识几百几十几的数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u3-s2",
+       "title": "认识1000",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u3-s3",
+       "title": "认识几千几百几十几的数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u3-s4",
+       "title": "认识算盘",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u3-s5",
+       "title": "认识计数单位“万”和数位顺序表",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u3-s6",
+       "title": "万以内数的读法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u3-s7",
+       "title": "万以内数的写法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u3-s8",
+       "title": "万以内数的大小比较",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u3-s9",
+       "title": "万以内的简单加、减法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u3-s10",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g2b-u4",
+     "no": "四",
+     "title": "万以内的加法和减法",
+     "kind": "unit",
+     "page": 63,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2b-u4-s1",
+       "title": "万以内的加法（一次进位）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u4-s2",
+       "title": "万以内的加法（连续进位）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u4-s3",
+       "title": "万以内的减法（一次退位、连续退位）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u4-s4",
+       "title": "万以内的减法（被减数中间有0）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u4-s5",
+       "title": "加、减法的意义及加法各部分间的关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u4-s6",
+       "title": "减法各部分间的关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u4-s7",
+       "title": "用加减法估算解决实际问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u4-s8",
+       "title": "数独游戏",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u4-s9",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g2b-t2",
+     "no": "",
+     "title": "数学连环画",
+     "kind": "theme",
+     "page": 83,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2b-t2-s1",
+       "title": "连环画分享会",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-t2-s2",
+       "title": "我是小画家",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-t2-s3",
+       "title": "小小故事会",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g2b-u5",
+     "no": "五",
+     "title": "复习与关联",
+     "kind": "review",
+     "page": 87,
+     "sections": [
+      {
+       "id": "pep-math-2025-g2b-u5-s1",
+       "title": "数与运算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g2b-u5-s2",
+       "title": "数量关系",
+       "source": "platform_tree"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pep-math-2025-g3a",
+   "key": "math-g3a",
+   "title": "（根据2022年版课程标准修订）义务教育教科书 · 数学三年级上册",
+   "subject": "数学",
+   "grade": 3,
+   "term": "上册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育数学课程标准（2022年版）",
+    "first_school_year": "2025-2026",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2025-07-29"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33c8d495-9862-4e19-aab9-61d2af08608a&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "33c8d495-9862-4e19-aab9-61d2af08608a",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/33c8d495-9862-4e19-aab9-61d2af08608a.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/a6de91b7-4b52-475e-aa05-a508af43f4c2.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33c8d495-9862-4e19-aab9-61d2af08608a.pkg/ebook_mapping_1761703698383.txt",
+    "toc_page_images": [
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33c8d495-9862-4e19-aab9-61d2af08608a.t/zh-CN/1787023027022/transcode/image/5.jpg"
+    ],
+    "platform_updated": "2026-08-18"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5
+    ],
+    "section_granularity": "platform_lesson",
+    "discrepancies": [
+     "章节树有、目录页未单列：数学广角：搭配问题（已并入「复习与关联」）"
+    ]
+   },
+   "units": [
+    {
+     "id": "pep-math-2025-g3a-u1",
+     "no": "一",
+     "title": "观察物体",
+     "kind": "unit",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3a-u1-s1",
+       "title": "观察简单的立体积木",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u1-s2",
+       "title": "根据直观图猜测积木形状",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u1-s3",
+       "title": "长方体纸盒的展开",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3a-u2",
+     "no": "二",
+     "title": "混合运算",
+     "kind": "unit",
+     "page": 6,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3a-u2-s1",
+       "title": "同级运算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u2-s2",
+       "title": "两级运算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u2-s3",
+       "title": "含有小括号的两级运算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u2-s4",
+       "title": "解决问题(同级运算)",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u2-s5",
+       "title": "解决问题(两级计算)",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u2-s6",
+       "title": "解决问题(两种思路)",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u2-s7",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3a-u3",
+     "no": "三",
+     "title": "毫米、分米和千米",
+     "kind": "unit",
+     "page": 20,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3a-u3-s1",
+       "title": "毫米的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u3-s2",
+       "title": "分米的认识及单位换算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u3-s3",
+       "title": "千米的认识及单位换算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u3-s4",
+       "title": "问题解决（估测距离）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u3-s5",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3a-t1",
+     "no": "",
+     "title": "曹冲称象的故事",
+     "kind": "theme",
+     "page": 31,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3a-t1-s1",
+       "title": "曹冲称象的故事（等量代换）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-t1-s2",
+       "title": "认识质量单位",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-t1-s3",
+       "title": "称重我很行",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-t1-s4",
+       "title": "称重大挑战",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-t1-s5",
+       "title": "小讲堂",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3a-u4",
+     "no": "四",
+     "title": "多位数乘一位数",
+     "kind": "unit",
+     "page": 39,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3a-u4-s1",
+       "title": "口算乘法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u4-s2",
+       "title": "笔算乘法(不进位)",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u4-s3",
+       "title": "笔算乘法(进位)",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u4-s4",
+       "title": "笔算乘法(连续进位)",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u4-s5",
+       "title": "笔算乘法(0的乘法)",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u4-s6",
+       "title": "笔算乘法(数位中间或末尾有0)",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u4-s7",
+       "title": "乘法估算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u4-s8",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3a-t2",
+     "no": "",
+     "title": "数字编码",
+     "kind": "theme",
+     "page": 57,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3a-t2-s1",
+       "title": "认识数字编码",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-t2-s2",
+       "title": "编制学号",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3a-u5",
+     "no": "五",
+     "title": "线和角",
+     "kind": "unit",
+     "page": 61,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3a-u5-s1",
+       "title": "线段、射线、直线的概念",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u5-s2",
+       "title": "用圆规比较线段的长短",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u5-s3",
+       "title": "角的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u5-s4",
+       "title": "直角、锐角、钝角",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u5-s5",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3a-u6",
+     "no": "六",
+     "title": "分数的初步认识",
+     "kind": "unit",
+     "page": 73,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3a-u6-s1",
+       "title": "认识二分之一",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u6-s2",
+       "title": "认识几分之一",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u6-s3",
+       "title": "认识几分之几",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u6-s4",
+       "title": "简单的分数大小比较",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u6-s5",
+       "title": "同分母分数的加减法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u6-s6",
+       "title": "分数的简单计算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u6-s7",
+       "title": "进一步认识分数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u6-s8",
+       "title": "问题解决",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u6-s9",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3a-u7",
+     "no": "七",
+     "title": "复习与关联",
+     "kind": "review",
+     "page": 92,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3a-u7-s1",
+       "title": "数与运算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u7-s2",
+       "title": "数量关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u7-s3",
+       "title": "图形的认识与测量",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3a-u7-s4",
+       "title": "数学广角：搭配问题",
+       "source": "platform_tree",
+       "note": "章节树把它列为顶层条目，目录页未单列；按其他册的做法归入复习与关联"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pep-math-2025-g3b",
+   "key": "math-g3b",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·数学三年级下册",
+   "subject": "数学",
+   "grade": 3,
+   "term": "下册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育数学课程标准（2022年版）",
+    "first_school_year": "2025-2026",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2026-03-03"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8666a8bd-a0e7-49aa-ba07-bf419ceead24&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "8666a8bd-a0e7-49aa-ba07-bf419ceead24",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/8666a8bd-a0e7-49aa-ba07-bf419ceead24.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/89ad4d7b-facf-4b17-93d6-00b1e32362db.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8666a8bd-a0e7-49aa-ba07-bf419ceead24.pkg/ebook_mapping_1789636229948.txt",
+    "toc_page_images": [
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8666a8bd-a0e7-49aa-ba07-bf419ceead24.t/zh-CN/1772437368975/transcode/image/5.jpg"
+    ],
+    "platform_updated": "2026-09-17"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5
+    ],
+    "section_granularity": "platform_lesson",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "pep-math-2025-g3b-u1",
+     "no": "一",
+     "title": "生活中的运动现象",
+     "kind": "unit",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3b-u1-s1",
+       "title": "对称",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u1-s2",
+       "title": "平移",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u1-s3",
+       "title": "旋转",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u1-s4",
+       "title": "剪纸",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3b-u2",
+     "no": "二",
+     "title": "除数是一位数的除法",
+     "kind": "unit",
+     "page": 10,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3b-u2-s1",
+       "title": "口算除法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u2-s2",
+       "title": "口算除法（估算）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u2-s3",
+       "title": "一位数除两位数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u2-s4",
+       "title": "三位数除以一位数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u2-s5",
+       "title": "三位数除以一位数（首位不够除）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u2-s6",
+       "title": "商中间有0的除法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u2-s7",
+       "title": "笔算除法（商末尾有0）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u2-s8",
+       "title": "解决问题（连乘）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u2-s9",
+       "title": "解决问题（连除）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u2-s10",
+       "title": "解决问题（归一）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u2-s11",
+       "title": "解决问题（归总）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u2-s12",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3b-u3",
+     "no": "三",
+     "title": "长方形和正方形",
+     "kind": "unit",
+     "page": 39,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3b-u3-s1",
+       "title": "多边形的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u3-s2",
+       "title": "长方形和正方形的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u3-s3",
+       "title": "认识周长",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u3-s4",
+       "title": "长方形和正方形的周长",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u3-s5",
+       "title": "解决问题（怎样拼周长最短）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u3-s6",
+       "title": "拼图游戏",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u3-s7",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3b-u4",
+     "no": "四",
+     "title": "图形的面积",
+     "kind": "unit",
+     "page": 52,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3b-u4-s1",
+       "title": "面积的概念",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u4-s2",
+       "title": "面积单位",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u4-s3",
+       "title": "长方形和正方形的面积计算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u4-s4",
+       "title": "估测面积",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u4-s5",
+       "title": "面积单位间的进率",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u4-s6",
+       "title": "面积单位的换算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u4-s7",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3b-u5",
+     "no": "五",
+     "title": "数据的收集与整理",
+     "kind": "unit",
+     "page": 65,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3b-u5-s1",
+       "title": "收集并记录数据",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u5-s2",
+       "title": "复式统计表",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u5-s3",
+       "title": "分段整理数据",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u5-s4",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3b-t1",
+     "no": "",
+     "title": "年、月、日的秘密",
+     "kind": "theme",
+     "page": 77,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3b-t1-s1",
+       "title": "年历中的秘密",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-t1-s2",
+       "title": "作息时间表中的秘密",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-t1-s3",
+       "title": "年历设计师",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-t1-s4",
+       "title": "小讲堂",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3b-u6",
+     "no": "六",
+     "title": "小数的初步认识",
+     "kind": "unit",
+     "page": 86,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3b-u6-s1",
+       "title": "认识小数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u6-s2",
+       "title": "小数的大小比较",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u6-s3",
+       "title": "简单的小数加、减法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u6-s4",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g3b-u7",
+     "no": "七",
+     "title": "复习与关联",
+     "kind": "review",
+     "page": 95,
+     "sections": [
+      {
+       "id": "pep-math-2025-g3b-u7-s1",
+       "title": "数与运算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u7-s2",
+       "title": "数量关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u7-s3",
+       "title": "图形的认识与测量、位置与运动",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u7-s4",
+       "title": "数据的收集、整理与表达以及常见的量",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2025-g3b-u7-s5",
+       "title": "*数学广角：重叠问题",
+       "source": "platform_tree"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pep-math-2026-g4a",
+   "key": "math-g4a",
+   "title": "（根据2022年版课程标准修订）义务教育教科书 · 数学四年级上册",
+   "subject": "数学",
+   "grade": 4,
+   "term": "上册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育数学课程标准（2022年版）",
+    "first_school_year": "2026-2027",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2026-08-28"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "654e3d1e-c995-4340-81c5-abd7881d835b",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/654e3d1e-c995-4340-81c5-abd7881d835b.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ce032a22-7d96-4c36-b19c-f5cb8548a10e.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.pkg/ebook_mapping_1789636647163.txt",
+    "toc_page_images": [
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/5.jpg"
+    ],
+    "platform_updated": "2026-09-17"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5
+    ],
+    "section_granularity": "platform_lesson",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "pep-math-2026-g4a-u1",
+     "no": "一",
+     "title": "万以上数的认识",
+     "kind": "unit",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-math-2026-g4a-u1-s1",
+       "title": "亿以内数的认识-读数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u1-s2",
+       "title": "亿以内数的认识-写数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u1-s3",
+       "title": "十进制计数法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u1-s4",
+       "title": "亿以上数的读写",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u1-s5",
+       "title": "数的大小比较",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u1-s6",
+       "title": "数的改写和求近似数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u1-s7",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g4a-t1",
+     "no": "",
+     "title": "1亿有多大",
+     "kind": "theme",
+     "page": 24,
+     "sections": [
+      {
+       "id": "pep-math-2026-g4a-t1-s1",
+       "title": "1亿张纸有多高",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-t1-s2",
+       "title": "1亿有多大",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g4a-u2",
+     "no": "二",
+     "title": "角的度量",
+     "kind": "unit",
+     "page": 28,
+     "sections": [
+      {
+       "id": "pep-math-2026-g4a-u2-s1",
+       "title": "角的再认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u2-s2",
+       "title": "角的度量",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u2-s3",
+       "title": "量角",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u2-s4",
+       "title": "画角",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u2-s5",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g4a-u3",
+     "no": "三",
+     "title": "多位数乘两位数",
+     "kind": "unit",
+     "page": 39,
+     "sections": [
+      {
+       "id": "pep-math-2026-g4a-u3-s1",
+       "title": "两位数（或几百几十）乘一位数的口算乘法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u3-s2",
+       "title": "两位数（或几百几十）乘整十数的口算乘法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u3-s3",
+       "title": "多位数乘两位数（不进位）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u3-s4",
+       "title": "多位数乘两位数（进位）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u3-s5",
+       "title": "乘数中间或末尾有0的乘法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u3-s6",
+       "title": "积的变化规律",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u3-s7",
+       "title": "用计算器探索规律",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u3-s8",
+       "title": "用乘法估算解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u3-s9",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g4a-u4",
+     "no": "四",
+     "title": "加法模型和乘法模型",
+     "kind": "unit",
+     "page": 58,
+     "sections": [
+      {
+       "id": "pep-math-2026-g4a-u4-s1",
+       "title": "总量与分量的关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u4-s2",
+       "title": "解决问题（一）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u4-s3",
+       "title": "单价、数量和总价的关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u4-s4",
+       "title": "解决问题（二）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u4-s5",
+       "title": "时间、速度、路程的关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u4-s6",
+       "title": "解决问题（三）",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g4a-u5",
+     "no": "五",
+     "title": "平行四边形和梯形",
+     "kind": "unit",
+     "page": 70,
+     "sections": [
+      {
+       "id": "pep-math-2026-g4a-u5-s1",
+       "title": "平行和垂直",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u5-s2",
+       "title": "画垂线和点到直线的距离",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u5-s3",
+       "title": "画平行线和平行线间的距离",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u5-s4",
+       "title": "画长方形",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u5-s5",
+       "title": "认识平行四边形",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u5-s6",
+       "title": "认识梯形",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u5-s7",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g4a-u6",
+     "no": "六",
+     "title": "条形统计图",
+     "kind": "unit",
+     "page": 88,
+     "sections": [
+      {
+       "id": "pep-math-2026-g4a-u6-s1",
+       "title": "以一当一",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u6-s2",
+       "title": "以一当多",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u6-s3",
+       "title": "复式条形统计图",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g4a-t2",
+     "no": "",
+     "title": "寻找宝藏",
+     "kind": "theme",
+     "page": 102,
+     "sections": [
+      {
+       "id": "pep-math-2026-g4a-t2-s1",
+       "title": "校园寻宝",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-t2-s2",
+       "title": "绘制藏宝图",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-t2-s3",
+       "title": "“藏宝—寻宝”大挑战",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-t2-s4",
+       "title": "小讲堂",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g4a-u7",
+     "no": "七",
+     "title": "复习与关联",
+     "kind": "review",
+     "page": 108,
+     "sections": [
+      {
+       "id": "pep-math-2026-g4a-u7-s1",
+       "title": "数与运算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u7-s2",
+       "title": "数量关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u7-s3",
+       "title": "图形的认识与测量",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u7-s4",
+       "title": "数据的收集、整理与表达及认识方向",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g4a-u7-s5",
+       "title": "数学广角（鸡兔同笼）",
+       "source": "platform_tree"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pep-math-legacy-g4b",
+   "key": "math-g4b",
+   "title": "义务教育教科书·数学四年级下册",
+   "subject": "数学",
+   "grade": 4,
+   "term": "下册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "旧版（平台书名无“根据2022年版课程标准修订”字样）",
+    "curriculum": "2022年版课标以前的版本（具体版次未在电子书中印出，未核实）",
+    "first_school_year": null,
+    "in_use_2026_2027": true,
+    "evidence": "平台章节树建立于 2022-01-24，无“新教材”标签；截至 2026-11-27 平台未上线该册修订版"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aa00ab9d-b343-4542-b16d-9c3900b3444b&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "aa00ab9d-b343-4542-b16d-9c3900b3444b",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/aa00ab9d-b343-4542-b16d-9c3900b3444b.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/a0bd25a0-6a56-4235-8225-eab16c04e217.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aa00ab9d-b343-4542-b16d-9c3900b3444b.pkg/ebook_mapping_1752458186758.txt",
+    "toc_page_images": [
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aa00ab9d-b343-4542-b16d-9c3900b3444b.t/zh-CN/1772437369798/transcode/image/5.jpg",
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aa00ab9d-b343-4542-b16d-9c3900b3444b.t/zh-CN/1772437369798/transcode/image/6.jpg"
+    ],
+    "platform_updated": "2026-03-02"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5,
+     6
+    ],
+    "section_granularity": "platform_lesson",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "pep-math-legacy-g4b-u1",
+     "no": "1",
+     "title": "四则运算",
+     "kind": "unit",
+     "page": 2,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g4b-u1-s1",
+       "title": "加、减法的意义和各部分间的关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u1-s2",
+       "title": "乘、除法的意义和各部分间的关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u1-s3",
+       "title": "括号",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u1-s4",
+       "title": "解决问题",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g4b-u2",
+     "no": "2",
+     "title": "观察物体（二）",
+     "kind": "unit",
+     "page": 13,
+     "sections": []
+    },
+    {
+     "id": "pep-math-legacy-g4b-u3",
+     "no": "3",
+     "title": "运算律",
+     "kind": "unit",
+     "page": 17,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g4b-u3-s1",
+       "title": "加法运算律",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u3-s2",
+       "title": "加法运算律的应用",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u3-s3",
+       "title": "乘法运算律",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u3-s4",
+       "title": "乘法运算律的应用",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g4b-u4",
+     "no": "4",
+     "title": "小数的意义和性质",
+     "kind": "unit",
+     "page": 32,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g4b-u4-s1",
+       "title": "小数的意义",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u4-s2",
+       "title": "小数的读法和写法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u4-s3",
+       "title": "小数的性质",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u4-s4",
+       "title": "小数的大小比较",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u4-s5",
+       "title": "小数点移动引起小数大小的变化",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u4-s6",
+       "title": "解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u4-s7",
+       "title": "小数与单位换算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u4-s8",
+       "title": "小数的近似数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u4-s9",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g4b-u5",
+     "no": "5",
+     "title": "三角形",
+     "kind": "unit",
+     "page": 57,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g4b-u5-s1",
+       "title": "三角形的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u5-s2",
+       "title": "三角形的特性",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u5-s3",
+       "title": "三角形的三边关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u5-s4",
+       "title": "三角形的分类",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u5-s5",
+       "title": "三角形的内角和",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u5-s6",
+       "title": "解决问题",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g4b-u6",
+     "no": "6",
+     "title": "小数的加法和减法",
+     "kind": "unit",
+     "page": 69,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g4b-u6-s1",
+       "title": "小数加减法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u6-s2",
+       "title": "小数加减混合运算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u6-s3",
+       "title": "整数加法运算律推广到小数",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g4b-u7",
+     "no": "7",
+     "title": "图形的运动（二）",
+     "kind": "unit",
+     "page": 79,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g4b-u7-s1",
+       "title": "轴对称",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u7-s2",
+       "title": "平移",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g4b-u8",
+     "no": "8",
+     "title": "平均数与条形统计图",
+     "kind": "unit",
+     "page": 87,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g4b-u8-s1",
+       "title": "平均数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u8-s2",
+       "title": "复式条形统计图",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g4b-t1",
+     "no": "",
+     "title": "营养午餐",
+     "kind": "theme",
+     "page": 97,
+     "sections": []
+    },
+    {
+     "id": "pep-math-legacy-g4b-u9",
+     "no": "9",
+     "title": "数学广角——鸡兔同笼",
+     "kind": "unit",
+     "page": 99,
+     "sections": []
+    },
+    {
+     "id": "pep-math-legacy-g4b-u10",
+     "no": "10",
+     "title": "总复习",
+     "kind": "review",
+     "page": 103,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g4b-u10-s1",
+       "title": "整数运算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u10-s2",
+       "title": "认识小数及小数加减法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u10-s3",
+       "title": "三角形",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u10-s4",
+       "title": "平均数与复式条形统计图",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g4b-u10-s5",
+       "title": "综合练习",
+       "source": "platform_tree"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pep-math-2026-g5a",
+   "key": "math-g5a",
+   "title": "（根据2022年版课程标准修订）义务教育教科书 · 数学五年级上册",
+   "subject": "数学",
+   "grade": 5,
+   "term": "上册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育数学课程标准（2022年版）",
+    "first_school_year": "2026-2027",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2026-08-28"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "d0d6252f-2233-4f66-9ac9-440638d56fec",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/d0d6252f-2233-4f66-9ac9-440638d56fec.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/513c534a-9f5d-4880-8a6b-2bbb069040fe.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.pkg/ebook_mapping_1788229683700.txt",
+    "toc_page_images": [
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/5.jpg"
+    ],
+    "platform_updated": "2026-09-01"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5
+    ],
+    "section_granularity": "platform_lesson",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "pep-math-2026-g5a-u1",
+     "no": "一",
+     "title": "观察简单组合体",
+     "kind": "unit",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-math-2026-g5a-u1-s1",
+       "title": "观察简单组合体",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u1-s2",
+       "title": "还原简单组合体",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g5a-u2",
+     "no": "二",
+     "title": "小数乘法",
+     "kind": "unit",
+     "page": 7,
+     "sections": [
+      {
+       "id": "pep-math-2026-g5a-u2-s1",
+       "title": "小数乘整数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u2-s2",
+       "title": "小数乘小数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u2-s3",
+       "title": "积的小数位数不够的小数乘法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u2-s4",
+       "title": "小数倍",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u2-s5",
+       "title": "整数乘法运算律推广到小数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u2-s6",
+       "title": "用估算解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u2-s7",
+       "title": "分段计费",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u2-s8",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g5a-u3",
+     "no": "三",
+     "title": "小数除法",
+     "kind": "unit",
+     "page": 24,
+     "sections": [
+      {
+       "id": "pep-math-2026-g5a-u3-s1",
+       "title": "除数是整数的除法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u3-s2",
+       "title": "除数是整数的除法特殊情形",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u3-s3",
+       "title": "循环小数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u3-s4",
+       "title": "一个数除以小数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u3-s5",
+       "title": "一个数除以小数特殊情形及算法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u3-s6",
+       "title": "取近似数的应用",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u3-s7",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g5a-u4",
+     "no": "四",
+     "title": "图形的运动",
+     "kind": "unit",
+     "page": 39,
+     "sections": [
+      {
+       "id": "pep-math-2026-g5a-u4-s1",
+       "title": "轴对称的特征及画法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u4-s2",
+       "title": "平移的特征及画法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u4-s3",
+       "title": "平移的应用",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u4-s4",
+       "title": "旋转的特征及画法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u4-s5",
+       "title": "旋转的应用",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u4-s6",
+       "title": "设计图案",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u4-s7",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g5a-u5",
+     "no": "五",
+     "title": "用字母表示数和数量关系",
+     "kind": "unit",
+     "page": 55,
+     "sections": [
+      {
+       "id": "pep-math-2026-g5a-u5-s1",
+       "title": "用字母表示加减关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u5-s2",
+       "title": "用字母表示乘除关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u5-s3",
+       "title": "用字母表示运算律、公式、数量关系等",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u5-s4",
+       "title": "用字母表示ax+b的数量关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u5-s5",
+       "title": "用字母表示ax+bx的数量关系",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u5-s6",
+       "title": "探秘百数表",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u5-s7",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g5a-u6",
+     "no": "六",
+     "title": "多边形的面积",
+     "kind": "unit",
+     "page": 72,
+     "sections": [
+      {
+       "id": "pep-math-2026-g5a-u6-s1",
+       "title": "平行四边形的面积（认识底和高）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u6-s2",
+       "title": "公顷和平方千米的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u6-s3",
+       "title": "三角形的面积",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u6-s4",
+       "title": "梯形的面积",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u6-s5",
+       "title": "组合图形的面积",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u6-s6",
+       "title": "不规则图形的面积",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u6-s7",
+       "title": "格点多边形的面积（选学）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u6-s8",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g5a-t1",
+     "no": "",
+     "title": "有趣的密铺",
+     "kind": "theme",
+     "page": 95,
+     "sections": [
+      {
+       "id": "pep-math-2026-g5a-t1-s1",
+       "title": "密铺",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-t1-s2",
+       "title": "设计密铺图案",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-t1-s3",
+       "title": "小讲堂",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g5a-u7",
+     "no": "七",
+     "title": "可能性",
+     "kind": "unit",
+     "page": 98,
+     "sections": [
+      {
+       "id": "pep-math-2026-g5a-u7-s1",
+       "title": "认识可能性",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u7-s2",
+       "title": "实验体会可能性的大小",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u7-s3",
+       "title": "可能性的逆向实验",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u7-s4",
+       "title": "掷一掷（选学）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u7-s5",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g5a-u8",
+     "no": "八",
+     "title": "复习与关联",
+     "kind": "review",
+     "page": 107,
+     "sections": [
+      {
+       "id": "pep-math-2026-g5a-u8-s1",
+       "title": "数与代数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u8-s2",
+       "title": "图形与几何",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u8-s3",
+       "title": "概率与统计",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u8-s4",
+       "title": "综合实践",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g5a-u8-s5",
+       "title": "数学广角：植树问题（选学）",
+       "source": "platform_tree"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pep-math-legacy-g5b",
+   "key": "math-g5b",
+   "title": "义务教育教科书·数学五年级下册",
+   "subject": "数学",
+   "grade": 5,
+   "term": "下册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "旧版（平台书名无“根据2022年版课程标准修订”字样）",
+    "curriculum": "2022年版课标以前的版本（具体版次未在电子书中印出，未核实）",
+    "first_school_year": null,
+    "in_use_2026_2027": true,
+    "evidence": "平台章节树建立于 2022-01-24，无“新教材”标签；截至 2026-11-27 平台未上线该册修订版"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=83339b94-2b33-4a9b-ba0e-026b4fdd4f0e&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "83339b94-2b33-4a9b-ba0e-026b4fdd4f0e",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/f4184328-83db-4a43-8dab-bb9df75597a6.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.pkg/ebook_mapping_1789636707539.txt",
+    "toc_page_images": [
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/5.jpg",
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/6.jpg"
+    ],
+    "platform_updated": "2026-09-17"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5,
+     6
+    ],
+    "section_granularity": "platform_lesson",
+    "discrepancies": [
+     "标题用词不同（以目录页为准）：目录页「因数和倍数」/ 章节树「2 因数与倍数」"
+    ]
+   },
+   "units": [
+    {
+     "id": "pep-math-legacy-g5b-u1",
+     "no": "1",
+     "title": "观察物体（三）",
+     "kind": "unit",
+     "page": 2,
+     "sections": []
+    },
+    {
+     "id": "pep-math-legacy-g5b-u2",
+     "no": "2",
+     "title": "因数和倍数",
+     "kind": "unit",
+     "page": 5,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g5b-u2-s1",
+       "title": "因数和倍数的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u2-s2",
+       "title": "2、5、3的倍数的特征",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u2-s3",
+       "title": "质数和合数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u2-s4",
+       "title": "解决问题（探索和的奇偶性）",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g5b-u3",
+     "no": "3",
+     "title": "长方体和正方体",
+     "kind": "unit",
+     "page": 18,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g5b-u3-s1",
+       "title": "长方体和正方体的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u3-s2",
+       "title": "长方体和正方体的表面积",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u3-s3",
+       "title": "长方体和正方体的体积",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u3-s4",
+       "title": "解决问题（不规则物体的体积）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u3-s5",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g5b-t1",
+     "no": "",
+     "title": "探索图形",
+     "kind": "theme",
+     "page": 44,
+     "sections": []
+    },
+    {
+     "id": "pep-math-legacy-g5b-u4",
+     "no": "4",
+     "title": "分数的意义和性质",
+     "kind": "unit",
+     "page": 45,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g5b-u4-s1",
+       "title": "分数的产生、意义",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u4-s2",
+       "title": "分数与除法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u4-s3",
+       "title": "真分数和假分数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u4-s4",
+       "title": "分数的基本性质",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u4-s5",
+       "title": "约分",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u4-s6",
+       "title": "通分",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u4-s7",
+       "title": "分数和小数互化",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u4-s8",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g5b-u5",
+     "no": "5",
+     "title": "图形的运动（三）",
+     "kind": "unit",
+     "page": 83,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g5b-u5-s1",
+       "title": "旋转",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u5-s2",
+       "title": "解决问题",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g5b-u6",
+     "no": "6",
+     "title": "分数的加法和减法",
+     "kind": "unit",
+     "page": 89,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g5b-u6-s1",
+       "title": "同分母分数加、减法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u6-s2",
+       "title": "异分母分数加、减法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u6-s3",
+       "title": "分数加减混合运算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u6-s4",
+       "title": "解决问题",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g5b-t2",
+     "no": "",
+     "title": "怎样通知最快",
+     "kind": "theme",
+     "page": 102,
+     "sections": []
+    },
+    {
+     "id": "pep-math-legacy-g5b-u7",
+     "no": "7",
+     "title": "折线统计图",
+     "kind": "unit",
+     "page": 104,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g5b-u7-s1",
+       "title": "单式折线统计图",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g5b-u7-s2",
+       "title": "复式折线统计图",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g5b-u8",
+     "no": "8",
+     "title": "数学广角——找次品",
+     "kind": "unit",
+     "page": 112,
+     "sections": []
+    },
+    {
+     "id": "pep-math-legacy-g5b-u9",
+     "no": "9",
+     "title": "总复习",
+     "kind": "review",
+     "page": 115,
+     "sections": []
+    }
+   ]
+  },
+  {
+   "id": "pep-math-2026-g6a",
+   "key": "math-g6a",
+   "title": "（根据2022年版课程标准修订）义务教育教科书 · 数学六年级上册",
+   "subject": "数学",
+   "grade": 6,
+   "term": "上册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育数学课程标准（2022年版）",
+    "first_school_year": "2026-2027",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2026-08-28"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=845136d4-e27b-4e7e-b9a9-00cadf4f9e20&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "845136d4-e27b-4e7e-b9a9-00cadf4f9e20",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/31b6e70f-46d8-43b2-8ca6-2ebb6f010cbc.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.pkg/ebook_mapping_1789636759090.txt",
+    "toc_page_images": [
+     "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/5.jpg"
+    ],
+    "platform_updated": "2026-09-17"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5
+    ],
+    "section_granularity": "platform_lesson",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "pep-math-2026-g6a-u1",
+     "no": "一",
+     "title": "确定位置",
+     "kind": "unit",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-math-2026-g6a-u1-s1",
+       "title": "用有序数对确定位置",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u1-s2",
+       "title": "用方向和距离确定位置",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u1-s3",
+       "title": "描述简单的物体的运动路线",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u1-s4",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g6a-u2",
+     "no": "二",
+     "title": "分数乘法",
+     "kind": "unit",
+     "page": 16,
+     "sections": [
+      {
+       "id": "pep-math-2026-g6a-u2-s1",
+       "title": "分数乘整数（意义及计算）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u2-s2",
+       "title": "一个数乘分数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u2-s3",
+       "title": "小数乘分数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u2-s4",
+       "title": "分数混合运算及运算律",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u2-s5",
+       "title": "连续求一个数的几分之几是多少",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u2-s6",
+       "title": "求比一个数多（或少）几分之几的数是多少",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u2-s7",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g6a-u3",
+     "no": "三",
+     "title": "分数除法",
+     "kind": "unit",
+     "page": 32,
+     "sections": [
+      {
+       "id": "pep-math-2026-g6a-u3-s1",
+       "title": "倒数的概念及求法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u3-s2",
+       "title": "分数除以整数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u3-s3",
+       "title": "一个数除以分数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u3-s4",
+       "title": "涉及抽象1的工程问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u3-s5",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g6a-t1",
+     "no": "",
+     "title": "生活中的负数",
+     "kind": "theme",
+     "page": 44,
+     "sections": [
+      {
+       "id": "pep-math-2026-g6a-t1-s1",
+       "title": "认识负数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-t1-s2",
+       "title": "应用负数",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g6a-u4",
+     "no": "四",
+     "title": "圆",
+     "kind": "unit",
+     "page": 48,
+     "sections": [
+      {
+       "id": "pep-math-2026-g6a-u4-s1",
+       "title": "圆的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u4-s2",
+       "title": "扇形的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u4-s3",
+       "title": "圆的周长推导及简单应用",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u4-s4",
+       "title": "圆的面积推导及简单应用",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u4-s5",
+       "title": "圆的面积的稍复杂的应用（圆环、变形）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u4-s6",
+       "title": "问题解决（圆中方、方中圆）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u4-s7",
+       "title": "*数学活动：利用圆设计图案",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u4-s8",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g6a-t2",
+     "no": "",
+     "title": "体育中的数学",
+     "kind": "theme",
+     "page": 74,
+     "sections": []
+    },
+    {
+     "id": "pep-math-2026-g6a-u5",
+     "no": "五",
+     "title": "百分数",
+     "kind": "unit",
+     "page": 79,
+     "sections": [
+      {
+       "id": "pep-math-2026-g6a-u5-s1",
+       "title": "百分数的意义",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u5-s2",
+       "title": "求百分率（分数、小数化为百分数）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u5-s3",
+       "title": "求一个数的百分之几是多少 （百分数化为分数、小数）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u5-s4",
+       "title": "折扣",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u5-s5",
+       "title": "利率",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u5-s6",
+       "title": "求增长率",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u5-s7",
+       "title": "已知比一个数多百分之几的数是多少求这个数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u5-s8",
+       "title": "价格连续变化带来的价格变化幅度",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u5-s9",
+       "title": "确定达标线",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u5-s10",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g6a-t3",
+     "no": "",
+     "title": "水是生命之源",
+     "kind": "theme",
+     "page": 101,
+     "sections": []
+    },
+    {
+     "id": "pep-math-2026-g6a-u6",
+     "no": "六",
+     "title": "复习与关联",
+     "kind": "review",
+     "page": 106,
+     "sections": [
+      {
+       "id": "pep-math-2026-g6a-u6-s1",
+       "title": "分数乘除法",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u6-s2",
+       "title": "图形的认识与测量",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u6-s3",
+       "title": "图形的位置与运动",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u6-s4",
+       "title": "数据的收集、整理与表达",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-2026-g6a-u6-s5",
+       "title": "数学广角：鸽巢问题",
+       "source": "platform_tree"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pep-math-legacy-g6b",
+   "key": "math-g6b",
+   "title": "义务教育教科书·数学六年级下册",
+   "subject": "数学",
+   "grade": 6,
+   "term": "下册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "旧版（平台书名无“根据2022年版课程标准修订”字样）",
+    "curriculum": "2022年版课标以前的版本（具体版次未在电子书中印出，未核实）",
+    "first_school_year": null,
+    "in_use_2026_2027": true,
+    "evidence": "平台章节树建立于 2022-01-24，无“新教材”标签；截至 2026-11-27 平台未上线该册修订版"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e650f4c-e616-4699-ac0a-4911b22e2f2e&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "8e650f4c-e616-4699-ac0a-4911b22e2f2e",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/8e650f4c-e616-4699-ac0a-4911b22e2f2e.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/b7084be4-6fec-4073-86bc-9a2eafed88e0.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.pkg/ebook_mapping_1752202130443.txt",
+    "toc_page_images": [
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/5.jpg",
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/6.jpg"
+    ],
+    "platform_updated": "2026-03-02"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5,
+     6
+    ],
+    "section_granularity": "platform_lesson",
+    "discrepancies": [
+     "标题用词不同（以目录页为准）：目录页「整理和复习」/ 章节树「6 整理与复习」"
+    ]
+   },
+   "units": [
+    {
+     "id": "pep-math-legacy-g6b-u1",
+     "no": "1",
+     "title": "负数",
+     "kind": "unit",
+     "page": 2,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g6b-u1-s1",
+       "title": "认识负数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u1-s2",
+       "title": "解决问题",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g6b-u2",
+     "no": "2",
+     "title": "百分数（二）",
+     "kind": "unit",
+     "page": 8,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g6b-u2-s1",
+       "title": "折扣",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u2-s2",
+       "title": "成数",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u2-s3",
+       "title": "税率",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u2-s4",
+       "title": "利率",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u2-s5",
+       "title": "解决问题",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g6b-t1",
+     "no": "",
+     "title": "生活与百分数",
+     "kind": "theme",
+     "page": 15,
+     "sections": []
+    },
+    {
+     "id": "pep-math-legacy-g6b-u3",
+     "no": "3",
+     "title": "圆柱与圆锥",
+     "kind": "unit",
+     "page": 16,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g6b-u3-s1",
+       "title": "圆柱的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u3-s2",
+       "title": "圆柱的表面积",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u3-s3",
+       "title": "圆柱的体积",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u3-s4",
+       "title": "解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u3-s5",
+       "title": "圆锥的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u3-s6",
+       "title": "圆锥的体积",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u3-s7",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u3-s8",
+       "title": "数学游戏",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g6b-u4",
+     "no": "4",
+     "title": "比例",
+     "kind": "unit",
+     "page": 38,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g6b-u4-s1",
+       "title": "比例的意义",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u4-s2",
+       "title": "比例的基本性质",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u4-s3",
+       "title": "解比例",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u4-s4",
+       "title": "正比例",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u4-s5",
+       "title": "正比例和反比例",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u4-s6",
+       "title": "比例尺",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u4-s7",
+       "title": "图形的放大与缩小",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u4-s8",
+       "title": "用比例解决问题",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u4-s9",
+       "title": "整理和复习",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g6b-t2",
+     "no": "",
+     "title": "自行车里的数学",
+     "kind": "theme",
+     "page": 65,
+     "sections": []
+    },
+    {
+     "id": "pep-math-legacy-g6b-u5",
+     "no": "5",
+     "title": "数学广角——鸽巢问题",
+     "kind": "unit",
+     "page": 67,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g6b-u5-s1",
+       "title": "4个放进3个里（例1）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u5-s2",
+       "title": "7个放进3个里（例2）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u5-s3",
+       "title": "逆向应用（例3）",
+       "source": "platform_tree"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g6b-u6",
+     "no": "6",
+     "title": "整理和复习",
+     "kind": "review",
+     "page": 71,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g6b-u6-s1",
+       "title": "数的认识",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u6-s2",
+       "title": "数的运算",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u6-s3",
+       "title": "式与方程",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u6-s4",
+       "title": "比和比例",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u6-s5",
+       "title": "图形的认识与测量",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u6-s6",
+       "title": "图形的运动",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u6-s7",
+       "title": "图形与位置",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u6-s8",
+       "title": "统计与概率",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u6-s9",
+       "title": "数学思考",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u6-s10",
+       "title": "综合与实践（绿色出行）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u6-s11",
+       "title": "综合与实践（北京五日游）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u6-s12",
+       "title": "综合与实践（邮票中的数学问题）",
+       "source": "platform_tree"
+      },
+      {
+       "id": "pep-math-legacy-g6b-u6-s13",
+       "title": "综合与实践（有趣的平衡）",
+       "source": "platform_tree"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pep-math-2024-g7a",
+   "key": "math-g7a",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·数学七年级上册",
+   "subject": "数学",
+   "grade": 7,
+   "term": "上册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育数学课程标准（2022年版）",
+    "first_school_year": "2024-2025",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2024-08-06"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=540ac93d-67fc-4353-9e49-1ef20d02b5a4&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "540ac93d-67fc-4353-9e49-1ef20d02b5a4",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/540ac93d-67fc-4353-9e49-1ef20d02b5a4.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/b677a95f-e947-46d3-805c-0b76b71a7379.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.pkg/ebook_mapping_1750314508407.txt",
+    "toc_page_images": [
+     "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/5.jpg",
+     "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/6.jpg",
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/7.jpg"
+    ],
+    "platform_updated": "2026-08-18"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章、节及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5,
+     6,
+     7
+    ],
+    "section_granularity": "book",
+    "discrepancies": [
+     "目录页有、章节树无：综合与实践 进位制的认识与探究",
+     "目录页有、章节树无：综合与实践 设计学校田径运动会比赛场地"
+    ]
+   },
+   "units": [
+    {
+     "id": "pep-math-2024-g7a-u1",
+     "no": "第一章",
+     "title": "有理数",
+     "kind": "unit",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-math-2024-g7a-u1-s1",
+       "no": "1.1",
+       "title": "正数和负数",
+       "page": 2,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2024-g7a-u1-s2",
+       "no": "1.2",
+       "title": "有理数及其大小比较",
+       "page": 7,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7a-u1-s2-1",
+         "no": "1.2.1",
+         "title": "有理数的概念",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7a-u1-s2-2",
+         "no": "1.2.2",
+         "title": "数轴",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7a-u1-s2-3",
+         "no": "1.2.3",
+         "title": "相反数",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7a-u1-s2-4",
+         "no": "1.2.4",
+         "title": "绝对值",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7a-u1-s2-5",
+         "no": "1.2.5",
+         "title": "有理数的大小比较",
+         "source": "platform_tree"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g7a-u2",
+     "no": "第二章",
+     "title": "有理数的运算",
+     "kind": "unit",
+     "page": 24,
+     "sections": [
+      {
+       "id": "pep-math-2024-g7a-u2-s1",
+       "no": "2.1",
+       "title": "有理数的加法与减法",
+       "page": 25,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7a-u2-s1-1",
+         "no": "2.1.1",
+         "title": "有理数的加法",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7a-u2-s1-2",
+         "no": "2.1.2",
+         "title": "有理数的减法",
+         "source": "platform_tree"
+        }
+       ]
+      },
+      {
+       "id": "pep-math-2024-g7a-u2-s2",
+       "no": "2.2",
+       "title": "有理数的乘法与除法",
+       "page": 38,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7a-u2-s2-1",
+         "no": "2.2.1",
+         "title": "有理数的乘法",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7a-u2-s2-2",
+         "no": "2.2.2",
+         "title": "有理数的除法",
+         "source": "platform_tree"
+        }
+       ]
+      },
+      {
+       "id": "pep-math-2024-g7a-u2-s3",
+       "no": "2.3",
+       "title": "有理数的乘方",
+       "page": 51,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7a-u2-s3-1",
+         "no": "2.3.1",
+         "title": "乘方",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7a-u2-s3-2",
+         "no": "2.3.2",
+         "title": "科学记数法",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7a-u2-s3-3",
+         "no": "2.3.3",
+         "title": "近似数",
+         "source": "platform_tree"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g7a-t1",
+     "no": "",
+     "title": "综合与实践 进位制的认识与探究",
+     "kind": "theme",
+     "page": 63,
+     "sections": []
+    },
+    {
+     "id": "pep-math-2024-g7a-u3",
+     "no": "第三章",
+     "title": "代数式",
+     "kind": "unit",
+     "page": 68,
+     "sections": [
+      {
+       "id": "pep-math-2024-g7a-u3-s1",
+       "no": "3.1",
+       "title": "列代数式表示数量关系",
+       "page": 69,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2024-g7a-u3-s2",
+       "no": "3.2",
+       "title": "代数式的值",
+       "page": 79,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g7a-u4",
+     "no": "第四章",
+     "title": "整式的加减",
+     "kind": "unit",
+     "page": 88,
+     "sections": [
+      {
+       "id": "pep-math-2024-g7a-u4-s1",
+       "no": "4.1",
+       "title": "整式",
+       "page": 89,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2024-g7a-u4-s2",
+       "no": "4.2",
+       "title": "整式的加法与减法",
+       "page": 95,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g7a-u5",
+     "no": "第五章",
+     "title": "一元一次方程",
+     "kind": "unit",
+     "page": 110,
+     "sections": [
+      {
+       "id": "pep-math-2024-g7a-u5-s1",
+       "no": "5.1",
+       "title": "方程",
+       "page": 111,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7a-u5-s1-1",
+         "no": "5.1.1",
+         "title": "从算式到方程",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7a-u5-s1-2",
+         "no": "5.1.2",
+         "title": "等式的性质",
+         "source": "platform_tree"
+        }
+       ]
+      },
+      {
+       "id": "pep-math-2024-g7a-u5-s2",
+       "no": "5.2",
+       "title": "解一元一次方程",
+       "page": 120,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2024-g7a-u5-s3",
+       "no": "5.3",
+       "title": "实际问题与一元一次方程",
+       "page": 133,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g7a-u6",
+     "no": "第六章",
+     "title": "几何图形初步",
+     "kind": "unit",
+     "page": 149,
+     "sections": [
+      {
+       "id": "pep-math-2024-g7a-u6-s1",
+       "no": "6.1",
+       "title": "几何图形",
+       "page": 150,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7a-u6-s1-1",
+         "no": "6.1.1",
+         "title": "立体图形与平面图形",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7a-u6-s1-2",
+         "no": "6.1.2",
+         "title": "点、线、面、体",
+         "source": "platform_tree"
+        }
+       ]
+      },
+      {
+       "id": "pep-math-2024-g7a-u6-s2",
+       "no": "6.2",
+       "title": "直线、射线、线段",
+       "page": 162,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7a-u6-s2-1",
+         "no": "6.2.1",
+         "title": "直线、射线、线段",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7a-u6-s2-2",
+         "no": "6.2.2",
+         "title": "线段的比较与运算",
+         "source": "platform_tree"
+        }
+       ]
+      },
+      {
+       "id": "pep-math-2024-g7a-u6-s3",
+       "no": "6.3",
+       "title": "角",
+       "page": 170,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7a-u6-s3-1",
+         "no": "6.3.1",
+         "title": "角的概念",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7a-u6-s3-2",
+         "no": "6.3.2",
+         "title": "角的比较与运算",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7a-u6-s3-3",
+         "no": "6.3.3",
+         "title": "余角和补角",
+         "source": "platform_tree"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g7a-t2",
+     "no": "",
+     "title": "综合与实践 设计学校田径运动会比赛场地",
+     "kind": "theme",
+     "page": 189,
+     "sections": []
+    }
+   ]
+  },
+  {
+   "id": "pep-math-2024-g7b",
+   "key": "math-g7b",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·数学七年级下册",
+   "subject": "数学",
+   "grade": 7,
+   "term": "下册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育数学课程标准（2022年版）",
+    "first_school_year": "2024-2025",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2025-01-26"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "81d65033-4cb1-4cf0-ae27-8c367c537c30",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/81d65033-4cb1-4cf0-ae27-8c367c537c30.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/2400a73c-0da9-4536-804c-cb01f99f03fb.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.pkg/ebook_mapping_1750319405199.txt",
+    "toc_page_images": [
+     "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/5.jpg",
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/6.jpg",
+     "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/7.jpg"
+    ],
+    "platform_updated": "2026-03-02"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章、节及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5,
+     6,
+     7
+    ],
+    "section_granularity": "book",
+    "discrepancies": [
+     "目录页有、章节树无：综合与实践 低碳生活",
+     "目录页有、章节树无：综合与实践 白昼时长规律的探究"
+    ]
+   },
+   "units": [
+    {
+     "id": "pep-math-2024-g7b-u7",
+     "no": "第七章",
+     "title": "相交线与平行线",
+     "kind": "unit",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-math-2024-g7b-u7-s1",
+       "no": "7.1",
+       "title": "相交线",
+       "page": 2,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7b-u7-s1-1",
+         "no": "7.1.1",
+         "title": "两条直线相交",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7b-u7-s1-2",
+         "no": "7.1.2",
+         "title": "两条直线垂直",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7b-u7-s1-3",
+         "no": "7.1.3",
+         "title": "两条直线被第三条直线所截",
+         "source": "platform_tree"
+        }
+       ]
+      },
+      {
+       "id": "pep-math-2024-g7b-u7-s2",
+       "no": "7.2",
+       "title": "平行线",
+       "page": 11,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7b-u7-s2-1",
+         "no": "7.2.1",
+         "title": "平行线的概念",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7b-u7-s2-2",
+         "no": "7.2.2",
+         "title": "平行线的判定",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7b-u7-s2-3",
+         "no": "7.2.3",
+         "title": "平行线的性质",
+         "source": "platform_tree"
+        }
+       ]
+      },
+      {
+       "id": "pep-math-2024-g7b-u7-s3",
+       "no": "7.3",
+       "title": "定义、命题、定理",
+       "page": 22,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2024-g7b-u7-s4",
+       "no": "7.4",
+       "title": "平移",
+       "page": 26,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g7b-u8",
+     "no": "第八章",
+     "title": "实数",
+     "kind": "unit",
+     "page": 39,
+     "sections": [
+      {
+       "id": "pep-math-2024-g7b-u8-s1",
+       "no": "8.1",
+       "title": "平方根",
+       "page": 40,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2024-g7b-u8-s2",
+       "no": "8.2",
+       "title": "立方根",
+       "page": 48,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2024-g7b-u8-s3",
+       "no": "8.3",
+       "title": "实数及其简单运算",
+       "page": 52,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g7b-u9",
+     "no": "第九章",
+     "title": "平面直角坐标系",
+     "kind": "unit",
+     "page": 63,
+     "sections": [
+      {
+       "id": "pep-math-2024-g7b-u9-s1",
+       "no": "9.1",
+       "title": "用坐标描述平面内点的位置",
+       "page": 64,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7b-u9-s1-1",
+         "no": "9.1.1",
+         "title": "平面直角坐标系的概念",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7b-u9-s1-2",
+         "no": "9.1.2",
+         "title": "用坐标描述简单几何图形",
+         "source": "platform_tree"
+        }
+       ]
+      },
+      {
+       "id": "pep-math-2024-g7b-u9-s2",
+       "no": "9.2",
+       "title": "坐标方法的简单应用",
+       "page": 72,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7b-u9-s2-1",
+         "no": "9.2.1",
+         "title": "用坐标表示地理位置",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7b-u9-s2-2",
+         "no": "9.2.2",
+         "title": "用坐标表示平移",
+         "source": "platform_tree"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g7b-u10",
+     "no": "第十章",
+     "title": "二元一次方程组",
+     "kind": "unit",
+     "page": 87,
+     "sections": [
+      {
+       "id": "pep-math-2024-g7b-u10-s1",
+       "no": "10.1",
+       "title": "二元一次方程组的概念",
+       "page": 88,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2024-g7b-u10-s2",
+       "no": "10.2",
+       "title": "消元——解二元一次方程组",
+       "page": 91,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7b-u10-s2-1",
+         "no": "10.2.1",
+         "title": "代入消元法",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7b-u10-s2-2",
+         "no": "10.2.2",
+         "title": "加减消元法",
+         "source": "platform_tree"
+        }
+       ]
+      },
+      {
+       "id": "pep-math-2024-g7b-u10-s3",
+       "no": "10.3",
+       "title": "实际问题与二元一次方程组",
+       "page": 101,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2024-g7b-u10-s4",
+       "no": "*10.4",
+       "title": "三元一次方程组的解法",
+       "page": 107,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g7b-u11",
+     "no": "第十一章",
+     "title": "不等式与不等式组",
+     "kind": "unit",
+     "page": 120,
+     "sections": [
+      {
+       "id": "pep-math-2024-g7b-u11-s1",
+       "no": "11.1",
+       "title": "不等式",
+       "page": 121,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7b-u11-s1-1",
+         "no": "11.1.1",
+         "title": "不等式及其解集",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7b-u11-s1-2",
+         "no": "11.1.2",
+         "title": "不等式的性质",
+         "source": "platform_tree"
+        }
+       ]
+      },
+      {
+       "id": "pep-math-2024-g7b-u11-s2",
+       "no": "11.2",
+       "title": "一元一次不等式",
+       "page": 131,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2024-g7b-u11-s3",
+       "no": "11.3",
+       "title": "一元一次不等式组",
+       "page": 138,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g7b-t1",
+     "no": "",
+     "title": "综合与实践 低碳生活",
+     "kind": "theme",
+     "page": 146,
+     "sections": []
+    },
+    {
+     "id": "pep-math-2024-g7b-u12",
+     "no": "第十二章",
+     "title": "数据的收集、整理与描述",
+     "kind": "unit",
+     "page": 150,
+     "sections": [
+      {
+       "id": "pep-math-2024-g7b-u12-s1",
+       "no": "12.1",
+       "title": "统计调查",
+       "page": 151,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7b-u12-s1-1",
+         "no": "12.1.1",
+         "title": "全面调查",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7b-u12-s1-2",
+         "no": "12.1.2",
+         "title": "抽样调查",
+         "source": "platform_tree"
+        }
+       ]
+      },
+      {
+       "id": "pep-math-2024-g7b-u12-s2",
+       "no": "12.2",
+       "title": "用统计图描述数据",
+       "page": 160,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-2024-g7b-u12-s2-1",
+         "no": "12.2.1",
+         "title": "扇形图、条形图和折线图",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7b-u12-s2-2",
+         "no": "12.2.2",
+         "title": "直方图",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-2024-g7b-u12-s2-3",
+         "no": "12.2.3",
+         "title": "趋势图",
+         "source": "platform_tree"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2024-g7b-t2",
+     "no": "",
+     "title": "综合与实践 白昼时长规律的探究",
+     "kind": "theme",
+     "page": 188,
+     "sections": []
+    }
+   ]
+  },
+  {
+   "id": "pep-math-2025-g8a",
+   "key": "math-g8a",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·数学八年级上册",
+   "subject": "数学",
+   "grade": 8,
+   "term": "上册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育数学课程标准（2022年版）",
+    "first_school_year": "2025-2026",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2025-07-29"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81264e9e-22bc-4289-8389-13b40433b5ba&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "81264e9e-22bc-4289-8389-13b40433b5ba",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/81264e9e-22bc-4289-8389-13b40433b5ba.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/37dcf330-a406-4f3a-8602-0222736f9a90.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.pkg/ebook_mapping_1757041771033.txt",
+    "toc_page_images": [
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/5.jpg",
+     "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/6.jpg",
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/7.jpg"
+    ],
+    "platform_updated": "2026-08-18"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章、节及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5,
+     6,
+     7
+    ],
+    "section_granularity": "book",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "pep-math-2025-g8a-u13",
+     "no": "第十三章",
+     "title": "三角形",
+     "kind": "unit",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-math-2025-g8a-u13-s1",
+       "no": "13.1",
+       "title": "三角形的概念",
+       "page": 2,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8a-u13-s2",
+       "no": "13.2",
+       "title": "与三角形有关的线段",
+       "page": 5,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8a-u13-s3",
+       "no": "13.3",
+       "title": "三角形的内角与外角",
+       "page": 11,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g8a-t1",
+     "no": "",
+     "title": "综合与实践 确定匀质薄板的重心位置",
+     "kind": "theme",
+     "page": 23,
+     "sections": []
+    },
+    {
+     "id": "pep-math-2025-g8a-u14",
+     "no": "第十四章",
+     "title": "全等三角形",
+     "kind": "unit",
+     "page": 28,
+     "sections": [
+      {
+       "id": "pep-math-2025-g8a-u14-s1",
+       "no": "14.1",
+       "title": "全等三角形及其性质",
+       "page": 29,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8a-u14-s2",
+       "no": "14.2",
+       "title": "三角形全等的判定",
+       "page": 32,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8a-u14-s3",
+       "no": "14.3",
+       "title": "角的平分线",
+       "page": 48,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g8a-u15",
+     "no": "第十五章",
+     "title": "轴对称",
+     "kind": "unit",
+     "page": 61,
+     "sections": [
+      {
+       "id": "pep-math-2025-g8a-u15-s1",
+       "no": "15.1",
+       "title": "图形的轴对称",
+       "page": 62,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8a-u15-s2",
+       "no": "15.2",
+       "title": "画轴对称的图形",
+       "page": 72,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8a-u15-s3",
+       "no": "15.3",
+       "title": "等腰三角形",
+       "page": 78,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g8a-t2",
+     "no": "",
+     "title": "综合与实践 最短路径问题",
+     "kind": "theme",
+     "page": 94,
+     "sections": []
+    },
+    {
+     "id": "pep-math-2025-g8a-u16",
+     "no": "第十六章",
+     "title": "整式的乘法",
+     "kind": "unit",
+     "page": 97,
+     "sections": [
+      {
+       "id": "pep-math-2025-g8a-u16-s1",
+       "no": "16.1",
+       "title": "幂的运算",
+       "page": 98,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8a-u16-s2",
+       "no": "16.2",
+       "title": "整式的乘法",
+       "page": 103,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8a-u16-s3",
+       "no": "16.3",
+       "title": "乘法公式",
+       "page": 112,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g8a-u17",
+     "no": "第十七章",
+     "title": "因式分解",
+     "kind": "unit",
+     "page": 123,
+     "sections": [
+      {
+       "id": "pep-math-2025-g8a-u17-s1",
+       "no": "17.1",
+       "title": "用提公因式法分解因式",
+       "page": 124,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8a-u17-s2",
+       "no": "17.2",
+       "title": "用公式法分解因式",
+       "page": 128,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g8a-u18",
+     "no": "第十八章",
+     "title": "分式",
+     "kind": "unit",
+     "page": 137,
+     "sections": [
+      {
+       "id": "pep-math-2025-g8a-u18-s1",
+       "no": "18.1",
+       "title": "分式及其基本性质",
+       "page": 138,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8a-u18-s2",
+       "no": "18.2",
+       "title": "分式的乘法与除法",
+       "page": 146,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8a-u18-s3",
+       "no": "18.3",
+       "title": "分式的加法与减法",
+       "page": 152,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8a-u18-s4",
+       "no": "18.4",
+       "title": "整数指数幂",
+       "page": 158,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8a-u18-s5",
+       "no": "18.5",
+       "title": "分式方程",
+       "page": 164,
+       "source": "toc_page"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pep-math-2025-g8b",
+   "key": "math-g8b",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·数学八年级下册",
+   "subject": "数学",
+   "grade": 8,
+   "term": "下册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育数学课程标准（2022年版）",
+    "first_school_year": "2025-2026",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2026-02-25"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "e91a6f80-2a9a-4452-a47e-b9ec164156ff",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/e91a6f80-2a9a-4452-a47e-b9ec164156ff.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ac01a19f-5e3d-4a9d-becd-ae42a865601e.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.pkg/ebook_mapping_1772504900958.txt",
+    "toc_page_images": [
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/5.jpg",
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/6.jpg",
+     "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/7.jpg"
+    ],
+    "platform_updated": "2026-03-11"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章、节及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5,
+     6,
+     7
+    ],
+    "section_granularity": "book",
+    "discrepancies": [
+     "目录页有、章节树无：综合与实践 音乐与数学",
+     "目录页有、章节树无：综合与实践 学生体质健康调查与分析"
+    ]
+   },
+   "units": [
+    {
+     "id": "pep-math-2025-g8b-u19",
+     "no": "第十九章",
+     "title": "二次根式",
+     "kind": "unit",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-math-2025-g8b-u19-s1",
+       "no": "19.1",
+       "title": "二次根式及其性质",
+       "page": 2,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8b-u19-s2",
+       "no": "19.2",
+       "title": "二次根式的乘法与除法",
+       "page": 6,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8b-u19-s3",
+       "no": "19.3",
+       "title": "二次根式的加法与减法",
+       "page": 13,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g8b-u20",
+     "no": "第二十章",
+     "title": "勾股定理",
+     "kind": "unit",
+     "page": 22,
+     "sections": [
+      {
+       "id": "pep-math-2025-g8b-u20-s1",
+       "no": "20.1",
+       "title": "勾股定理及其应用",
+       "page": 23,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8b-u20-s2",
+       "no": "20.2",
+       "title": "勾股定理的逆定理及其应用",
+       "page": 34,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g8b-u21",
+     "no": "第二十一章",
+     "title": "四边形",
+     "kind": "unit",
+     "page": 45,
+     "sections": [
+      {
+       "id": "pep-math-2025-g8b-u21-s1",
+       "no": "21.1",
+       "title": "四边形及多边形",
+       "page": 46,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8b-u21-s2",
+       "no": "21.2",
+       "title": "平行四边形",
+       "page": 55,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8b-u21-s3",
+       "no": "21.3",
+       "title": "特殊的平行四边形",
+       "page": 68,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g8b-u22",
+     "no": "第二十二章",
+     "title": "函数",
+     "kind": "unit",
+     "page": 89,
+     "sections": [
+      {
+       "id": "pep-math-2025-g8b-u22-s1",
+       "no": "22.1",
+       "title": "函数的概念",
+       "page": 90,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8b-u22-s2",
+       "no": "22.2",
+       "title": "函数的表示",
+       "page": 100,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g8b-u23",
+     "no": "第二十三章",
+     "title": "一次函数",
+     "kind": "unit",
+     "page": 113,
+     "sections": [
+      {
+       "id": "pep-math-2025-g8b-u23-s1",
+       "no": "23.1",
+       "title": "一次函数的概念",
+       "page": 114,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8b-u23-s2",
+       "no": "23.2",
+       "title": "一次函数的图象和性质",
+       "page": 117,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8b-u23-s3",
+       "no": "23.3",
+       "title": "一次函数与方程（组）、不等式",
+       "page": 127,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8b-u23-s4",
+       "no": "23.4",
+       "title": "实际问题与一次函数",
+       "page": 131,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g8b-t1",
+     "no": "",
+     "title": "综合与实践 音乐与数学",
+     "kind": "theme",
+     "page": 143,
+     "sections": []
+    },
+    {
+     "id": "pep-math-2025-g8b-u24",
+     "no": "第二十四章",
+     "title": "数据的分析",
+     "kind": "unit",
+     "page": 148,
+     "sections": [
+      {
+       "id": "pep-math-2025-g8b-u24-s1",
+       "no": "24.1",
+       "title": "数据的集中趋势",
+       "page": 149,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8b-u24-s2",
+       "no": "24.2",
+       "title": "数据的离散程度",
+       "page": 168,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8b-u24-s3",
+       "no": "24.3",
+       "title": "数据的四分位数",
+       "page": 176,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2025-g8b-u24-s4",
+       "no": "24.4",
+       "title": "数据的分组",
+       "page": 182,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2025-g8b-t2",
+     "no": "",
+     "title": "综合与实践 学生体质健康调查与分析",
+     "kind": "theme",
+     "page": 193,
+     "sections": []
+    }
+   ]
+  },
+  {
+   "id": "pep-math-2026-g9a",
+   "key": "math-g9a",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·数学九年级上册",
+   "subject": "数学",
+   "grade": 9,
+   "term": "上册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育数学课程标准（2022年版）",
+    "first_school_year": "2026-2027",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2026-08-28"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=937a48c1-de81-4cc6-91b2-617cd859de4b&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "937a48c1-de81-4cc6-91b2-617cd859de4b",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/937a48c1-de81-4cc6-91b2-617cd859de4b.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/7593f06c-44a8-44af-8e38-84e97ffde3ba.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.pkg/ebook_mapping_1790869216824.txt",
+    "toc_page_images": [
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/5.jpg",
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/6.jpg",
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/7.jpg"
+    ],
+    "platform_updated": "2026-10-01"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章、节及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5,
+     6,
+     7
+    ],
+    "section_granularity": "book",
+    "discrepancies": [
+     "目录页有、章节树无：综合与实践 高铁列车运行中的数量关系",
+     "目录页有、章节树无：综合与实践 生活中的优化问题"
+    ]
+   },
+   "units": [
+    {
+     "id": "pep-math-2026-g9a-u25",
+     "no": "第二十五章",
+     "title": "一元二次方程",
+     "kind": "unit",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-math-2026-g9a-u25-s1",
+       "no": "25.1",
+       "title": "一元二次方程的概念",
+       "page": 2,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2026-g9a-u25-s2",
+       "no": "25.2",
+       "title": "降次——解一元二次方程",
+       "page": 5,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2026-g9a-u25-s3",
+       "no": "25.3",
+       "title": "实际问题与一元二次方程",
+       "page": 20,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g9a-u26",
+     "no": "第二十六章",
+     "title": "二次函数",
+     "kind": "unit",
+     "page": 29,
+     "sections": [
+      {
+       "id": "pep-math-2026-g9a-u26-s1",
+       "no": "26.1",
+       "title": "二次函数的概念",
+       "page": 30,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2026-g9a-u26-s2",
+       "no": "26.2",
+       "title": "二次函数的图象和性质",
+       "page": 33,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2026-g9a-u26-s3",
+       "no": "26.3",
+       "title": "二次函数与一元二次方程",
+       "page": 46,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2026-g9a-u26-s4",
+       "no": "26.4",
+       "title": "实际问题与二次函数",
+       "page": 51,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g9a-u27",
+     "no": "第二十七章",
+     "title": "反比例函数",
+     "kind": "unit",
+     "page": 63,
+     "sections": [
+      {
+       "id": "pep-math-2026-g9a-u27-s1",
+       "no": "27.1",
+       "title": "反比例函数的概念",
+       "page": 64,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2026-g9a-u27-s2",
+       "no": "27.2",
+       "title": "反比例函数的图象和性质",
+       "page": 67,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2026-g9a-u27-s3",
+       "no": "27.3",
+       "title": "实际问题与反比例函数",
+       "page": 74,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g9a-t1",
+     "no": "",
+     "title": "综合与实践 高铁列车运行中的数量关系",
+     "kind": "theme",
+     "page": 87,
+     "sections": []
+    },
+    {
+     "id": "pep-math-2026-g9a-u28",
+     "no": "第二十八章",
+     "title": "旋转",
+     "kind": "unit",
+     "page": 91,
+     "sections": [
+      {
+       "id": "pep-math-2026-g9a-u28-s1",
+       "no": "28.1",
+       "title": "图形的旋转",
+       "page": 92,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2026-g9a-u28-s2",
+       "no": "28.2",
+       "title": "中心对称",
+       "page": 99,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g9a-u29",
+     "no": "第二十九章",
+     "title": "圆",
+     "kind": "unit",
+     "page": 113,
+     "sections": [
+      {
+       "id": "pep-math-2026-g9a-u29-s1",
+       "no": "29.1",
+       "title": "圆的有关概念",
+       "page": 114,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2026-g9a-u29-s2",
+       "no": "29.2",
+       "title": "圆的有关性质",
+       "page": 123,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2026-g9a-u29-s3",
+       "no": "29.3",
+       "title": "弧长和扇形面积",
+       "page": 134,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g9a-u30",
+     "no": "第三十章",
+     "title": "直线与圆的位置关系",
+     "kind": "unit",
+     "page": 147,
+     "sections": [
+      {
+       "id": "pep-math-2026-g9a-u30-s1",
+       "no": "30.1",
+       "title": "直线与圆",
+       "page": 148,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2026-g9a-u30-s2",
+       "no": "30.2",
+       "title": "三角形的内切圆",
+       "page": 158,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-2026-g9a-u30-s3",
+       "no": "30.3",
+       "title": "正多边形与圆",
+       "page": 161,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-2026-g9a-t2",
+     "no": "",
+     "title": "综合与实践 生活中的优化问题",
+     "kind": "theme",
+     "page": 173,
+     "sections": []
+    }
+   ]
+  },
+  {
+   "id": "pep-math-legacy-g9b",
+   "key": "math-g9b",
+   "title": "义务教育教科书·数学九年级下册",
+   "subject": "数学",
+   "grade": 9,
+   "term": "下册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "旧版（平台书名无“根据2022年版课程标准修订”字样）",
+    "curriculum": "2022年版课标以前的版本（具体版次未在电子书中印出，未核实）",
+    "first_school_year": null,
+    "in_use_2026_2027": true,
+    "evidence": "平台章节树建立于 2022-01-24，无“新教材”标签；截至 2026-11-27 平台未上线该册修订版"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ab188631-292c-455e-8082-e09a0ab4001c&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "ab188631-292c-455e-8082-e09a0ab4001c",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/ab188631-292c-455e-8082-e09a0ab4001c.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/fc56445a-c517-4dfb-8cba-7b299fa032b7.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.pkg/ebook_mapping.txt",
+    "toc_page_images": [
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/5.jpg",
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/6.jpg"
+    ],
+    "platform_updated": "2026-03-02"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章、节及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5,
+     6
+    ],
+    "section_granularity": "book",
+    "discrepancies": [
+     "章节树有、目录页无：专题复习（平台自建复习课，40 个子条目，不属于教材，未录）"
+    ],
+    "note": "目录页未印各章起始页码，章的 page 留空"
+   },
+   "units": [
+    {
+     "id": "pep-math-legacy-g9b-u26",
+     "no": "第二十六章",
+     "title": "反比例函数",
+     "kind": "unit",
+     "page": null,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g9b-u26-s1",
+       "no": "26.1",
+       "title": "反比例函数",
+       "page": 2,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-legacy-g9b-u26-s1-1",
+         "no": "26.1.1",
+         "title": "反比例函数",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-legacy-g9b-u26-s1-2",
+         "no": "26.1.2",
+         "title": "反比例函数的图象和性质",
+         "source": "platform_tree"
+        }
+       ]
+      },
+      {
+       "id": "pep-math-legacy-g9b-u26-s2",
+       "no": "26.2",
+       "title": "实际问题与反比例函数",
+       "page": 12,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g9b-u27",
+     "no": "第二十七章",
+     "title": "相似",
+     "kind": "unit",
+     "page": null,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g9b-u27-s1",
+       "no": "27.1",
+       "title": "图形的相似",
+       "page": 24,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-legacy-g9b-u27-s2",
+       "no": "27.2",
+       "title": "相似三角形",
+       "page": 29,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-legacy-g9b-u27-s2-1",
+         "no": "27.2.1",
+         "title": "相似三角形的判定",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-legacy-g9b-u27-s2-2",
+         "no": "27.2.2",
+         "title": "相似三角形的性质",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-legacy-g9b-u27-s2-3",
+         "no": "27.2.3",
+         "title": "相似三角形应用举例",
+         "source": "platform_tree"
+        }
+       ]
+      },
+      {
+       "id": "pep-math-legacy-g9b-u27-s3",
+       "no": "27.3",
+       "title": "位似",
+       "page": 47,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g9b-u28",
+     "no": "第二十八章",
+     "title": "锐角三角函数",
+     "kind": "unit",
+     "page": null,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g9b-u28-s1",
+       "no": "28.1",
+       "title": "锐角三角函数",
+       "page": 61,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-legacy-g9b-u28-s2",
+       "no": "28.2",
+       "title": "解直角三角形及其应用",
+       "page": 72,
+       "source": "toc_page",
+       "subsections": [
+        {
+         "id": "pep-math-legacy-g9b-u28-s2-1",
+         "no": "28.2.1",
+         "title": "解直角三角形",
+         "source": "platform_tree"
+        },
+        {
+         "id": "pep-math-legacy-g9b-u28-s2-2",
+         "no": "28.2.2",
+         "title": "应用举例",
+         "source": "platform_tree"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pep-math-legacy-g9b-u29",
+     "no": "第二十九章",
+     "title": "投影与视图",
+     "kind": "unit",
+     "page": null,
+     "sections": [
+      {
+       "id": "pep-math-legacy-g9b-u29-s1",
+       "no": "29.1",
+       "title": "投影",
+       "page": 87,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-legacy-g9b-u29-s2",
+       "no": "29.2",
+       "title": "三视图",
+       "page": 94,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-math-legacy-g9b-u29-s3",
+       "no": "29.3",
+       "title": "课题学习 制作立体模型",
+       "page": 105,
+       "source": "toc_page"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

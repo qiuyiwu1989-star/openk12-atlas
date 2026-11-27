@@ -1,0 +1,990 @@
+{
+ "series": "pep-physics",
+ "subject": "物理",
+ "publisher": "人民教育出版社",
+ "scope": "义务教育 8–9 年级",
+ "retrieved": "2026-11-27",
+ "id_rule": "pep-<学科>-<修订版首个使用学年起始年份|legacy>-g<年级><a上册|b下册|空=全一册>-u<单元或章号>|t<主题活动序号>-s<节序号>",
+ "volumes": [
+  {
+   "id": "pep-physics-2024-g8a",
+   "key": "physics-g8a",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·物理八年级上册",
+   "subject": "物理",
+   "grade": 8,
+   "term": "上册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育物理课程标准（2022年版）",
+    "first_school_year": "2024-2025",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2024-08-06"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "e5618f17-c06e-4c4c-944e-0ee8ced25391",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/e5618f17-c06e-4c4c-944e-0ee8ced25391.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/5370d999-5dd2-4c64-a9ed-089ec2694300.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.pkg/ebook_mapping_1751420385878.txt",
+    "toc_page_images": [
+     "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/5.jpg",
+     "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/6.jpg"
+    ],
+    "platform_updated": "2026-08-18"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章、节及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5,
+     6
+    ],
+    "section_granularity": "book",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "pep-physics-2024-g8a-u0",
+     "no": "",
+     "title": "开启科学探索之旅",
+     "kind": "intro",
+     "page": 1,
+     "sections": []
+    },
+    {
+     "id": "pep-physics-2024-g8a-u1",
+     "no": "第一章",
+     "title": "机械运动",
+     "kind": "unit",
+     "page": 10,
+     "sections": [
+      {
+       "id": "pep-physics-2024-g8a-u1-s1",
+       "no": "第1节",
+       "title": "长度和时间的测量",
+       "page": 11,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u1-s2",
+       "no": "第2节",
+       "title": "运动的描述",
+       "page": 17,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u1-s3",
+       "no": "第3节",
+       "title": "运动的快慢",
+       "page": 20,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u1-s4",
+       "no": "第4节",
+       "title": "速度的测量",
+       "page": 25,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2024-g8a-u2",
+     "no": "第二章",
+     "title": "声现象",
+     "kind": "unit",
+     "page": 31,
+     "sections": [
+      {
+       "id": "pep-physics-2024-g8a-u2-s1",
+       "no": "第1节",
+       "title": "声音的产生与传播",
+       "page": 32,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u2-s2",
+       "no": "第2节",
+       "title": "声音的特性",
+       "page": 37,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u2-s3",
+       "no": "第3节",
+       "title": "声的利用",
+       "page": 44,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u2-s4",
+       "no": "第4节",
+       "title": "噪声的危害和控制",
+       "page": 49,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u2-s5",
+       "no": "第5节",
+       "title": "跨学科实践：制作隔音房间模型",
+       "page": 53,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2024-g8a-u3",
+     "no": "第三章",
+     "title": "物态变化",
+     "kind": "unit",
+     "page": 57,
+     "sections": [
+      {
+       "id": "pep-physics-2024-g8a-u3-s1",
+       "no": "第1节",
+       "title": "温度",
+       "page": 58,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u3-s2",
+       "no": "第2节",
+       "title": "熔化和凝固",
+       "page": 64,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u3-s3",
+       "no": "第3节",
+       "title": "汽化和液化",
+       "page": 70,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u3-s4",
+       "no": "第4节",
+       "title": "升华和凝华",
+       "page": 77,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u3-s5",
+       "no": "第5节",
+       "title": "跨学科实践：探索厨房中的物态变化问题",
+       "page": 81,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2024-g8a-u4",
+     "no": "第四章",
+     "title": "光现象",
+     "kind": "unit",
+     "page": 87,
+     "sections": [
+      {
+       "id": "pep-physics-2024-g8a-u4-s1",
+       "no": "第1节",
+       "title": "光的直线传播",
+       "page": 88,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u4-s2",
+       "no": "第2节",
+       "title": "光的反射",
+       "page": 93,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u4-s3",
+       "no": "第3节",
+       "title": "平面镜成像",
+       "page": 98,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u4-s4",
+       "no": "第4节",
+       "title": "光的折射",
+       "page": 103,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u4-s5",
+       "no": "第5节",
+       "title": "光的色散",
+       "page": 107,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2024-g8a-u5",
+     "no": "第五章",
+     "title": "透镜及其应用",
+     "kind": "unit",
+     "page": 113,
+     "sections": [
+      {
+       "id": "pep-physics-2024-g8a-u5-s1",
+       "no": "第1节",
+       "title": "透镜",
+       "page": 114,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u5-s2",
+       "no": "第2节",
+       "title": "生活中的透镜",
+       "page": 118,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u5-s3",
+       "no": "第3节",
+       "title": "凸透镜成像的规律",
+       "page": 122,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u5-s4",
+       "no": "第4节",
+       "title": "眼睛和眼镜",
+       "page": 126,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u5-s5",
+       "no": "第5节",
+       "title": "跨学科实践：制作望远镜",
+       "page": 130,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2024-g8a-u6",
+     "no": "第六章",
+     "title": "质量与密度",
+     "kind": "unit",
+     "page": 138,
+     "sections": [
+      {
+       "id": "pep-physics-2024-g8a-u6-s1",
+       "no": "第1节",
+       "title": "质量",
+       "page": 139,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u6-s2",
+       "no": "第2节",
+       "title": "密度",
+       "page": 144,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u6-s3",
+       "no": "第3节",
+       "title": "测量液体和固体的密度",
+       "page": 149,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8a-u6-s4",
+       "no": "第4节",
+       "title": "密度的应用",
+       "page": 152,
+       "source": "toc_page"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pep-physics-2024-g8b",
+   "key": "physics-g8b",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·物理八年级下册",
+   "subject": "物理",
+   "grade": 8,
+   "term": "下册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育物理课程标准（2022年版）",
+    "first_school_year": "2024-2025",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2025-01-26"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "aec6de38-33d2-417a-bbdb-e39154a046a9",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/aec6de38-33d2-417a-bbdb-e39154a046a9.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/d31ed57a-d283-498c-84d8-c587fe349b22.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.pkg/ebook_mapping_1751420733167.txt",
+    "toc_page_images": [
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/4.jpg",
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/5.jpg"
+    ],
+    "platform_updated": "2026-03-02"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章、节及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     4,
+     5
+    ],
+    "section_granularity": "book",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "pep-physics-2024-g8b-u7",
+     "no": "第七章",
+     "title": "力",
+     "kind": "unit",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-physics-2024-g8b-u7-s1",
+       "no": "第1节",
+       "title": "力",
+       "page": 2,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u7-s2",
+       "no": "第2节",
+       "title": "弹力",
+       "page": 7,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u7-s3",
+       "no": "第3节",
+       "title": "重力",
+       "page": 11,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2024-g8b-u8",
+     "no": "第八章",
+     "title": "运动和力",
+     "kind": "unit",
+     "page": 18,
+     "sections": [
+      {
+       "id": "pep-physics-2024-g8b-u8-s1",
+       "no": "第1节",
+       "title": "牛顿第一定律",
+       "page": 19,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u8-s2",
+       "no": "第2节",
+       "title": "二力平衡",
+       "page": 23,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u8-s3",
+       "no": "第3节",
+       "title": "摩擦力",
+       "page": 27,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u8-s4",
+       "no": "第4节",
+       "title": "同一直线上二力的合成",
+       "page": 33,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2024-g8b-u9",
+     "no": "第九章",
+     "title": "压强",
+     "kind": "unit",
+     "page": 39,
+     "sections": [
+      {
+       "id": "pep-physics-2024-g8b-u9-s1",
+       "no": "第1节",
+       "title": "压强",
+       "page": 40,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u9-s2",
+       "no": "第2节",
+       "title": "液体的压强",
+       "page": 45,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u9-s3",
+       "no": "第3节",
+       "title": "大气压强",
+       "page": 52,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u9-s4",
+       "no": "第4节",
+       "title": "跨学科实践：制作简易活塞式抽水机",
+       "page": 56,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u9-s5",
+       "no": "第5节",
+       "title": "流体压强与流速的关系",
+       "page": 59,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2024-g8b-u10",
+     "no": "第十章",
+     "title": "浮力",
+     "kind": "unit",
+     "page": 63,
+     "sections": [
+      {
+       "id": "pep-physics-2024-g8b-u10-s1",
+       "no": "第1节",
+       "title": "浮力",
+       "page": 64,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u10-s2",
+       "no": "第2节",
+       "title": "阿基米德原理",
+       "page": 68,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u10-s3",
+       "no": "第3节",
+       "title": "物体的浮沉条件及应用",
+       "page": 73,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u10-s4",
+       "no": "第4节",
+       "title": "跨学科实践：制作微型密度计",
+       "page": 77,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2024-g8b-u11",
+     "no": "第十一章",
+     "title": "功和机械能",
+     "kind": "unit",
+     "page": 83,
+     "sections": [
+      {
+       "id": "pep-physics-2024-g8b-u11-s1",
+       "no": "第1节",
+       "title": "功",
+       "page": 84,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u11-s2",
+       "no": "第2节",
+       "title": "功率",
+       "page": 88,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u11-s3",
+       "no": "第3节",
+       "title": "动能和势能",
+       "page": 91,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u11-s4",
+       "no": "第4节",
+       "title": "机械能及其转化",
+       "page": 96,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2024-g8b-u12",
+     "no": "第十二章",
+     "title": "简单机械",
+     "kind": "unit",
+     "page": 103,
+     "sections": [
+      {
+       "id": "pep-physics-2024-g8b-u12-s1",
+       "no": "第1节",
+       "title": "杠杆",
+       "page": 104,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u12-s2",
+       "no": "第2节",
+       "title": "跨学科实践：制作简易杆秤",
+       "page": 111,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u12-s3",
+       "no": "第3节",
+       "title": "滑轮",
+       "page": 113,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2024-g8b-u12-s4",
+       "no": "第4节",
+       "title": "机械效率",
+       "page": 117,
+       "source": "toc_page"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pep-physics-2025-g9",
+   "key": "physics-g9",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·物理九年级全一册",
+   "subject": "物理",
+   "grade": 9,
+   "term": "全一册",
+   "publisher": "人民教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育物理课程标准（2022年版）",
+    "first_school_year": "2025-2026",
+    "in_use_2026_2027": true,
+    "evidence": "平台“新教材”章节树建立于 2025-07-29"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "ed5f6a59-0cc5-47e9-adc3-0033711700ea",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/ed5f6a59-0cc5-47e9-adc3-0033711700ea.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/5a228904-f03b-404b-bff8-618361025657.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.pkg/ebook_mapping_1757040854565.txt",
+    "toc_page_images": [
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/4.jpg",
+     "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/5.jpg",
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/6.jpg",
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed5f6a59-0cc5-47e9-adc3-0033711700ea.t/zh-CN/1787023117476/transcode/image/7.jpg"
+    ],
+    "platform_updated": "2026-08-18"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（单元/章、节及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "section_granularity": "book",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "pep-physics-2025-g9-u13",
+     "no": "第十三章",
+     "title": "内能",
+     "kind": "unit",
+     "page": 1,
+     "sections": [
+      {
+       "id": "pep-physics-2025-g9-u13-s1",
+       "no": "第1节",
+       "title": "热量 比热容",
+       "page": 2,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u13-s2",
+       "no": "第2节",
+       "title": "分子动理论的初步知识",
+       "page": 8,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u13-s3",
+       "no": "第3节",
+       "title": "内能",
+       "page": 13,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2025-g9-u14",
+     "no": "第十四章",
+     "title": "内能的利用",
+     "kind": "unit",
+     "page": 19,
+     "sections": [
+      {
+       "id": "pep-physics-2025-g9-u14-s1",
+       "no": "第1节",
+       "title": "能量的转化与守恒",
+       "page": 20,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u14-s2",
+       "no": "第2节",
+       "title": "热机",
+       "page": 25,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u14-s3",
+       "no": "第3节",
+       "title": "热机的效率",
+       "page": 30,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u14-s4",
+       "no": "第4节",
+       "title": "跨学科实践：制作简易热机模型",
+       "page": 35,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2025-g9-u15",
+     "no": "第十五章",
+     "title": "电流和电路",
+     "kind": "unit",
+     "page": 39,
+     "sections": [
+      {
+       "id": "pep-physics-2025-g9-u15-s1",
+       "no": "第1节",
+       "title": "两种电荷",
+       "page": 40,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u15-s2",
+       "no": "第2节",
+       "title": "电流和电路",
+       "page": 44,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u15-s3",
+       "no": "第3节",
+       "title": "串联电路和并联电路",
+       "page": 50,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u15-s4",
+       "no": "第4节",
+       "title": "电流的测量",
+       "page": 55,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u15-s5",
+       "no": "第5节",
+       "title": "串、并联电路中电流的规律",
+       "page": 60,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2025-g9-u16",
+     "no": "第十六章",
+     "title": "电压 电阻",
+     "kind": "unit",
+     "page": 66,
+     "sections": [
+      {
+       "id": "pep-physics-2025-g9-u16-s1",
+       "no": "第1节",
+       "title": "电压",
+       "page": 67,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u16-s2",
+       "no": "第2节",
+       "title": "串、并联电路中电压的规律",
+       "page": 72,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u16-s3",
+       "no": "第3节",
+       "title": "电阻",
+       "page": 77,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u16-s4",
+       "no": "第4节",
+       "title": "变阻器",
+       "page": 82,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u16-s5",
+       "no": "第5节",
+       "title": "跨学科实践：制作简易调光台灯",
+       "page": 87,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2025-g9-u17",
+     "no": "第十七章",
+     "title": "欧姆定律",
+     "kind": "unit",
+     "page": 92,
+     "sections": [
+      {
+       "id": "pep-physics-2025-g9-u17-s1",
+       "no": "第1节",
+       "title": "电流与电压、电阻的关系",
+       "page": 93,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u17-s2",
+       "no": "第2节",
+       "title": "欧姆定律",
+       "page": 98,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u17-s3",
+       "no": "第3节",
+       "title": "电阻的测量",
+       "page": 101,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u17-s4",
+       "no": "第4节",
+       "title": "欧姆定律在串、并联电路中的应用",
+       "page": 105,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2025-g9-u18",
+     "no": "第十八章",
+     "title": "电功率",
+     "kind": "unit",
+     "page": 110,
+     "sections": [
+      {
+       "id": "pep-physics-2025-g9-u18-s1",
+       "no": "第1节",
+       "title": "电能 电功",
+       "page": 111,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u18-s2",
+       "no": "第2节",
+       "title": "电功率",
+       "page": 114,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u18-s3",
+       "no": "第3节",
+       "title": "跨学科实践：为家庭节约用电提建议",
+       "page": 118,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u18-s4",
+       "no": "第4节",
+       "title": "焦耳定律",
+       "page": 120,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2025-g9-u19",
+     "no": "第十九章",
+     "title": "生活用电",
+     "kind": "unit",
+     "page": 127,
+     "sections": [
+      {
+       "id": "pep-physics-2025-g9-u19-s1",
+       "no": "第1节",
+       "title": "安全用电",
+       "page": 128,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u19-s2",
+       "no": "第2节",
+       "title": "家庭电路的基本组成",
+       "page": 134,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u19-s3",
+       "no": "第3节",
+       "title": "跨学科实践：为家庭电路做设计",
+       "page": 141,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2025-g9-u20",
+     "no": "第二十章",
+     "title": "电与磁",
+     "kind": "unit",
+     "page": 146,
+     "sections": [
+      {
+       "id": "pep-physics-2025-g9-u20-s1",
+       "no": "第1节",
+       "title": "磁现象 磁场",
+       "page": 147,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u20-s2",
+       "no": "第2节",
+       "title": "电生磁",
+       "page": 152,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u20-s3",
+       "no": "第3节",
+       "title": "电磁铁 电磁继电器",
+       "page": 157,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u20-s4",
+       "no": "第4节",
+       "title": "电动机",
+       "page": 161,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u20-s5",
+       "no": "第5节",
+       "title": "跨学科实践：制作简易直流电动机",
+       "page": 165,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u20-s6",
+       "no": "第6节",
+       "title": "磁生电",
+       "page": 167,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2025-g9-u21",
+     "no": "第二十一章",
+     "title": "电磁波及其应用",
+     "kind": "unit",
+     "page": 174,
+     "sections": [
+      {
+       "id": "pep-physics-2025-g9-u21-s1",
+       "no": "第1节",
+       "title": "电磁波的海洋",
+       "page": 175,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u21-s2",
+       "no": "第2节",
+       "title": "广播、电视和移动通信",
+       "page": 179,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u21-s3",
+       "no": "第3节",
+       "title": "卫星通信和光纤通信",
+       "page": 183,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "pep-physics-2025-g9-u22",
+     "no": "第二十二章",
+     "title": "能源与可持续发展",
+     "kind": "unit",
+     "page": 188,
+     "sections": [
+      {
+       "id": "pep-physics-2025-g9-u22-s1",
+       "no": "第1节",
+       "title": "能源利用的现状和面临的挑战",
+       "page": 189,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u22-s2",
+       "no": "第2节",
+       "title": "新能源的发展",
+       "page": 194,
+       "source": "toc_page"
+      },
+      {
+       "id": "pep-physics-2025-g9-u22-s3",
+       "no": "第3节",
+       "title": "跨学科实践：为节约能源设计方案",
+       "page": 200,
+       "source": "toc_page"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
