@@ -206,7 +206,8 @@ def profile_page(c, by_id, pre, nxt, slug_of, rel=None):
 
     src = ['<div><dt>文件</dt><dd>%s</dd></div>' % e(s.get('doc') or '—')]
     if s.get('page'):
-        src.append('<div><dt>页码</dt><dd>第 %s 页</dd></div>' % e(str(s['page'])))
+        src.append('<div><dt>页码</dt><dd>第 %s 页</dd></div>' % e(str(s['page'])) if isinstance(s['page'], int)
+                   else '<div><dt>位置</dt><dd>%s</dd></div>' % e(str(s['page'])))  # 没有页码的文件写章节
     stage =' · '.join(dict.fromkeys(x for x in (s.get('stage'), s.get('course')) if x))
     if stage:
         src.append('<div><dt>学段</dt><dd>%s</dd></div>' % e(stage))

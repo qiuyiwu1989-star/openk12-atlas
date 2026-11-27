@@ -3,8 +3,8 @@
   "version": "2.0.0-dev",
   "status": "AI 共创版",
   "capabilities": {
-    "total": 7168,
-    "live": 6527,
+    "total": 7200,
+    "live": 6559,
     "deprecated": 641
   },
   "relations": {
@@ -36,7 +36,8 @@
     "语文": 444,
     "通用技术": 356,
     "道德与法治": 227,
-    "音乐": 132
+    "音乐": 132,
+    "心理健康": 32
   },
   "files": {
     "capabilities": {
@@ -56,6 +57,7 @@
       "japanese": "capabilities/japanese.jsonl",
       "labor": "capabilities/labor.jsonl",
       "math": "capabilities/math.jsonl",
+      "mental-health": "capabilities/mental-health.jsonl",
       "morality-law": "capabilities/morality-law.jsonl",
       "music": "capabilities/music.jsonl",
       "pe-health": "capabilities/pe-health.jsonl",
