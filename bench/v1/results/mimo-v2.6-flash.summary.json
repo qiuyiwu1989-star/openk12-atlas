@@ -1,22 +1,32 @@
 {
  "model": "mimo-v2.6-flash",
  "items": 600,
- "answered": 177,
+ "answered": 596,
  "overall_main": {
-  "n": 177,
-  "correct": 101,
-  "acc": 0.5706
+  "n": 450,
+  "correct": 309,
+  "acc": 0.6867
  },
  "overall_all": {
-  "n": 177,
-  "correct": 101,
-  "acc": 0.5706
+  "n": 600,
+  "correct": 398,
+  "acc": 0.6633
  },
  "by_type": {
+  "literacy": {
+   "n": 150,
+   "correct": 121,
+   "acc": 0.8067
+  },
+  "prereq": {
+   "n": 150,
+   "correct": 89,
+   "acc": 0.5933
+  },
   "source": {
-   "n": 27,
-   "correct": 19,
-   "acc": 0.7037
+   "n": 150,
+   "correct": 106,
+   "acc": 0.7067
   },
   "stage": {
    "n": 150,
@@ -26,144 +36,174 @@
  },
  "prereq_by_subtype": {
   "hard": {
-   "n": 0,
-   "correct": 0,
-   "acc": null
+   "n": 75,
+   "correct": 14,
+   "acc": 0.1867
   },
   "reversed": {
-   "n": 0,
-   "correct": 0,
-   "acc": null
+   "n": 30,
+   "correct": 30,
+   "acc": 1.0
   },
   "control": {
-   "n": 0,
-   "correct": 0,
-   "acc": null
+   "n": 45,
+   "correct": 45,
+   "acc": 1.0
   }
  },
  "by_subject_main": {
   "体育与健康": {
-   "n": 21,
-   "correct": 8,
-   "acc": 0.381
+   "n": 28,
+   "correct": 12,
+   "acc": 0.4286
+  },
+  "俄语": {
+   "n": 5,
+   "correct": 4,
+   "acc": 0.8
   },
   "信息技术": {
-   "n": 2,
-   "correct": 1,
-   "acc": 0.5
+   "n": 14,
+   "correct": 8,
+   "acc": 0.5714
   },
   "信息科技": {
-   "n": 17,
-   "correct": 11,
-   "acc": 0.6471
+   "n": 29,
+   "correct": 21,
+   "acc": 0.7241
   },
   "劳动": {
-   "n": 15,
-   "correct": 8,
-   "acc": 0.5333
+   "n": 28,
+   "correct": 18,
+   "acc": 0.6429
   },
   "化学": {
-   "n": 7,
-   "correct": 4,
-   "acc": 0.5714
+   "n": 24,
+   "correct": 17,
+   "acc": 0.7083
   },
   "历史": {
-   "n": 6,
-   "correct": 4,
-   "acc": 0.6667
+   "n": 24,
+   "correct": 17,
+   "acc": 0.7083
   },
   "地理": {
-   "n": 7,
-   "correct": 4,
-   "acc": 0.5714
+   "n": 23,
+   "correct": 18,
+   "acc": 0.7826
   },
-  "思想政治": {
-   "n": 2,
-   "correct": 1,
-   "acc": 0.5
-  },
-  "数学": {
-   "n": 19,
-   "correct": 14,
-   "acc": 0.7368
-  },
-  "物理": {
-   "n": 7,
-   "correct": 5,
-   "acc": 0.7143
-  },
-  "生物学": {
-   "n": 6,
-   "correct": 5,
-   "acc": 0.8333
-  },
-  "科学": {
-   "n": 15,
-   "correct": 9,
+  "德语": {
+   "n": 5,
+   "correct": 3,
    "acc": 0.6
   },
-  "美术": {
-   "n": 2,
-   "correct": 2,
+  "思想政治": {
+   "n": 13,
+   "correct": 12,
+   "acc": 0.9231
+  },
+  "数学": {
+   "n": 40,
+   "correct": 31,
+   "acc": 0.775
+  },
+  "日语": {
+   "n": 4,
+   "correct": 3,
+   "acc": 0.75
+  },
+  "法语": {
+   "n": 4,
+   "correct": 4,
    "acc": 1.0
   },
-  "艺术": {
+  "物理": {
+   "n": 22,
+   "correct": 14,
+   "acc": 0.6364
+  },
+  "生物学": {
+   "n": 22,
+   "correct": 19,
+   "acc": 0.8636
+  },
+  "科学": {
+   "n": 27,
+   "correct": 17,
+   "acc": 0.6296
+  },
+  "美术": {
    "n": 12,
    "correct": 6,
    "acc": 0.5
   },
+  "艺术": {
+   "n": 28,
+   "correct": 17,
+   "acc": 0.6071
+  },
   "英语": {
-   "n": 13,
+   "n": 29,
+   "correct": 15,
+   "acc": 0.5172
+  },
+  "西班牙语": {
+   "n": 4,
    "correct": 3,
-   "acc": 0.2308
+   "acc": 0.75
   },
   "语文": {
-   "n": 16,
-   "correct": 11,
-   "acc": 0.6875
+   "n": 32,
+   "correct": 26,
+   "acc": 0.8125
   },
   "通用技术": {
-   "n": 1,
-   "correct": 1,
-   "acc": 1.0
+   "n": 12,
+   "correct": 8,
+   "acc": 0.6667
   },
   "道德与法治": {
-   "n": 9,
-   "correct": 4,
-   "acc": 0.4444
+   "n": 21,
+   "correct": 16,
+   "acc": 0.7619
   }
  },
  "by_band_main": {
   "1–2年级": {
-   "n": 33,
-   "correct": 23,
-   "acc": 0.697
+   "n": 45,
+   "correct": 31,
+   "acc": 0.6889
   },
   "3–4年级": {
-   "n": 30,
-   "correct": 10,
-   "acc": 0.3333
+   "n": 48,
+   "correct": 23,
+   "acc": 0.4792
   },
   "5–6年级": {
-   "n": 30,
-   "correct": 17,
-   "acc": 0.5667
+   "n": 53,
+   "correct": 37,
+   "acc": 0.6981
   },
   "初中": {
-   "n": 37,
-   "correct": 28,
-   "acc": 0.7568
+   "n": 110,
+   "correct": 90,
+   "acc": 0.8182
   },
   "高中": {
-   "n": 47,
-   "correct": 23,
-   "acc": 0.4894
+   "n": 189,
+   "correct": 124,
+   "acc": 0.6561
+  },
+  "未定": {
+   "n": 5,
+   "correct": 4,
+   "acc": 0.8
   }
  },
  "usage": {
-  "prompt_tokens": 53670,
-  "completion_tokens": 877768,
+  "prompt_tokens": 158710,
+  "completion_tokens": 1937153,
   "reasoning_tokens": 0,
-  "calls": 259
+  "calls": 778
  }
 }
