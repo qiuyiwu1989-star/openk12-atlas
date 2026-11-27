@@ -213,6 +213,27 @@ def profile_page(c, by_id, pre, nxt, slug_of):
     ask_html = ('<p class="ask">%s</p>' % e(prompt.replace('{{name}}', '孩子'))) if prompt else \
         '<p class="muted">暂无示例。</p>'
 
+    levels = a.get('levels') or []
+    lv_html = ''
+    if levels:
+        lv_html = ('<section><h2>三级量规</h2><ol class="ev">%s</ol>%s<p class="muted small">%s</p></section>' % (
+            ''.join('<li><b>%s</b>：%s</li>' % (e(x.get('label') or ''), e(x.get('text') or '')) for x in levels),
+            ('<h3>常见卡点</h3><ul class="ev">%s</ul>' % ''.join('<li>%s</li>' % e(p) for p in a.get('pitfalls') or []))
+            if a.get('pitfalls') else '',
+            e(a.get('levelsStatus') or 'AI 共创版')))
+
+    tb = c.get('textbook') or []
+    tb_html = ('<ul>%s</ul>' % ''.join('<li>%s · %s</li>' % (e(x.get('book') or ''), e(x.get('unit') or ''))
+                                       for x in tb)) if tb else '<span class="muted">建设中（第一批：人教版数学、初中物理）</span>'
+    dv = c.get('development') or []
+    dv_html = ('<ul>%s</ul>' % ''.join('<li>%s%s%s</li>' % (
+        e(x.get('demand') or ''), ('（%s）' % e(x['dimension'])) if x.get('dimension') else '',
+        ('<div class="why">%s</div>' % e(x['reason'])) if x.get('reason') else '') for x in dv)) if dv else \
+        '<span class="muted">建设中（试点：小学数学、语文）</span>'
+    mo = a.get('monitoring') or {}
+    mo_html = e(mo.get('domain') or '') + (('；阅读理解过程：' + e('、'.join(mo['reading']))) if mo.get('reading') else '') \
+        if mo else '<span class="muted">暂无</span>'
+
     body = ''.join([
         '<p class="crumb">%s</p>' % crumb,
         '<div class="badges">%s</div>' % badges,
@@ -220,12 +241,14 @@ def profile_page(c, by_id, pre, nxt, slug_of):
         notice, facts_html,
         '<section><h2>课标出处</h2><dl class="facts src">%s</dl>%s</section>' % (''.join(src), quote_html),
         '<section><h2>学会了的样子</h2>%s</section>' % ev_html,
+        lv_html,
         '<section><h2>可以这样问孩子</h2>%s</section>' % ask_html,
         '<section><h2>学之前要先会</h2>%s</section>' % relation_list(pre.get(c['id'], []), by_id, 'from', '暂无记录的前置。'),
         '<section><h2>学会之后可以学</h2>%s</section>' % relation_list(nxt.get(c['id'], []), by_id, 'to', '暂无记录的后续。'),
-        '<section><h2>来源</h2><dl class="facts"><div><dt>教材来源</dt><dd>%s</dd></div>'
-        '<div><dt>发展来源</dt><dd>%s</dd></div></dl></section>' % (
-            source_block(c.get('textbook')), source_block(c.get('development'))),
+        '<section><h2>教材、发展与监测</h2><dl class="facts"><div><dt>教材里在哪</dt><dd>%s</dd></div>'
+        '<div><dt>对孩子的发展要求</dt><dd>%s</dd></div>'
+        '<div><dt>对应的监测领域</dt><dd>%s</dd></div></dl>'
+        '<p class="muted small">发展要求只描述这项任务需要什么，不用来评价孩子。</p></section>' % (tb_html, dv_html, mo_html),
         feedback_block(c),
     ])
     desc = '%s（%s · %s）。课标出处、学会了的样子、前置与后续。' % (c['statement'], c['subject'], grade_text(c['grades']))
