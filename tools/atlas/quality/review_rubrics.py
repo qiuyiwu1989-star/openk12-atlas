@@ -57,6 +57,7 @@ def main():
     ap.add_argument('--batch', default='rubrics-mimo')
     ap.add_argument('--subject')
     ap.add_argument('--limit', type=int)
+    ap.add_argument('--status', help='只审这个状态的量规，如「AI 共创版·待审」')
     ap.add_argument('--concurrency', type=int, default=8)
     ap.add_argument('--max-tokens', type=int, default=4000)
     ap.add_argument('--timeout', type=int, default=180)
@@ -73,7 +74,8 @@ def main():
                 caps[c['id']] = c
     rubs = [json.loads(l) for f in sorted(glob.glob(os.path.join(ROOT, 'atlas', 'rubrics', '*.jsonl')))
             for l in open(f, encoding='utf-8') if l.strip()]
-    rubs = [r for r in rubs if r['id'] in caps and (not args.subject or caps[r['id']]['subject'] == args.subject)]
+    rubs = [r for r in rubs if r['id'] in caps and (not args.subject or caps[r['id']]['subject'] == args.subject)
+            and (not args.status or r.get('status') == args.status)]
     if args.limit:
         rubs = rubs[:args.limit]
     out = os.path.join(ROOT, 'atlas', 'quality', 'reviews', args.batch + '.jsonl')
