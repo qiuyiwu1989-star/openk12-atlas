@@ -481,7 +481,7 @@
 </style>
 <script>
 (function(){var f=document.getElementById('pano'),b=document.getElementById('pano-load');if(!f)return;
-function load(){if(f.dataset.loaded)return;f.dataset.loaded=1;var i=document.createElement('iframe');i.src='/3d/';i.title='3D 知识图谱';i.loading='lazy';i.allow='fullscreen';f.innerHTML='';f.appendChild(i);}
+function load(){if(f.dataset.loaded)return;f.dataset.loaded=1;var i=document.createElement('iframe');i.src='/3d/?embed=1';i.title='3D 知识图谱';i.loading='lazy';i.allow='fullscreen';f.innerHTML='';f.appendChild(i);}
 b&&b.addEventListener('click',load);
 if(window.matchMedia('(min-width:900px)').matches&&'IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load();io.disconnect();}})},{rootMargin:'200px'});io.observe(f);}
