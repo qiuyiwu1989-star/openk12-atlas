@@ -156,33 +156,46 @@ json.dump({'generatedAt': now, 'overall': overall, 'goals': goals}, open(os.path
           ensure_ascii=False, indent=1)
 
 E = html.escape
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from oka_shell import shell  # noqa: E402
+import build_pages  # noqa: E402  只为拿 atlas.css 的版本号
+
+STATE = {'达成': ('oka-tag--ok', 'oka-progress--ok'), '进行中': ('oka-tag--warn', ''), '未开始': ('', '')}
+
+
+def bar(v, label, extra=''):
+    return ('<div class="oka-progress%s" role="progressbar" aria-valuenow="%.1f" aria-valuemin="0" aria-valuemax="100" '
+            'aria-label="%s"><div class="oka-progress__bar" style="--v:%.1f%%"></div></div>') % (
+        (' ' + extra) if extra else '', v, E(label), v)
+
+
 cards = ''.join(
-    '<div class="g"><div class="h"><b>%s</b><span>%s</span><em class="s-%s">%s</em></div>'
-    '<div class="bar"><i style="width:%.0f%%"></i></div>'
-    '<p class="cur">%s</p><p class="tgt">验收线：%s</p>%s</div>' % (
-        E(g['code']), E(g['name']), {'达成': 'ok', '进行中': 'run', '未开始': 'no'}[g['state']], E(g['state']),
-        g['progress'], E(g['current']), E(g['target']), ('<p class="tgt">%s</p>' % E(g['note'])) if g['note'] else '')
+    '<article class="oka-card oka-goal" id="%s"><div class="oka-goal__head"><span class="oka-goal__code">%s</span>'
+    '<h2 class="oka-goal__name">%s</h2><span class="oka-tag %s">%s</span></div>'
+    '<div><div class="oka-progress-row"><span>进度</span><b>%s</b></div>%s</div>'
+    '<div><span class="oka-goal__label">现状</span><p class="oka-goal__now">%s</p></div>'
+    '<p class="oka-goal__line"><b>验收线</b>%s</p>%s</article>' % (
+        E(g['code']), E(g['code']), E(g['name']), STATE[g['state']][0], E(g['state']),
+        '达成' if g['progress'] >= 100 else ('%.1f%%' % g['progress']).replace('.0%', '%'),
+        bar(g['progress'], g['name'], STATE[g['state']][1]),
+        E(g['current']), E(g['target']), ('<p class="oka-goal__note">%s</p>' % E(g['note'])) if g['note'] else '')
     for g in goals)
-page = '''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2.0 进度 · 中国 K12 素养图谱</title><link rel="stylesheet" href="/atlas/assets/atlas.css">
-<style>
-.wrap{max-width:960px;margin:0 auto;padding:40px 20px 64px}
-.top h1{font-size:30px;margin:0 0 8px}.top p{color:#5b5b60;margin:0}
-.big{font-size:44px;font-weight:700;margin:22px 0 4px}.big small{font-size:16px;font-weight:400;color:#5b5b60;margin-left:8px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
-.g{background:#fff;border:1px solid #e6e2da;border-radius:16px;padding:18px 20px}
-.h{display:flex;gap:10px;align-items:baseline}.h b{color:#c2410c}.h span{flex:1;font-weight:600;font-size:17px}
-.h em{font-style:normal;font-size:13px;padding:1px 10px;border-radius:999px;border:1px solid #e6e2da;color:#5b5b60}
-.h em.s-ok{border-color:#15803d;color:#15803d}.h em.s-run{border-color:#c2410c;color:#c2410c}
-.bar{height:8px;background:#f1ede6;border-radius:999px;margin:12px 0 10px;overflow:hidden}.bar i{display:block;height:100%;background:#c2410c;border-radius:999px}
-.cur{margin:0;font-size:15px}.tgt{margin:6px 0 0;font-size:13.5px;color:#5b5b60}
-@media(max-width:760px){.grid{grid-template-columns:1fr}}
-</style></head><body><div class="wrap">
-<div class="top"><h1>2.0 进度</h1><p>目标：12 月 31 日发布 2.0，一份可信、可用、开放的「教学评一致」公共骨架，并在春芽「作出评价」上真实跑通一次。数字全部从数据里自动算出，每次发布时更新。</p></div>
-<div class="big">@@OVERALL@@%<small>总进度 · 更新于 @@NOW@@</small></div>
-<div class="grid">@@CARDS@@</div>
-<p class="tgt" style="margin-top:26px"><a href="/atlas/">← 回到图谱</a> · <a href="status.json">数据</a></p>
-</div></body></html>'''.replace('@@OVERALL@@', str(overall)).replace('@@NOW@@', now).replace('@@CARDS@@', cards)
+n_ok = sum(1 for g in goals if g['state'] == '达成')
+body = ''.join([
+    '<div class="oka-container">',
+    '<ol class="oka-breadcrumb"><li><a href="/">首页</a></li><li><a href="/atlas/">浏览图谱</a></li><li aria-current="page">2.0 进度</li></ol>',
+    '<div class="oka-status-top"><div><h1 class="oka-h1">2.0 进度</h1>',
+    '<p class="oka-lede">目标：12 月 31 日发布 2.0，一份可信、可用、开放的「教学评一致」公共骨架，并在春芽「作出评价」上真实跑通一次。'
+    '下面 %d 个分目标的数字全部从数据里自动算出，每次发布时更新。</p></div>' % len(goals),
+    '<div class="oka-card oka-overall"><div class="oka-overall__v"><b>%s%%</b><span>总进度</span></div>%s'
+    '<div class="oka-overall__meta"><span>已达成 %d / %d</span><span>更新于 %s</span><a href="status.json">数据</a></div></div></div>' % (
+        overall, bar(overall, '总进度'), n_ok, len(goals), now),
+    '<div class="oka-goals">%s</div>' % cards,
+    '<p class="oka-status-foot">进度是按验收线折算的估计，不代表质量已经审定。<a href="/atlas/">← 回到图谱</a></p>',
+    '</div>'])
+page = shell('2.0 进度 · 中国 K12 素养图谱', body, '中国 K12 素养图谱 2.0 的分目标进度：现状、验收线，数字从数据自动算出。',
+             '/atlas/status/', current='/atlas/status/',
+             css='/atlas/assets/atlas.css?v=%s' % build_pages.ASSET_V, js='/atlas/assets/atlas.js?v=%s' % build_pages.ASSET_V)
 open(os.path.join(DST, 'index.html'), 'w', encoding='utf-8').write(page)
 print('✓ 目标看板 总进度 %s%% → %s' % (overall, DST))
 for g in goals:

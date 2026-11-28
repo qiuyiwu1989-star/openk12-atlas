@@ -116,7 +116,7 @@ for f in ('math', 'chinese', 'physics'):
 PY
 )
 fail=0
-for u in /atlas/ $(for i in $ids; do echo /atlas/$i/; done) /atlas/subjects/math/ /atlas/grades/5/ /atlas/assets/atlas.css /atlas-feedback/health; do
+for u in /atlas/ $(for i in $ids; do echo /atlas/$i/; done) /atlas/subjects/math/ /atlas/grades/5/ /atlas/grades/high/ /atlas/grades/11/ /atlas/status/ /atlas/assets/atlas.css /atlas-feedback/health; do
   c=$(curl -s -o /dev/null -w '%{http_code} %{content_type}' --max-time 40 "https://k12.chaoneng.net$u"); printf '  %-34s %s\n' "$u" "$c"
   [[ "$c" == 200* ]] || fail=1
 done
