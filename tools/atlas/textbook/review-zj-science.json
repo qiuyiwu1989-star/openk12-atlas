@@ -1,0 +1,609 @@
+{
+ "_说明": "浙教版初中科学逐章人工复核结果（2026-11-27）。keep = 保留的能力点及置信度（high/medium/low，含义见 map_chapters.py 文件头）。能力点池 = 科学课标 7–9 年级能力点 + 物理、化学、生物学、地理的义务教育能力点：浙江初中科学是综合课，分科课标里排在 8、9 年级的内容常被提前（如七下讲化学式、八上讲欧姆定律），所以分科能力点按 7–9 学段整体对照、不卡单个年级。候选先用关键词召回，再按章节内容在能力点里逐类检索（测量、细胞、宇宙、电路……），逐条判断后只保留确实相关的。gap = 本章主要内容在能力档案里找不到对应能力点。",
+ "reviewer": "Claude（AI），未经教研员复核",
+ "date": "2026-11-27",
+ "chapters": {
+  "zj-science-2024-g7a-u1": {
+   "keep": {
+    "ca_PWMKrwKe": "high",
+    "ca_YeVTuRRG": "high",
+    "ca_UWuV4t2K": "high",
+    "ca_YmdyV7Wz": "high",
+    "ca_jDYk7M5c": "high",
+    "ca_EHtWjTcu": "high",
+    "ca_sHBihScw": "high",
+    "ca_My7834Qm": "high",
+    "ca_f8WjzDd5": "medium",
+    "ca_5WYDqint": "medium",
+    "ca_dyA8AaVY": "medium",
+    "ca_im3yKZ5C": "medium",
+    "ca_CM8MERid": "low"
+   },
+   "note": "科学测量（长度、体积、质量、温度、估测）与探究方法（提出问题、假设、控制变量、探究报告）；物理 8 年级能力点在浙江提前到七上"
+  },
+  "zj-science-2024-g7a-u2": {
+   "keep": {
+    "ca_PWus3vBn": "high",
+    "ca_7J6zuftI": "high",
+    "ca_wPZ9yHl9": "high",
+    "ca_JiKb3qcL": "high",
+    "ca_uQ4fTWFz": "high",
+    "ca_U7atfeh7": "high",
+    "ca_e2D974Nk": "high",
+    "ca_sFHUvKvp": "high",
+    "ca_66hyK2YG": "high",
+    "ca_yMKt6HaH": "medium",
+    "ca_ZZJgyBmY": "medium",
+    "ca_vfxYWUCT": "medium",
+    "ca_gJRiZLUt": "medium",
+    "ca_ikcXt3Cz": "medium",
+    "ca_AfmqQ4Xz": "medium",
+    "ca_MJNyGuzx": "medium",
+    "ca_KBPGF2vQ": "low"
+   },
+   "note": "细胞、植物与动物类群、分类、生物多样性"
+  },
+  "zj-science-2024-g7a-u3": {
+   "keep": {
+    "ca_4YLih2Re": "high",
+    "ca_MOOdpO5B": "high",
+    "ca_XUMJwfwU": "high",
+    "ca_ZLO9YKCg": "high",
+    "ca_56aNLr3O": "high",
+    "ca_93ttVtMA": "high",
+    "ca_bQH4r5Av": "high",
+    "ca_zL7DJz9w": "high",
+    "ca_qP5CTZTX": "high",
+    "ca_meun2ms8": "high",
+    "ca_rByYpHPn": "high",
+    "ca_hwIEiZzP": "medium",
+    "ca_fzAzBjHT": "medium",
+    "ca_dzRraXKQ": "medium"
+   },
+   "note": "认识地球（形状、经纬网）、太阳系、人类探索宇宙"
+  },
+  "zj-science-2024-g7a-u4": {
+   "keep": {
+    "ca_J2ntWvsk": "high",
+    "ca_J2Xb7pEy": "high",
+    "ca_QS1cF8jM": "medium",
+    "ca_34kGfPtu": "medium",
+    "ca_kfR8FRKS": "high",
+    "ca_YGVcAq67": "high",
+    "ca_GjSef3BV": "high",
+    "ca_rAMrAqWH": "high",
+    "ca_ja89YmaW": "high",
+    "ca_gBE67izk": "medium",
+    "ca_xqSiX5Yb": "medium",
+    "ca_TYavEKqn": "high",
+    "ca_edw5vTN2": "high"
+   },
+   "note": "机械运动、地球自转公转、日地月相对运动、板块运动；月相、日食月食没有专门能力点",
+   "gap": "月相、日食与月食没有专门能力点"
+  },
+  "zj-science-2024-g7a-u5": {
+   "keep": {
+    "ca_3qpKQqrs": "high",
+    "ca_xPbFSvga": "high",
+    "ca_niKJ76zg": "medium",
+    "ca_fSfh7CUi": "medium",
+    "ca_yYxNaiBS": "medium",
+    "ca_xQQjJuQf": "medium",
+    "ca_awjpncg3": "medium",
+    "ca_8N9uzw8J": "medium",
+    "ca_wm8s2k9w": "medium",
+    "ca_23BPTSBA": "medium",
+    "ca_pEqdERUH": "low"
+   },
+   "note": "技术与工程的含义、工程设计流程（明确问题、设计、制作、测试改进）"
+  },
+  "zj-science-2024-g7b-u1": {
+   "keep": {
+    "ca_Hudo9H2v": "high",
+    "ca_85GJgjhy": "high",
+    "ca_V52E84Jv": "high",
+    "ca_d9ZKsu9v": "high",
+    "ca_XR8SJzAH": "high",
+    "ca_YAtiJGTV": "high",
+    "ca_HNQ5Ptvb": "high",
+    "ca_ULLn4f4N": "high",
+    "ca_QPfwzfce": "high",
+    "ca_SND8aeR5": "medium",
+    "ca_2mrzhQem": "high",
+    "ca_gEWhQwDZ": "high",
+    "ca_LxYqg9F8": "high",
+    "ca_ytFURDTW": "high",
+    "ca_Dw3T8efX": "high",
+    "ca_FjKSv5me": "medium",
+    "ca_mzdXjVcp": "medium",
+    "ca_6R8Nt8an": "medium",
+    "ca_Hy0fPsTM": "medium",
+    "ca_eo9JKTzq": "high",
+    "ca_XytL6wdF": "high",
+    "ca_HbAiibZt": "medium",
+    "ca_5CnM5e3q": "medium"
+   },
+   "note": "结构层次、人和动物的生殖发育（含青春期）、植物生殖、微生物（细菌、真菌、病毒）"
+  },
+  "zj-science-2024-g7b-u2": {
+   "keep": {
+    "ca_pqoMNF40": "high",
+    "ca_UZTEv9jY": "high",
+    "ca_MKSBGfvk": "high",
+    "ca_8RMbLtw4": "high",
+    "ca_EDuhRsKw": "medium",
+    "ca_HTfPOEri": "high",
+    "ca_MGzElRqE": "high",
+    "ca_W8uqugTD": "high",
+    "ca_LeCAPnkH": "high",
+    "ca_MQ57rcRz": "high",
+    "ca_D827fZUr": "high",
+    "ca_bq79mwVM": "high",
+    "ca_G5Si5JVb": "high",
+    "ca_n4gPxEFM": "high",
+    "ca_awKKEAPV": "high",
+    "ca_TfnzcrQX": "high",
+    "ca_jbt8Fpra": "high",
+    "ca_T8MSssvy": "medium",
+    "ca_87i7JGyp": "medium",
+    "ca_B4pr3SkU": "medium"
+   },
+   "note": "分子、原子、离子模型；元素与周期表；化学式、化合价、相对分子质量；化学 9 年级能力点在浙江提前到七下"
+  },
+  "zj-science-2024-g7b-u3": {
+   "keep": {
+    "ca_aFsdS5eM": "high",
+    "ca_ZtLyK2LA": "high",
+    "ca_aPKTqNQB": "high",
+    "ca_3Ed2e2Nh": "medium",
+    "ca_HZiEH24m": "medium",
+    "ca_tekywtW4": "high",
+    "ca_qPTTmyCm": "high",
+    "ca_yHtFGbFw": "high",
+    "ca_3ZGMZnKm": "high",
+    "ca_ctdYc96D": "high",
+    "ca_232fVgze": "medium",
+    "ca_8alDb665": "medium",
+    "ca_cevXLLuQ": "medium",
+    "ca_bJaNTrqM": "high",
+    "ca_7CCF37wV": "high",
+    "ca_irMGx4QN": "high",
+    "ca_zWiSsqiF": "high",
+    "ca_dYdQZzQV": "medium"
+   },
+   "note": "质量与密度、物态变化、物理变化与化学变化"
+  },
+  "zj-science-2024-g7b-u4": {
+   "keep": {
+    "ca_Y2JBxDAV": "high",
+    "ca_dAE7m9ix": "high",
+    "ca_RgBNxgrq": "medium",
+    "ca_pX48JhBc": "medium",
+    "ca_iJFnEUje": "medium",
+    "ca_TDZK6R3n": "medium",
+    "ca_bF2EHkmg": "medium"
+   },
+   "note": "地球表面地形；土壤的结构、质地、与植物生长、保护土壤；土壤的组成和保护没有专门能力点",
+   "gap": "土壤的组成、质地与土壤保护没有专门能力点"
+  },
+  "zj-science-2024-g7b-u5": {
+   "keep": {
+    "ca_xPbFSvga": "high",
+    "ca_8N9uzw8J": "medium",
+    "ca_wm8s2k9w": "medium",
+    "ca_xQQjJuQf": "medium",
+    "ca_awjpncg3": "medium",
+    "ca_23BPTSBA": "medium",
+    "ca_3qpKQqrs": "medium"
+   },
+   "note": "制造技术与工程：材料、工具、工艺；能力点只有通用的技术与工程设计类",
+   "gap": "制造工艺、材料加工没有专门能力点"
+  },
+  "zj-science-2025-g8a-u1": {
+   "keep": {
+    "ca_hpLYX5pR": "high",
+    "ca_6z5rGzTE": "high",
+    "ca_me7FxGTf": "medium",
+    "ca_vHHnCiNZ": "high",
+    "ca_UpCcajrW": "high",
+    "ca_xayuwDm6": "high",
+    "ca_BGUvw6qK": "high",
+    "ca_wUnLrzeU": "high",
+    "ca_pTATRM3G": "medium",
+    "ca_dpyTxS96": "high",
+    "ca_kQGqTZpp": "high",
+    "ca_7d3jRTEA": "high",
+    "ca_ugzpBEM7": "high",
+    "ca_pkyXZHvw": "high",
+    "ca_BVSE8GFM": "high",
+    "ca_9zHZtQNV": "high",
+    "ca_CemBdqQh": "high",
+    "ca_2aWqJVAq": "high",
+    "ca_V9e764tt": "medium",
+    "ca_9sKqFwE6": "high",
+    "ca_Y8bJnQR6": "medium"
+   },
+   "note": "感觉器官（眼、耳）、声音、光的反射和折射、透镜与视觉"
+  },
+  "zj-science-2025-g8a-u2": {
+   "keep": {
+    "ca_y1m87TsQ": "high",
+    "ca_5Eg6fpTL": "high",
+    "ca_qSu67X3d": "high",
+    "ca_9V7W2ZHw": "high",
+    "ca_bcuewuRz": "high",
+    "ca_DhCzwNnc": "high",
+    "ca_kSeQzReV": "high",
+    "ca_eU4PhCKh": "medium",
+    "ca_RD8CrGEL": "high",
+    "ca_WVzSA5CD": "high",
+    "ca_qhG86o7R": "high",
+    "ca_H8QXzyjZ": "high",
+    "ca_FSgLKm4w": "medium",
+    "ca_Afegj5rH": "high",
+    "ca_MZ7JnSJ2": "high",
+    "ca_f2qSHVHN": "high",
+    "ca_PxAAWv6L": "medium",
+    "ca_rByYpHPn": "medium",
+    "ca_dzRraXKQ": "medium"
+   },
+   "note": "力、运动与相互作用（牛顿第一定律、二力平衡、摩擦）、压强、空间探索"
+  },
+  "zj-science-2025-g8a-u3": {
+   "keep": {
+    "ca_xe9s6FcL": "high",
+    "ca_BCyjsvYp": "high",
+    "ca_RxkprRz8": "high",
+    "ca_qRu5AW3Z": "high",
+    "ca_aJjtJAn7": "medium",
+    "ca_LS2fUq9k": "high",
+    "ca_UsvVPpLQ": "high",
+    "ca_knBNdwTM": "high",
+    "ca_n6SqG9uT": "high",
+    "ca_NVqHGnAa": "high",
+    "ca_rttaRHmh": "high",
+    "ca_2Ti6m4km": "high",
+    "ca_Mffis2aU": "high",
+    "ca_7BQtknDQ": "high",
+    "ca_xrKziNnV": "high",
+    "ca_47gaCvYg": "high",
+    "ca_hCNVD2rG": "high",
+    "ca_S2BcwvEb": "medium",
+    "ca_it5qR7x2": "medium"
+   },
+   "note": "电荷与电流、导体绝缘体、电压、电阻、欧姆定律；物理 9 年级能力点在浙江提前到八上"
+  },
+  "zj-science-2025-g8a-u4": {
+   "keep": {
+    "ca_N3KS6mpd": "high",
+    "ca_rrDF9uku": "medium",
+    "ca_aqWjHCPB": "medium",
+    "ca_S916gOui": "high",
+    "ca_nvwZXagd": "high",
+    "ca_HKJadshe": "high",
+    "ca_DB8Ucfs9": "high",
+    "ca_6HgIK80I": "medium",
+    "ca_30iu3eBm": "medium",
+    "ca_7eCR5nav": "medium",
+    "ca_PKQbVtPU": "high",
+    "ca_kDiSL5cH": "medium",
+    "ca_hgA9iK3s": "medium",
+    "ca_tBPLmhha": "medium",
+    "ca_hV8E54VP": "low",
+    "ca_9y6By2Ti": "high",
+    "ca_5hyVdink": "high",
+    "ca_eYTM8W6M": "high",
+    "ca_L4NUEn97": "high",
+    "ca_brMwBV4K": "high",
+    "ca_GufFJZg4": "medium",
+    "ca_kvMMNhRd": "medium",
+    "ca_VqywhqBr": "high",
+    "ca_Ywhz8k88": "medium",
+    "ca_BMe8mtdG": "high",
+    "ca_pp72WUWb": "medium",
+    "ca_SBDDa6Gh": "medium",
+    "ca_eKARyq8a": "medium"
+   },
+   "note": "水循环、水溶液、海洋、浮力、水资源与净化"
+  },
+  "zj-science-2025-g8a-u5": {
+   "keep": {
+    "ca_xPbFSvga": "high",
+    "ca_xQQjJuQf": "medium",
+    "ca_awjpncg3": "medium",
+    "ca_8N9uzw8J": "medium",
+    "ca_wm8s2k9w": "medium",
+    "ca_23BPTSBA": "medium",
+    "ca_3qpKQqrs": "medium"
+   },
+   "note": "建筑结构与功能、桥梁的结构与制作；结构的稳定性、受力分析没有专门能力点",
+   "gap": "建筑与桥梁结构（稳定性、受力）没有专门能力点"
+  },
+  "zj-science-2025-g8b-u1": {
+   "keep": {
+    "ca_jv2XfCte": "high",
+    "ca_XELrrKyY": "high",
+    "ca_db6aRpsq": "high",
+    "ca_xddE5qZW": "medium",
+    "ca_vVQg95j6": "high",
+    "ca_sEzfUzvq": "high",
+    "ca_5KUZWfRS": "medium",
+    "ca_AkLqXQgM": "medium",
+    "ca_jRe37vqz": "high",
+    "ca_f6Z8kJrp": "high",
+    "ca_H76eUtzw": "high",
+    "ca_Zg2asLLp": "high",
+    "ca_AlhgEsD5": "medium",
+    "ca_g3bizNk4": "medium",
+    "ca_yCRfwVo6": "medium",
+    "ca_W8HteBmb": "medium",
+    "ca_F5UQFw8P": "medium"
+   },
+   "note": "空气成分、氧气制取、燃烧条件、质量守恒与化学方程式、空气保护"
+  },
+  "zj-science-2025-g8b-u2": {
+   "keep": {
+    "ca_N655s6Ey": "high",
+    "ca_fMk2GbSr": "high",
+    "ca_RErXcnLV": "high",
+    "ca_pL5THAiX": "medium",
+    "ca_w642Sm5W": "medium",
+    "ca_ytagtBAu": "medium",
+    "ca_StAvW6m6": "high",
+    "ca_CWQuNrfH": "high",
+    "ca_bd9bWNUk": "high",
+    "ca_WUaQK3ev": "medium",
+    "ca_g4shdDQN": "high",
+    "ca_fsM5VwvK": "high",
+    "ca_kKfvGtUH": "high",
+    "ca_F4VgAWqg": "medium",
+    "ca_cdXJex3q": "medium",
+    "ca_wMWPPckx": "medium",
+    "ca_93pjDmwF": "medium",
+    "ca_ZDmhkq93": "medium",
+    "ca_Zkf6MLJS": "medium"
+   },
+   "note": "天气与气候、大气压强、二氧化碳、碳氧循环（含光合作用、呼吸作用）、气候演变"
+  },
+  "zj-science-2025-g8b-u3": {
+   "keep": {
+    "ca_vkkNpdck": "high",
+    "ca_dDehQusQ": "high",
+    "ca_nt6CaPSL": "high",
+    "ca_szswjzhs": "high",
+    "ca_iHYihn8E": "high",
+    "ca_LWVrWZt4": "high",
+    "ca_msSNmaCK": "high",
+    "ca_BrnzXA35": "high",
+    "ca_PE229aGa": "high",
+    "ca_xAJfv6wd": "high",
+    "ca_dQgAvzw6": "high",
+    "ca_HYCfph2J": "high",
+    "ca_UKSei5h6": "medium",
+    "ca_6T4ydATL": "high",
+    "ca_WtYc88Su": "medium"
+   },
+   "note": "磁场、电流的磁场、电动机、电磁感应、家庭用电"
+  },
+  "zj-science-2025-g8b-u4": {
+   "keep": {
+    "ca_26kDMmyV": "high",
+    "ca_5MtL0zOb": "high",
+    "ca_pShRewFt": "high",
+    "ca_4xXShgZN": "high",
+    "ca_QykQk2ZN": "high",
+    "ca_zJuUMqhX": "high",
+    "ca_D6vUcgaG": "high",
+    "ca_2UMmbQuj": "high",
+    "ca_Mg5aFe2K": "medium",
+    "ca_vC6u4wN3": "high",
+    "ca_sX4xcwAQ": "high",
+    "ca_BekT5hy8": "high",
+    "ca_nk9Wt8hP": "high",
+    "ca_xXrhPE4z": "high",
+    "ca_htARcLGh": "high",
+    "ca_HvvbWNCt": "high",
+    "ca_GRw9UYL6": "medium",
+    "ca_4Jwy6JWS": "high",
+    "ca_3DQAS5zw": "high",
+    "ca_HbuRndqT": "medium"
+   },
+   "note": "运动系统、消化系统与营养、血液循环、呼吸与排泄"
+  },
+  "zj-science-2025-g8b-u5": {
+   "keep": {
+    "ca_xPbFSvga": "high",
+    "ca_awjpncg3": "medium",
+    "ca_xQQjJuQf": "medium",
+    "ca_94YX3W6p": "medium",
+    "ca_23BPTSBA": "medium",
+    "ca_3qpKQqrs": "medium"
+   },
+   "note": "自动控制系统（输入、控制、输出、反馈）的设计与制作；控制系统本身没有专门能力点",
+   "gap": "自动控制系统（开环、闭环、反馈）没有专门能力点"
+  },
+  "zj-science-2026-g9a-u1": {
+   "keep": {
+    "ca_XAZaEVhY": "high",
+    "ca_tnd7PaWA": "high",
+    "ca_P6kaYteJ": "high",
+    "ca_WPMpGgF7": "high",
+    "ca_ut6arhj8": "high",
+    "ca_5CsGzZnU": "high",
+    "ca_HeZK275X": "high",
+    "ca_uW2ZEdqJ": "high",
+    "ca_92cqfsVX": "medium",
+    "ca_MHaLDA93": "medium",
+    "ca_gDMtdJJ6": "high",
+    "ca_kDfTWpmD": "medium",
+    "ca_iJFnEUje": "low"
+   },
+   "note": "物质的酸碱性、酸、碱、盐的性质与变化"
+  },
+  "zj-science-2026-g9a-u2": {
+   "keep": {
+    "ca_tE6UzZsm": "high",
+    "ca_25ED7cCN": "high",
+    "ca_W4UFDchL": "high",
+    "ca_AZDKfUVK": "high",
+    "ca_SW6bg69n": "high",
+    "ca_MZZYKFcQ": "high",
+    "ca_WDz8vXX7": "high",
+    "ca_6imQ2ZBH": "high",
+    "ca_EGpSQPS4": "high",
+    "ca_JbtGjmRu": "high",
+    "ca_UTWKdUvU": "high",
+    "ca_YfgBpQ0g": "high",
+    "ca_XZe2dvxi": "high",
+    "ca_NUARZubG": "high",
+    "ca_pkZ6bM8z": "high",
+    "ca_iBwt5FYr": "high",
+    "ca_KRMwJ7Q3": "medium",
+    "ca_jV2Zx34R": "high",
+    "ca_mm4MxSfL": "high",
+    "ca_fHFGECcW": "medium",
+    "ca_6LQmFtZ8": "high",
+    "ca_2ZyWxrPJ": "high",
+    "ca_gBLQtYiA": "high",
+    "ca_hm4wgQNE": "high",
+    "ca_bm35ErmX": "medium"
+   },
+   "note": "功和机械能、内能、电能、核能、能量守恒；目录没有单列简单机械，杠杆、滑轮类能力点不挂"
+  },
+  "zj-science-2026-g9a-u3": {
+   "keep": {
+    "ca_TGgQBnha": "high",
+    "ca_XrqQfYjF": "high",
+    "ca_FOVNDUal": "high",
+    "ca_WxXBUqtq": "medium",
+    "ca_8jLVf8T4": "high",
+    "ca_cc3MBAmz": "high",
+    "ca_Vej5Qf8H": "medium",
+    "ca_UWZhaThx": "high",
+    "ca_fEA6ksyH": "high",
+    "ca_gUWUmxjJ": "high",
+    "ca_TbePnTgb": "medium",
+    "ca_7WfvjB88": "medium",
+    "ca_rjfNMFME": "medium"
+   },
+   "note": "神经调节、激素调节（含体温调节）、动物行为与植物感应性"
+  },
+  "zj-science-2026-g9a-u4": {
+   "keep": {
+    "ca_jqrNiNwC": "high",
+    "ca_b8UGLxuK": "high",
+    "ca_GbENFZna": "medium",
+    "ca_76PwJxSa": "high",
+    "ca_q0fisxt4": "high",
+    "ca_9nR6tARx": "high",
+    "ca_HhWgAvS8": "high",
+    "ca_Ox8CwWcf": "medium",
+    "ca_nBmFz4SC": "medium",
+    "ca_Pq10wkgY": "medium",
+    "ca_LYyihjN0": "high",
+    "ca_RzSTXDfr": "medium",
+    "ca_SD35szK8": "high",
+    "ca_iipEcSLU": "high",
+    "ca_xIMHmtWO": "high",
+    "ca_zA8p6mbL": "high",
+    "ca_TUPLCCfP": "medium",
+    "ca_mrfhM72s": "high",
+    "ca_xDDAMQLW": "high",
+    "ca_lrnGX7N8": "high",
+    "ca_K0dXhyrz": "medium",
+    "ca_WevZCMdn": "medium",
+    "ca_ew6cQxCC": "medium"
+   },
+   "note": "生命的起源、生物进化、遗传与变异"
+  },
+  "zj-science-2026-g9a-u5": {
+   "keep": {
+    "ca_n8zb4RYe": "high",
+    "ca_qer9ZnDb": "high",
+    "ca_H6jTEWa7": "high",
+    "ca_6LQmFtZ8": "medium",
+    "ca_SCNrgJiG": "medium",
+    "ca_MfcsMn88": "medium",
+    "ca_om7Ilykz": "high",
+    "ca_4cVwaS7m": "medium"
+   },
+   "note": "能源的分类、利用与开发"
+  },
+  "zj-science-legacy-g9b-u1": {
+   "keep": {
+    "ca_ORQRjrr8": "high",
+    "ca_2UVFEMyv": "high",
+    "ca_r38sLk9n": "high",
+    "ca_QZXARsqP": "medium",
+    "ca_4Lmxb8Dh": "medium",
+    "ca_meun2ms8": "high",
+    "ca_56aNLr3O": "medium",
+    "ca_jqrNiNwC": "high",
+    "ca_b8UGLxuK": "high",
+    "ca_q0fisxt4": "high",
+    "ca_9nR6tARx": "high",
+    "ca_HhWgAvS8": "high",
+    "ca_Ox8CwWcf": "medium",
+    "ca_LYyihjN0": "medium",
+    "ca_xDDAMQLW": "medium",
+    "ca_K0dXhyrz": "medium"
+   },
+   "note": "旧版九下：宇宙与恒星演化、地球演化、生命起源与进化、遗传；进化与遗传内容在修订版九上第4章已有，旧版九下修订后会变"
+  },
+  "zj-science-legacy-g9b-u2": {
+   "keep": {
+    "ca_W78UJjaF": "high",
+    "ca_vGVGOabh": "high",
+    "ca_tmtysh6f": "high",
+    "ca_iZNwjGfx": "high",
+    "ca_d5BAnVQH": "high",
+    "ca_3bZNHIV7": "high",
+    "ca_4fd7rTGW": "high",
+    "ca_AAMk2e55": "high",
+    "ca_PZqHTEtQ": "high",
+    "ca_U7gKe6Sf": "high",
+    "ca_BqWnjQmY": "medium",
+    "ca_p6JHv75S": "medium",
+    "ca_49aeyZXE": "medium",
+    "ca_ZrLX88F9": "medium"
+   },
+   "note": "生物与环境、种群、群落、生态系统及其稳定性；“群落”没有专门能力点"
+  },
+  "zj-science-legacy-g9b-u3": {
+   "keep": {
+    "ca_JpJngc3c": "high",
+    "ca_WUdm8HWV": "high",
+    "ca_7Wbs8KPV": "high",
+    "ca_e86zJB23": "high",
+    "ca_svbwh2hU": "high",
+    "ca_9L5Jvyif": "medium",
+    "ca_ufNuLdhW": "high",
+    "ca_GhjjmZwk": "high",
+    "ca_hqAZt5vF": "medium",
+    "ca_9PS9iFdF": "high",
+    "ca_sck2R7RL": "high",
+    "ca_26kDMmyV": "medium",
+    "ca_5MtL0zOb": "medium",
+    "ca_LdfdndrQ": "medium"
+   },
+   "note": "健康、传染病、免疫、非传染性疾病、运动系统、健康生活"
+  },
+  "zj-science-legacy-g9b-u4": {
+   "keep": {
+    "ca_xrtQTMnS": "high",
+    "ca_xWzfKCg4": "high",
+    "ca_rpnw2JgZ": "high",
+    "ca_qEpEsRuN": "high",
+    "ca_n8zb4RYe": "high",
+    "ca_qer9ZnDb": "high",
+    "ca_H6jTEWa7": "medium",
+    "ca_ZDmhkq93": "high",
+    "ca_4cVwaS7m": "high",
+    "ca_7njgyMrj": "medium",
+    "ca_RXkQMdVx": "medium",
+    "ca_jpqcr7KS": "low"
+   },
+   "note": "人类发展与环境问题、能源、低碳生活、可持续发展"
+  }
+ }
+}

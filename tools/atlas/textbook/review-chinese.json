@@ -1,0 +1,1303 @@
+{
+ "_说明": "统编版语文逐单元人工复核结果（2026-11-27）。keep = 保留的能力点及置信度（high/medium/low，含义见 map_chapters.py 文件头）。背诵类能力点按篇目直接对上（via=title，见 map_chapters.recite_hits）：题目相同、作者与课标附录 1 清单一致才算；同题而课文没印作者的（如《绝句》《凉州词》《四时田园杂兴》《己亥杂诗》《塞下曲》《无题》），逐首核对了课文页的诗句后再人工挂上，见各单元 note。其余能力点按单元导语的语文要素（3–9 年级）或单元类型与课文（1–2 年级：识字、汉语拼音、阅读）逐单元判断，只保留确实相关的。语文能力点里第一、二、三学段的阅读与表达类能力点很少（各学段 17–27 条，其余是背诵篇目），所以不少语文要素找不到对应，写在 gap。",
+ "reviewer": "Claude（AI），未经教研员复核",
+ "date": "2026-11-27",
+ "chapters": {
+  "pep-chinese-2024-g1a-u0": {
+   "keep": {},
+   "note": "入学教育：我是中国人、我爱我们的祖国、我是小学生、我爱学语文",
+   "gap": "入学适应与学习习惯没有对应的语文能力点"
+  },
+  "pep-chinese-2024-g1a-u1": {
+   "keep": {
+    "ca_dvuntXU5": "medium",
+    "ca_GyQEdbby": "medium",
+    "ca_d7cDMEV4": "medium",
+    "ca_GzaJAaDT": "low",
+    "ca_DpRdKQhF": "medium"
+   },
+   "note": "识字单元；快乐读书吧「读书真快乐」"
+  },
+  "pep-chinese-2024-g1a-u2": {
+   "keep": {
+    "ca_86QyBqGL": "high",
+    "ca_npnfQi7n": "high",
+    "ca_UiMzwsV6": "high",
+    "ca_DwSzxbSW": "high"
+   },
+   "note": "汉语拼音：单韵母、声母 b p m f d t n l"
+  },
+  "pep-chinese-2024-g1a-u3": {
+   "keep": {
+    "ca_86QyBqGL": "high",
+    "ca_npnfQi7n": "high",
+    "ca_UiMzwsV6": "high",
+    "ca_DwSzxbSW": "high"
+   },
+   "note": "汉语拼音：声母 g k h 至 y w"
+  },
+  "pep-chinese-2024-g1a-u4": {
+   "keep": {
+    "ca_86QyBqGL": "high",
+    "ca_npnfQi7n": "high",
+    "ca_UiMzwsV6": "high",
+    "ca_DwSzxbSW": "high",
+    "ca_GzaJAaDT": "medium"
+   },
+   "note": "汉语拼音：复韵母、前后鼻韵母，开始借拼音读儿歌"
+  },
+  "pep-chinese-2024-g1a-u5": {
+   "keep": {
+    "ca_EL5hbPqa": "high",
+    "ca_zmzjJCMH": "medium",
+    "ca_ZNwKmDYZ": "medium",
+    "ca_ScEsYnJe": "low"
+   },
+   "note": "阅读单元：秋天、江南、雪地里的小画家、四季；《江南》按篇目对上背诵"
+  },
+  "pep-chinese-2024-g1a-u6": {
+   "keep": {
+    "ca_dvuntXU5": "medium",
+    "ca_GyQEdbby": "medium",
+    "ca_d7cDMEV4": "medium",
+    "ca_GzaJAaDT": "low"
+   },
+   "note": "识字单元"
+  },
+  "pep-chinese-2024-g1a-u7": {
+   "keep": {
+    "ca_zmzjJCMH": "medium",
+    "ca_ScEsYnJe": "low",
+    "ca_RWWh3WGj": "low"
+   },
+   "note": "阅读单元：小小的船、影子、两件宝"
+  },
+  "pep-chinese-2024-g1a-u8": {
+   "keep": {
+    "ca_zmzjJCMH": "medium",
+    "ca_J2438suE": "medium",
+    "ca_ZNwKmDYZ": "medium"
+   },
+   "note": "阅读单元：比尾巴、乌鸦喝水、雨点儿"
+  },
+  "pep-chinese-2024-g1b-u1": {
+   "keep": {
+    "ca_dvuntXU5": "medium",
+    "ca_GyQEdbby": "medium",
+    "ca_d7cDMEV4": "medium",
+    "ca_DpRdKQhF": "medium"
+   },
+   "note": "识字单元；快乐读书吧「读读童谣和儿歌」"
+  },
+  "pep-chinese-2024-g1b-u2": {
+   "keep": {
+    "ca_zmzjJCMH": "medium",
+    "ca_ZNwKmDYZ": "low"
+   },
+   "note": "阅读单元：热爱中国共产党、吃水不忘挖井人、我多想去看看"
+  },
+  "pep-chinese-2024-g1b-u3": {
+   "keep": {
+    "ca_zmzjJCMH": "medium",
+    "ca_J2438suE": "medium",
+    "ca_QAdPSgHt": "low"
+   },
+   "note": "阅读单元：小公鸡和小鸭子、树和喜鹊、怎么都快乐"
+  },
+  "pep-chinese-2024-g1b-u4": {
+   "keep": {
+    "ca_9gnWUSd2": "high",
+    "ca_zmzjJCMH": "medium",
+    "ca_ScEsYnJe": "low"
+   },
+   "note": "阅读单元：静夜思、夜色、端午粽；《静夜思》按篇目对上背诵"
+  },
+  "pep-chinese-2024-g1b-u5": {
+   "keep": {
+    "ca_dvuntXU5": "medium",
+    "ca_GyQEdbby": "medium",
+    "ca_d7cDMEV4": "medium"
+   },
+   "note": "识字单元"
+  },
+  "pep-chinese-2024-g1b-u6": {
+   "keep": {
+    "ca_B2AmXJpF": "high",
+    "ca_r2SrgTTt": "high",
+    "ca_zmzjJCMH": "medium",
+    "ca_ZNwKmDYZ": "medium"
+   },
+   "note": "古诗《池上》《小池》按篇目对上背诵"
+  },
+  "pep-chinese-2024-g1b-u7": {
+   "keep": {
+    "ca_J2438suE": "medium",
+    "ca_QAdPSgHt": "medium",
+    "ca_zmzjJCMH": "medium"
+   },
+   "note": "阅读单元：文具的家、一分钟、动物王国开大会、小猴子下山"
+  },
+  "pep-chinese-2024-g1b-u8": {
+   "keep": {
+    "ca_J2438suE": "high",
+    "ca_QAdPSgHt": "medium",
+    "ca_ZNwKmDYZ": "medium",
+    "ca_zmzjJCMH": "medium"
+   },
+   "note": "阅读单元：棉花姑娘、咕咚、小壁虎借尾巴"
+  },
+  "pep-chinese-2025-g2a-u1": {
+   "keep": {
+    "ca_ZNwKmDYZ": "medium",
+    "ca_J2438suE": "medium",
+    "ca_DpRdKQhF": "medium",
+    "ca_zmzjJCMH": "medium"
+   },
+   "note": "阅读单元；快乐读书吧「读读童话故事」"
+  },
+  "pep-chinese-2025-g2a-u2": {
+   "keep": {
+    "ca_dvuntXU5": "medium",
+    "ca_GyQEdbby": "medium",
+    "ca_d7cDMEV4": "medium"
+   },
+   "note": "识字单元"
+  },
+  "pep-chinese-2025-g2a-u3": {
+   "keep": {
+    "ca_zmzjJCMH": "medium",
+    "ca_J2438suE": "low"
+   },
+   "note": "阅读单元：彩虹、去外婆家、数星星的孩子"
+  },
+  "pep-chinese-2025-g2a-u4": {
+   "keep": {
+    "ca_C8XGA5jL": "high",
+    "ca_dFxc9Uu3": "high",
+    "ca_ZNwKmDYZ": "medium",
+    "ca_ScEsYnJe": "medium"
+   },
+   "note": "古诗《登鹳雀楼》《望庐山瀑布》按篇目对上背诵；黄山奇石、日月潭、葡萄沟写景"
+  },
+  "pep-chinese-2025-g2a-u5": {
+   "keep": {
+    "ca_J2438suE": "high",
+    "ca_QAdPSgHt": "medium",
+    "ca_zmzjJCMH": "medium"
+   },
+   "note": "寓言：坐井观天、寒号鸟、我要的是葫芦"
+  },
+  "pep-chinese-2025-g2a-u6": {
+   "keep": {
+    "ca_J2438suE": "medium",
+    "ca_zmzjJCMH": "medium"
+   },
+   "note": "阅读单元：八角楼上、朱德的扁担、难忘的泼水节、刘胡兰"
+  },
+  "pep-chinese-2025-g2a-u7": {
+   "keep": {
+    "ca_a3tJh9N7": "high",
+    "ca_eDHJRm4h": "high",
+    "ca_J2438suE": "medium"
+   },
+   "note": "古诗《江雪》《敕勒歌》按篇目对上背诵"
+  },
+  "pep-chinese-2025-g2a-u8": {
+   "keep": {
+    "ca_zmzjJCMH": "medium",
+    "ca_J2438suE": "low"
+   },
+   "note": "阅读单元：称赞、纸船和风筝、快乐的小河"
+  },
+  "pep-chinese-2025-g2b-u1": {
+   "keep": {
+    "ca_JzgGxbJ4": "high",
+    "ca_TXt8jKAb": "high",
+    "ca_ScEsYnJe": "medium",
+    "ca_zmzjJCMH": "medium"
+   },
+   "note": "古诗《咏柳》《村居》按篇目对上背诵"
+  },
+  "pep-chinese-2025-g2b-u2": {
+   "keep": {
+    "ca_DpRdKQhF": "medium",
+    "ca_J2438suE": "medium",
+    "ca_zmzjJCMH": "medium"
+   },
+   "note": "快乐读书吧「读读儿童故事」"
+  },
+  "pep-chinese-2025-g2b-u3": {
+   "keep": {
+    "ca_dvuntXU5": "medium",
+    "ca_GyQEdbby": "medium",
+    "ca_d7cDMEV4": "medium"
+   },
+   "note": "识字单元"
+  },
+  "pep-chinese-2025-g2b-u4": {
+   "keep": {
+    "ca_zmzjJCMH": "medium",
+    "ca_ScEsYnJe": "medium"
+   },
+   "note": "阅读单元：彩色的梦、一匹出色的马、枫树上的喜鹊"
+  },
+  "pep-chinese-2025-g2b-u5": {
+   "keep": {
+    "ca_J2438suE": "high",
+    "ca_QAdPSgHt": "medium",
+    "ca_zmzjJCMH": "medium"
+   },
+   "note": "寓言二则、画杨桃、小马过河"
+  },
+  "pep-chinese-2025-g2b-u6": {
+   "keep": {
+    "ca_9g4v9s8z": "high",
+    "ca_ZNwKmDYZ": "medium",
+    "ca_zmzjJCMH": "low",
+    "ca_YpkdcP6p": "high"
+   },
+   "note": "古诗二首的《绝句》经核对课文页是杜甫「两个黄鹂鸣翠柳」；《晓出净慈寺送林子方》按篇目对上"
+  },
+  "pep-chinese-2025-g2b-u7": {
+   "keep": {
+    "ca_J2438suE": "high",
+    "ca_QAdPSgHt": "medium",
+    "ca_zmzjJCMH": "medium"
+   },
+   "note": "童话：大象的耳朵、蜘蛛开店、青蛙卖泥塘、小毛虫"
+  },
+  "pep-chinese-2025-g2b-u8": {
+   "keep": {
+    "ca_J2438suE": "high",
+    "ca_fVQck8fm": "medium",
+    "ca_zmzjJCMH": "medium"
+   },
+   "note": "神话传说：羿射九日、黄帝的传说、大禹治水"
+  },
+  "pep-chinese-2025-g3a-u1": {
+   "keep": {
+    "ca_q6FLBRxx": "high",
+    "ca_hyYPrfhQ": "medium",
+    "ca_TbfL76Pw": "medium",
+    "ca_afU5P5S6": "low"
+   },
+   "note": "要素：关注有新鲜感的词语和句子；体会习作的乐趣"
+  },
+  "pep-chinese-2025-g3a-u2": {
+   "keep": {
+    "ca_uWHkrTWD": "high",
+    "ca_yYX8TwpK": "high",
+    "ca_M7d6v5kv": "high",
+    "ca_TbfL76Pw": "high",
+    "ca_CJHAqdMm": "medium",
+    "ca_FkHRkmq9": "medium"
+   },
+   "note": "要素：运用多种方法理解难懂的词语；学写日记"
+  },
+  "pep-chinese-2025-g3a-u3": {
+   "keep": {
+    "ca_5UqVGynh": "high",
+    "ca_xehZrK7R": "medium",
+    "ca_5VMPUPS4": "low"
+   },
+   "note": "阅读策略单元（预测）：续编故事有对应能力点",
+   "gap": "「预测」这一阅读策略没有专门能力点"
+  },
+  "pep-chinese-2025-g3a-u4": {
+   "keep": {
+    "ca_5UqVGynh": "high",
+    "ca_xehZrK7R": "medium",
+    "ca_jutkAKe4": "medium",
+    "ca_tMsBEGef": "low"
+   },
+   "note": "要素：感受童话丰富的想象；试着自己编童话"
+  },
+  "pep-chinese-2025-g3a-u5": {
+   "keep": {
+    "ca_hyYPrfhQ": "high",
+    "ca_CJHAqdMm": "medium",
+    "ca_afU5P5S6": "low"
+   },
+   "note": "习作单元（观察）"
+  },
+  "pep-chinese-2025-g3a-u6": {
+   "keep": {
+    "ca_TbfL76Pw": "high",
+    "ca_hyYPrfhQ": "medium",
+    "ca_q6FLBRxx": "low"
+   },
+   "note": "要素：借助关键语句理解一段话；围绕一个意思把一段话写清楚"
+  },
+  "pep-chinese-2025-g3a-u7": {
+   "keep": {
+    "ca_R9wnw6Zi": "high",
+    "ca_fHRby6vD": "high",
+    "ca_n27yfMeg": "high",
+    "ca_TbfL76Pw": "medium",
+    "ca_q6FLBRxx": "medium",
+    "ca_ybVrqvEj": "medium"
+   },
+   "note": "古诗《鹿柴》《望天门山》《饮湖上初晴后雨》按篇目对上背诵"
+  },
+  "pep-chinese-2025-g3a-u8": {
+   "keep": {
+    "ca_QmDe7iVU": "high",
+    "ca_dzBy3RLd": "medium",
+    "ca_CJHAqdMm": "medium",
+    "ca_tMsBEGef": "low"
+   },
+   "note": "要素：带着问题默读；学写一件简单的事"
+  },
+  "pep-chinese-2025-g3b-u1": {
+   "keep": {
+    "ca_nFL97czj": "high",
+    "ca_xZ5xiFhC": "high",
+    "ca_ZU8uySRP": "high",
+    "ca_TbfL76Pw": "medium",
+    "ca_hyYPrfhQ": "high"
+   },
+   "note": "《绝句》经核对课文页是杜甫「迟日江山丽」；《惠崇春江晚景》《三衢道中》按篇目对上"
+  },
+  "pep-chinese-2025-g3b-u2": {
+   "keep": {
+    "ca_5VMPUPS4": "medium",
+    "ca_tMsBEGef": "medium",
+    "ca_wn42zV7E": "medium"
+   },
+   "note": "寓言单元；快乐读书吧「小故事大道理」"
+  },
+  "pep-chinese-2025-g3b-u3": {
+   "keep": {
+    "ca_TbfL76Pw": "high",
+    "ca_5VMPUPS4": "medium",
+    "ca_CJHAqdMm": "medium",
+    "ca_afU5P5S6": "low"
+   },
+   "note": "要素：借助关键语句概括一段话的大意；把实验过程写清楚"
+  },
+  "pep-chinese-2025-g3b-u4": {
+   "keep": {
+    "ca_7pAPgmHY": "high",
+    "ca_CycMq75h": "high",
+    "ca_LF8X7qGv": "high",
+    "ca_TbfL76Pw": "medium",
+    "ca_CJHAqdMm": "medium",
+    "ca_4QuHmnJb": "low"
+   },
+   "note": "古诗《元日》《清明》《九月九日忆山东兄弟》按篇目对上；专题学习活动「中华传统节日」"
+  },
+  "pep-chinese-2025-g3b-u5": {
+   "keep": {
+    "ca_xehZrK7R": "high",
+    "ca_5UqVGynh": "medium",
+    "ca_hyYPrfhQ": "medium"
+   },
+   "note": "习作单元（想象）"
+  },
+  "pep-chinese-2025-g3b-u6": {
+   "keep": {
+    "ca_TbfL76Pw": "high",
+    "ca_CJHAqdMm": "medium",
+    "ca_wn42zV7E": "low"
+   },
+   "note": "要素：运用多种方法理解难懂的句子；写出身边人的特点"
+  },
+  "pep-chinese-2025-g3b-u7": {
+   "keep": {
+    "ca_hyYPrfhQ": "medium",
+    "ca_TbfL76Pw": "medium",
+    "ca_ybVrqvEj": "low"
+   },
+   "note": "要素：了解景物的特点；整合信息介绍一种事物",
+   "gap": "「整合信息」在第二学段没有专门能力点"
+  },
+  "pep-chinese-2025-g3b-u8": {
+   "keep": {
+    "ca_5VMPUPS4": "high",
+    "ca_tMsBEGef": "high",
+    "ca_5UqVGynh": "high",
+    "ca_xehZrK7R": "medium"
+   },
+   "note": "要素：复述故事；尝试编童话故事"
+  },
+  "pep-chinese-2026-g4a-u1": {
+   "keep": {
+    "ca_TbfL76Pw": "medium",
+    "ca_ybVrqvEj": "medium",
+    "ca_CJHAqdMm": "medium",
+    "ca_hyYPrfhQ": "medium"
+   },
+   "note": "要素：边读边想象画面；写清推荐理由"
+  },
+  "pep-chinese-2026-g4a-u2": {
+   "keep": {
+    "ca_dzBy3RLd": "high",
+    "ca_5VMPUPS4": "medium",
+    "ca_CJHAqdMm": "medium",
+    "ca_wn42zV7E": "low"
+   },
+   "note": "阅读策略单元（提问）"
+  },
+  "pep-chinese-2026-g4a-u3": {
+   "keep": {
+    "ca_rxn3fpnH": "high",
+    "ca_hyYPrfhQ": "high",
+    "ca_TbfL76Pw": "medium",
+    "ca_CJHAqdMm": "medium"
+   },
+   "note": "要素：体会准确生动的表达；连续观察写观察日记；古诗《题西林壁》按篇目对上（《暮江吟》《雪梅》不在课标推荐篇目）"
+  },
+  "pep-chinese-2026-g4a-u4": {
+   "keep": {
+    "ca_5VMPUPS4": "high",
+    "ca_tMsBEGef": "high",
+    "ca_wn42zV7E": "medium",
+    "ca_xehZrK7R": "medium"
+   },
+   "note": "神话单元；快乐读书吧「很久很久以前」"
+  },
+  "pep-chinese-2026-g4a-u5": {
+   "keep": {
+    "ca_CJHAqdMm": "high",
+    "ca_afU5P5S6": "medium"
+   },
+   "note": "习作单元（把事情写清楚）"
+  },
+  "pep-chinese-2026-g4a-u6": {
+   "keep": {
+    "ca_5VMPUPS4": "medium",
+    "ca_TbfL76Pw": "medium",
+    "ca_ybVrqvEj": "medium",
+    "ca_4QuHmnJb": "low"
+   },
+   "note": "要素：借助关键语句把握主要内容；介绍一项世界文化遗产"
+  },
+  "pep-chinese-2026-g4a-u7": {
+   "keep": {
+    "ca_TbfL76Pw": "medium",
+    "ca_dzBy3RLd": "medium",
+    "ca_CJHAqdMm": "medium"
+   },
+   "note": "要素：一边读一边作批注；写出自己的感受",
+   "gap": "「批注」没有专门能力点"
+  },
+  "pep-chinese-2026-g4a-u8": {
+   "keep": {
+    "ca_9fXhnhbr": "high",
+    "ca_DSUkWvC5": "high",
+    "ca_JUg7YGnD": "high",
+    "ca_tMsBEGef": "high",
+    "ca_5VMPUPS4": "medium"
+   },
+   "note": "《凉州词》经核对课文页是王翰「葡萄美酒夜光杯」；《出塞》《夏日绝句》按篇目对上；学写书信",
+   "gap": "「书信」格式没有专门能力点"
+  },
+  "pep-chinese-legacy-g4b-u1": {
+   "keep": {
+    "ca_VKmSZRtX": "high",
+    "ca_TbfL76Pw": "high",
+    "ca_CJHAqdMm": "medium"
+   },
+   "note": "《四时田园杂兴（其二十五）》经核对课文页是「梅子金黄杏子肥」"
+  },
+  "pep-chinese-legacy-g4b-u2": {
+   "keep": {
+    "ca_dzBy3RLd": "high",
+    "ca_xehZrK7R": "medium",
+    "ca_5VMPUPS4": "low"
+   },
+   "note": "要素：提出不懂的问题并试着解决；写想发明的东西；快乐读书吧「探索科学的奥秘」"
+  },
+  "pep-chinese-legacy-g4b-u3": {
+   "keep": {
+    "ca_FkHRkmq9": "medium",
+    "ca_4QuHmnJb": "medium",
+    "ca_TbfL76Pw": "low"
+   },
+   "note": "现代诗单元（综合性学习「轻叩诗歌大门」）",
+   "gap": "现代诗的特点、收集整理资料在第二学段没有专门能力点"
+  },
+  "pep-chinese-legacy-g4b-u4": {
+   "keep": {
+    "ca_hyYPrfhQ": "high",
+    "ca_TbfL76Pw": "medium",
+    "ca_CJHAqdMm": "medium"
+   },
+   "note": "要素：体会作家对动物的感情；写出动物特点"
+  },
+  "pep-chinese-legacy-g4b-u5": {
+   "keep": {
+    "ca_afU5P5S6": "medium",
+    "ca_hyYPrfhQ": "medium",
+    "ca_CJHAqdMm": "medium"
+   },
+   "note": "习作单元（按游览顺序写景）"
+  },
+  "pep-chinese-legacy-g4b-u6": {
+   "keep": {
+    "ca_5VMPUPS4": "high",
+    "ca_tMsBEGef": "high",
+    "ca_Ehwr5KJ5": "high",
+    "ca_UVqyCg9r": "high",
+    "ca_CJHAqdMm": "medium"
+   },
+   "note": "《小英雄雨来（节选）》在本单元；要素：把握长文章的主要内容"
+  },
+  "pep-chinese-legacy-g4b-u7": {
+   "keep": {
+    "ca_VgYFACay": "high",
+    "ca_XLNBfimf": "high",
+    "ca_tC4V96pn": "high",
+    "ca_wn42zV7E": "high",
+    "ca_CJHAqdMm": "low"
+   },
+   "note": "古诗《芙蓉楼送辛渐》《塞下曲》（经核对是卢纶「月黑雁飞高」）《墨梅》按篇目对上"
+  },
+  "pep-chinese-legacy-g4b-u8": {
+   "keep": {
+    "ca_5UqVGynh": "high",
+    "ca_jutkAKe4": "medium",
+    "ca_xehZrK7R": "medium"
+   },
+   "note": "童话单元"
+  },
+  "pep-chinese-2026-g5a-u1": {
+   "keep": {
+    "ca_YPNFeDDM": "medium",
+    "ca_sdP5RiWr": "medium"
+   },
+   "note": "要素：借助具体事物表达思想感情；写心爱之物",
+   "gap": "「借物抒情」没有专门能力点"
+  },
+  "pep-chinese-2026-g5a-u2": {
+   "keep": {
+    "ca_YPNFeDDM": "medium"
+   },
+   "note": "阅读策略单元（提高阅读速度）",
+   "gap": "第三学段没有「阅读速度」能力点（第四学段才有略读、浏览）"
+  },
+  "pep-chinese-2026-g5a-u3": {
+   "keep": {
+    "ca_wfwq5QCr": "low"
+   },
+   "note": "民间故事；要素：创造性复述、新编故事",
+   "gap": "第三学段没有「复述」「创造性复述」能力点"
+  },
+  "pep-chinese-2026-g5a-u4": {
+   "keep": {
+    "ca_C3vBNUCc": "high",
+    "ca_HdffWpqH": "high",
+    "ca_yZQfkeWm": "high"
+   },
+   "note": "《己亥杂诗》经核对是「九州生气恃风雷」；《示儿》《题临安邸》按篇目对上；要素：结合资料体会感情、列提纲",
+   "gap": "「列提纲」没有专门能力点"
+  },
+  "pep-chinese-2026-g5a-u5": {
+   "keep": {
+    "ca_MbHhC0ud": "high",
+    "ca_ndCKv0OV": "high",
+    "ca_fMUBhyHN": "medium"
+   },
+   "note": "习作单元（说明文）"
+  },
+  "pep-chinese-2026-g5a-u6": {
+   "keep": {
+    "ca_JEJnDMSm": "high",
+    "ca_YPNFeDDM": "medium",
+    "ca_sdP5RiWr": "medium"
+   },
+   "note": "要素：体会细节描写中的情感"
+  },
+  "pep-chinese-2026-g5a-u7": {
+   "keep": {
+    "ca_8SAn6ABJ": "high",
+    "ca_GMgMJU3s": "high",
+    "ca_kbzQXaJB": "medium",
+    "ca_YPNFeDDM": "low"
+   },
+   "note": "古诗《枫桥夜泊》《早春呈水部张十八员外》按篇目对上（《山居秋暝》不在课标推荐篇目）"
+  },
+  "pep-chinese-2026-g5a-u8": {
+   "keep": {
+    "ca_MbHhC0ud": "medium",
+    "ca_2PSeTyQj": "low",
+    "ca_kbzQXaJB": "low"
+   },
+   "note": "要素：梳理信息把握要点；分段表述突出重点"
+  },
+  "pep-chinese-legacy-g5b-u1": {
+   "keep": {
+    "ca_f4yX4K4z": "high",
+    "ca_YPNFeDDM": "medium",
+    "ca_JEJnDMSm": "low"
+   },
+   "note": "《四时田园杂兴（其三十一）》经核对是「昼出耘田夜绩麻」；要素：把重点部分写具体"
+  },
+  "pep-chinese-legacy-g5b-u2": {
+   "keep": {
+    "ca_yZQfkeWm": "medium"
+   },
+   "note": "古典名著单元；快乐读书吧「读古典名著，品百味人生」",
+   "gap": "「阅读古典名著的方法」「读后感」在第三学段没有专门能力点"
+  },
+  "pep-chinese-legacy-g5b-u3": {
+   "keep": {
+    "ca_88cN56V3": "high",
+    "ca_aubUqili": "high",
+    "ca_QQVrIxV7": "medium",
+    "ca_k5uXb2rL": "medium",
+    "ca_wBxzhYwH": "medium",
+    "ca_gXUXxExK": "low"
+   },
+   "note": "综合性学习「遨游汉字王国」"
+  },
+  "pep-chinese-legacy-g5b-u4": {
+   "keep": {
+    "ca_kRPh3WWN": "high",
+    "ca_JEJnDMSm": "high",
+    "ca_YPNFeDDM": "medium",
+    "ca_yZQfkeWm": "medium"
+   },
+   "note": "古诗《秋夜将晓出篱门迎凉有感》按篇目对上（《从军行》《闻官军收河南河北》不在课标推荐篇目）"
+  },
+  "pep-chinese-legacy-g5b-u5": {
+   "keep": {
+    "ca_JEJnDMSm": "high",
+    "ca_YPNFeDDM": "high"
+   },
+   "note": "习作单元（人物描写）"
+  },
+  "pep-chinese-legacy-g5b-u6": {
+   "keep": {
+    "ca_yZQfkeWm": "low",
+    "ca_wfwq5QCr": "low"
+   },
+   "note": "要素：了解人物的思维过程；根据情境编故事",
+   "gap": "「思维过程」没有专门能力点"
+  },
+  "pep-chinese-legacy-g5b-u7": {
+   "keep": {
+    "ca_ndCKv0OV": "medium",
+    "ca_kbzQXaJB": "medium",
+    "ca_gXUXxExK": "low"
+   },
+   "note": "要素：静态描写与动态描写；介绍一个地方"
+  },
+  "pep-chinese-legacy-g5b-u8": {
+   "keep": {
+    "ca_kbzQXaJB": "medium"
+   },
+   "note": "要素：感受风趣的语言；看漫画写想法",
+   "gap": "「风趣幽默的语言」没有专门能力点"
+  },
+  "pep-chinese-2026-g6a-u1": {
+   "keep": {
+    "ca_ChwMbhgt": "high",
+    "ca_wfwq5QCr": "medium",
+    "ca_kbzQXaJB": "low"
+   },
+   "note": "古诗《六月二十七日望湖楼醉书》按篇目对上；要素：从所读的内容想开去",
+   "gap": "「联想、想开去」在第三学段没有专门能力点"
+  },
+  "pep-chinese-2026-g6a-u2": {
+   "keep": {
+    "ca_JEJnDMSm": "medium",
+    "ca_YPNFeDDM": "medium",
+    "ca_sdP5RiWr": "medium"
+   },
+   "note": "要素：点面结合写场面；口语交际「演讲」",
+   "gap": "「点面结合」没有专门能力点"
+  },
+  "pep-chinese-2026-g6a-u3": {
+   "keep": {
+    "ca_2PSeTyQj": "medium",
+    "ca_MbHhC0ud": "medium"
+   },
+   "note": "阅读策略单元（有目的地阅读）"
+  },
+  "pep-chinese-2026-g6a-u4": {
+   "keep": {
+    "ca_yZQfkeWm": "medium",
+    "ca_JEJnDMSm": "low",
+    "ca_sdP5RiWr": "low"
+   },
+   "note": "小说单元；快乐读书吧「笑与泪，经历与成长」",
+   "gap": "小说的情节、环境在第三学段没有专门能力点"
+  },
+  "pep-chinese-2026-g6a-u5": {
+   "keep": {
+    "ca_kbzQXaJB": "medium"
+   },
+   "note": "习作单元（围绕中心意思写）",
+   "gap": "「围绕中心意思写、选材」没有专门能力点"
+  },
+  "pep-chinese-2026-g6a-u6": {
+   "keep": {
+    "ca_b3zGifWs": "high",
+    "ca_bt57QKdS": "high",
+    "ca_eN25zcF8": "high",
+    "ca_sdP5RiWr": "medium",
+    "ca_2PSeTyQj": "low"
+   },
+   "note": "古诗《浪淘沙（其一）》《江南春》《书湖阴先生壁》按篇目对上；学写倡议书"
+  },
+  "pep-chinese-2026-g6a-u7": {
+   "keep": {
+    "ca_wfwq5QCr": "high",
+    "ca_MbHhC0ud": "low"
+   },
+   "note": "要素：把握主要内容；写科幻故事"
+  },
+  "pep-chinese-2026-g6a-u8": {
+   "keep": {
+    "ca_yZQfkeWm": "high",
+    "ca_YPNFeDDM": "low"
+   },
+   "note": "鲁迅单元：借助相关资料理解课文"
+  },
+  "pep-chinese-legacy-g6b-u1": {
+   "keep": {
+    "ca_YPNFeDDM": "medium",
+    "ca_JEJnDMSm": "low"
+   },
+   "note": "要素：分清主次、详写主要部分",
+   "gap": "「详略」在第三学段没有专门能力点"
+  },
+  "pep-chinese-legacy-g6b-u2": {
+   "keep": {
+    "ca_yZQfkeWm": "medium",
+    "ca_sdP5RiWr": "medium",
+    "ca_MbHhC0ud": "low"
+   },
+   "note": "外国名著单元：作品梗概",
+   "gap": "「作品梗概」没有专门能力点"
+  },
+  "pep-chinese-legacy-g6b-u3": {
+   "keep": {
+    "ca_YPNFeDDM": "medium",
+    "ca_JEJnDMSm": "low"
+   },
+   "note": "习作单元（表达真情实感）"
+  },
+  "pep-chinese-legacy-g6b-u4": {
+   "keep": {
+    "ca_BcTHeLnW": "high",
+    "ca_Q5KrrgZT": "high",
+    "ca_yZQfkeWm": "high",
+    "ca_JEJnDMSm": "medium",
+    "ca_QQVrIxV7": "medium",
+    "ca_88cN56V3": "medium"
+   },
+   "note": "古诗《石灰吟》《竹石》按篇目对上（《马诗》不在课标推荐篇目）；综合性学习「奋斗的历程」"
+  },
+  "pep-chinese-legacy-g6b-u5": {
+   "keep": {
+    "ca_wfwq5QCr": "high",
+    "ca_sdP5RiWr": "medium",
+    "ca_2PSeTyQj": "low"
+   },
+   "note": "要素：用具体事例说明观点；写科幻故事；口语交际「辩论」"
+  },
+  "pep-chinese-legacy-g6b-u6": {
+   "keep": {
+    "ca_QQVrIxV7": "high",
+    "ca_88cN56V3": "medium",
+    "ca_aubUqili": "medium",
+    "ca_gXUXxExK": "medium",
+    "ca_mcMv8ynW": "low"
+   },
+   "note": "综合性学习「难忘小学生活」"
+  },
+  "pep-chinese-legacy-g6b-x1": {
+   "keep": {
+    "ca_8SAn6ABJ": "high",
+    "ca_CUtjtvra": "high",
+    "ca_JVNBPmGc": "high",
+    "ca_bwqYc2NY": "high",
+    "ca_c8wyFmbR": "high",
+    "ca_qbVs4xQw": "high"
+   },
+   "note": "古诗词诵读 10 首，6 首按篇目对上背诵"
+  },
+  "pep-chinese-2024-g7a-u1": {
+   "keep": {
+    "ca_Q3hQzc9u": "high",
+    "ca_TAnn8mKy": "high",
+    "ca_aJWhWtey": "high",
+    "ca_gndVJAg9": "high",
+    "ca_DKSfFXti": "high",
+    "ca_e3hj0G3O": "medium",
+    "ca_umwh88EP": "medium"
+   },
+   "note": "要素：朗读，体会修辞；古代诗歌四首全部按篇目对上"
+  },
+  "pep-chinese-2024-g7a-u2": {
+   "keep": {
+    "ca_DKSfFXti": "high",
+    "ca_TSILelvD": "medium",
+    "ca_aqianqex": "low"
+   },
+   "note": "要素：通过朗读体会情感"
+  },
+  "pep-chinese-2024-g7a-u3": {
+   "keep": {
+    "ca_bcFGLLQH": "high",
+    "ca_63WQf5pd": "medium",
+    "ca_hhpy4KUa": "medium"
+   },
+   "note": "要素：默读，把握文章中心和主要内容；《论语》十二章按篇目对上"
+  },
+  "pep-chinese-2024-g7a-x1": {
+   "keep": {
+    "ca_pV6oK7k2": "high",
+    "ca_ZrSbtGS6": "high",
+    "ca_b4VQQPpD": "medium",
+    "ca_vMXiLmzt": "medium"
+   },
+   "note": "整本书阅读《朝花夕拾》：精读、略读、浏览"
+  },
+  "pep-chinese-2024-g7a-x2": {
+   "keep": {},
+   "note": "课外古诗词诵读：峨眉山月歌、江南逢李龟年、行军九日思长安故园、夜上受降城闻笛",
+   "gap": "四首都不在课标 7–9 年级背诵推荐篇目，没有对应能力点"
+  },
+  "pep-chinese-2024-g7a-u4": {
+   "keep": {
+    "ca_63WQf5pd": "high",
+    "ca_FP8BngRb": "low"
+   },
+   "note": "要素：默读，勾画标注，理清作者思路"
+  },
+  "pep-chinese-2024-g7a-u5": {
+   "keep": {
+    "ca_FP8BngRb": "medium",
+    "ca_DKSfFXti": "medium",
+    "ca_WVk3SK7E": "low"
+   },
+   "note": "活动·探究（人与动物）"
+  },
+  "pep-chinese-2024-g7a-u6": {
+   "keep": {
+    "ca_TdvcnyDb": "high",
+    "ca_ZrSbtGS6": "medium",
+    "ca_N6kuHVHw": "medium"
+   },
+   "note": "要素：联想想象；提高阅读速度"
+  },
+  "pep-chinese-2024-g7a-x3": {
+   "keep": {
+    "ca_pV6oK7k2": "high"
+   },
+   "note": "整本书阅读《西游记》"
+  },
+  "pep-chinese-2024-g7a-x4": {
+   "keep": {
+    "ca_MFKHMfie": "high"
+   },
+   "note": "《夜雨寄北》按篇目对上，其余三首不在课标推荐篇目"
+  },
+  "pep-chinese-2024-g7b-u1": {
+   "keep": {
+    "ca_DKSfFXti": "high",
+    "ca_sQszGrR4": "medium",
+    "ca_63WQf5pd": "low"
+   },
+   "note": "要素：精读，把握人物特点"
+  },
+  "pep-chinese-2024-g7b-u2": {
+   "keep": {
+    "ca_fEfUTKw6": "high",
+    "ca_DKSfFXti": "high",
+    "ca_CS4zA2qi": "low"
+   },
+   "note": "《木兰诗》即课标篇目《木兰辞》；要素：精读，学习作批注"
+  },
+  "pep-chinese-2024-g7b-u3": {
+   "keep": {
+    "ca_DKSfFXti": "medium",
+    "ca_uEOIgP8e": "medium",
+    "ca_pbRBNCGi": "medium"
+   },
+   "note": "要素：熟读精思，从详略安排等把握文章特点"
+  },
+  "pep-chinese-2024-g7b-x1": {
+   "keep": {
+    "ca_pV6oK7k2": "high"
+   },
+   "note": "整本书阅读《骆驼祥子》"
+  },
+  "pep-chinese-2024-g7b-x2": {
+   "keep": {},
+   "note": "课外古诗词诵读：竹里馆、春夜洛城闻笛、逢入京使、晚春",
+   "gap": "四首都不在课标 7–9 年级背诵推荐篇目"
+  },
+  "pep-chinese-2024-g7b-u4": {
+   "keep": {
+    "ca_87k7P2J8": "high",
+    "ca_fHXH8Xp5": "high",
+    "ca_b4VQQPpD": "high",
+    "ca_ZrSbtGS6": "high"
+   },
+   "note": "要素：略读；《陋室铭》《爱莲说》按篇目对上"
+  },
+  "pep-chinese-2024-g7b-u5": {
+   "keep": {
+    "ca_XqUqbaVt": "high",
+    "ca_chTK3J5d": "high",
+    "ca_f2cVhYLQ": "high",
+    "ca_tBKyLEwb": "high",
+    "ca_BPEV5b3j": "high",
+    "ca_DKSfFXti": "medium",
+    "ca_FP8BngRb": "low"
+   },
+   "note": "《己亥杂诗（其五）》经核对是「浩荡离愁白日斜」；古代诗歌五首全部按篇目对上"
+  },
+  "pep-chinese-2024-g7b-x3": {
+   "keep": {
+    "ca_pV6oK7k2": "high"
+   },
+   "note": "整本书阅读《钢铁是怎样炼成的》"
+  },
+  "pep-chinese-2024-g7b-u6": {
+   "keep": {
+    "ca_q9hNbyTA": "high",
+    "ca_ZDWEZbq6": "medium",
+    "ca_guSTydlN": "medium",
+    "ca_eNn2EZFk": "medium"
+   },
+   "note": "活动·探究（科学探索）：搜集与整理、表达与呈现"
+  },
+  "pep-chinese-2024-g7b-x4": {
+   "keep": {
+    "ca_mYQ3fyAH": "high"
+   },
+   "note": "《泊秦淮》按篇目对上"
+  },
+  "pep-chinese-2025-g8a-u1": {
+   "keep": {
+    "ca_ZDWEZbq6": "high",
+    "ca_mnKVG93w": "medium",
+    "ca_6kLb5kYy": "medium",
+    "ca_q9hNbyTA": "medium"
+   },
+   "note": "活动·探究（新闻）"
+  },
+  "pep-chinese-2025-g8a-u2": {
+   "keep": {
+    "ca_DKSfFXti": "medium",
+    "ca_N6kuHVHw": "medium",
+    "ca_63WQf5pd": "low"
+   },
+   "note": "回忆性散文与传记",
+   "gap": "「传记」文体没有专门能力点"
+  },
+  "pep-chinese-2025-g8a-x1": {
+   "keep": {
+    "ca_0PmQ3XrM": "high",
+    "ca_7HRfRGPQ": "high",
+    "ca_BJiThwjS": "medium",
+    "ca_P9gPDTGW": "medium"
+   },
+   "note": "整本书阅读《红星照耀中国》"
+  },
+  "pep-chinese-2025-g8a-u3": {
+   "keep": {
+    "ca_3EJLK7ev": "high",
+    "ca_3VuJ3cDF": "high",
+    "ca_CLQEU3EA": "high",
+    "ca_fapAYnyW": "high",
+    "ca_paZgBwTD": "high",
+    "ca_uA2Jzmyw": "high",
+    "ca_e3hj0G3O": "medium",
+    "ca_CS4zA2qi": "low"
+   },
+   "note": "山水古诗文：《三峡》《答谢中书书》《记承天寺夜游》《黄鹤楼》《使至塞上》《钱塘湖春行》按篇目对上"
+  },
+  "pep-chinese-2025-g8a-x2": {
+   "keep": {},
+   "note": "课外古诗词诵读：庭中有奇树、龟虽寿、赠从弟（其二）、梁甫行",
+   "gap": "四首都不在课标 7–9 年级背诵推荐篇目"
+  },
+  "pep-chinese-2025-g8a-u4": {
+   "keep": {
+    "ca_DKSfFXti": "high",
+    "ca_umwh88EP": "medium",
+    "ca_FP8BngRb": "low"
+   },
+   "note": "散文单元"
+  },
+  "pep-chinese-2025-g8a-x3": {
+   "keep": {
+    "ca_0PmQ3XrM": "high",
+    "ca_7HRfRGPQ": "high",
+    "ca_BJiThwjS": "medium",
+    "ca_P9gPDTGW": "medium"
+   },
+   "note": "整本书阅读《红岩》"
+  },
+  "pep-chinese-2025-g8a-u5": {
+   "keep": {
+    "ca_eqGZSd3m": "medium",
+    "ca_63WQf5pd": "medium"
+   },
+   "note": "说明性文章：要素是提取整合信息、把握说明对象的特征",
+   "gap": "「说明方法」「说明对象的特征」在第四学段没有专门能力点"
+  },
+  "pep-chinese-2025-g8a-u6": {
+   "keep": {
+    "ca_9aiY5CR9": "high",
+    "ca_UDi3UMZC": "high",
+    "ca_UmwGpQeD": "high",
+    "ca_XuC5p4fQ": "high",
+    "ca_v3vWaTUw": "high",
+    "ca_tWqKrVjJ": "medium",
+    "ca_CS4zA2qi": "medium",
+    "ca_e3hj0G3O": "low"
+   },
+   "note": "《孟子》三章含课标《孟子》三则中的两则（得道多助、生于忧患）；诗词五首全部按篇目对上"
+  },
+  "pep-chinese-2025-g8a-x4": {
+   "keep": {
+    "ca_GE5Kkawp": "high"
+   },
+   "note": "《浣溪沙（一曲新词酒一杯）》按篇目对上；《相见欢（金陵城上西楼）》是朱敦儒作，课标的《相见欢》是李煜「无言独上西楼」，不对上"
+  },
+  "pep-chinese-2025-g8b-u1": {
+   "keep": {
+    "ca_DKSfFXti": "high",
+    "ca_e3hj0G3O": "medium",
+    "ca_umwh88EP": "medium"
+   },
+   "note": "民间文化单元"
+  },
+  "pep-chinese-2025-g8b-u2": {
+   "keep": {
+    "ca_eqGZSd3m": "medium",
+    "ca_ipAFj2JC": "medium",
+    "ca_63WQf5pd": "medium",
+    "ca_6kLb5kYy": "low"
+   },
+   "note": "事理说明文"
+  },
+  "pep-chinese-2025-g8b-u3": {
+   "keep": {
+    "ca_5n9FVTUA": "high",
+    "ca_A5Zgdfca": "high",
+    "ca_JEdVdFZp": "high",
+    "ca_MrgbXzPJ": "high",
+    "ca_e3hj0G3O": "medium"
+   },
+   "note": "《桃花源记》《小石潭记》《关雎》《蒹葭》按篇目对上"
+  },
+  "pep-chinese-2025-g8b-x1": {
+   "keep": {},
+   "note": "整本书阅读《经典常谈》（怎样读知识性作品）",
+   "gap": "「知识性作品阅读」没有专门能力点"
+  },
+  "pep-chinese-2025-g8b-x2": {
+   "keep": {
+    "ca_k6D3pjzf": "high"
+   },
+   "note": "《送杜少府之任蜀州》按篇目对上"
+  },
+  "pep-chinese-2025-g8b-u4": {
+   "keep": {
+    "ca_mNUbTAWd": "medium",
+    "ca_uEOIgP8e": "medium",
+    "ca_hqaAnBWy": "low"
+   },
+   "note": "活动·探究（演讲）",
+   "gap": "「演讲」没有专门能力点"
+  },
+  "pep-chinese-2025-g8b-u5": {
+   "keep": {
+    "ca_DKSfFXti": "medium",
+    "ca_5vWXdeJP": "medium",
+    "ca_63WQf5pd": "medium"
+   },
+   "note": "游记单元"
+  },
+  "pep-chinese-2025-g8b-x3": {
+   "keep": {},
+   "note": "整本书阅读《昆虫记》",
+   "gap": "能力点的名著清单不含《昆虫记》"
+  },
+  "pep-chinese-2025-g8b-u6": {
+   "keep": {
+    "ca_BPxiCT6u": "high",
+    "ca_mUqyJpCc": "high",
+    "ca_KrHUxigu": "high",
+    "ca_y5XznxWt": "high",
+    "ca_kPNnkpXk": "high",
+    "ca_e3hj0G3O": "medium"
+   },
+   "note": "《庄子》二则含「北冥有鱼」、《礼记》二则含「虽有嘉肴」、《马说》即课标《杂说》（四）；《茅屋为秋风所破歌》《卖炭翁》按篇目对上"
+  },
+  "pep-chinese-2025-g8b-x4": {
+   "keep": {},
+   "note": "课外古诗词诵读：题破山寺后禅院、送友人、卜算子·黄州定慧院寓居作、卜算子·咏梅",
+   "gap": "四首都不在课标 7–9 年级背诵推荐篇目"
+  },
+  "pep-chinese-2026-g9a-u1": {
+   "keep": {
+    "ca_DKSfFXti": "high",
+    "ca_TSILelvD": "medium",
+    "ca_TdvcnyDb": "low"
+   },
+   "note": "活动·探究（诗歌鉴赏、朗诵、创作）"
+  },
+  "pep-chinese-2026-g9a-u2": {
+   "keep": {
+    "ca_mNUbTAWd": "high",
+    "ca_ZR9h6Ecy": "high",
+    "ca_DGQ5e238": "high",
+    "ca_zWTWJPum": "medium",
+    "ca_mnKVG93w": "medium"
+   },
+   "note": "议论性文章"
+  },
+  "pep-chinese-2026-g9a-u3": {
+   "keep": {
+    "ca_FYvSKXvp": "high",
+    "ca_TtTiEn6S": "high",
+    "ca_Zm3rzWaU": "high",
+    "ca_azGJ9Rzb": "high",
+    "ca_f9zypFFt": "high",
+    "ca_g4UF2CkY": "high",
+    "ca_e3hj0G3O": "medium",
+    "ca_CS4zA2qi": "medium"
+   },
+   "note": "《岳阳楼记》《醉翁亭记》《湖心亭看雪》及诗词三首全部按篇目对上"
+  },
+  "pep-chinese-2026-g9a-x1": {
+   "keep": {},
+   "note": "课外古诗词诵读：月夜忆舍弟、长沙过贾谊宅、左迁至蓝关示侄孙湘、商山早行",
+   "gap": "四首都不在课标 7–9 年级背诵推荐篇目"
+  },
+  "pep-chinese-2026-g9a-u4": {
+   "keep": {
+    "ca_sQszGrR4": "medium",
+    "ca_N6kuHVHw": "medium",
+    "ca_DKSfFXti": "medium",
+    "ca_TSILelvD": "low"
+   },
+   "note": "小说单元"
+  },
+  "pep-chinese-2026-g9a-x2": {
+   "keep": {},
+   "note": "整本书阅读《简·爱》",
+   "gap": "能力点的名著清单不含《简·爱》"
+  },
+  "pep-chinese-2026-g9a-u5": {
+   "keep": {
+    "ca_mNUbTAWd": "high",
+    "ca_ZR9h6Ecy": "medium",
+    "ca_ipAFj2JC": "medium",
+    "ca_zWTWJPum": "medium"
+   },
+   "note": "议论性文章"
+  },
+  "pep-chinese-2026-g9a-u6": {
+   "keep": {
+    "ca_2gLQnx4R": "high",
+    "ca_66nzAXSf": "high",
+    "ca_DgAc5uYU": "high",
+    "ca_RNg8Zd4f": "high",
+    "ca_bb23aBbB": "high",
+    "ca_cH2dQckN": "high",
+    "ca_d9qC4cMg": "high",
+    "ca_uuGHERWJ": "high",
+    "ca_e3hj0G3O": "medium"
+   },
+   "note": "《曹刿论战》《邹忌讽齐王纳谏》《出师表》及诗词曲五首按篇目对上"
+  },
+  "pep-chinese-2026-g9a-x3": {
+   "keep": {},
+   "note": "整本书阅读《唐诗三百首》",
+   "gap": "「诗歌总集阅读」没有专门能力点"
+  },
+  "pep-chinese-2026-g9a-x4": {
+   "keep": {
+    "ca_2BEkpjJx": "high"
+   },
+   "note": "《无题》经核对是李商隐「相见时难别亦难」，按篇目对上；其余三首不在课标推荐篇目"
+  },
+  "pep-chinese-legacy-g9b-u1": {
+   "keep": {
+    "ca_DKSfFXti": "high",
+    "ca_TSILelvD": "medium"
+   },
+   "note": "诗歌单元"
+  },
+  "pep-chinese-legacy-g9b-u2": {
+   "keep": {
+    "ca_sQszGrR4": "high",
+    "ca_N6kuHVHw": "medium",
+    "ca_DKSfFXti": "medium"
+   },
+   "note": "小说单元"
+  },
+  "pep-chinese-legacy-g9b-u3": {
+   "keep": {
+    "ca_YE4C7faW": "high",
+    "ca_ZCeLBbya": "high",
+    "ca_ffrXJHNQ": "high",
+    "ca_mZrjantn": "high",
+    "ca_tWqKrVjJ": "medium",
+    "ca_wE42d4xF": "high",
+    "ca_e3hj0G3O": "low"
+   },
+   "note": "《鱼我所欲也》是课标《孟子》三则之一；《渔家傲·秋思》即「塞下秋来风景异」；其余按篇目对上"
+  },
+  "pep-chinese-legacy-g9b-x1": {
+   "keep": {},
+   "note": "名著导读《儒林外史》",
+   "gap": "能力点的名著清单不含《儒林外史》"
+  },
+  "pep-chinese-legacy-g9b-x2": {
+   "keep": {},
+   "note": "课外古诗词诵读：定风波、临江仙、太常引、浣溪沙（纳兰性德）",
+   "gap": "四首都不在课标推荐篇目（课标《浣溪沙》是晏殊作）"
+  },
+  "pep-chinese-legacy-g9b-u4": {
+   "keep": {
+    "ca_zWTWJPum": "medium",
+    "ca_FP8BngRb": "medium",
+    "ca_mNUbTAWd": "low"
+   },
+   "note": "读书求知与文艺欣赏"
+  },
+  "pep-chinese-legacy-g9b-u5": {
+   "keep": {
+    "ca_DKSfFXti": "medium",
+    "ca_sQszGrR4": "low"
+   },
+   "note": "活动·探究（戏剧）",
+   "gap": "「戏剧」没有专门能力点"
+  },
+  "pep-chinese-legacy-g9b-u6": {
+   "keep": {
+    "ca_2gLQnx4R": "high",
+    "ca_66nzAXSf": "high",
+    "ca_DgAc5uYU": "high",
+    "ca_RNg8Zd4f": "high",
+    "ca_bb23aBbB": "high",
+    "ca_cH2dQckN": "high",
+    "ca_d9qC4cMg": "high",
+    "ca_uuGHERWJ": "high",
+    "ca_CS4zA2qi": "medium"
+   },
+   "note": "与修订版九上第六单元篇目相同，按篇目对上"
+  },
+  "pep-chinese-legacy-g9b-x3": {
+   "keep": {},
+   "note": "名著导读《简·爱》",
+   "gap": "能力点的名著清单不含《简·爱》"
+  },
+  "pep-chinese-legacy-g9b-x4": {
+   "keep": {},
+   "note": "课外古诗词诵读：南安军、别云间、山坡羊·骊山怀古、朝天子·咏喇叭",
+   "gap": "四首都不在课标推荐篇目"
+  }
+ }
+}
