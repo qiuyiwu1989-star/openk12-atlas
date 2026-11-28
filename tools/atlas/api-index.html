@@ -1,104 +1,725 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-CN" class="oka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>开放接口 · 中国 K12 素养图谱</title>
+<meta name="description" content="OpenK12 Atlas 开发者中心：数据下载、静态 JSON 网络接口、AI 工具接口（MCP）。免密钥，允许跨域。">
+<link rel="canonical" href="https://k12.chaoneng.net/api/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23234d8f'/%3E%3Cg stroke='%23fff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M16 17L9 9.5M16 17l7-7.5M16 17v7'/%3E%3C/g%3E%3Cg fill='%23fff'%3E%3Ccircle cx='9' cy='9.5' r='2.6'/%3E%3Ccircle cx='23' cy='9.5' r='2.6'/%3E%3Ccircle cx='16' cy='24' r='2.6'/%3E%3Ccircle cx='16' cy='17' r='3.4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/oka/oka.css?v=__OKA_V__">
 <style>
-:root{--ink:#1d1d1f;--sub:#5b5b60;--line:#e6e2da;--bg:#faf8f4;--card:#fff;--accent:#c2410c}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
-.w{max-width:980px;margin:0 auto;padding:0 24px}
-header{padding:56px 0 24px}h1{font-size:34px;line-height:1.35;margin:0 0 10px}
-.lede{color:var(--sub);font-size:17px;max-width:40em;margin:0}
-.note{margin:18px 0 0;padding:12px 16px;border-left:3px solid var(--accent);background:#fff7ed;border-radius:0 10px 10px 0;font-size:15px}
-h2{font-size:22px;margin:44px 0 14px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
-.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--sub);font-size:15px}
-code,pre{font:13.5px/1.6 ui-monospace,Menlo,Consolas,monospace}
-pre{background:#1f1f22;color:#f4f4f5;padding:14px 16px;border-radius:12px;overflow:auto;margin:10px 0 0}
-.ep{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px 18px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
-.ep code{color:var(--accent);word-break:break-all}
-#q{width:100%;padding:14px 16px;font-size:17px;border:1px solid var(--line);border-radius:12px;background:#fff}
-#res{margin-top:12px}.hit{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:8px;cursor:pointer}
-.hit:hover{border-color:var(--accent)}.meta{color:var(--sub);font-size:13.5px}
-#detail{margin-top:16px}.pre li{margin:4px 0}.tag{display:inline-block;padding:0 8px;border-radius:999px;font-size:12.5px;border:1px solid var(--line);margin-left:6px;color:var(--sub)}
-.tag.hard{border-color:var(--accent);color:var(--accent)}
-footer{color:var(--sub);font-size:14px;padding:48px 0 64px}
-@media(max-width:760px){.grid{grid-template-columns:1fr}.ep{grid-template-columns:1fr}}
-</style></head><body>
-<header class="w">
- <h1>开放接口</h1>
- <p class="lede">中国 K12 素养图谱把课标逐字拆成能力点，写清楚学到什么程度算会、学之前要先会什么。下面三种取法，任何学校、平台和教育 AI 都可以免费使用。</p>
- <p class="note" id="status">当前为 <b>AI 共创版</b>：由团队与 AI 共同起草和复核，尚未经过教研审定，请勿作为唯一依据。</p>
+/* —— 开发者中心专用：只用 oka 令牌 —— */
+html.oka { scroll-padding-top: calc(var(--oka-header-h) + 64px); }
+.dev-hero { padding: 36px 0 36px; background: var(--oka-surface); border-bottom: 1px solid var(--oka-border); }
+.dev-hero .oka-breadcrumb { margin-bottom: 20px; }
+.dev-hero__grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px; align-items: end; }
+.dev-hero .oka-alert { margin-top: 24px; max-width: 46em; }
+.dev-hero__base { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 20px; font-size: var(--oka-fs-sm); color: var(--oka-text-3); }
+.dev-hero__base .oka-id { height: 32px; font-size: 13.5px; color: var(--oka-text); }
+.stat-ver { font-size: var(--oka-fs-xl) !important; padding-top: 6px; }
+@media (max-width: 860px) { .dev-hero__grid { grid-template-columns: 1fr; gap: 24px; } }
+@media (max-width: 600px) { .dev-hero { padding: 20px 0 28px; } .dev-hero__base .oka-id { font-size: 12px; } }
+
+.jump { position: sticky; top: var(--oka-header-h); z-index: 30; background: var(--oka-bg); border-bottom: 1px solid var(--oka-border); }
+.jump__inner { display: flex; gap: 4px; overflow-x: auto; padding: 8px var(--oka-gutter); scrollbar-width: none; }
+.jump__inner::-webkit-scrollbar { display: none; }
+.jump a { flex: none; padding: 4px 12px; border-radius: var(--oka-r-full); font-size: var(--oka-fs-sm); color: var(--oka-text-2); white-space: nowrap; }
+.jump a:hover { background: var(--oka-surface-2); color: var(--oka-text); text-decoration: none; }
+.jump a[lang="en"] { margin-left: auto; border: 1px solid var(--oka-border); background: var(--oka-surface); }
+
+.dev-sec { padding: 56px 0; }
+.dev-sec + .dev-sec { border-top: 1px solid var(--oka-border); }
+.dev-sec--tint { background: var(--oka-surface); }
+@media (max-width: 600px) { .dev-sec { padding: 40px 0; } .oka-section-head { margin-bottom: 24px; } }
+
+.ways .oka-card { display: flex; flex-direction: column; }
+.ways .oka-card__body { flex: 1; }
+.ways .oka-card__foot { gap: 16px; flex-wrap: wrap; }
+
+/* 接口地址表 */
+.ep { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--oka-surface); border: 1px solid var(--oka-border); border-radius: var(--oka-r-lg); overflow: hidden; font-size: var(--oka-fs-md); }
+.ep th { text-align: left; font-size: var(--oka-fs-xs); font-weight: 600; color: var(--oka-text-3); letter-spacing: .04em; background: var(--oka-surface-2); padding: 10px 16px; border-bottom: 1px solid var(--oka-border); }
+.ep td { padding: 14px 16px; vertical-align: top; border-bottom: 1px solid var(--oka-border); line-height: 1.65; }
+.ep tr:last-child td { border-bottom: 0; }
+.ep td:first-child { width: 40%; }
+.ep__path { font: 500 13.5px/1.5 var(--oka-font-mono); color: var(--oka-text); overflow-wrap: anywhere; }
+.ep__path i { font-style: normal; color: var(--oka-primary); }
+.ep__method { display: inline-block; font: 600 11px/1 var(--oka-font-mono); color: var(--oka-ok); background: var(--oka-ok-soft); border: 1px solid var(--oka-ok-line); border-radius: 4px; padding: 3px 5px; margin-right: 8px; vertical-align: 1px; }
+.ep__desc { color: var(--oka-text-2); }
+.ep__try { display: inline-block; margin-top: 4px; font-size: var(--oka-fs-sm); }
+@media (max-width: 700px) {
+  .ep, .ep tbody, .ep tr, .ep td { display: block; width: 100% !important; }
+  .ep thead { display: none; }
+  .ep tr { border-bottom: 1px solid var(--oka-border); padding: 12px 14px; }
+  .ep tr:last-child { border-bottom: 0; }
+  .ep td { padding: 0; border: 0; }
+  .ep td + td { margin-top: 6px; }
+}
+.facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.facts div { background: var(--oka-surface-2); border-radius: var(--oka-r-md); padding: 12px 14px; font-size: var(--oka-fs-sm); color: var(--oka-text-2); line-height: 1.6; }
+.facts b { display: block; color: var(--oka-text); font-size: var(--oka-fs-md); margin-bottom: 2px; }
+@media (max-width: 860px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.fields { margin-top: 16px; background: var(--oka-surface); border: 1px solid var(--oka-border); border-radius: var(--oka-r-lg); }
+.fields > summary { cursor: pointer; padding: 14px 18px; font-weight: 600; font-size: var(--oka-fs-md); list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.fields > summary::-webkit-details-marker { display: none; }
+.fields > summary::after { content: "展开"; font-weight: 500; font-size: var(--oka-fs-sm); color: var(--oka-primary); }
+.fields[open] > summary::after { content: "收起"; }
+.fields dl { margin: 0; padding: 14px 18px 16px; display: grid; grid-template-columns: minmax(150px, max-content) 1fr; gap: 8px 20px; font-size: var(--oka-fs-md); border-top: 1px solid var(--oka-border); }
+.fields dt { font: 500 13px/1.7 var(--oka-font-mono); color: var(--oka-text); }
+.fields dd { margin: 0; color: var(--oka-text-2); }
+@media (max-width: 600px) { .fields dl { grid-template-columns: 1fr; gap: 0; } .fields dd { margin-bottom: 10px; } }
+.dl { margin-top: 16px; }
+.dl .oka-list__title { font-family: var(--oka-font-mono); font-size: 13.5px; }
+.dl-subjects { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 18px 16px; }
+.dl-subjects a { font-size: var(--oka-fs-sm); border: 1px solid var(--oka-border); border-radius: var(--oka-r-full); padding: 2px 10px; color: var(--oka-text-2); background: var(--oka-surface); }
+.dl-subjects a:hover { border-color: var(--oka-primary-line); color: var(--oka-primary); text-decoration: none; }
+
+/* 代码块：标签页 + 复制 */
+.code { border-radius: var(--oka-r-lg); overflow: hidden; background: var(--oka-gray-900); border: 1px solid var(--oka-gray-800); }
+.code__bar { display: flex; align-items: flex-end; gap: 2px; padding: 6px 8px 0 6px; background: var(--oka-gray-800); overflow-x: auto; }
+.code__tab { flex: none; font: 500 var(--oka-fs-sm)/1 var(--oka-font); color: var(--oka-gray-400); background: none; border: 0; padding: 9px 14px 11px; border-radius: var(--oka-r-sm) var(--oka-r-sm) 0 0; cursor: pointer; }
+.code__tab:hover { color: var(--oka-gray-100); }
+.code__tab[aria-selected="true"] { color: var(--oka-gray-0); background: var(--oka-gray-900); }
+.code__copy { flex: none; margin: 0 0 6px auto; align-self: center; display: inline-flex; align-items: center; gap: 6px; font: 500 var(--oka-fs-xs)/1 var(--oka-font); color: var(--oka-gray-300); background: transparent; border: 1px solid var(--oka-gray-600); border-radius: var(--oka-r-sm); padding: 6px 10px; cursor: pointer; }
+.code__copy:hover { color: var(--oka-gray-0); border-color: var(--oka-gray-400); }
+.code__copy.is-done { color: var(--oka-green-200); border-color: var(--oka-green-600); }
+.code__copy svg { width: 13px; height: 13px; }
+.oka .code pre { margin: 0; border-radius: 0; background: var(--oka-gray-900); max-height: 460px; }
+.oka .code pre .c { color: var(--oka-gray-400); }
+@media (max-width: 600px) { .code__tab { padding: 9px 10px 11px; } .code__copy span { display: none; } .code__copy { padding: 6px 8px; } }
+.code-note { margin: 10px 0 0; font-size: var(--oka-fs-sm); color: var(--oka-text-3); }
+
+/* 试一试 */
+.demo { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: 20px; align-items: start; }
+.demo__side { position: sticky; top: calc(var(--oka-header-h) + 60px); }
+.demo__filters { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.oka-select { width: 100%; height: 36px; padding: 0 30px 0 12px; font: var(--oka-fs-md)/1.2 var(--oka-font); color: var(--oka-text); background-color: var(--oka-surface); border: 1px solid var(--oka-border-strong); border-radius: var(--oka-r-md); -webkit-appearance: none; appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--oka-text-3) 50%), linear-gradient(135deg, var(--oka-text-3) 50%, transparent 50%); background-position: calc(100% - 17px) 50%, calc(100% - 12px) 50%; background-size: 5px 5px; background-repeat: no-repeat; }
+.oka-select:focus { outline: none; border-color: var(--oka-primary); box-shadow: var(--oka-focus); }
+.demo__try { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; font-size: var(--oka-fs-sm); color: var(--oka-text-3); }
+.chip { font: inherit; font-size: var(--oka-fs-sm); color: var(--oka-text-2); background: var(--oka-surface); border: 1px solid var(--oka-border); border-radius: var(--oka-r-full); padding: 2px 11px; cursor: pointer; }
+.chip:hover { border-color: var(--oka-primary-line); color: var(--oka-primary); }
+.demo__count { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; margin: 14px 2px 8px; font-size: var(--oka-fs-xs); color: var(--oka-text-3); }
+.demo__count code { font-size: 11px; }
+.res { max-height: 560px; overflow: auto; }
+.res:empty { display: none; }
+.res .oka-list__item { width: 100%; border: 0; background: none; font: inherit; text-align: left; cursor: pointer; padding: 12px 16px; }
+.res button.oka-list__item:hover, .res button.oka-list__item.is-kb { background: var(--oka-surface-2); }
+.res .oka-list__item[aria-current="true"] { background: var(--oka-primary-soft); box-shadow: inset 3px 0 0 var(--oka-primary); }
+.res mark { background: none; color: var(--oka-primary); font-weight: 650; }
+.oka-id-text { font-family: var(--oka-font-mono); }
+.rel__meta .oka-subj { gap: 5px; }
+.rel__meta .oka-subj::before, .res .oka-subj::before { width: 8px; height: 8px; }
+.oka .cap__tags .oka-subj { color: var(--oka-text); }
+.cap { padding: 0; overflow: hidden; }
+#detail, .demo__side, .mcp > div { min-width: 0; }
+.cap__req { display: flex; align-items: center; gap: 8px; padding: 8px 10px 8px 18px; background: var(--oka-surface-2); border-bottom: 1px solid var(--oka-border); font: 500 12.5px/1.4 var(--oka-font-mono); color: var(--oka-text-2); }
+.cap__req > span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cap__body { padding: 20px 22px 24px; }
+.cap__tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.cap__title { font-size: var(--oka-fs-xl); font-weight: 650; line-height: 1.5; margin: 12px 0 12px; }
+.cap__links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; font-size: var(--oka-fs-sm); }
+.cap h4 { font-size: var(--oka-fs-sm); font-weight: 650; color: var(--oka-text); margin: 22px 0 8px; }
+.cap h4 .oka-muted { font-weight: 500; margin-left: 4px; }
+.cap ul.ev { margin: 0; padding-left: 1.2em; color: var(--oka-text-2); font-size: var(--oka-fs-md); }
+.cap ul.ev li { margin: 3px 0; }
+.lv { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.lv li { display: grid; grid-template-columns: 70px 1fr; gap: 10px; font-size: var(--oka-fs-sm); line-height: 1.6; color: var(--oka-text-2); padding: 8px 10px; border-radius: var(--oka-r-sm); background: var(--oka-surface-2); }
+.lv b { color: var(--oka-text); font-weight: 600; font-size: var(--oka-fs-xs); }
+.rel { list-style: none; margin: 0; padding: 0; border: 1px solid var(--oka-border); border-radius: var(--oka-r-md); overflow: hidden; }
+.rel li + li { border-top: 1px solid var(--oka-border); }
+.rel button { display: block; width: 100%; text-align: left; border: 0; background: none; font: inherit; color: var(--oka-text); cursor: pointer; padding: 10px 12px; line-height: 1.55; font-size: var(--oka-fs-md); }
+.rel button:hover { background: var(--oka-surface-2); }
+.rel .oka-tag { margin-right: 6px; vertical-align: 1px; }
+.rel__meta { display: block; margin-top: 2px; font-size: var(--oka-fs-xs); color: var(--oka-text-3); }
+.rel__why { display: block; margin-top: 4px; font-size: var(--oka-fs-sm); color: var(--oka-text-2); }
+.rel-none { margin: 0; font-size: var(--oka-fs-sm); color: var(--oka-text-3); }
+.cap .oka-alert { margin-top: 14px; }
+@media (max-width: 900px) { .demo { grid-template-columns: minmax(0, 1fr); } .demo__side { position: static; } .res { max-height: 400px; } }
+@media (max-width: 600px) { .cap__body { padding: 16px; } .cap__title { font-size: var(--oka-fs-lg); } .lv li { grid-template-columns: 1fr; gap: 2px; } .cap__req { padding-left: 12px; } }
+
+/* MCP */
+.mcp { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.mcp__url { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 0 0 14px; }
+.mcp__url .oka-id { height: 36px; font-size: 14px; color: var(--oka-text); }
+.props { margin: 0 0 18px; padding: 0; list-style: none; display: grid; gap: 6px; font-size: var(--oka-fs-md); color: var(--oka-text-2); }
+.props li::before { content: "·"; color: var(--oka-primary); font-weight: 700; margin-right: 8px; }
+.tools { list-style: none; margin: 0; padding: 0; border: 1px solid var(--oka-border); border-radius: var(--oka-r-lg); background: var(--oka-surface); overflow: hidden; }
+.tools li { padding: 12px 16px; }
+.tools li + li { border-top: 1px solid var(--oka-border); }
+.oka .tools code { background: none; border: 0; padding: 0; font-size: 13px; color: var(--oka-text); font-weight: 600; }
+.tools code i { font-style: normal; font-weight: 400; color: var(--oka-text-3); }
+.tools p { margin: 2px 0 0; font-size: var(--oka-fs-sm); color: var(--oka-text-2); }
+@media (max-width: 900px) { .mcp { grid-template-columns: minmax(0, 1fr); } }
+
+/* 使用约定 */
+.terms { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.terms .oka-card { padding: 20px; }
+.terms h3 { display: flex; align-items: center; gap: 10px; font-size: var(--oka-fs-base); margin: 0 0 6px; }
+.terms h3 svg { width: 20px; height: 20px; color: var(--oka-primary); flex: none; }
+.terms p { margin: 0; font-size: var(--oka-fs-md); color: var(--oka-text-2); }
+@media (max-width: 960px) { .terms { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .terms { grid-template-columns: 1fr; } }
+
+/* English */
+.en { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.en h3 { font-size: var(--oka-fs-base); margin: 0 0 6px; }
+.en p, .en li { font-size: var(--oka-fs-md); color: var(--oka-text-2); line-height: 1.7; }
+.en p { margin: 0 0 8px; }
+.en ul { margin: 0 0 8px; padding-left: 1.1em; }
+.en li { margin: 3px 0; }
+.en code { font-size: 12.5px; }
+@media (max-width: 860px) { .en { grid-template-columns: 1fr; gap: 20px; } }
+</style>
+</head>
+<body>
+<a class="oka-skip" href="#main">跳到正文</a>
+
+<header class="oka-header">
+  <div class="oka-container oka-header__inner">
+    <a class="oka-brand" href="/" aria-label="中国 K12 素养图谱 首页">
+      <svg class="oka-brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><g stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M16 17L9 9.5M16 17l7-7.5M16 17v7"/></g><g fill="#fff"><circle cx="9" cy="9.5" r="2.6"/><circle cx="23" cy="9.5" r="2.6"/><circle cx="16" cy="24" r="2.6"/><circle cx="16" cy="17" r="3.4"/></g></svg>
+      <span class="oka-brand__name">中国 K12 素养图谱<small>OpenK12 Atlas</small></span>
+    </a>
+    <button class="oka-menu-btn" type="button" data-oka-menu aria-expanded="false" aria-controls="oka-nav" aria-label="打开菜单">
+      <svg class="oka-i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="oka-i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <nav class="oka-nav" id="oka-nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/atlas/">浏览图谱</a>
+      <a href="/apps/">应用</a>
+      <a href="/api/" aria-current="page">开放接口</a>
+      <a href="/atlas/status/">2.0 进度</a>
+      <a class="oka-nav__ext" href="https://github.com/qiuyiwu1989-star/openk12-atlas" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
 </header>
-<main class="w">
- <h2>三种取法</h2>
- <div class="grid">
-  <div class="card"><h3>数据下载</h3><p>全部能力档案和关系，按学科分文件，适合研究和平台导入。</p><p style="margin-top:8px"><a href="v1/download/manifest.json">清单</a> · <a href="v1/download/relations.jsonl">关系</a></p></div>
-  <div class="card"><h3>网络接口</h3><p>按编号、学科、年级取数据，返回 JSON，允许跨域调用。</p></div>
-  <div class="card"><h3>AI 工具接口</h3><p>让大模型在讲题、出题、评价时引用真实课标。已上线：在支持 MCP 的客户端里添加远程服务器 <code>https://k12.chaoneng.net/mcp</code>。</p><p style="margin-top:8px"><a href="#mcp">连接方法与工具</a></p></div>
- </div>
 
- <h2>试一试</h2>
- <input id="q" placeholder="输入关键词，例如：分数、评价人物、浮力" autocomplete="off">
- <div id="res"></div><div id="detail"></div>
+<main id="main">
+  <section class="dev-hero">
+    <div class="oka-container">
+      <ol class="oka-breadcrumb"><li><a href="/">首页</a></li><li aria-current="page">开放接口</li></ol>
+      <div class="dev-hero__grid">
+        <div>
+          <span class="oka-eyebrow">开发者中心</span>
+          <h1 class="oka-h1">开放接口</h1>
+          <p class="oka-lede">课标逐字拆成的能力点，连同出处、表现证据和前后关系，用三种方式开放：整包下载、静态 JSON 接口、给大模型用的 MCP 工具接口。免注册、免密钥、允许跨域。</p>
+          <div class="dev-hero__base"><span>接口根地址</span><span class="oka-id">https://k12.chaoneng.net/api/v1/<button class="oka-id__copy" type="button" data-oka-copy="https://k12.chaoneng.net/api/v1/" aria-label="复制接口根地址"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg><span data-oka-copy-label>复制</span></button></span></div>
+        </div>
+        <div class="oka-stats" aria-label="接口里现在有多少内容">
+          <div class="oka-stat"><span class="oka-stat__value" data-k="live">6,559</span><span class="oka-stat__label">在用能力点</span></div>
+          <div class="oka-stat"><span class="oka-stat__value" data-k="rels">6,867</span><span class="oka-stat__label">前后关系</span></div>
+          <div class="oka-stat"><span class="oka-stat__value" data-k="subjects">25</span><span class="oka-stat__label">学科</span></div>
+          <div class="oka-stat"><span class="oka-stat__value stat-ver" data-k="version">2.0.0-dev</span><span class="oka-stat__label">数据版本</span></div>
+        </div>
+      </div>
+      <div class="oka-alert oka-alert--warn"><svg class="oka-alert__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></svg><p><b class="oka-alert__title">当前为 AI 共创版</b><span id="note">由团队与 AI 共同起草和复核，尚未经过教研审定，请勿作为唯一依据。</span></p></div>
+    </div>
+  </section>
 
- <h2>接口地址</h2>
- <div class="ep"><code>/api/v1/index.json</code><span>总览：版本、数量、学科列表</span></div>
- <div class="ep"><code>/api/v1/capabilities/{编号}.json</code><span>单个能力点：课标出处、表现证据、直接前置和后继</span></div>
- <div class="ep"><code>/api/v1/subjects/{学科}.json</code><span>某学科全部能力点，学科代号见总览</span></div>
- <div class="ep"><code>/api/v1/grades/{1-12}.json</code><span>某年级适用的全部能力点</span></div>
- <div class="ep"><code>/api/v1/search.json</code><span>检索索引，可在浏览器里本地检索</span></div>
- <pre>curl https://k12.chaoneng.net/api/v1/capabilities/ca_26TqD3kA.json</pre>
- <h3 id="mcp" style="margin:32px 0 6px;font-size:18px">AI 工具接口（MCP）</h3>
- <div class="ep"><code>https://k12.chaoneng.net/mcp</code><span>远程 MCP 服务，Streamable HTTP 传输，无需注册和密钥。只读；每个 IP 每分钟 60 次；不记访问日志，不存任何学生数据。</span></div>
- <p class="meta" style="margin:12px 0 0">Claude Code 一行接上：</p>
- <pre>claude mcp add --transport http openk12-atlas https://k12.chaoneng.net/mcp</pre>
- <p class="meta" style="margin:12px 0 0">其他支持远程 MCP 的客户端（Claude Desktop、Cursor、Cherry Studio 等），在配置里加：</p>
- <pre>{
+  <nav class="jump" aria-label="本页目录">
+    <div class="oka-container jump__inner">
+      <a href="#ways">三种取法</a>
+      <a href="#endpoints">接口地址</a>
+      <a href="#code">代码示例</a>
+      <a href="#try">试一试</a>
+      <a href="#mcp">AI 工具接口</a>
+      <a href="#terms">使用约定</a>
+      <a href="#en" lang="en">English</a>
+    </div>
+  </nav>
+
+  <!-- 三种取法 -->
+  <section class="dev-sec" id="ways" aria-labelledby="ways-h">
+    <div class="oka-container">
+      <div class="oka-section-head">
+        <span class="oka-eyebrow">三种取法</span>
+        <h2 class="oka-h2" id="ways-h">按你的用法挑一种</h2>
+        <p>三种方式背后是同一份数据、同一套编号，可以混着用。</p>
+      </div>
+      <div class="oka-grid oka-grid--3 ways">
+        <div class="oka-card">
+          <span class="oka-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5"/><path d="M5 19h14"/></svg></span>
+          <h3 class="oka-card__title">数据下载</h3>
+          <p class="oka-card__body">全部能力档案和关系的原始 JSONL，按学科分文件。适合研究、离线分析和平台批量导入。</p>
+          <span class="oka-card__foot"><a href="#download">文件列表 <span class="oka-arrow">→</span></a></span>
+        </div>
+        <div class="oka-card">
+          <span class="oka-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg></span>
+          <h3 class="oka-card__title">网络接口</h3>
+          <p class="oka-card__body">按编号、学科、年级取 JSON。全是静态文件，允许跨域，浏览器和服务端都能直接调。</p>
+          <span class="oka-card__foot"><a href="#endpoints">接口地址 <span class="oka-arrow">→</span></a><a href="#code">代码示例 <span class="oka-arrow">→</span></a></span>
+        </div>
+        <div class="oka-card">
+          <span class="oka-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="14" height="11" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9.5 15h5"/></svg></span>
+          <h3 class="oka-card__title">AI 工具接口（MCP）</h3>
+          <p class="oka-card__body">让大模型在讲题、出题、评价时查到真实课标和前置关系，而不是凭记忆编。已上线，无需密钥。</p>
+          <span class="oka-card__foot"><a href="#mcp">连接方法与工具 <span class="oka-arrow">→</span></a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 接口地址 -->
+  <section class="dev-sec dev-sec--tint" id="endpoints" aria-labelledby="ep-h">
+    <div class="oka-container">
+      <div class="oka-section-head">
+        <span class="oka-eyebrow">网络接口</span>
+        <h2 class="oka-h2" id="ep-h">接口地址</h2>
+        <p>全部是 GET 请求，返回 UTF-8 编码的 JSON。地址前缀都是 <code>https://k12.chaoneng.net</code>。</p>
+      </div>
+      <table class="ep">
+        <thead><tr><th scope="col">地址</th><th scope="col">返回什么</th></tr></thead>
+        <tbody>
+          <tr><td><span class="ep__method">GET</span><span class="ep__path">/api/v1/index.json</span></td><td><span class="ep__desc">总览：版本、能力点和关系数量、学科列表（含学科代号）、所有地址模板、许可。</span><br><a class="ep__try" href="v1/index.json" target="_blank" rel="noopener">打开看看 ↗</a></td></tr>
+          <tr><td><span class="ep__method">GET</span><span class="ep__path">/api/v1/capabilities/<i>{编号}</i>.json</span></td><td><span class="ep__desc">单个能力点的完整档案：课标出处和原文、学会了的样子、三级量规、教材位置，加上直接前置、直接后继和相关能力点。</span><br><a class="ep__try" href="v1/capabilities/ca_26TqD3kA.json" target="_blank" rel="noopener">例：ca_26TqD3kA ↗</a></td></tr>
+          <tr><td><span class="ep__method">GET</span><span class="ep__path">/api/v1/subjects/<i>{学科代号}</i>.json</span></td><td><span class="ep__desc">某学科全部能力点（精简字段，含已弃用的，带 <code>deprecated</code> 标记）。学科代号如 <code>math</code>、<code>chinese</code>，全部见总览。</span><br><a class="ep__try" href="v1/subjects/math.json" target="_blank" rel="noopener">例：math ↗</a></td></tr>
+          <tr><td><span class="ep__method">GET</span><span class="ep__path">/api/v1/grades/<i>{1-12}</i>.json</span></td><td><span class="ep__desc">某年级适用的全部在用能力点，跨学科。高一到高三是 10–12。</span><br><a class="ep__try" href="v1/grades/5.json" target="_blank" rel="noopener">例：五年级 ↗</a></td></tr>
+          <tr><td><span class="ep__method">GET</span><span class="ep__path">/api/v1/search.json</span></td><td><span class="ep__desc">检索索引：<code>fields</code> 是列名，<code>rows</code> 每行是 [编号, 说法, 学科, 起始年级, 结束年级, 是否弃用]。下载一次，在本地检索。</span></td></tr>
+          <tr><td><span class="ep__method">GET</span><span class="ep__path">/api/v1/download/…</span></td><td><span class="ep__desc">原始数据文件，见下方「数据下载」。</span></td></tr>
+        </tbody>
+      </table>
+      <div class="facts">
+        <div><b>免密钥</b>不用注册，直接请求。</div>
+        <div><b>允许跨域</b>响应带 <code>Access-Control-Allow-Origin: *</code>。</div>
+        <div><b>静态文件</b>缓存 10 分钟，可以放心加自己的缓存。</div>
+        <div><b>带版本号</b>单条档案里的 <code>version</code> 与总览一致。</div>
+      </div>
+      <details class="fields">
+        <summary>单个能力点的主要字段</summary>
+        <dl>
+          <dt>id</dt><dd>稳定编号，形如 <code>ca_26TqD3kA</code>。</dd>
+          <dt>statement</dt><dd>能力点说法：「能……」，一句话写清学到什么程度算会。</dd>
+          <dt>subject · grades</dt><dd>学科中文名；适用年级 <code>{from, to}</code>，1–12，高一为 10。</dd>
+          <dt>kind · domain</dt><dd>类型（概念理解、技能方法等）和所属领域。</dd>
+          <dt>standard</dt><dd>课标出处：<code>doc</code> 文件名、<code>page</code> 页码、<code>stage</code> 学段、<code>text</code> 逐字原文、<code>literacy</code> 核心素养。</dd>
+          <dt>assess</dt><dd>学会了的样子：<code>evidence</code> 表现证据、<code>levels</code> 三级量规、<code>pitfalls</code> 常见错误、<code>prompt</code> 追问示例。</dd>
+          <dt>textbook</dt><dd>对应的教材册次和单元（有对照时才有）。</dd>
+          <dt>status</dt><dd><code>label</code> 当前状态、<code>deprecated</code> 是否弃用、<code>replacedBy</code> 替代编号。</dd>
+          <dt>prerequisites · next</dt><dd>直接前置与直接后继。每条带 <code>strength</code>（<code>hard</code> 必须先会 / <code>soft</code> 最好先会）、<code>reason</code> 理由、<code>crossSubject</code> 是否跨学科。</dd>
+          <dt>related</dt><dd>相关但不分先后的能力点。</dd>
+        </dl>
+      </details>
+
+      <h3 class="oka-h3" id="download" style="margin-top:40px">数据下载</h3>
+      <p class="oka-muted oka-small" style="margin:6px 0 0">每行一条 JSON（JSONL）。能力档案的字段和单个能力点接口相同，只是不含前置、后继和相关（那些在两个关系文件里）。</p>
+      <ul class="oka-list dl">
+        <li><a class="oka-list__item" href="v1/download/manifest.json"><span class="oka-list__main"><span class="oka-list__title">manifest.json</span><span class="oka-list__meta">清单：版本、各文件路径、数量统计</span></span><span class="oka-list__end">JSON</span></a></li>
+        <li><a class="oka-list__item" href="v1/download/relations.jsonl"><span class="oka-list__main"><span class="oka-list__title">relations.jsonl</span><span class="oka-list__meta">前后关系：from → to、必须先会 / 最好先会、理由</span></span><span class="oka-list__end">JSONL</span></a></li>
+        <li><a class="oka-list__item" href="v1/download/related.jsonl"><span class="oka-list__main"><span class="oka-list__title">related.jsonl</span><span class="oka-list__meta">相关关系：a ↔ b，不分先后</span></span><span class="oka-list__end">JSONL</span></a></li>
+        <li>
+          <div class="oka-list__item"><span class="oka-list__main"><span class="oka-list__title">capabilities/{学科代号}.jsonl</span><span class="oka-list__meta">能力档案，按学科分文件，点学科名下载</span></span><span class="oka-list__end">JSONL</span></div>
+          <div class="dl-subjects" id="dl-subjects"><a href="v1/download/capabilities/math.jsonl">数学</a><a href="v1/download/capabilities/chinese.jsonl">语文</a><a href="v1/download/capabilities/english.jsonl">英语</a><a href="v1/download/capabilities/science.jsonl">科学</a></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 代码示例 -->
+  <section class="dev-sec" id="code" aria-labelledby="code-h">
+    <div class="oka-container">
+      <div class="oka-section-head">
+        <span class="oka-eyebrow">代码示例</span>
+        <h2 class="oka-h2" id="code-h">几行代码取到一个能力点</h2>
+        <p>取一个能力点、列出它的前置，再在本地检索。示例只用各语言自带的库。</p>
+      </div>
+      <div class="code" data-tabs>
+        <div class="code__bar" role="tablist" aria-label="选择语言">
+          <button class="code__tab" type="button" role="tab" aria-selected="true">curl</button>
+          <button class="code__tab" type="button" role="tab" aria-selected="false">Python</button>
+          <button class="code__tab" type="button" role="tab" aria-selected="false">JavaScript</button>
+          <button class="code__copy" type="button" data-copy-code aria-label="复制代码"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg><span>复制</span></button>
+        </div>
+<pre role="tabpanel"><code><span class="c"># 总览：版本、数量、学科列表</span>
+curl https://k12.chaoneng.net/api/v1/index.json
+
+<span class="c"># 单个能力点：课标出处、表现证据、直接前置和后继</span>
+curl https://k12.chaoneng.net/api/v1/capabilities/ca_26TqD3kA.json
+
+<span class="c"># 五年级适用的全部能力点</span>
+curl https://k12.chaoneng.net/api/v1/grades/5.json
+
+<span class="c"># 下载数学学科的全部能力档案</span>
+curl -O https://k12.chaoneng.net/api/v1/download/capabilities/math.jsonl</code></pre>
+<pre role="tabpanel" hidden><code>import json
+import urllib.request
+
+BASE = "https://k12.chaoneng.net/api/v1"
+
+def get(path):
+    with urllib.request.urlopen(f"{BASE}/{path}") as r:
+        return json.load(r)
+
+<span class="c"># 取一个能力点，看出处和前置</span>
+cap = get("capabilities/ca_26TqD3kA.json")
+print(cap["statement"], cap["standard"]["doc"], cap["standard"]["page"])
+for p in cap["prerequisites"]:
+    label = "必须先会" if p["strength"] == "hard" else "最好先会"
+    print(label, p["id"], p["statement"])
+
+<span class="c"># 本地检索：search.json 下载一次即可</span>
+idx = get("search.json")
+col = {k: i for i, k in enumerate(idx["fields"])}
+hits = [r for r in idx["rows"]
+        if "分数" in r[col["statement"]] and not r[col["deprecated"]]]
+print(len(hits), "个能力点含「分数」")</code></pre>
+<pre role="tabpanel" hidden><code>const BASE = "https://k12.chaoneng.net/api/v1";
+const get = (path) =&gt; fetch(`${BASE}/${path}`).then((r) =&gt; r.json());
+
+<span class="c">// 取一个能力点，看出处和前置（允许跨域，浏览器里可直接调用）</span>
+const cap = await get("capabilities/ca_26TqD3kA.json");
+console.log(cap.statement, cap.standard.doc, cap.standard.page);
+for (const p of cap.prerequisites) {
+  console.log(p.strength === "hard" ? "必须先会" : "最好先会", p.id, p.statement);
+}
+
+<span class="c">// 本地检索：search.json 下载一次即可</span>
+const { fields, rows } = await get("search.json");
+const col = Object.fromEntries(fields.map((k, i) =&gt; [k, i]));
+const hits = rows.filter((r) =&gt; !r[col.deprecated] &amp;&amp; r[col.statement].includes("分数"));
+console.log(hits.length, "个能力点含「分数」");</code></pre>
+      </div>
+      <p class="code-note">编号永久有效，可以直接存进你的数据库，和自己的题目、课时、评价记录挂钩。</p>
+    </div>
+  </section>
+
+  <!-- 试一试 -->
+  <section class="dev-sec dev-sec--tint" id="try" aria-labelledby="try-h">
+    <div class="oka-container">
+      <div class="oka-section-head">
+        <span class="oka-eyebrow">试一试</span>
+        <h2 class="oka-h2" id="try-h">检索和详情，用的就是上面两个接口</h2>
+        <p>输入关键词即出结果，点开一条看完整档案；前置、后继和相关能力点都能继续点开。</p>
+      </div>
+      <div class="demo">
+        <div class="demo__side">
+          <div class="oka-search">
+            <label class="oka-sr" for="dq">检索能力点</label>
+            <div class="oka-search__field">
+              <svg class="oka-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <input class="oka-search__input" id="dq" type="search" placeholder="输入关键词，如：分数、评价人物、浮力" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="res">
+            </div>
+          </div>
+          <div class="demo__filters">
+            <label class="oka-sr" for="dsub">学科</label>
+            <select class="oka-select" id="dsub"><option value="">全部学科</option></select>
+            <label class="oka-sr" for="dgr">年级</label>
+            <select class="oka-select" id="dgr"><option value="">全部年级</option></select>
+          </div>
+          <div class="demo__try"><span>试试：</span><button class="chip" type="button">分数</button><button class="chip" type="button">浮力</button><button class="chip" type="button">评价人物</button><button class="chip" type="button">光合作用</button><button class="chip" type="button">ca_26TqD3kA</button></div>
+          <div class="demo__count" aria-live="polite"><span id="count">输入关键词即检索</span><code>GET /api/v1/search.json</code></div>
+          <ul class="oka-list res" id="res" aria-label="检索结果"></ul>
+        </div>
+        <div id="detail" aria-live="polite">
+          <div class="oka-card cap"><div class="oka-loading"><span class="oka-spinner"></span>正在载入示例能力点…</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MCP -->
+  <section class="dev-sec" id="mcp" aria-labelledby="mcp-h">
+    <div class="oka-container">
+      <div class="oka-section-head">
+        <span class="oka-eyebrow">AI 工具接口</span>
+        <h2 class="oka-h2" id="mcp-h">给大模型接上真实课标（MCP）</h2>
+        <p>在支持 MCP（模型上下文协议）的客户端里加一个远程服务器，模型就能自己检索能力点、查前置、引用课标原文。</p>
+      </div>
+      <div class="mcp">
+        <div>
+          <div class="mcp__url"><span class="oka-id">https://k12.chaoneng.net/mcp<button class="oka-id__copy" type="button" data-oka-copy="https://k12.chaoneng.net/mcp" aria-label="复制 MCP 地址"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg><span data-oka-copy-label>复制</span></button></span><span class="oka-tag oka-tag--ok">已上线</span></div>
+          <ul class="props">
+            <li>传输方式 Streamable HTTP，无需注册和密钥</li>
+            <li>只读；每个 IP 每分钟 60 次</li>
+            <li>不记访问日志，不存任何学生数据</li>
+            <li>每个返回都带版本号和「AI 共创版，尚未教研审定」标注，单次不超过 64 KB</li>
+          </ul>
+          <div class="code" data-tabs>
+            <div class="code__bar" role="tablist" aria-label="选择客户端">
+              <button class="code__tab" type="button" role="tab" aria-selected="true">Claude Code</button>
+              <button class="code__tab" type="button" role="tab" aria-selected="false">配置文件</button>
+              <button class="code__tab" type="button" role="tab" aria-selected="false">直接调用</button>
+              <button class="code__copy" type="button" data-copy-code aria-label="复制代码"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg><span>复制</span></button>
+            </div>
+<pre role="tabpanel"><code>claude mcp add --transport http openk12-atlas https://k12.chaoneng.net/mcp</code></pre>
+<pre role="tabpanel" hidden><code>{
   "mcpServers": {
-    "openk12-atlas": { "type": "http", "url": "https://k12.chaoneng.net/mcp" }
+    "openk12-atlas": {
+      "type": "http",
+      "url": "https://k12.chaoneng.net/mcp"
+    }
   }
-}</pre>
- <p class="meta" style="margin:12px 0 0">六个工具，返回 JSON，每个返回都带版本号和「AI 共创版，尚未教研审定」标注，单次不超过 64KB：</p>
- <div class="ep"><code>list_subjects()</code><span>全部学科：中文名、代号、在用能力点数、年级范围</span></div>
- <div class="ep"><code>search_capabilities(query, subject?, grade?, limit≤20)</code><span>关键词检索能力点，可按学科、年级过滤</span></div>
- <div class="ep"><code>list_capabilities(subject, grade?, limit≤100, offset?)</code><span>列出某学科（某年级）的在用能力点，可翻页</span></div>
- <div class="ep"><code>get_capability(id)</code><span>能力点档案：课标出处、学会了的样子，加直接前置和后继</span></div>
- <div class="ep"><code>get_prerequisites(id, depth≤3)</code><span>往回追溯前置，分「必须先会」和「最好先会」，附理由</span></div>
- <div class="ep"><code>get_standard_source(id)</code><span>课标文件、页码、学段和逐字原文</span></div>
- <pre>curl https://k12.chaoneng.net/mcp -H 'Content-Type: application/json' \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_standard_source","arguments":{"id":"ca_26TqD3kA"}}}'</pre>
+}</code></pre>
+<pre role="tabpanel" hidden><code>curl https://k12.chaoneng.net/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_standard_source","arguments":{"id":"ca_26TqD3kA"}}}'</code></pre>
+          </div>
+          <p class="code-note">「配置文件」适用于 Cursor、Cherry Studio 等支持远程 MCP 的客户端，各家字段名略有出入，以客户端文档为准。Claude 桌面版和网页版可在「设置 → 连接器」里添加自定义连接器，填入上面的地址。</p>
+        </div>
+        <div>
+          <h3 class="oka-h4" style="margin:0 0 10px">六个工具，都返回 JSON</h3>
+          <ul class="tools">
+            <li><code>list_subjects<i>()</i></code><p>全部学科：中文名、代号、在用能力点数、年级范围。</p></li>
+            <li><code>search_capabilities<i>(query, subject?, grade?, limit≤20)</i></code><p>关键词检索能力点，可按学科、年级过滤。</p></li>
+            <li><code>list_capabilities<i>(subject, grade?, limit≤100, offset?)</i></code><p>列出某学科（某年级）的在用能力点，可翻页。</p></li>
+            <li><code>get_capability<i>(id)</i></code><p>能力点档案：课标出处、学会了的样子，加直接前置和后继。</p></li>
+            <li><code>get_prerequisites<i>(id, depth≤3)</i></code><p>往回追溯前置，分「必须先会」和「最好先会」，附理由。</p></li>
+            <li><code>get_standard_source<i>(id)</i></code><p>课标文件、页码、学段和逐字原文。</p></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
 
- <h2>使用约定</h2>
- <div class="ep"><span>编号</span><span>发布后永不改变、永不复用；被替代的能力点会标出替代编号。</span></div>
- <div class="ep"><span>出处</span><span>每个能力点都注明课标文件、页码和原文。</span></div>
- <div class="ep"><span>边界</span><span>图谱只描述学习目标和一般规律，不包含任何学生数据，不用于给学生打分排名。</span></div>
- <div class="ep"><span>许可</span><span id="lic">—</span></div>
+  <!-- 使用约定 -->
+  <section class="dev-sec dev-sec--tint" id="terms" aria-labelledby="terms-h">
+    <div class="oka-container">
+      <div class="oka-section-head">
+        <span class="oka-eyebrow">使用约定</span>
+        <h2 class="oka-h2" id="terms-h">接入前请读这四条</h2>
+      </div>
+      <div class="terms">
+        <div class="oka-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h14M5 15h14M10 4L8 20M16 4l-2 16"/></svg>编号稳定</h3><p>编号发布后永不改变、永不复用。被替代的能力点保留原编号，标出 <code>deprecated</code> 和替代编号 <code>replacedBy</code>。</p></div>
+        <div class="oka-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg>注明出处</h3><p>每个能力点都写明课标文件、页码和逐字原文。在产品里展示时，请一并展示出处。</p></div>
+        <div class="oka-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>不含学生数据</h3><p>图谱只描述学习目标和一般规律，不包含任何学生数据，也不用于给学生打分、排名。</p></div>
+        <div class="oka-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5a3.5 3.5 0 1 0 0 5"/></svg>许可</h3><p id="lic">数据 CC BY 4.0（2.0 正式发布时生效；此前沿用 ODbL 1.0 + CC BY-SA 4.0）。代码 MIT，课标原文版权归教育部。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- English -->
+  <section class="dev-sec" id="en" lang="en" aria-labelledby="en-h">
+    <div class="oka-container">
+      <div class="oka-section-head">
+        <span class="oka-eyebrow">English</span>
+        <h2 class="oka-h2" id="en-h">OpenK12 Atlas for developers</h2>
+      </div>
+      <div class="en">
+        <div>
+          <h3>What is OpenK12 Atlas</h3>
+          <p>An open map of China's national K–12 curriculum standards. Each standard is broken down into capability points: what a student can do, at which grades, how you can tell they have it, and what they need to learn first.</p>
+          <p>Every point cites the source document, page and original text. The current release is AI co-created and has not yet been reviewed by curriculum experts.</p>
+        </div>
+        <div>
+          <h3>How to access</h3>
+          <ul>
+            <li><b>Download</b>: raw JSONL per subject under <code>/api/v1/download/</code>.</li>
+            <li><b>Web API</b>: static JSON, no key, CORS enabled. Start from <a href="v1/index.json"><code>/api/v1/index.json</code></a>; one point is <code>/api/v1/capabilities/{id}.json</code>.</li>
+            <li><b>MCP</b>: add the remote server <code>https://k12.chaoneng.net/mcp</code> (Streamable HTTP, read-only) to any MCP client.</li>
+          </ul>
+          <p>IDs are permanent and never reused.</p>
+        </div>
+        <div>
+          <h3>About English fields</h3>
+          <p>All content is authored in Chinese. English versions of the statements (<code>statementEn</code>, <code>subjectEn</code>) are being drafted by an AI model and carry the status <code>MiMo 草稿·待审</code> (draft, pending review).</p>
+          <p>They are not yet part of the v1 API. When published, each English field will keep its draft status until reviewed. Treat them as machine drafts, not translations of record.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="w">浙江大学人工智能学院团队 × 超能教育 · 共创试点：杭州春芽实验学校</footer>
+
+<footer class="oka-footer">
+  <div class="oka-container">
+    <div class="oka-footer__grid">
+      <div class="oka-footer__about">
+        <h4>中国 K12 素养图谱 · OpenK12 Atlas</h4>
+        <p>把国家课程标准拆成能力点的开放公共图谱。</p>
+        <p>由浙江大学人工智能学院团队与超能教育发起，杭州春芽实验学校共创试点。</p>
+      </div>
+      <div><h4>浏览</h4><ul><li><a href="/atlas/">浏览图谱</a></li><li><a href="/atlas/status/">2.0 进度</a></li><li><a href="/3d/">3D 图谱</a></li><li><a href="/2d/">2D 图谱</a></li></ul></div>
+      <div><h4>应用</h4><ul><li><a href="/apps/teacher/">教师工作台</a></li><li><a href="/apps/monitoring/">监测结果翻译器</a></li><li><a href="/apps/portfolio/">成长档案示例</a></li><li><a href="/apps/companion/">学伴接入</a></li></ul></div>
+      <div><h4>开放</h4><ul><li><a href="/api/">开放接口</a></li><li><a href="/api/#mcp">AI 工具接口</a></li><li><a href="https://github.com/qiuyiwu1989-star/openk12-atlas" target="_blank" rel="noopener">GitHub</a></li><li><a href="/design/">设计规范</a></li></ul></div>
+    </div>
+    <div class="oka-footer__base">
+      <span>AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定，请勿作为唯一依据。</span>
+      <span>数据 ODbL 1.0 · 文本 CC BY-SA 4.0（2.0 正式发布时拟改为 CC BY 4.0）· 代码 MIT · 课标原文版权归教育部</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/oka/oka.js?v=__OKA_V__" defer></script>
 <script>
-var IDX=null, R=null;
-fetch('v1/index.json').then(function(r){return r.json()}).then(function(i){
-  IDX=i; document.getElementById('lic').textContent=i.license;
-  document.getElementById('status').innerHTML='版本 '+i.version+' · <b>'+i.status+'</b> · 在用能力点 '+i.capabilities.live+' 个，关系 '+i.relations.total+' 条。'+i.note;
-});
-function grade(f,t){return f? (t&&t!==f? f+'–'+t+' 年级': f+' 年级'):''}
-function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-document.getElementById('q').addEventListener('input',function(e){
-  var q=e.target.value.trim(); var box=document.getElementById('res'); document.getElementById('detail').innerHTML='';
-  if(!q){box.innerHTML='';return}
-  var go=function(){var hits=R.rows.filter(function(x){return !x[5]&&x[1].indexOf(q)>=0}).slice(0,12);
-    box.innerHTML=hits.length? hits.map(function(x){return '<div class="hit" data-id="'+x[0]+'">'+esc(x[1])+'<div class="meta">'+esc(x[2])+' · '+grade(x[3],x[4])+' · '+x[0]+'</div></div>'}).join(''):'<p class="meta">没有找到。</p>'};
-  if(R) go(); else fetch('v1/search.json').then(function(r){return r.json()}).then(function(j){R=j;go()});
-});
-document.getElementById('res').addEventListener('click',function(e){
-  var h=e.target.closest('.hit'); if(!h) return;
-  fetch('v1/capabilities/'+h.dataset.id+'.json').then(function(r){return r.json()}).then(function(c){
-    var s=c.standard||{}; var li=function(arr){return arr.length? '<ul class="pre">'+arr.map(function(p){return '<li>'+esc(p.statement)+'<span class="tag'+(p.strength==='hard'?' hard':'')+'">'+(p.strength==='hard'?'必须先会':'最好先会')+'</span><div class="meta">'+esc(p.subject)+' · '+grade(p.grades.from,p.grades.to)+(p.reason? ' · '+esc(p.reason):'')+'</div></li>'}).join('')+'</ul>':'<p class="meta">暂无</p>'};
-    document.getElementById('detail').innerHTML='<div class="card"><h3>'+esc(c.statement)+'</h3><p>'+esc(c.subject)+' · '+grade(c.grades.from,c.grades.to)+' · '+esc(c.kind)+'</p>'
-      +'<p style="margin-top:10px"><b>课标出处</b>：'+esc(s.doc)+(s.page? ' 第 '+s.page+' 页':'')+'<br><span class="meta">'+esc(s.text)+'</span></p>'
-      +'<p style="margin-top:10px"><b>学会了的样子</b></p><ul>'+(c.assess.evidence||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'
-      +'<p><b>学之前要先会</b></p>'+li(c.prerequisites)+'<p><b>学会之后可以学</b></p>'+li(c.next)+'</div>';
+document.addEventListener('DOMContentLoaded', function () {
+  'use strict';
+  var O = window.OKA, d = document;
+  if (!O) return;
+  function $(s) { return d.querySelector(s); }
+  var esc = O.esc;
+  function set(k, v) { [].forEach.call(d.querySelectorAll('[data-k="' + k + '"]'), function (el) { el.textContent = v; }); }
+  // 学科中文名 → 学科代号（用于学科色 .oka-subj）；总览载入后以接口为准
+  var SLUG = {'艺术':'arts','生物学':'biology','化学':'chemistry','语文':'chinese','英语':'english','美术':'fine-arts','法语':'french','通用技术':'general-tech','地理':'geography','德语':'german','历史':'history','信息科技':'info-tech','信息技术':'info-tech-hs','日语':'japanese','劳动':'labor','数学':'math','心理健康':'mental-health','道德与法治':'morality-law','音乐':'music','体育与健康':'pe-health','物理':'physics','思想政治':'politics','俄语':'russian','科学':'science','西班牙语':'spanish'};
+  function subj(name) { return '<span class="oka-subj" data-subject="' + esc(SLUG[name] || '') + '">' + esc(name) + '</span>'; }
+  var COPY_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg>';
+
+  /* —— 代码块：标签页 + 复制 —— */
+  [].forEach.call(d.querySelectorAll('[data-tabs]'), function (box, n) {
+    var tabs = box.querySelectorAll('[role="tab"]'), panels = box.querySelectorAll('[role="tabpanel"]');
+    function show(i) {
+      [].forEach.call(tabs, function (t, j) { t.setAttribute('aria-selected', i === j ? 'true' : 'false'); t.tabIndex = i === j ? 0 : -1; });
+      [].forEach.call(panels, function (p, j) { p.hidden = i !== j; });
+    }
+    [].forEach.call(tabs, function (t, i) {
+      t.id = 'tab' + n + '-' + i; panels[i].id = 'panel' + n + '-' + i;
+      t.setAttribute('aria-controls', panels[i].id); panels[i].setAttribute('aria-labelledby', t.id);
+      t.tabIndex = i ? -1 : 0;
+      t.addEventListener('click', function () { show(i); });
+      t.addEventListener('keydown', function (e) {
+        var k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (k) { e.preventDefault(); var j = (i + k + tabs.length) % tabs.length; show(j); tabs[j].focus(); }
+      });
+    });
   });
+  d.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-copy-code]'); if (!b) return;
+    var box = b.closest('.code'), pre = box.querySelector('[role="tabpanel"]:not([hidden])') || box.querySelector('pre');
+    var lab = b.querySelector('span');
+    O.copy(pre.textContent).then(function () {
+      b.classList.add('is-done'); lab.textContent = '已复制'; O.toast('代码已复制');
+      setTimeout(function () { b.classList.remove('is-done'); lab.textContent = '复制'; }, 1600);
+    }, function () { O.toast('复制失败，请手动选择'); });
+  });
+
+  /* —— 总览：实时数字、学科、许可 —— */
+  fetch('v1/index.json').then(function (r) { return r.ok ? r.json() : Promise.reject(); }).then(function (i) {
+    set('live', O.fmt(i.capabilities.live)); set('rels', O.fmt(i.relations.total));
+    set('subjects', i.subjects.length); set('version', i.version);
+    if (i.note) $('#note').textContent = i.note.replace(/^当前为 AI 共创版：/, '');
+    if (i.license) $('#lic').textContent = i.license + '。代码 MIT，课标原文版权归教育部。';
+    i.subjects.forEach(function (s) { SLUG[s.name] = s.slug; });
+    var subj = i.subjects.slice().sort(function (a, b) { return b.live - a.live; });
+    $('#dsub').insertAdjacentHTML('beforeend', subj.map(function (s) { return '<option value="' + esc(s.name) + '">' + esc(s.name) + '（' + s.live + '）</option>'; }).join(''));
+    $('#dl-subjects').innerHTML = subj.map(function (s) { return '<a href="v1/download/capabilities/' + encodeURIComponent(s.slug) + '.jsonl">' + esc(s.name) + '</a>'; }).join('');
+  }).catch(function () {});
+  for (var g = 1; g <= 12; g++) $('#dgr').insertAdjacentHTML('beforeend', '<option value="' + g + '">' + O.gradeLabel(g) + '</option>');
+
+  /* —— 试一试：检索 —— */
+  var input = $('#dq'), res = $('#res'), box = $('#detail');
+  var hits = [], kb = -1, timer = 0, openId = null, trail = [], cache = {}, seq = 0;
+  function mark(s, ts) {
+    var h = esc(s);
+    ts.forEach(function (t) { var et = esc(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); h = h.replace(new RegExp('(' + et + ')(?![^<]*>)', 'gi'), '<mark>$1</mark>'); });
+    return h;
+  }
+  function note(title, meta) { return '<li><div class="oka-list__item"><span class="oka-list__main"><span class="oka-list__title">' + title + '</span><span class="oka-list__meta">' + meta + '</span></span></div></li>'; }
+  function run() {
+    var q = input.value.trim(), sub = $('#dsub').value, gr = +$('#dgr').value, my = ++seq;
+    if (!q && !sub && !gr) { res.innerHTML = ''; hits = []; $('#count').textContent = '输入关键词即检索'; return; }
+    $('#count').textContent = '正在检索…';
+    O.search.load().then(function (data) {
+      if (my !== seq) return;
+      var list = q ? O.search.query(q, 1e6).hits : data.slice();
+      list = list.filter(function (x) {
+        if (x.dep) return false;
+        if (sub && x.sub !== sub) return false;
+        if (gr && !(x.from && x.from <= gr && (x.to || x.from) >= gr)) return false;
+        return true;
+      });
+      if (!q) list.sort(function (a, b) { return (a.from || 0) - (b.from || 0) || (a.id < b.id ? -1 : 1); });
+      var total = list.length; hits = list.slice(0, 50); kb = -1;
+      $('#count').textContent = total ? '找到 ' + O.fmt(total) + ' 个在用能力点' + (total > 50 ? '，显示前 50 个' : '') : '没有找到';
+      if (!total) { res.innerHTML = note('没有找到' + (q ? '含「' + esc(q) + '」的' : '') + '能力点', '换个更短的词，或放宽学科、年级试试。'); return; }
+      var ts = q.toLowerCase().split(/\s+/).filter(Boolean);
+      res.innerHTML = hits.map(function (x, i) {
+        return '<li><button type="button" class="oka-list__item" data-i="' + i + '"' + (x.id === openId ? ' aria-current="true"' : '') + '><span class="oka-list__main"><span class="oka-list__title">' + mark(x.s, ts) + '</span>' +
+          '<span class="oka-list__meta">' + subj(x.sub) + '<span>' + O.gradeRange(x.from, x.to) + '</span><span class="oka-id-text">' + esc(x.id) + '</span></span></span></button></li>';
+      }).join('');
+      res.scrollTop = 0;
+    }, function () {
+      if (my !== seq) return;
+      $('#count').textContent = '载入失败';
+      res.innerHTML = note('检索索引载入失败', '请检查网络后再试。');
+    });
+  }
+  input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 60); });
+  input.addEventListener('focus', function () { O.search.load().catch(function () {}); });
+  $('#dsub').addEventListener('change', run);
+  $('#dgr').addEventListener('change', run);
+  [].forEach.call(d.querySelectorAll('.demo__try .chip'), function (b) {
+    b.addEventListener('click', function () { input.value = b.textContent; run(); });
+  });
+  input.addEventListener('keydown', function (e) {
+    if (e.isComposing || e.keyCode === 229) return;
+    var btns = res.querySelectorAll('button[data-i]');
+    if (!btns.length) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault(); kb = (kb + (e.key === 'ArrowDown' ? 1 : -1) + btns.length) % btns.length;
+      [].forEach.call(btns, function (b, i) { b.classList.toggle('is-kb', i === kb); });
+      btns[kb].scrollIntoView({ block: 'nearest' });
+    } else if (e.key === 'Enter') { e.preventDefault(); open(hits[kb < 0 ? 0 : kb].id, { reset: true, scroll: true }); }
+  });
+  res.addEventListener('click', function (e) { var b = e.target.closest('button[data-i]'); if (b) open(hits[+b.getAttribute('data-i')].id, { reset: true, scroll: true }); });
+
+  /* —— 试一试：详情 —— */
+  function getCap(id) {
+    if (cache[id]) return Promise.resolve(cache[id]);
+    return fetch('v1/capabilities/' + encodeURIComponent(id) + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (c) { cache[id] = c; return c; });
+  }
+  function relList(arr, withTag) {
+    if (!arr || !arr.length) return '<p class="rel-none">暂无</p>';
+    return '<ul class="rel">' + arr.map(function (p) {
+      var g = p.grades || {};
+      var tag = withTag ? (p.strength === 'hard' ? '<span class="oka-tag oka-tag--req">必须先会</span>' : '<span class="oka-tag oka-tag--rec">最好先会</span>') : '';
+      return '<li><button type="button" data-open="' + esc(p.id) + '">' + tag + esc(p.statement) +
+        '<span class="rel__meta">' + subj(p.subject) + ' · ' + O.gradeRange(g.from, g.to) + (p.crossSubject ? ' · 跨学科' : '') + ' · <span class="oka-id-text">' + esc(p.id) + '</span></span>' +
+        (p.reason ? '<span class="rel__why">' + esc(p.reason) + '</span>' : '') + '</button></li>';
+    }).join('') + '</ul>';
+  }
+  function render(c) {
+    var s = c.standard || {}, a = c.assess || {}, st = c.status || {}, g = c.grades || {};
+    var path = '/api/v1/capabilities/' + c.id + '.json';
+    var cite = [s.doc, s.stage, s.page ? '第 ' + s.page + ' 页' : ''].filter(Boolean).join(' · ');
+    var h = '<div class="oka-card cap"><div class="cap__req"><span>GET ' + esc(path) + '</span>' +
+      (trail.length ? '<button class="oka-btn oka-btn--ghost oka-btn--sm" type="button" data-back>← 上一条</button>' : '') +
+      '<a class="oka-btn oka-btn--sm" href="v1/capabilities/' + encodeURIComponent(c.id) + '.json" target="_blank" rel="noopener">原始 JSON ↗</a></div><div class="cap__body">' +
+      '<div class="cap__tags"><span class="oka-tag oka-tag--lg">' + subj(c.subject) + '</span><span class="oka-tag oka-tag--lg">' + O.gradeRange(g.from, g.to) + '</span>' +
+      (c.kind ? '<span class="oka-tag oka-tag--lg">' + esc(c.kind) + '</span>' : '') +
+      '<span class="oka-tag oka-tag--ai oka-tag--lg">' + esc(st.label || 'AI 共创版') + '</span></div>' +
+      '<h3 class="cap__title">' + esc(c.statement) + '</h3>' +
+      '<div class="cap__links"><span class="oka-id">' + esc(c.id) + '<button class="oka-id__copy" type="button" data-oka-copy="' + esc(c.id) + '" aria-label="复制编号">' + COPY_ICON + '<span data-oka-copy-label>复制</span></button></span>' +
+      '<a href="#" data-copy-url="https://k12.chaoneng.net' + esc(path) + '">复制接口地址</a><a href="/atlas/' + encodeURIComponent(c.id) + '/">在图谱中打开 →</a></div>';
+    if (st.deprecated) h += '<div class="oka-alert oka-alert--warn"><p><b class="oka-alert__title">这个能力点已弃用</b>' + (st.replacedBy ? '替代编号 <button class="oka-btn oka-btn--sm" type="button" data-open="' + esc(st.replacedBy) + '">' + esc(st.replacedBy) + '</button>' : '没有直接替代。') + '</p></div>';
+    h += '<h4>课标出处</h4><blockquote class="oka-quote">' + (esc(s.text) || '（没有原文）') + '<cite>' + esc(cite) + '</cite></blockquote>';
+    if (a.evidence && a.evidence.length) h += '<h4>学会了的样子</h4><ul class="ev">' + a.evidence.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
+    if (a.levels && a.levels.length) h += '<h4>三级量规</h4><ul class="lv">' + a.levels.map(function (l) { return '<li><b>' + esc(l.label) + '</b><span>' + esc(l.text) + '</span></li>'; }).join('') + '</ul>';
+    h += '<h4>学之前要先会<span class="oka-muted">' + (c.prerequisites || []).length + '</span></h4>' + relList(c.prerequisites, true);
+    h += '<h4>学会之后可以学<span class="oka-muted">' + (c.next || []).length + '</span></h4>' + relList(c.next, true);
+    h += '<h4>相关<span class="oka-muted">' + (c.related || []).length + '</span></h4>' + relList(c.related, false);
+    box.innerHTML = h + '</div></div>';
+  }
+  // opts.reset：从结果列表打开，清空「上一条」；opts.back：返回；opts.scroll：必要时把详情滚进视野
+  function open(id, opts) {
+    opts = opts || {};
+    if (opts.reset) trail = [];
+    else if (!opts.back && openId && openId !== id) trail.push(openId);
+    openId = id;
+    [].forEach.call(res.querySelectorAll('button[data-i]'), function (b) { var x = hits[+b.getAttribute('data-i')]; if (x && x.id === id) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+    getCap(id).then(function (c) {
+      if (openId !== id) return;
+      render(c);
+      if (opts.scroll) { var r = box.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight - 160) box.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    }, function () {
+      box.innerHTML = '<div class="oka-alert oka-alert--danger"><p><b class="oka-alert__title">没取到 ' + esc(id) + '</b>编号不存在，或网络有问题。</p></div>';
+    });
+  }
+  box.addEventListener('click', function (e) {
+    var o = e.target.closest('[data-open]'); if (o) { open(o.getAttribute('data-open'), { scroll: true }); return; }
+    if (e.target.closest('[data-back]')) { var p = trail.pop(); if (p) open(p, { back: true, scroll: true }); return; }
+    var u = e.target.closest('[data-copy-url]');
+    if (u) { e.preventDefault(); O.copy(u.getAttribute('data-copy-url')).then(function () { O.toast('接口地址已复制'); }, function () { O.toast('复制失败，请手动选择'); }); }
+  });
+
+  // 地址里带 ?q= 就直接检索，带 ?id= 就直接打开；否则先展示一个示例
+  var qs = new URLSearchParams(location.search);
+  if (qs.get('q')) { input.value = qs.get('q'); run(); }
+  open(qs.get('id') || 'ca_26TqD3kA', { reset: true });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { O.search.load().catch(function () {}); io.disconnect(); } }, { rootMargin: '400px' });
+    io.observe($('#try'));
+  }
 });
 </script>
-</body></html>
+</body>
+</html>
