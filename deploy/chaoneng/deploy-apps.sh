@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # deploy-apps.sh —— 把四个应用发布到 https://k12.chaoneng.net/apps/
 #
-# 1. 本机：打包（tools/atlas/build_apps.py → build/atlas-apps/apps，含量规、监测框架、成长档案示例数据）
+# 1. 本机：打包（tools/atlas/build_apps.py → build/atlas-apps/apps，含量规、监测框架、成长档案示例、学伴追问库草稿；
+#    顶栏页脚取自 web/design/index.html，设计系统 /assets/oka/ 由 deploy-home.sh 发布）
 # 2. 传到服务器暂存目录，校验文件数
 # 3. 服务器：旧版移成 apps.bak，新版换上（目录切换是瞬间的）
 # 4. 服务器：nginx 片段有变化才装（先备份到 /var/backups/k12-atlas/<时间>/；
@@ -76,10 +77,16 @@ REMOTE
 echo "── 5. 外网核验"
 fail=0
 for u in /apps/ /apps/teacher/ /apps/monitoring/ /apps/portfolio/ /apps/companion/ \
-         /apps/assets/app.css /apps/assets/atlas.js /apps/data/rubrics.json /apps/data/monitoring.json /apps/data/portfolio.json; do
+         /apps/assets/apps.css /apps/assets/atlas.js /apps/data/rubrics.json /apps/data/monitoring.json /apps/data/portfolio.json /apps/data/probes.json; do
   c=$(curl -s -o /dev/null -w '%{http_code} %{content_type}' --max-time 40 "https://k12.chaoneng.net$u"); printf '  %-32s %s\n' "$u" "$c"
   [[ "$c" == 200* ]] || fail=1
 done
+# 页面引用的设计系统版本必须已在线上（由 deploy-home.sh 发布）
+OV=$(python3 -c "import json;print(json.load(open('$OUT/data/build.json'))['oka'])")
+c=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "https://k12.chaoneng.net/assets/oka/oka.css?v=$OV"); printf '  %-32s %s\n' "oka.css?v=$OV" "$c"
+[ "$c" = 200 ] || fail=1
+home=$(curl -s --max-time 20 https://k12.chaoneng.net/ || true)
+if [[ "$home" != *"oka.css?v=$OV"* ]]; then echo "  ! 线上首页的 oka 版本不是 $OV，请先跑 deploy-home.sh"; fail=1; fi
 c=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 https://k12.chaoneng.net/apps); printf '  %-32s %s（应为 301）\n' /apps "$c"
 [ "$c" = 301 ] || fail=1
 [ $fail = 0 ] && echo "✓ 应用上线" || { echo "✗ 有失败项"; exit 1; }
