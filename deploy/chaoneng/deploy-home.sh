@@ -46,12 +46,13 @@ rsync -az --delete -e "${SSH[*]}" "$OUT/infra/" "$H":k12-atlas-staging/home-infr
 R=$("${SSH[@]}" "$H" "find ~/k12-atlas-staging/home-site -type f | wc -l")
 [ "$R" = "$N" ] || { echo "✗ 远端文件数 $R ≠ 本地 $N"; exit 1; }
 
-echo "── 3. 旧 3D / 2D 页副本（换掉永乐字样）"
+echo "── 3. 旧 3D / 2D 页副本（换掉永乐字样，去掉统计脚本和「超能同学」浮窗）"
 "${SSH[@]}" "$H" 'python3 -' <<'PY'
-import os, sys
+import os, re, sys
 SRC = '/var/www/k12.chaoneng.net'
 DST = os.path.expanduser('~/k12-atlas-staging/home-site/legacy')
-# (原文, 替换, 至少出现次数) —— 只换看得见的字样和站内旧链接；统计脚本 tongxue.yongle.school/z.js 不动
+# (原文, 替换, 至少出现次数) —— 只换看得见的字样和站内旧链接。
+# 统计脚本 tongxue.yongle.school/z.js 会在页面右下角弹出「超能同学」浮窗，负责人 11-28 决定去掉（只去副本里的）。
 RULES = {
     '3d': [
         ('<span>YONGLE · 永乐教育</span>', '<span>中国 K12 素养图谱</span>', 1),
@@ -73,13 +74,16 @@ for k, rules in RULES.items():
         if n < need:
             sys.exit('✗ %s：没找到「%s」' % (k, a[:30]))
         s = s.replace(a, b)
-    # 统计脚本以外，不许再出现永乐字样
+    s, nz = re.subn(r'<script[^>]*tongxue\.yongle\.school[^>]*>\s*</script>\s*', '', s)
+    if 'tongxue.yongle.school' in s:
+        sys.exit('✗ %s 统计脚本没去干净' % k)
+    # 不许再出现永乐字样
     left = [ln for ln in s.splitlines() if ('永乐' in ln or 'YONGLE' in ln)]
     if left:
         sys.exit('✗ %s 还有永乐字样：%s' % (k, left[0][:80]))
     os.makedirs(os.path.join(DST, k), exist_ok=True)
     open(os.path.join(DST, k, 'index.html'), 'w', encoding='utf-8').write(s)
-    print('  %s 副本 %d KB' % (k, len(s.encode()) // 1024))
+    print('  %s 副本 %d KB，去掉统计脚本 %d 处' % (k, len(s.encode()) // 1024, nz))
 PY
 
 echo "── 4. 切换网页"
@@ -145,5 +149,6 @@ c=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$B/review/"); printf '
 home=$(curl -s --max-time 20 "$B/"); d3=$(curl -s --max-time 20 "$B/3d/")
 [[ "$home" == *"assets/oka/oka.css?v=$V"* ]] || { echo "  ✗ 首页不是新版"; fail=1; }
 [[ "$d3" == *"永乐"* ]] && { echo "  ✗ /3d/ 还有永乐字样"; fail=1; }
+[[ "$d3" == *"tongxue.yongle.school"* ]] && { echo "  ✗ /3d/ 还有统计脚本"; fail=1; }
 [[ "$d3" == *"<span>中国 K12 素养图谱</span>"* ]] || { echo "  ✗ /3d/ 没换上图谱名"; fail=1; }
 [ $fail = 0 ] && echo "✓ 首页上线" || { echo "✗ 有失败项"; exit 1; }
