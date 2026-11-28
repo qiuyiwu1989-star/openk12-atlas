@@ -26,7 +26,7 @@ echo "── 1. 打包"
 OUT=build/atlas-home
 rm -rf "$OUT" && mkdir -p "$OUT/site/home" "$OUT/site/design" "$OUT/site/assets/oka" "$OUT/infra"
 V=$(cat web/design/oka.css web/design/oka.js | shasum | cut -c1-8)
-cp web/design/oka.css web/design/oka.js "$OUT/site/assets/oka/"
+cp web/design/oka.css web/design/oka.js "$OUT/site/assets/oka/" && mkdir -p "$OUT/site/assets/oka/fonts" && cp web/design/fonts/*.woff2 "$OUT/site/assets/oka/fonts/"
 sed "s/__OKA_V__/$V/g" web/home/index.html > "$OUT/site/home/index.html"
 sed "s/__OKA_V__/$V/g" web/design/index.html > "$OUT/site/design/index.html"
 cp deploy/chaoneng/k12-chaoneng-home.conf "$OUT/infra/"
