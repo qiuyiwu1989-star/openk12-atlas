@@ -1,0 +1,21 @@
+{
+ "batch": "gold-sample-qwen4max",
+ "model": "qwen4-max",
+ "promptVersion": "xr-2026-11-27",
+ "source": "gold",
+ "at": "2026-11-27T18:38:00",
+ "stats": {
+  "calls": 61,
+  "retries": 11,
+  "ok": 50,
+  "failed": 0,
+  "prompt_tokens": 32093,
+  "completion_tokens": 114657,
+  "reasoning_tokens": 99522,
+  "seconds": 468,
+  "cost": null
+ },
+ "failures": [],
+ "maxTokens": 4000,
+ "temperature": 0.2
+}

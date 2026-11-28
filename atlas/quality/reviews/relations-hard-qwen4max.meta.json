@@ -1,0 +1,21 @@
+{
+ "batch": "relations-hard-qwen4max",
+ "model": "qwen4-max",
+ "promptVersion": "xr-2026-11-27",
+ "source": "relations",
+ "at": "2026-11-27T19:19:09",
+ "stats": {
+  "calls": 712,
+  "retries": 44,
+  "ok": 668,
+  "failed": 0,
+  "prompt_tokens": 425666,
+  "completion_tokens": 1042510,
+  "reasoning_tokens": 866507,
+  "seconds": 2469,
+  "cost": null
+ },
+ "failures": [],
+ "maxTokens": 4000,
+ "temperature": 0.2
+}
