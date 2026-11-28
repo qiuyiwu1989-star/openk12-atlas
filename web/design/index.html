@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="zh-CN" class="oka" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>设计规范 · 中国 K12 素养图谱</title>
+<meta name="description" content="OpenK12 Atlas 设计系统：令牌、组件和用法。所有页面照着这一页改。">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23234d8f'/%3E%3Cg stroke='%23fff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M16 17L9 9.5M16 17l7-7.5M16 17v7'/%3E%3C/g%3E%3Cg fill='%23fff'%3E%3Ccircle cx='9' cy='9.5' r='2.6'/%3E%3Ccircle cx='23' cy='9.5' r='2.6'/%3E%3Ccircle cx='16' cy='24' r='2.6'/%3E%3Ccircle cx='16' cy='17' r='3.4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/oka/oka.css?v=__OKA_V__">
+<style>
+.ds { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 48px; align-items: start; }
+.ds-toc { position: sticky; top: calc(var(--oka-header-h) + 24px); font-size: var(--oka-fs-sm); }
+.ds-toc a { display: block; padding: 5px 10px; color: var(--oka-text-2); border-radius: var(--oka-r-sm); }
+.ds-toc a:hover { background: var(--oka-surface-2); text-decoration: none; }
+.ds-toc b { display: block; font-size: var(--oka-fs-xs); color: var(--oka-text-3); letter-spacing: .06em; margin: 16px 10px 4px; }
+.ds-sec { padding: 40px 0; border-top: 1px solid var(--oka-border); }
+.ds-sec:first-of-type { border-top: 0; padding-top: 8px; }
+.ds-sec > h2 { font-size: var(--oka-fs-xl); margin: 0 0 6px; }
+.ds-sec > p { color: var(--oka-text-2); margin: 0 0 18px; max-width: 46em; }
+.ds-demo { background: var(--oka-surface); border: 1px solid var(--oka-border); border-radius: var(--oka-r-lg) var(--oka-r-lg) 0 0; padding: 24px; }
+.ds-demo--bg { background: var(--oka-bg); }
+.ds-code { margin: 0 0 8px; border-radius: 0 0 var(--oka-r-lg) var(--oka-r-lg) !important; font-size: 12.5px !important; max-height: 280px; }
+.ds-note { font-size: var(--oka-fs-sm); color: var(--oka-text-3); margin: 6px 0 0; }
+.sw { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
+.sw div { border: 1px solid var(--oka-border); border-radius: var(--oka-r-md); overflow: hidden; font-size: 12px; background: var(--oka-surface); }
+.sw i { display: block; height: 52px; }
+.sw span { display: block; padding: 6px 8px; line-height: 1.4; }
+.sw code { border: 0; background: none; padding: 0; font-size: 11px; color: var(--oka-text-3); }
+.ty > div { display: flex; align-items: baseline; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--oka-border); }
+.ty code { flex: none; width: 120px; font-size: 11.5px; }
+.sp { display: grid; gap: 8px; }
+.sp div { display: flex; align-items: center; gap: 12px; font-size: 12px; }
+.sp i { display: block; height: 12px; background: var(--oka-primary-line); border-radius: 3px; }
+.rules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.rules > div { background: var(--oka-surface); border: 1px solid var(--oka-border); border-radius: var(--oka-r-md); padding: 14px 16px; font-size: var(--oka-fs-md); }
+.rules b { display: block; margin-bottom: 2px; }
+.rules .do b { color: var(--oka-ok); } .rules .dont b { color: var(--oka-danger); }
+.theme-switch { display: inline-flex; border: 1px solid var(--oka-border); border-radius: var(--oka-r-md); overflow: hidden; }
+.theme-switch button { font: inherit; font-size: var(--oka-fs-sm); border: 0; background: var(--oka-surface); color: var(--oka-text-2); padding: 6px 12px; cursor: pointer; }
+.theme-switch button[aria-pressed="true"] { background: var(--oka-primary-soft); color: var(--oka-primary); font-weight: 600; }
+.mini-header { position: relative; border: 1px solid var(--oka-border); border-radius: var(--oka-r-lg); overflow: visible; }
+.mini-header .oka-header { position: relative; border-radius: var(--oka-r-lg); }
+@media (max-width: 900px) { .ds { grid-template-columns: minmax(0, 1fr); gap: 0; } .ds-toc { display: none; } .rules { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<a class="oka-skip" href="#main">跳到正文</a>
+
+<header class="oka-header">
+  <div class="oka-container oka-header__inner">
+    <a class="oka-brand" href="/" aria-label="中国 K12 素养图谱 首页">
+      <svg class="oka-brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><g stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M16 17L9 9.5M16 17l7-7.5M16 17v7"/></g><g fill="#fff"><circle cx="9" cy="9.5" r="2.6"/><circle cx="23" cy="9.5" r="2.6"/><circle cx="16" cy="24" r="2.6"/><circle cx="16" cy="17" r="3.4"/></g></svg>
+      <span class="oka-brand__name">中国 K12 素养图谱<small>OpenK12 Atlas</small></span>
+    </a>
+    <div class="oka-header__search oka-search oka-search--sm" data-oka-search>
+      <div class="oka-search__field">
+        <svg class="oka-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input class="oka-search__input" type="search" placeholder="搜能力点" aria-label="搜索能力点">
+        <kbd class="oka-search__kbd">/</kbd>
+      </div>
+    </div>
+    <button class="oka-menu-btn" type="button" data-oka-menu aria-expanded="false" aria-controls="oka-nav" aria-label="打开菜单">
+      <svg class="oka-i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="oka-i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <nav class="oka-nav" id="oka-nav" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/atlas/">浏览图谱</a>
+      <a href="/apps/">应用</a>
+      <a href="/api/">开放接口</a>
+      <a href="/atlas/status/">2.0 进度</a>
+      <a class="oka-nav__ext" href="https://github.com/qiuyiwu1989-star/openk12-atlas" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="oka-main">
+<div class="oka-container">
+  <ol class="oka-breadcrumb"><li><a href="/">首页</a></li><li aria-current="page">设计规范</li></ol>
+  <div class="oka-row" style="justify-content:space-between;align-items:flex-end;margin-bottom:32px">
+    <div>
+      <h1 class="oka-h1">设计规范</h1>
+      <p class="oka-lede">OpenK12 Atlas 设计系统 v1。干净、学术、中立：不突出任何单位的品牌，方便更多单位共建。所有页面照着这一页改。</p>
+    </div>
+    <div class="theme-switch" role="group" aria-label="预览配色"><button type="button" data-theme-set="light" aria-pressed="true">浅色</button><button type="button" data-theme-set="dark" aria-pressed="false">深色</button></div>
+  </div>
+
+  <div class="ds">
+    <nav class="ds-toc" aria-label="本页目录">
+      <b>开始</b><a href="#start">接入三步</a><a href="#rules">五条原则</a>
+      <b>基础</b><a href="#color">颜色</a><a href="#type">字体与字号</a><a href="#space">间距、圆角、阴影</a>
+      <b>组件</b><a href="#header">顶栏与导航</a><a href="#footer">页脚</a><a href="#button">按钮</a><a href="#search">搜索框</a><a href="#card">卡片</a><a href="#tag">标签与编号</a><a href="#alert">提示条</a><a href="#stat">数字统计块</a><a href="#progress">进度条</a><a href="#breadcrumb">面包屑</a><a href="#list">列表</a><a href="#quote">课标原文</a><a href="#empty">空状态与加载</a>
+      <b>写作</b><a href="#words">用词</a>
+    </nav>
+
+    <div>
+      <section class="ds-sec" id="start">
+        <h2>接入三步</h2>
+        <p>不需要任何构建工具。所有文件都在本站，国内直接可用，不加载外部字体和 CDN。</p>
+<pre><code>&lt;!-- ① 根元素加 class="oka"。深色：data-theme="dark"；跟随系统：data-theme="auto" --&gt;
+&lt;html lang="zh-CN" class="oka"&gt;
+&lt;!-- ② 样式 --&gt;
+&lt;link rel="stylesheet" href="/assets/oka/oka.css"&gt;
+&lt;!-- ③ 交互：手机菜单、复制编号、全站搜索，自动接管 --&gt;
+&lt;script src="/assets/oka/oka.js" defer&gt;&lt;/script&gt;</code></pre>
+        <p class="ds-note">发布时给两个文件加 <code>?v=版本号</code>（首页部署脚本用 CSS 内容的短哈希）。页面自己的样式只用 <code>--oka-*</code> 令牌，不写死色值。</p>
+      </section>
+
+      <section class="ds-sec" id="rules">
+        <h2>五条原则</h2>
+        <div class="rules">
+          <div class="do"><b>先给结论</b>标题就是答案。第一屏告诉人「这是什么、能帮我做什么」，细节往后放。</div>
+          <div class="do"><b>少术语</b>写「必须先会」，不写「硬前置」；写「学会了的样子」，不写「表现性证据」。</div>
+          <div class="do"><b>中立</b>品牌只出现在顶栏左上的图谱名。发起单位写在页脚和「关于」，字号与正文一致，不放标志。</div>
+          <div class="do"><b>主色克制</b>墨蓝只用于链接、主按钮、当前位置和焦点。一屏里主按钮最多一个。</div>
+          <div class="do"><b>手机优先</b>每个页面在 375 像素宽下检查：没有横向滚动，按钮至少 40 像素高，正文 16 像素。</div>
+          <div class="dont"><b>不要</b>渐变大色块、emoji、外部字体、写死的颜色、整页居中长段落、「已审定」字样（AI 共创版没有审定）。</div>
+        </div>
+      </section>
+
+      <section class="ds-sec" id="color">
+        <h2>颜色</h2>
+        <p>中性灰打底，一个克制的主色「墨蓝」，三种语义色只用来表达状态。页面里用语义令牌（第二行），不直接用色阶。</p>
+        <div class="sw">
+          <div><i style="background:var(--oka-primary)"></i><span>主色<br><code>--oka-primary</code></span></div>
+          <div><i style="background:var(--oka-primary-hover)"></i><span>主色悬停<br><code>--oka-primary-hover</code></span></div>
+          <div><i style="background:var(--oka-primary-soft)"></i><span>主色浅底<br><code>--oka-primary-soft</code></span></div>
+          <div><i style="background:var(--oka-primary-line)"></i><span>主色描边<br><code>--oka-primary-line</code></span></div>
+          <div><i style="background:var(--oka-ok)"></i><span>成功<br><code>--oka-ok</code></span></div>
+          <div><i style="background:var(--oka-warn)"></i><span>注意 / AI 共创<br><code>--oka-warn</code></span></div>
+          <div><i style="background:var(--oka-danger)"></i><span>错误<br><code>--oka-danger</code></span></div>
+        </div>
+        <div class="sw" style="margin-top:10px">
+          <div><i style="background:var(--oka-bg)"></i><span>页面底色<br><code>--oka-bg</code></span></div>
+          <div><i style="background:var(--oka-surface)"></i><span>卡片、顶栏<br><code>--oka-surface</code></span></div>
+          <div><i style="background:var(--oka-surface-2)"></i><span>次级面板<br><code>--oka-surface-2</code></span></div>
+          <div><i style="background:var(--oka-border)"></i><span>分隔线<br><code>--oka-border</code></span></div>
+          <div><i style="background:var(--oka-text)"></i><span>正文<br><code>--oka-text</code></span></div>
+          <div><i style="background:var(--oka-text-2)"></i><span>说明<br><code>--oka-text-2</code></span></div>
+          <div><i style="background:var(--oka-text-3)"></i><span>注释<br><code>--oka-text-3</code></span></div>
+        </div>
+      </section>
+
+      <section class="ds-sec" id="type">
+        <h2>字体与字号</h2>
+        <p>系统中文字体栈：苹方 / 冬青黑体 / 微软雅黑 / 思源黑体。编号用等宽字体，课标原文用宋体（系统自带）。正文 16 像素，行高 1.75。</p>
+        <div class="ty">
+          <div><code>--oka-fs-4xl 40</code><span style="font-size:var(--oka-fs-4xl);font-weight:650;line-height:1.2">页面标题</span></div>
+          <div><code>--oka-fs-2xl 26</code><span style="font-size:var(--oka-fs-2xl);font-weight:650">区块标题</span></div>
+          <div><code>--oka-fs-lg 18</code><span style="font-size:var(--oka-fs-lg);font-weight:650">卡片标题、导语</span></div>
+          <div><code>--oka-fs-base 16</code><span>正文：能借助与文本相关的材料，结合作品关键语句评价人物</span></div>
+          <div><code>--oka-fs-md 15</code><span style="font-size:var(--oka-fs-md)" class="oka-muted">卡片说明、导航</span></div>
+          <div><code>--oka-fs-sm 13.5</code><span style="font-size:var(--oka-fs-sm)" class="oka-muted">注释、面包屑</span></div>
+          <div><code>--oka-fs-xs 12</code><span style="font-size:var(--oka-fs-xs)" class="oka-muted">元信息、标签</span></div>
+          <div><code>--oka-font-mono</code><span style="font-family:var(--oka-font-mono);font-size:14px">ca_yZQfkeWm · 6,559</span></div>
+        </div>
+        <p class="ds-note">类：<code>.oka-h1</code> <code>.oka-h2</code> <code>.oka-h3</code> <code>.oka-h4</code> <code>.oka-eyebrow</code>（区块小标题）<code>.oka-lede</code>（导语）<code>.oka-muted</code> <code>.oka-small</code> <code>.oka-prose</code>（长文）<code>.oka-tnum</code>（等宽数字）。</p>
+      </section>
+
+      <section class="ds-sec" id="space">
+        <h2>间距、圆角、阴影</h2>
+        <p>间距是 4 的倍数。区块之间 64，卡片之间 16，卡片内边距 20–24。阴影很轻，只在浮层和悬停时用。</p>
+        <div class="sp">
+          <div><code>--oka-sp-2 8</code><i style="width:8px"></i></div>
+          <div><code>--oka-sp-4 16</code><i style="width:16px"></i></div>
+          <div><code>--oka-sp-6 24</code><i style="width:24px"></i></div>
+          <div><code>--oka-sp-8 32</code><i style="width:32px"></i></div>
+          <div><code>--oka-sp-12 48</code><i style="width:48px"></i></div>
+          <div><code>--oka-sp-16 64</code><i style="width:64px"></i></div>
+        </div>
+        <div class="oka-row" style="margin-top:18px;gap:12px">
+          <div class="oka-card" style="border-radius:var(--oka-r-sm);padding:14px">r-sm 6</div>
+          <div class="oka-card" style="border-radius:var(--oka-r-md);padding:14px">r-md 10</div>
+          <div class="oka-card" style="border-radius:var(--oka-r-lg);padding:14px">r-lg 14</div>
+          <div class="oka-card" style="border-radius:var(--oka-r-xl);padding:14px">r-xl 20</div>
+          <div class="oka-card" style="box-shadow:var(--oka-shadow-sm);padding:14px">shadow-sm</div>
+          <div class="oka-card" style="box-shadow:var(--oka-shadow-md);padding:14px">shadow-md</div>
+          <div class="oka-card" style="box-shadow:var(--oka-shadow-lg);padding:14px">shadow-lg</div>
+        </div>
+        <p class="ds-note">布局：<code>.oka-container</code>（最宽 1120）<code>.oka-container--narrow</code>（760，适合能力点页）<code>.oka-section</code> <code>.oka-grid</code> <code>.oka-grid--2/3</code> <code>.oka-row</code>。</p>
+      </section>
+
+      <section class="ds-sec" id="header">
+        <h2>顶栏与导航</h2>
+        <p>全站同一个顶栏，导航固定六项。当前页给链接加 <code>aria-current="page"</code>。窄于 860 像素时收进菜单按钮（就是本页顶栏，缩窄窗口试试）。非首页可以在品牌后放一个小搜索框 <code>.oka-header__search</code>，手机上自动隐藏。</p>
+<pre class="ds-code" style="border-radius:var(--oka-r-lg)!important"><code>&lt;header class="oka-header"&gt;
+  &lt;div class="oka-container oka-header__inner"&gt;
+    &lt;a class="oka-brand" href="/" aria-label="中国 K12 素养图谱 首页"&gt;
+      &lt;svg class="oka-brand__mark" viewBox="0 0 32 32" aria-hidden="true"&gt;&lt;rect width="32" height="32" rx="8" fill="currentColor"/&gt;&lt;g stroke="#fff" stroke-width="2" stroke-linecap="round"&gt;&lt;path d="M16 17L9 9.5M16 17l7-7.5M16 17v7"/&gt;&lt;/g&gt;&lt;g fill="#fff"&gt;&lt;circle cx="9" cy="9.5" r="2.6"/&gt;&lt;circle cx="23" cy="9.5" r="2.6"/&gt;&lt;circle cx="16" cy="24" r="2.6"/&gt;&lt;circle cx="16" cy="17" r="3.4"/&gt;&lt;/g&gt;&lt;/svg&gt;
+      &lt;span class="oka-brand__name"&gt;中国 K12 素养图谱&lt;small&gt;OpenK12 Atlas&lt;/small&gt;&lt;/span&gt;
+    &lt;/a&gt;
+    &lt;!-- 可选：&lt;div class="oka-header__search oka-search oka-search--sm" data-oka-search&gt;…&lt;/div&gt; --&gt;
+    &lt;button class="oka-menu-btn" type="button" data-oka-menu aria-expanded="false" aria-controls="oka-nav" aria-label="打开菜单"&gt;
+      &lt;svg class="oka-i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"&gt;&lt;path d="M4 7h16M4 12h16M4 17h16"/&gt;&lt;/svg&gt;
+      &lt;svg class="oka-i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"&gt;&lt;path d="M6 6l12 12M18 6L6 18"/&gt;&lt;/svg&gt;
+    &lt;/button&gt;
+    &lt;nav class="oka-nav" id="oka-nav" aria-label="主导航"&gt;
+      &lt;a href="/"&gt;首页&lt;/a&gt;
+      &lt;a href="/atlas/" aria-current="page"&gt;浏览图谱&lt;/a&gt;
+      &lt;a href="/apps/"&gt;应用&lt;/a&gt;
+      &lt;a href="/api/"&gt;开放接口&lt;/a&gt;
+      &lt;a href="/atlas/status/"&gt;2.0 进度&lt;/a&gt;
+      &lt;a class="oka-nav__ext" href="https://github.com/qiuyiwu1989-star/openk12-atlas" target="_blank" rel="noopener"&gt;GitHub&lt;/a&gt;
+    &lt;/nav&gt;
+  &lt;/div&gt;
+&lt;/header&gt;</code></pre>
+      </section>
+
+      <section class="ds-sec" id="footer">
+        <h2>页脚</h2>
+        <p>署名和许可都写在这里，所有页面一样（见本页底部）。页面有自己的补充说明（例如「本页不读取学生数据」），写在正文里的提示条，不改页脚。</p>
+<pre class="ds-code" style="border-radius:var(--oka-r-lg)!important"><code>&lt;footer class="oka-footer"&gt;&lt;div class="oka-container"&gt;
+  &lt;div class="oka-footer__grid"&gt;
+    &lt;div class="oka-footer__about"&gt;&lt;h4&gt;中国 K12 素养图谱 · OpenK12 Atlas&lt;/h4&gt;
+      &lt;p&gt;把国家课程标准拆成能力点的开放公共图谱。&lt;/p&gt;
+      &lt;p&gt;由浙江大学人工智能学院团队与超能教育发起，杭州春芽实验学校共创试点。&lt;/p&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;浏览&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="/atlas/"&gt;浏览图谱&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/atlas/status/"&gt;2.0 进度&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/3d/"&gt;3D 图谱&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/2d/"&gt;2D 图谱&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;应用&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="/apps/teacher/"&gt;教师工作台&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/apps/monitoring/"&gt;监测结果翻译器&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/apps/portfolio/"&gt;成长档案示例&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/apps/companion/"&gt;学伴接入&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;开放&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="/api/"&gt;开放接口&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/api/#mcp"&gt;AI 工具接口&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/qiuyiwu1989-star/openk12-atlas" target="_blank" rel="noopener"&gt;GitHub&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/design/"&gt;设计规范&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="oka-footer__base"&gt;
+    &lt;span&gt;AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定，请勿作为唯一依据。&lt;/span&gt;
+    &lt;span&gt;数据 ODbL 1.0 · 文本 CC BY-SA 4.0（2.0 正式发布时拟改为 CC BY 4.0）· 代码 MIT · 课标原文版权归教育部&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;&lt;/footer&gt;</code></pre>
+      </section>
+
+      <section class="ds-sec" id="button">
+        <h2>按钮</h2>
+        <p>默认按钮用于大多数操作；主按钮一屏最多一个；幽灵按钮放在文字旁边。最小高度 40 像素，手机上好点。</p>
+        <div class="ds-demo"><div class="oka-row">
+          <button class="oka-btn oka-btn--primary" type="button">打开翻译器</button>
+          <button class="oka-btn" type="button">下载数据</button>
+          <button class="oka-btn oka-btn--ghost" type="button">了解更多 →</button>
+          <button class="oka-btn oka-btn--sm" type="button">小按钮</button>
+          <button class="oka-btn oka-btn--lg oka-btn--primary" type="button">大按钮</button>
+          <button class="oka-btn" type="button" disabled>不可用</button>
+        </div></div>
+<pre class="ds-code"><code>&lt;a class="oka-btn oka-btn--primary" href="…"&gt;打开翻译器&lt;/a&gt;
+&lt;button class="oka-btn" type="button"&gt;下载数据&lt;/button&gt;
+&lt;a class="oka-btn oka-btn--ghost"&gt;了解更多 →&lt;/a&gt;      尺寸：oka-btn--sm / --lg；占满：oka-btn--block</code></pre>
+      </section>
+
+      <section class="ds-sec" id="search">
+        <h2>搜索框</h2>
+        <p>直接搜能力点。数据复用 <code>/api/v1/search.json</code>，第一次点进框时才下载（约 200 KB 压缩后），之后整页共用。输入即出结果；<b>↑ ↓</b> 选择、<b>回车</b> 打开、<b>Esc</b> 收起；页面任意处按 <b>/</b> 聚焦。没有选中时回车，跳到图谱里的完整结果。</p>
+        <div class="ds-demo ds-demo--bg">
+          <div class="oka-search oka-search--lg" data-oka-search data-oka-search-limit="6">
+            <div class="oka-search__field">
+              <svg class="oka-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <input class="oka-search__input" type="search" placeholder="试试输入：分数" aria-label="搜索能力点">
+              <kbd class="oka-search__kbd">/</kbd>
+            </div>
+          </div>
+          <div style="height:14px"></div>
+          <div class="oka-search" data-oka-search style="max-width:360px">
+            <div class="oka-search__field">
+              <svg class="oka-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <input class="oka-search__input" type="search" placeholder="默认尺寸" aria-label="搜索能力点">
+            </div>
+          </div>
+        </div>
+<pre class="ds-code"><code>&lt;div class="oka-search oka-search--lg" data-oka-search data-oka-search-limit="8"&gt;   尺寸：--lg / 默认 / --sm
+  &lt;div class="oka-search__field"&gt;
+    &lt;svg class="oka-search__icon" …&gt;放大镜&lt;/svg&gt;
+    &lt;input class="oka-search__input" type="search" placeholder="搜一个能力点" aria-label="搜索能力点"&gt;
+    &lt;kbd class="oka-search__kbd"&gt;/&lt;/kbd&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+在页面脚本里自己查：OKA.search.load().then(() =&gt; OKA.search.query('分数', 20))  →  { total, hits:[{id,s,sub,from,to,dep}] }</code></pre>
+      </section>
+
+      <section class="ds-sec" id="card">
+        <h2>卡片</h2>
+        <p>整张可点的卡片用 <code>oka-card--link</code>，悬停时轻微上浮。卡片里只放一个去处。</p>
+        <div class="ds-demo ds-demo--bg"><div class="oka-grid oka-grid--3">
+          <a class="oka-card oka-card--link" href="#card"><span class="oka-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M6 20V10M10 20V6M14 20v-8M18 20V4"/></svg></span><h3 class="oka-card__title">监测结果翻译器</h3><p class="oka-card__body">把一个偏弱的维度，翻译成要教的能力点。</p><span class="oka-card__foot">打开 <span class="oka-arrow">→</span></span></a>
+          <div class="oka-card"><p class="oka-card__kicker">数学 · 三年级</p><h3 class="oka-card__title">能用单位「1」说明分数的意义</h3><p class="oka-card__body">普通卡片：不可点，用来装内容。</p></div>
+          <div class="oka-card oka-card--flat"><h3 class="oka-card__title">平底卡片</h3><p class="oka-card__body">放在白色区块里时用，不加边框。</p></div>
+        </div></div>
+<pre class="ds-code"><code>&lt;a class="oka-card oka-card--link" href="…"&gt;
+  &lt;span class="oka-card__icon"&gt;&lt;svg …/&gt;&lt;/span&gt;          可选
+  &lt;p class="oka-card__kicker"&gt;数学 · 三年级&lt;/p&gt;         可选
+  &lt;h3 class="oka-card__title"&gt;标题&lt;/h3&gt;
+  &lt;p class="oka-card__body"&gt;一两句话。&lt;/p&gt;
+  &lt;span class="oka-card__foot"&gt;打开 &lt;span class="oka-arrow"&gt;→&lt;/span&gt;&lt;/span&gt;
+&lt;/a&gt;                      变体：oka-card（不可点）、oka-card--flat</code></pre>
+      </section>
+
+      <section class="ds-sec" id="tag">
+        <h2>标签与编号</h2>
+        <p>标签说明一条内容的性质。「必须先会」是实心主色，「最好先会」是虚线框——一眼分出强弱。编号用等宽字体，带一个复制按钮。</p>
+        <div class="ds-demo"><div class="oka-row">
+          <span class="oka-tag oka-tag--ai">AI 共创版</span>
+          <span class="oka-tag oka-tag--req">必须先会</span>
+          <span class="oka-tag oka-tag--rec">最好先会</span>
+          <span class="oka-tag oka-tag--subject">语文</span>
+          <span class="oka-tag">5–6 年级</span>
+          <span class="oka-tag oka-tag--ok">已交叉审定</span>
+          <span class="oka-tag oka-tag--warn">待审</span>
+          <span class="oka-tag oka-tag--danger">已弃用</span>
+          <span class="oka-tag oka-tag--lg oka-tag--ai">大号</span>
+          <span class="oka-id">ca_yZQfkeWm<button class="oka-id__copy" type="button" data-oka-copy="ca_yZQfkeWm" aria-label="复制编号 ca_yZQfkeWm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h9"/></svg><span data-oka-copy-label>复制</span></button></span>
+        </div></div>
+<pre class="ds-code"><code>&lt;span class="oka-tag oka-tag--ai"&gt;AI 共创版&lt;/span&gt;   --req 必须先会 · --rec 最好先会 · --subject 学科 · --ok · --warn · --danger · --lg
+&lt;span class="oka-id"&gt;ca_yZQfkeWm&lt;button class="oka-id__copy" type="button" data-oka-copy="ca_yZQfkeWm" aria-label="复制编号"&gt;&lt;svg …/&gt;&lt;span data-oka-copy-label&gt;复制&lt;/span&gt;&lt;/button&gt;&lt;/span&gt;
+任何元素加 data-oka-copy="文字" 都能一键复制，并弹出「已复制」轻提示。</code></pre>
+      </section>
+
+      <section class="ds-sec" id="alert">
+        <h2>提示条</h2>
+        <p>一段需要停一下的话。标题用一句结论，正文最多两行。</p>
+        <div class="ds-demo oka-stack">
+          <div class="oka-alert"><svg class="oka-alert__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><p><b class="oka-alert__title">示例：杭州春芽实验学校，五年级「作出评价」</b>下面的结果就是这个例子，可以换维度和年级再看。</p></div>
+          <div class="oka-alert oka-alert--warn"><svg class="oka-alert__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></svg><p><b class="oka-alert__title">这是 AI 共创版的建议，需要教研组判断</b>内容由规则从图谱里拼出，没有经过教研审定。</p></div>
+          <div class="oka-alert oka-alert--ok"><svg class="oka-alert__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><p><b class="oka-alert__title">学生数据只留在你的浏览器里</b>不上传到任何服务器。</p></div>
+          <div class="oka-alert oka-alert--danger"><svg class="oka-alert__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9l-6 6M9 9l6 6"/></svg><p><b class="oka-alert__title">读取失败</b>请检查网络后刷新。</p></div>
+        </div>
+<pre class="ds-code"><code>&lt;div class="oka-alert oka-alert--warn"&gt;&lt;svg class="oka-alert__icon" …/&gt;&lt;p&gt;&lt;b class="oka-alert__title"&gt;一句结论&lt;/b&gt;补充说明。&lt;/p&gt;&lt;/div&gt;
+变体：默认（信息，主色）· --ok（隐私、成功）· --warn（AI 共创版提醒）· --danger（错误）</code></pre>
+      </section>
+
+      <section class="ds-sec" id="stat">
+        <h2>数字统计块</h2>
+        <p>一组关键数字。数字大、标签短，注释说明口径。手机上两列。</p>
+        <div class="ds-demo ds-demo--bg">
+          <div class="oka-stats">
+            <div class="oka-stat"><span class="oka-stat__value">6,559</span><span class="oka-stat__label">在用能力点</span><span class="oka-stat__note">小学到高中</span></div>
+            <div class="oka-stat"><span class="oka-stat__value">25</span><span class="oka-stat__label">学科</span></div>
+            <div class="oka-stat"><span class="oka-stat__value">848</span><span class="oka-stat__label">三级量规</span><span class="oka-stat__note">义务段数学、语文</span></div>
+            <div class="oka-stat"><span class="oka-stat__value">21<small>册</small></span><span class="oka-stat__label">教材已对上</span></div>
+          </div>
+        </div>
+<pre class="ds-code"><code>&lt;div class="oka-stats"&gt;
+  &lt;div class="oka-stat"&gt;&lt;span class="oka-stat__value"&gt;21&lt;small&gt;册&lt;/small&gt;&lt;/span&gt;&lt;span class="oka-stat__label"&gt;教材已对上&lt;/span&gt;&lt;span class="oka-stat__note"&gt;口径&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+      </section>
+
+      <section class="ds-sec" id="progress">
+        <h2>进度条</h2>
+        <p>用 CSS 变量 <code>--v</code> 设百分比。数字写在条上方，别只靠颜色。</p>
+        <div class="ds-demo oka-stack">
+          <div><div class="oka-progress-row"><span>「评」可用</span><b>97.4%</b></div><div class="oka-progress" role="progressbar" aria-valuenow="97.4" aria-valuemin="0" aria-valuemax="100" aria-label="「评」可用"><div class="oka-progress__bar" style="--v:97.4%"></div></div></div>
+          <div><div class="oka-progress-row"><span>课标来源可追溯</span><b>达成</b></div><div class="oka-progress oka-progress--ok" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="课标来源可追溯"><div class="oka-progress__bar" style="--v:100%"></div></div></div>
+          <div><div class="oka-progress-row"><span>质量和共建</span><b>50%</b></div><div class="oka-progress oka-progress--sm" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="质量和共建"><div class="oka-progress__bar" style="--v:50%"></div></div></div>
+        </div>
+<pre class="ds-code"><code>&lt;div class="oka-progress-row"&gt;&lt;span&gt;名称&lt;/span&gt;&lt;b&gt;97.4%&lt;/b&gt;&lt;/div&gt;
+&lt;div class="oka-progress" role="progressbar" aria-valuenow="97.4" aria-valuemin="0" aria-valuemax="100" aria-label="名称"&gt;&lt;div class="oka-progress__bar" style="--v:97.4%"&gt;&lt;/div&gt;&lt;/div&gt;
+变体：--ok（达成）· --sm（细）</code></pre>
+      </section>
+
+      <section class="ds-sec" id="breadcrumb">
+        <h2>面包屑</h2>
+        <p>放在页面标题上方，告诉人现在在哪。最后一项是当前页，不加链接。</p>
+        <div class="ds-demo"><ol class="oka-breadcrumb" style="margin:0"><li><a href="/">首页</a></li><li><a href="/atlas/">浏览图谱</a></li><li><a href="/atlas/subjects/chinese/">语文</a></li><li aria-current="page">能借助与文本相关的材料……</li></ol></div>
+<pre class="ds-code"><code>&lt;ol class="oka-breadcrumb"&gt;&lt;li&gt;&lt;a href="/"&gt;首页&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/atlas/"&gt;浏览图谱&lt;/a&gt;&lt;/li&gt;&lt;li aria-current="page"&gt;当前页&lt;/li&gt;&lt;/ol&gt;</code></pre>
+      </section>
+
+      <section class="ds-sec" id="list">
+        <h2>列表</h2>
+        <p>能力点、前置、章节等成串的内容。整行可点时用 <code>a.oka-list__item</code>，右侧自动出现箭头。</p>
+        <div class="ds-demo ds-demo--bg">
+          <ul class="oka-list">
+            <li><a class="oka-list__item" href="/atlas/ca_wn42zV7E/"><span class="oka-list__main"><span class="oka-list__title">能结合关键词句解释作品中人物的行为，从某个角度分析和评价人物</span><span class="oka-list__meta"><span class="oka-tag oka-tag--rec">最好先会</span><span>语文</span><span>3–4 年级</span></span></span><span class="oka-list__end">第 1 层</span></a></li>
+            <li><a class="oka-list__item" href="/atlas/ca_fMUBhyHN/"><span class="oka-list__main"><span class="oka-list__title">能概括说明性文字的主要内容或简单的非连续性文本的关键信息</span><span class="oka-list__meta"><span>语文</span><span>5–6 年级</span></span></span><span class="oka-list__end"></span></a></li>
+            <li><div class="oka-list__item"><span class="oka-list__main"><span class="oka-list__title">不可点的一行</span><span class="oka-list__meta">只展示信息</span></span></div></li>
+          </ul>
+        </div>
+<pre class="ds-code"><code>&lt;ul class="oka-list"&gt;
+  &lt;li&gt;&lt;a class="oka-list__item" href="…"&gt;
+    &lt;span class="oka-list__main"&gt;&lt;span class="oka-list__title"&gt;能力点原文&lt;/span&gt;&lt;span class="oka-list__meta"&gt;&lt;span class="oka-tag oka-tag--rec"&gt;最好先会&lt;/span&gt;&lt;span&gt;语文&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;
+    &lt;span class="oka-list__end"&gt;右侧短信息&lt;/span&gt;
+  &lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+      </section>
+
+      <section class="ds-sec" id="quote">
+        <h2>课标原文</h2>
+        <p>逐字引用课标时用宋体，和图谱自己写的话区分开；出处写在下面。</p>
+        <div class="ds-demo"><blockquote class="oka-quote">能借助与文本相关的材料，结合作品关键语句评价文本中的主要事件和人物，提出自己的观点或看法；<cite>《义务教育语文课程标准（2022 年版）》第 48 页 · 第三学段</cite></blockquote></div>
+<pre class="ds-code"><code>&lt;blockquote class="oka-quote"&gt;原文……&lt;cite&gt;《文件名》第 48 页 · 第三学段&lt;/cite&gt;&lt;/blockquote&gt;</code></pre>
+      </section>
+
+      <section class="ds-sec" id="empty">
+        <h2>空状态与加载</h2>
+        <p>空状态说清楚「为什么空」和「下一步做什么」。加载超过半秒才显示转圈；内容块用骨架占位，避免页面跳动。</p>
+        <div class="ds-demo oka-grid oka-grid--2" style="align-items:start">
+          <div class="oka-empty">
+            <svg class="oka-empty__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M8.5 11h5"/></svg>
+            <p class="oka-empty__title">这一条还没有记录前置</p>
+            <p>先用第 1 级的描述判断学生已经做到哪一步。</p>
+            <a class="oka-btn oka-btn--sm" href="#empty">告诉我们缺了哪一条</a>
+          </div>
+          <div class="oka-stack">
+            <div class="oka-loading"><span class="oka-spinner"></span>正在载入能力点…</div>
+            <div class="oka-card"><span class="oka-skeleton" style="width:40%"></span><span class="oka-skeleton"></span><span class="oka-skeleton" style="width:80%"></span></div>
+          </div>
+        </div>
+<pre class="ds-code"><code>&lt;div class="oka-empty"&gt;&lt;svg class="oka-empty__icon" …/&gt;&lt;p class="oka-empty__title"&gt;为什么空&lt;/p&gt;&lt;p&gt;下一步做什么&lt;/p&gt;&lt;a class="oka-btn oka-btn--sm"&gt;动作&lt;/a&gt;&lt;/div&gt;
+&lt;div class="oka-loading"&gt;&lt;span class="oka-spinner"&gt;&lt;/span&gt;正在载入…&lt;/div&gt;
+&lt;span class="oka-skeleton" style="width:40%"&gt;&lt;/span&gt;</code></pre>
+      </section>
+
+      <section class="ds-sec" id="words">
+        <h2>用词</h2>
+        <p>同一件事全站只用一个说法。</p>
+        <ul class="oka-list">
+          <li><div class="oka-list__item"><span class="oka-list__main"><span class="oka-list__title">能力点</span><span class="oka-list__meta">不说：知识点、锚点、atom、断言</span></span></div></li>
+          <li><div class="oka-list__item"><span class="oka-list__main"><span class="oka-list__title">必须先会 / 最好先会</span><span class="oka-list__meta">不说：硬前置 / 软前置、hard / soft</span></span></div></li>
+          <li><div class="oka-list__item"><span class="oka-list__main"><span class="oka-list__title">学会了的样子</span><span class="oka-list__meta">不说：表现性证据、evidence</span></span></div></li>
+          <li><div class="oka-list__item"><span class="oka-list__main"><span class="oka-list__title">三级量规：正在形成 · 基本达到 · 熟练运用</span><span class="oka-list__meta">不说：L1 / L2 / L3、等级分数</span></span></div></li>
+          <li><div class="oka-list__item"><span class="oka-list__main"><span class="oka-list__title">AI 共创版</span><span class="oka-list__meta">不说：已审定、权威版、官方</span></span></div></li>
+          <li><div class="oka-list__item"><span class="oka-list__main"><span class="oka-list__title">中国 K12 素养图谱</span><span class="oka-list__meta">顶栏、标题里只用这个名字；英文名 OpenK12 Atlas 作为副名。不出现任何单位的商标或标志</span></span></div></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer class="oka-footer">
+  <div class="oka-container">
+    <div class="oka-footer__grid">
+      <div class="oka-footer__about">
+        <h4>中国 K12 素养图谱 · OpenK12 Atlas</h4>
+        <p>把国家课程标准拆成能力点的开放公共图谱。</p>
+        <p>由浙江大学人工智能学院团队与超能教育发起，杭州春芽实验学校共创试点。</p>
+      </div>
+      <div><h4>浏览</h4><ul><li><a href="/atlas/">浏览图谱</a></li><li><a href="/atlas/status/">2.0 进度</a></li><li><a href="/3d/">3D 图谱</a></li><li><a href="/2d/">2D 图谱</a></li></ul></div>
+      <div><h4>应用</h4><ul><li><a href="/apps/teacher/">教师工作台</a></li><li><a href="/apps/monitoring/">监测结果翻译器</a></li><li><a href="/apps/portfolio/">成长档案示例</a></li><li><a href="/apps/companion/">学伴接入</a></li></ul></div>
+      <div><h4>开放</h4><ul><li><a href="/api/">开放接口</a></li><li><a href="/api/#mcp">AI 工具接口</a></li><li><a href="https://github.com/qiuyiwu1989-star/openk12-atlas" target="_blank" rel="noopener">GitHub</a></li><li><a href="/design/">设计规范</a></li></ul></div>
+    </div>
+    <div class="oka-footer__base">
+      <span>AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定，请勿作为唯一依据。</span>
+      <span>数据 ODbL 1.0 · 文本 CC BY-SA 4.0（2.0 正式发布时拟改为 CC BY 4.0）· 代码 MIT · 课标原文版权归教育部</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/oka/oka.js?v=__OKA_V__" defer></script>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('[data-theme-set]'); if (!b) return;
+  document.documentElement.setAttribute('data-theme', b.getAttribute('data-theme-set'));
+  [].forEach.call(document.querySelectorAll('[data-theme-set]'), function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+});
+</script>
+</body>
+</html>
