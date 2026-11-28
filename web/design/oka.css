@@ -458,7 +458,8 @@ a.oka-list__item .oka-list__end::after { content: "›"; font-size: 20px; line-h
   --oka-subj-info-tech: #5b9bb5; --oka-subj-info-tech-hs: #7ab3c9; --oka-subj-general-tech: #3f7f99; --oka-subj-labor: #9ccbd9;
   --oka-subj-mental-health: #f4978e;
 }
-.oka a { color: var(--oka-link, var(--oka-primary)); }
+/* 链接蓝只用于正文里的普通链接；顶栏、页脚、按钮、卡片等组件保持各自的颜色 */
+.oka main a:not([class]), .oka .oka-prose a { color: var(--oka-link, var(--oka-primary)); }
 .oka .oka-btn { border-radius: var(--oka-r-pill); transition: background var(--oka-dur) var(--oka-ease), border-color var(--oka-dur) var(--oka-ease), box-shadow var(--oka-dur) var(--oka-ease), filter var(--oka-dur) var(--oka-ease); }
 .oka .oka-btn--primary { background: var(--oka-gradient); border-color: transparent; color: #eaf3ff !important; }
 .oka .oka-btn--primary:hover { background: var(--oka-gradient); box-shadow: inset 0 0 0 1px rgba(220, 234, 255, .55), inset 0 0 18px rgba(8, 126, 245, .35); }
