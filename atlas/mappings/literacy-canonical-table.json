@@ -4,14 +4,14 @@
  "distinctVariants": 91,
  "variantsByDoc": 149,
  "stats": {
-  "capabilities": 7200,
-  "withLiteracy": 5041,
+  "capabilities": 7696,
+  "withLiteracy": 5537,
   "noLiteracy": 2159,
-  "fullyMapped": 5031,
-  "coverageOfCapsWithLiteracy": 0.998,
-  "literacyValues": 6748,
+  "fullyMapped": 5527,
+  "coverageOfCapsWithLiteracy": 0.9982,
+  "literacyValues": 7591,
   "valuesByConfidence": {
-   "exact": 6703,
+   "exact": 7546,
    "medium": 35,
    "ambiguous": 10
   }
@@ -76,10 +76,10 @@
    "noLiteracy": 1
   },
   "义务教育科学课程标准（2022年版）": {
-   "caps": 480,
+   "caps": 812,
    "noLiteracy": 31,
-   "withLiteracy": 449,
-   "fullyMapped": 449
+   "withLiteracy": 781,
+   "fullyMapped": 781
   },
   "义务教育艺术课程标准（2022年版）": {
    "caps": 263,
@@ -94,9 +94,9 @@
    "fullyMapped": 371
   },
   "义务教育语文课程标准（2022年版）": {
-   "caps": 320,
-   "withLiteracy": 302,
-   "fullyMapped": 302,
+   "caps": 484,
+   "withLiteracy": 466,
+   "fullyMapped": 466,
    "noLiteracy": 18
   },
   "义务教育道德与法治课程标准（2022年版）": {
@@ -761,7 +761,7 @@
   {
    "doc": "义务教育科学课程标准（2022年版）",
    "from": "态度责任",
-   "caps": 34,
+   "caps": 107,
    "to": [
     "态度责任"
    ],
@@ -771,7 +771,7 @@
   {
    "doc": "义务教育科学课程标准（2022年版）",
    "from": "探究实践",
-   "caps": 203,
+   "caps": 320,
    "to": [
     "探究实践"
    ],
@@ -781,7 +781,7 @@
   {
    "doc": "义务教育科学课程标准（2022年版）",
    "from": "科学思维",
-   "caps": 115,
+   "caps": 209,
    "to": [
     "科学思维"
    ],
@@ -791,7 +791,7 @@
   {
    "doc": "义务教育科学课程标准（2022年版）",
    "from": "科学观念",
-   "caps": 261,
+   "caps": 537,
    "to": [
     "科学观念"
    ],
@@ -881,7 +881,7 @@
   {
    "doc": "义务教育语文课程标准（2022年版）",
    "from": "审美创造",
-   "caps": 35,
+   "caps": 82,
    "to": [
     "审美创造"
    ],
@@ -891,7 +891,7 @@
   {
    "doc": "义务教育语文课程标准（2022年版）",
    "from": "思维能力",
-   "caps": 50,
+   "caps": 126,
    "to": [
     "思维能力"
    ],
@@ -901,7 +901,7 @@
   {
    "doc": "义务教育语文课程标准（2022年版）",
    "from": "文化自信",
-   "caps": 61,
+   "caps": 89,
    "to": [
     "文化自信"
    ],
@@ -911,7 +911,7 @@
   {
    "doc": "义务教育语文课程标准（2022年版）",
    "from": "语言运用",
-   "caps": 260,
+   "caps": 392,
    "to": [
     "语言运用"
    ],
