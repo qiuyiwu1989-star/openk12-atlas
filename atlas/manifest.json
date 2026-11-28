@@ -8,9 +8,9 @@
     "deprecated": 641
   },
   "relations": {
-    "total": 6869,
+    "total": 6889,
     "hard": 668,
-    "soft": 6201
+    "soft": 6221
   },
   "subjects": {
     "体育与健康": 244,
@@ -71,7 +71,7 @@
     "related": "related.jsonl"
   },
   "related": {
-    "total": 891,
+    "total": 974,
     "file": "related.jsonl"
   }
 }
