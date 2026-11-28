@@ -33,9 +33,15 @@ def jload(path, default=None):
     return json.load(open(path, encoding='utf-8')) if os.path.exists(path) else default
 
 
-def short_book(title):
-    t = title.split('·')[-1].strip() if '·' in title else title
-    return '人教版 ' + t.replace('数学', '数学 ').replace('物理', '物理 ').replace('  ', ' ').strip()
+PUB = {'人民教育出版社': '人教版', '浙江教育出版社': '浙教版'}
+
+
+def short_book(title, publisher=None):
+    t = title.replace('•', '·')
+    t = t.split('·')[-1].strip() if '·' in t else t
+    for subj in ('数学', '物理', '科学', '语文'):
+        t = t.replace(subj, subj + ' ')
+    return (PUB.get(publisher or '', '人教版') + ' ' + t).replace('  ', ' ').strip()
 
 
 # ── 教材 ──
@@ -51,7 +57,7 @@ for ch in rows(os.path.join(A, 'mappings', 'textbook-chapters.jsonl')):
     unit = ' '.join(x for x in (('第%s单元' % ch['no']) if ch.get('no') and ch.get('kind') == 'unit' and ch['subject'] == '数学' and (ch.get('grade') or 9) <= 6
                                 else (ch.get('no') or ''), ch.get('title') or '') if x)
     for m in ch.get('capabilities') or []:
-        tb[m['id']].append({'book': short_book(v.get('title') or ch.get('volume') or ''), 'unit': unit.strip(),
+        tb[m['id']].append({'book': short_book(v.get('title') or ch.get('volume') or '', v.get('publisher')), 'unit': unit.strip(),
                             'chapter': ch['chapter'], 'confidence': m.get('confidence')})
 
 ZH = {'READ.PIRLS21.P1': '提取明确陈述的信息（PIRLS P1）', 'READ.PIRLS21.P2': '直接推论（PIRLS P2）',
