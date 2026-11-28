@@ -1,0 +1,1321 @@
+{
+ "series": "zj-science",
+ "subject": "科学",
+ "publisher": "浙江教育出版社",
+ "scope": "义务教育 7–9 年级",
+ "retrieved": "2026-11-27",
+ "id_rule": "zj-science-<修订版首个使用学年起始年份|legacy>-g<年级><a上册|b下册>-u<章号>-s<节号>",
+ "volumes": [
+  {
+   "id": "zj-science-2024-g7a",
+   "key": "science-g7a",
+   "title": "（根据2022年版课程标准修订）义务教育教科书•科学七年级上册",
+   "subject": "科学",
+   "grade": 7,
+   "term": "上册",
+   "publisher": "浙江教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育科学课程标准（2022年版）",
+    "first_school_year": "2024-2025",
+    "in_use_2026_2027": true,
+    "evidence": "平台书名带“根据2022年版课程标准修订”；平台“新教材”章节树建立于 2024-08-06"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=80cb1569-1416-41d9-99b7-4be3adc6a1b9&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "80cb1569-1416-41d9-99b7-4be3adc6a1b9",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/80cb1569-1416-41d9-99b7-4be3adc6a1b9.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/70703115-97bf-4dec-81b6-db493ebbad7d.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80cb1569-1416-41d9-99b7-4be3adc6a1b9.pkg/ebook_mapping.txt",
+    "page_image_base": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80cb1569-1416-41d9-99b7-4be3adc6a1b9.t/zh-CN/1754905924233/transcode/image",
+    "toc_page_images": [
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80cb1569-1416-41d9-99b7-4be3adc6a1b9.t/zh-CN/1754905924233/transcode/image/5.jpg",
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80cb1569-1416-41d9-99b7-4be3adc6a1b9.t/zh-CN/1754905924233/transcode/image/6.jpg"
+    ],
+    "platform_updated": "2026-01-22"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（章、节及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5,
+     6
+    ],
+    "section_granularity": "book",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "zj-science-2024-g7a-u1",
+     "no": "第1章",
+     "title": "探索自然的科学",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2024-g7a-u1-s1",
+       "no": "第1节",
+       "title": "科学并不神秘",
+       "page": 2,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7a-u1-s2",
+       "no": "第2节",
+       "title": "科学测量",
+       "page": 10,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7a-u1-s3",
+       "no": "第3节",
+       "title": "像科学家那样探究",
+       "page": 25,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2024-g7a-u2",
+     "no": "第2章",
+     "title": "丰富多彩的生命世界",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2024-g7a-u2-s1",
+       "no": "第1节",
+       "title": "生物体的基本单位",
+       "page": 35,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7a-u2-s2",
+       "no": "第2节",
+       "title": "形形色色的植物",
+       "page": 50,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7a-u2-s3",
+       "no": "第3节",
+       "title": "多姿多彩的动物",
+       "page": 59,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7a-u2-s4",
+       "no": "第4节",
+       "title": "生物的分类",
+       "page": 72,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7a-u2-s5",
+       "no": "第5节",
+       "title": "生物多样性",
+       "page": 80,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2024-g7a-u3",
+     "no": "第3章",
+     "title": "广袤浩瀚的宇宙",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2024-g7a-u3-s1",
+       "no": "第1节",
+       "title": "认识地球",
+       "page": 93,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7a-u3-s2",
+       "no": "第2节",
+       "title": "太阳系的组成与结构",
+       "page": 104,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7a-u3-s3",
+       "no": "第3节",
+       "title": "人类对宇宙的探索",
+       "page": 115,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2024-g7a-u4",
+     "no": "第4章",
+     "title": "多种多样的运动",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2024-g7a-u4-s1",
+       "no": "第1节",
+       "title": "机械运动",
+       "page": 135,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7a-u4-s2",
+       "no": "第2节",
+       "title": "地球的转动",
+       "page": 147,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7a-u4-s3",
+       "no": "第3节",
+       "title": "日地月的相对运动",
+       "page": 158,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7a-u4-s4",
+       "no": "第4节",
+       "title": "地球板块的缓慢运动",
+       "page": 166,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2024-g7a-u5",
+     "no": "第5章",
+     "title": "探索技术与工程的世界",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2024-g7a-u5-s1",
+       "no": "第1节",
+       "title": "认识技术与工程",
+       "page": 183,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7a-u5-s2",
+       "no": "第2节",
+       "title": "像工程师那样实践",
+       "page": 191,
+       "source": "toc_page"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zj-science-2024-g7b",
+   "key": "science-g7b",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·科学七年级下册",
+   "subject": "科学",
+   "grade": 7,
+   "term": "下册",
+   "publisher": "浙江教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育科学课程标准（2022年版）",
+    "first_school_year": "2024-2025",
+    "in_use_2026_2027": true,
+    "evidence": "平台书名带“根据2022年版课程标准修订”；平台“新教材”章节树建立于 2025-01-22；版权页：2024年12月第1版"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b96b7c9c-62ef-450e-8366-1a62f8a0d1ad&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "b96b7c9c-62ef-450e-8366-1a62f8a0d1ad",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/b96b7c9c-62ef-450e-8366-1a62f8a0d1ad.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/5168da5a-aa4a-4d5f-80de-d651b96dd0b4.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b96b7c9c-62ef-450e-8366-1a62f8a0d1ad.pkg/ebook_mapping_1750921177302.txt",
+    "page_image_base": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b96b7c9c-62ef-450e-8366-1a62f8a0d1ad.t/zh-CN/1772437432417/transcode/image",
+    "toc_page_images": [
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b96b7c9c-62ef-450e-8366-1a62f8a0d1ad.t/zh-CN/1772437432417/transcode/image/5.jpg",
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b96b7c9c-62ef-450e-8366-1a62f8a0d1ad.t/zh-CN/1772437432417/transcode/image/6.jpg"
+    ],
+    "platform_updated": "2026-03-02"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（章、节及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5,
+     6
+    ],
+    "section_granularity": "book",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "zj-science-2024-g7b-u1",
+     "no": "第1章",
+     "title": "生物的结构与生殖",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2024-g7b-u1-s1",
+       "no": "第1节",
+       "title": "生物体的结构层次",
+       "page": 2,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7b-u1-s2",
+       "no": "第2节",
+       "title": "人和动物的生殖与发育",
+       "page": 13,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7b-u1-s3",
+       "no": "第3节",
+       "title": "植物的生殖与发育",
+       "page": 22,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7b-u1-s4",
+       "no": "第4节",
+       "title": "微生物的结构与生殖",
+       "page": 37,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2024-g7b-u2",
+     "no": "第2章",
+     "title": "物质的微观结构",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2024-g7b-u2-s1",
+       "no": "第1节",
+       "title": "走进微观世界",
+       "page": 53,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7b-u2-s2",
+       "no": "第2节",
+       "title": "建构分子模型",
+       "page": 60,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7b-u2-s3",
+       "no": "第3节",
+       "title": "建构原子模型",
+       "page": 65,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7b-u2-s4",
+       "no": "第4节",
+       "title": "探究物质组成的奥秘",
+       "page": 73,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7b-u2-s5",
+       "no": "第5节",
+       "title": "用化学式表示物质",
+       "page": 82,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2024-g7b-u3",
+     "no": "第3章",
+     "title": "物质的特性",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2024-g7b-u3-s1",
+       "no": "第1节",
+       "title": "质量和密度",
+       "page": 93,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7b-u3-s2",
+       "no": "第2节",
+       "title": "物态变化",
+       "page": 105,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7b-u3-s3",
+       "no": "第3节",
+       "title": "物质的变化与性质",
+       "page": 127,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2024-g7b-u4",
+     "no": "第4章",
+     "title": "我们生活的大地",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2024-g7b-u4-s1",
+       "no": "第1节",
+       "title": "探索地球表面",
+       "page": 137,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7b-u4-s2",
+       "no": "第2节",
+       "title": "土壤的结构和质地",
+       "page": 145,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7b-u4-s3",
+       "no": "第3节",
+       "title": "土壤与植物生长",
+       "page": 155,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7b-u4-s4",
+       "no": "第4节",
+       "title": "保护土壤",
+       "page": 167,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2024-g7b-u5",
+     "no": "第5章",
+     "title": "制造技术与工程",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2024-g7b-u5-s1",
+       "no": "第1节",
+       "title": "走进制造",
+       "page": 181,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2024-g7b-u5-s2",
+       "no": "第2节",
+       "title": "我们一起来制造",
+       "page": 187,
+       "source": "toc_page"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zj-science-2025-g8a",
+   "key": "science-g8a",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·科学八年级上册",
+   "subject": "科学",
+   "grade": 8,
+   "term": "上册",
+   "publisher": "浙江教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育科学课程标准（2022年版）",
+    "first_school_year": "2025-2026",
+    "in_use_2026_2027": true,
+    "evidence": "平台书名带“根据2022年版课程标准修订”；平台“新教材”章节树建立于 2026-06-23；版权页：2025年8月第1版"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=20964819-8af6-4b8e-9442-3403ded4c277&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "20964819-8af6-4b8e-9442-3403ded4c277",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/20964819-8af6-4b8e-9442-3403ded4c277.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/5362e7f2-e1c9-432e-80d6-c643b56e889b.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/20964819-8af6-4b8e-9442-3403ded4c277.pkg/ebook_mapping.txt",
+    "page_image_base": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/20964819-8af6-4b8e-9442-3403ded4c277.t/zh-CN/1787023060786/transcode/image",
+    "toc_page_images": [
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/20964819-8af6-4b8e-9442-3403ded4c277.t/zh-CN/1787023060786/transcode/image/4.jpg",
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/20964819-8af6-4b8e-9442-3403ded4c277.t/zh-CN/1787023060786/transcode/image/5.jpg"
+    ],
+    "platform_updated": "2026-10-02"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（章、节及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     4,
+     5
+    ],
+    "section_granularity": "book",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "zj-science-2025-g8a-u1",
+     "no": "第1章",
+     "title": "对环境的察觉",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2025-g8a-u1-s1",
+       "no": "第1节",
+       "title": "感觉世界",
+       "page": 2,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u1-s2",
+       "no": "第2节",
+       "title": "声与听觉",
+       "page": 7,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u1-s3",
+       "no": "第3节",
+       "title": "声音的特性与应用",
+       "page": 14,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u1-s4",
+       "no": "第4节",
+       "title": "光的反射和折射",
+       "page": 24,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u1-s5",
+       "no": "第5节",
+       "title": "透镜和视觉",
+       "page": 38,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2025-g8a-u2",
+     "no": "第2章",
+     "title": "力与空间探索",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2025-g8a-u2-s1",
+       "no": "第1节",
+       "title": "力",
+       "page": 57,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u2-s2",
+       "no": "第2节",
+       "title": "运动与相互作用",
+       "page": 67,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u2-s3",
+       "no": "第3节",
+       "title": "压强",
+       "page": 79,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u2-s4",
+       "no": "第4节",
+       "title": "空间探索",
+       "page": 85,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2025-g8a-u3",
+     "no": "第3章",
+     "title": "电路探秘",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2025-g8a-u3-s1",
+       "no": "第1节",
+       "title": "电荷与电流",
+       "page": 99,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u3-s2",
+       "no": "第2节",
+       "title": "物质的导电性",
+       "page": 114,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u3-s3",
+       "no": "第3节",
+       "title": "电压及其测量",
+       "page": 124,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u3-s4",
+       "no": "第4节",
+       "title": "欧姆定律及其应用",
+       "page": 131,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2025-g8a-u4",
+     "no": "第4章",
+     "title": "水与人类",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2025-g8a-u4-s1",
+       "no": "第1节",
+       "title": "人类家园中的水",
+       "page": 145,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u4-s2",
+       "no": "第2节",
+       "title": "生活中的水溶液",
+       "page": 153,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u4-s3",
+       "no": "第3节",
+       "title": "海洋的探索",
+       "page": 162,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u4-s4",
+       "no": "第4节",
+       "title": "水的浮力",
+       "page": 170,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u4-s5",
+       "no": "第5节",
+       "title": "水资源的利用和保护",
+       "page": 183,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2025-g8a-u5",
+     "no": "第5章",
+     "title": "建筑结构与工程",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2025-g8a-u5-s1",
+       "no": "第1节",
+       "title": "建筑结构与功能",
+       "page": 193,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u5-s2",
+       "no": "第2节",
+       "title": "桥梁的结构与制作",
+       "page": 200,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8a-u5-s3",
+       "no": "第3节",
+       "title": "搭建一座简易人行浮桥",
+       "page": 208,
+       "source": "toc_page"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zj-science-2025-g8b",
+   "key": "science-g8b",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·科学八年级下册",
+   "subject": "科学",
+   "grade": 8,
+   "term": "下册",
+   "publisher": "浙江教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育科学课程标准（2022年版）",
+    "first_school_year": "2025-2026",
+    "in_use_2026_2027": true,
+    "evidence": "平台书名带“根据2022年版课程标准修订”；平台“新教材”章节树建立于 2026-06-23"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3ab11e4b-e3eb-400f-997d-a21acfd15d40&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "3ab11e4b-e3eb-400f-997d-a21acfd15d40",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/3ab11e4b-e3eb-400f-997d-a21acfd15d40.json",
+    "chapter_tree_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/36db857c-bff4-4044-8034-66a7f0f15225.json",
+    "ebook_mapping_url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3ab11e4b-e3eb-400f-997d-a21acfd15d40.pkg/ebook_mapping.txt",
+    "page_image_base": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3ab11e4b-e3eb-400f-997d-a21acfd15d40.t/zh-CN/1772437433096/transcode/image",
+    "toc_page_images": [
+     "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3ab11e4b-e3eb-400f-997d-a21acfd15d40.t/zh-CN/1772437433096/transcode/image/5.jpg",
+     "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3ab11e4b-e3eb-400f-997d-a21acfd15d40.t/zh-CN/1772437433096/transcode/image/6.jpg"
+    ],
+    "platform_updated": "2026-10-02"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（章、节及页码），再与平台章节树逐条对照",
+    "toc_slides": [
+     5,
+     6
+    ],
+    "section_granularity": "book",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "zj-science-2025-g8b-u1",
+     "no": "第1章",
+     "title": "我们呼吸的空气",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2025-g8b-u1-s1",
+       "no": "第1节",
+       "title": "空气的成分",
+       "page": 2,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u1-s2",
+       "no": "第2节",
+       "title": "燃烧的奥秘",
+       "page": 13,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u1-s3",
+       "no": "第3节",
+       "title": "化学反应中物质质量的关系",
+       "page": 19,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u1-s4",
+       "no": "第4节",
+       "title": "保护我们呼吸的空气",
+       "page": 26,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2025-g8b-u2",
+     "no": "第2章",
+     "title": "大气与气候变化",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2025-g8b-u2-s1",
+       "no": "第1节",
+       "title": "天气与气候",
+       "page": 37,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u2-s2",
+       "no": "第2节",
+       "title": "大气压强",
+       "page": 54,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u2-s3",
+       "no": "第3节",
+       "title": "大气中的二氧化碳",
+       "page": 66,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u2-s4",
+       "no": "第4节",
+       "title": "大气圈中氧、碳的循环",
+       "page": 73,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u2-s5",
+       "no": "第5节",
+       "title": "大气与气候的演变",
+       "page": 83,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2025-g8b-u3",
+     "no": "第3章",
+     "title": "电磁及其应用",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2025-g8b-u3-s1",
+       "no": "第1节",
+       "title": "磁体的磁场",
+       "page": 95,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u3-s2",
+       "no": "第2节",
+       "title": "电流的磁场",
+       "page": 103,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u3-s3",
+       "no": "第3节",
+       "title": "电动机及其应用",
+       "page": 113,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u3-s4",
+       "no": "第4节",
+       "title": "电磁感应",
+       "page": 120,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u3-s5",
+       "no": "第5节",
+       "title": "家庭用电",
+       "page": 128,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2025-g8b-u4",
+     "no": "第4章",
+     "title": "人体的系统",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2025-g8b-u4-s1",
+       "no": "第1节",
+       "title": "运动与保健",
+       "page": 143,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u4-s2",
+       "no": "第2节",
+       "title": "食物与消化",
+       "page": 151,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u4-s3",
+       "no": "第3节",
+       "title": "血液与循环",
+       "page": 165,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u4-s4",
+       "no": "第4节",
+       "title": "呼吸与排泄",
+       "page": 178,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2025-g8b-u5",
+     "no": "第5章",
+     "title": "控制系统与工程",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2025-g8b-u5-s1",
+       "no": "第1节",
+       "title": "自动控制系统",
+       "page": 195,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2025-g8b-u5-s2",
+       "no": "第2节",
+       "title": "设计和制作控制系统",
+       "page": 201,
+       "source": "toc_page"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zj-science-2026-g9a",
+   "key": "science-g9a",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·科学九年级上册",
+   "subject": "科学",
+   "grade": 9,
+   "term": "上册",
+   "publisher": "浙江教育出版社",
+   "edition": {
+    "label": "根据2022年版课程标准修订（新版）",
+    "curriculum": "义务教育科学课程标准（2022年版）",
+    "first_school_year": "2026-2027",
+    "in_use_2026_2027": true,
+    "evidence": "平台书名带“根据2022年版课程标准修订”；平台没有该册的章节树（详情无页码映射）"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=938d733b-8948-4e76-9712-9b5ad873e11a&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "938d733b-8948-4e76-9712-9b5ad873e11a",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/938d733b-8948-4e76-9712-9b5ad873e11a.json",
+    "chapter_tree_url": null,
+    "ebook_mapping_url": null,
+    "page_image_base": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/938d733b-8948-4e76-9712-9b5ad873e11a.t/zh-CN/1787023641061/transcode/image",
+    "toc_page_images": [
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/938d733b-8948-4e76-9712-9b5ad873e11a.t/zh-CN/1787023641061/transcode/image/4.jpg",
+     "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/938d733b-8948-4e76-9712-9b5ad873e11a.t/zh-CN/1787023641061/transcode/image/5.jpg"
+    ],
+    "platform_updated": "2026-08-21"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（章、节及页码）；平台没有该册章节树，无法交叉核对",
+    "toc_slides": [
+     4,
+     5
+    ],
+    "section_granularity": "book",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "zj-science-2026-g9a-u1",
+     "no": "第1章",
+     "title": "酸碱盐的性质及其变化",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2026-g9a-u1-s1",
+       "no": "第1节",
+       "title": "物质的酸碱性",
+       "page": 2,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2026-g9a-u1-s2",
+       "no": "第2节",
+       "title": "酸的性质及其变化",
+       "page": 11,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2026-g9a-u1-s3",
+       "no": "第3节",
+       "title": "碱的性质及其变化",
+       "page": 18,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2026-g9a-u1-s4",
+       "no": "第4节",
+       "title": "盐的性质及其变化",
+       "page": 26,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2026-g9a-u2",
+     "no": "第2章",
+     "title": "能的转化与能量守恒",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2026-g9a-u2-s1",
+       "no": "第1节",
+       "title": "功和机械能",
+       "page": 39,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2026-g9a-u2-s2",
+       "no": "第2节",
+       "title": "物体的内能",
+       "page": 54,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2026-g9a-u2-s3",
+       "no": "第3节",
+       "title": "电能",
+       "page": 65,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2026-g9a-u2-s4",
+       "no": "第4节",
+       "title": "核能",
+       "page": 79,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2026-g9a-u2-s5",
+       "no": "第5节",
+       "title": "能的转化与能量守恒",
+       "page": 86,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2026-g9a-u3",
+     "no": "第3章",
+     "title": "生命的稳态与调节",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2026-g9a-u3-s1",
+       "no": "第1节",
+       "title": "神经调节",
+       "page": 101,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2026-g9a-u3-s2",
+       "no": "第2节",
+       "title": "人体的激素调节",
+       "page": 115,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2026-g9a-u3-s3",
+       "no": "第3节",
+       "title": "动物行为和植物的感应性",
+       "page": 125,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2026-g9a-u4",
+     "no": "第4章",
+     "title": "生命的起源与进化",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2026-g9a-u4-s1",
+       "no": "第1节",
+       "title": "生命的起源",
+       "page": 137,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2026-g9a-u4-s2",
+       "no": "第2节",
+       "title": "生物的进化",
+       "page": 143,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2026-g9a-u4-s3",
+       "no": "第3节",
+       "title": "遗传和变异",
+       "page": 156,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-2026-g9a-u5",
+     "no": "第5章",
+     "title": "能源及其利用",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-2026-g9a-u5-s1",
+       "no": "第1节",
+       "title": "认识能源",
+       "page": 175,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-2026-g9a-u5-s2",
+       "no": "第2节",
+       "title": "能源的利用与开发",
+       "page": 184,
+       "source": "toc_page"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zj-science-legacy-g9b",
+   "key": "science-g9b",
+   "title": "义务教育教科书·科学九年级下册",
+   "subject": "科学",
+   "grade": 9,
+   "term": "下册",
+   "publisher": "浙江教育出版社",
+   "edition": {
+    "label": "旧版（平台书名无“根据2022年版课程标准修订”字样）",
+    "curriculum": "2022年版课标以前的版本（具体版次未在电子书中印出，未核实）",
+    "first_school_year": null,
+    "in_use_2026_2027": true,
+    "evidence": "平台书名无“根据2022年版课程标准修订”字样；截至 2026-11-27 平台未上线该册修订版"
+   },
+   "source": {
+    "platform": "国家中小学智慧教育平台（basic.smartedu.cn）电子教材",
+    "page_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5fe17634-e26d-4371-8623-1be94f492350&catalogType=tchMaterial&subCatalog=dzjc",
+    "resource_id": "5fe17634-e26d-4371-8623-1be94f492350",
+    "detail_url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/5fe17634-e26d-4371-8623-1be94f492350.json",
+    "chapter_tree_url": null,
+    "ebook_mapping_url": null,
+    "page_image_base": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5fe17634-e26d-4371-8623-1be94f492350.t/zh-CN/1737863780636/transcode/image",
+    "toc_page_images": [
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5fe17634-e26d-4371-8623-1be94f492350.t/zh-CN/1737863780636/transcode/image/5.jpg",
+     "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5fe17634-e26d-4371-8623-1be94f492350.t/zh-CN/1737863780636/transcode/image/6.jpg"
+    ],
+    "platform_updated": "2026-09-04"
+   },
+   "retrieved": "2026-11-27",
+   "verified": true,
+   "verification": {
+    "method": "目录页预览图逐张人工誊录（章、节及页码）；平台没有该册章节树，无法交叉核对",
+    "toc_slides": [
+     5,
+     6
+    ],
+    "section_granularity": "book",
+    "discrepancies": []
+   },
+   "units": [
+    {
+     "id": "zj-science-legacy-g9b-u1",
+     "no": "第1章",
+     "title": "演化的自然",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-legacy-g9b-u1-s1",
+       "no": "第1节",
+       "title": "人类对宇宙的认识",
+       "page": 2,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u1-s2",
+       "no": "第2节",
+       "title": "太阳系的形成和恒星的演化",
+       "page": 8,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u1-s3",
+       "no": "第3节",
+       "title": "地球的演化和生命的起源",
+       "page": 15,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u1-s4",
+       "no": "第4节",
+       "title": "生物的进化",
+       "page": 20,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u1-s5",
+       "no": "第5节",
+       "title": "遗传与进化",
+       "page": 30,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-legacy-g9b-u2",
+     "no": "第2章",
+     "title": "生物与环境",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-legacy-g9b-u2-s1",
+       "no": "第1节",
+       "title": "生物与环境的相互关系",
+       "page": 42,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u2-s2",
+       "no": "第2节",
+       "title": "种群",
+       "page": 47,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u2-s3",
+       "no": "第3节",
+       "title": "生物群落",
+       "page": 52,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u2-s4",
+       "no": "第4节",
+       "title": "生态系统的结构和功能",
+       "page": 56,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u2-s5",
+       "no": "第5节",
+       "title": "生态系统的稳定性",
+       "page": 64,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-legacy-g9b-u3",
+     "no": "第3章",
+     "title": "人的健康",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-legacy-g9b-u3-s1",
+       "no": "第1节",
+       "title": "健康",
+       "page": 75,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u3-s2",
+       "no": "第2节",
+       "title": "来自微生物的威胁",
+       "page": 79,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u3-s3",
+       "no": "第3节",
+       "title": "身体的防卫",
+       "page": 89,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u3-s4",
+       "no": "第4节",
+       "title": "非传染性疾病",
+       "page": 96,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u3-s5",
+       "no": "第5节",
+       "title": "人的运动系统和保健",
+       "page": 101,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u3-s6",
+       "no": "第6节",
+       "title": "健康生活",
+       "page": 106,
+       "source": "toc_page"
+      }
+     ]
+    },
+    {
+     "id": "zj-science-legacy-g9b-u4",
+     "no": "第4章",
+     "title": "可持续发展",
+     "kind": "unit",
+     "sections": [
+      {
+       "id": "zj-science-legacy-g9b-u4-s1",
+       "no": "第1节",
+       "title": "人类发展与环境问题",
+       "page": 120,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u4-s2",
+       "no": "第2节",
+       "title": "能源及其利用",
+       "page": 125,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u4-s3",
+       "no": "第3节",
+       "title": "低碳生活",
+       "page": 135,
+       "source": "toc_page"
+      },
+      {
+       "id": "zj-science-legacy-g9b-u4-s4",
+       "no": "第4节",
+       "title": "实现可持续发展",
+       "page": 141,
+       "source": "toc_page"
+      }
+     ]
+    }
+   ],
+   "extra": {
+    "title": "研究性学习课题",
+    "items": [
+     {
+      "no": "一",
+      "title": "调查人类对宇宙的认识",
+      "page": 148
+     },
+     {
+      "no": "二",
+      "title": "调查人群中的遗传病——色盲",
+      "page": 148
+     },
+     {
+      "no": "三",
+      "title": "探究影响鼠妇分布的环境因素",
+      "page": 149
+     },
+     {
+      "no": "四",
+      "title": "调查心血管疾病情况",
+      "page": 149
+     },
+     {
+      "no": "五",
+      "title": "调查本地区能源及其消耗情况",
+      "page": 150
+     }
+    ]
+   }
+  }
+ ]
+}
