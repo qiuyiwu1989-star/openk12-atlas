@@ -25,6 +25,9 @@ A = os.path.join(ROOT, 'atlas')
 
 # 领域里这些是通用标签（学科内容、核心素养名），重合只给很小的分
 GENERIC_DOMAINS = {'学科内容'}
+# 高中学科名和义务段不同的，召回时把义务段的同族学科一起算（高中点可以以初中点为前置）
+FAMILY = {'思想政治': ('思想政治', '道德与法治'), '信息技术': ('信息技术', '信息科技'),
+          '音乐': ('音乐', '艺术'), '美术': ('美术', '艺术'), '通用技术': ('通用技术', '劳动', '信息科技')}
 # 跨学科白名单：只在这些学科之间考虑，而且要求说法高度相近
 CROSS_PAIRS = {
     '科学': {'物理', '化学', '生物学', '地理', '数学', '劳动', '信息科技'},
@@ -78,6 +81,9 @@ def main():
     ap.add_argument('--top', type=int, default=15)
     ap.add_argument('--succ', type=int, default=5)
     ap.add_argument('--out', default=os.path.join(A, 'proposals', 'candidates-isolated.jsonl'))
+    ap.add_argument('--scope', choices=('isolated', 'noprereq'), default='isolated',
+                    help='isolated=没有任何前置关系的点；noprereq=还没有前置（没有入边）的点')
+    ap.add_argument('--stage', choices=('compulsory', 'all'), default='compulsory', help='compulsory=只看义务段；all=含高中')
     args = ap.parse_args()
 
     caps = {c['id']: c for f in sorted(glob.glob(os.path.join(A, 'capabilities', '*.jsonl'))) for c in rows(f)}
@@ -89,10 +95,11 @@ def main():
         if not src.get(i):
             src[i] = (c.get('standard') or {}).get('text') or None
 
-    deg = collections.Counter()
+    deg, indeg = collections.Counter(), collections.Counter()
     for r in rows(os.path.join(A, 'relations.jsonl')):
         deg[r['from']] += 1
         deg[r['to']] += 1
+        indeg[r['to']] += 1
 
     live = {i: c for i, c in caps.items() if not c['status']['deprecated']}
     v_stmt = tfidf({i: grams(c['statement']) for i, c in live.items()})
@@ -125,12 +132,14 @@ def main():
     def same_sentence(x, y):
         return bool(src.get(x)) and src.get(x) == src.get(y)
 
-    iso = sorted(i for i, c in live.items() if c['grades']['from'] <= 9 and deg[i] == 0)
+    need = indeg if args.scope == 'noprereq' else deg
+    top_grade = 99 if args.stage == 'all' else 9
+    iso = sorted(i for i, c in live.items() if (c['grades']['from'] or 99) <= top_grade and need[i] == 0)
     out = []
     for x in iso:
         cx = live[x]
         pre, succ = [], []
-        for y in by_subj[cx['subject']]:
+        for y in [z for sj in FAMILY.get(cx['subject'], (cx['subject'],)) for z in by_subj[sj]]:
             if y == x or same_sentence(x, y):
                 continue
             sc, s1, why = score(x, y)
