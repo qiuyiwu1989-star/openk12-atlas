@@ -1,0 +1,21 @@
+{
+ "batch": "proposals-np-mimo",
+ "model": "mimo-v2.6-pro",
+ "promptVersion": "xr-2026-11-27",
+ "source": "proposals",
+ "at": "2026-11-28T05:24:39",
+ "stats": {
+  "calls": 1,
+  "retries": 0,
+  "ok": 1,
+  "failed": 0,
+  "prompt_tokens": 567,
+  "completion_tokens": 663,
+  "reasoning_tokens": 439,
+  "seconds": 13,
+  "cost": null
+ },
+ "failures": [],
+ "maxTokens": 4000,
+ "temperature": 0.2
+}
