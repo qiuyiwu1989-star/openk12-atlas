@@ -3,22 +3,19 @@
  "model": "mimo-v2.6-pro",
  "promptVersion": "xr-2026-11-27",
  "source": "capabilities",
- "at": "2026-11-27T15:01:20",
+ "at": "2026-11-27T22:04:54",
  "stats": {
-  "calls": 29,
-  "retries": 14,
-  "ok": 13,
-  "failed": 2,
-  "prompt_tokens": 11339,
-  "completion_tokens": 63511,
-  "reasoning_tokens": 60880,
-  "seconds": 456,
+  "calls": 6,
+  "retries": 2,
+  "ok": 4,
+  "failed": 0,
+  "prompt_tokens": 3073,
+  "completion_tokens": 17775,
+  "reasoning_tokens": 17197,
+  "seconds": 192,
   "cost": null
  },
- "failures": [
-  "ca_dSTnV63J 重试 3 次仍失败：正文为空（思考用完了 max_tokens） | 正文为空（思考用完了 max_tokens） | 正文为空（思考用完了 max_tokens） | 正文为空（思考用完了 max_tokens）",
-  "ca_fpQdqxp9 重试 3 次仍失败：正文为空（思考用完了 max_tokens） | 正文为空（思考用完了 max_tokens） | 正文为空（思考用完了 max_tokens） | 正文为空（思考用完了 max_tokens）"
- ],
+ "failures": [],
  "maxTokens": 4000,
  "temperature": 0.2
 }
