@@ -1,20 +1,112 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<html lang="zh-CN" class="oka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
 <title>应用 · 中国 K12 素养图谱</title>
 <meta name="description" content="基于中国 K12 素养图谱的四个应用：教师工作台、监测结果翻译器、成长档案示例、学伴接入说明。">
-<link rel="stylesheet" href="assets/app.css?v=__V__"></head><body>
-<header class="top"><div class="w"><a class="brand" href="/apps/">中国 K12 素养图谱 · 应用</a><nav><a href="/atlas/">浏览图谱</a><a href="/api/">开放接口</a></nav></div></header>
-<main class="w">
-<div><span class="badge">AI 共创版</span></div>
-<h1>把图谱用起来</h1>
-<p class="lede">图谱把课标拆成一个个能力点，每个都带着课标原文、学会了的样子、前置和提问。下面四个应用，让教、学、评对着同一个目标。</p>
-<div class="cards">
-<a class="card" href="/apps/teacher/"><b>教师工作台</b><span class="who">给任课老师</span><p>选一个能力点，看课标原文和三级量规，先定证据再设计任务，课上记下学生这一次做到第几级。</p></a>
-<a class="card" href="/apps/monitoring/"><b>监测结果翻译器</b><span class="who">给教研组和学校管理者</span><p>监测报告说某个维度偏弱，翻译成要教的能力点、要先补的前置和反馈用的量规。</p></a>
-<a class="card" href="/apps/portfolio/"><b>成长档案示例</b><span class="who">给学校和家长</span><p>用课标语言写一页：会了什么、正在学什么、下一步学什么，不打分、不排名。</p></a>
-<a class="card" href="/apps/companion/"><b>学伴接入说明</b><span class="who">给 AI 学伴的开发者</span><p>孩子卡住时怎样沿前置往回找，怎样用能力点自带的提问和孩子对话。</p></a>
+<!--#oka-icon-->
+<link rel="stylesheet" href="/assets/oka/oka.css?v=__OKA_V__">
+<link rel="stylesheet" href="/apps/assets/apps.css?v=__V__">
+<style>
+.apps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--oka-sp-4); }
+@media (max-width: 760px) { .apps { grid-template-columns: 1fr; } }
+.app { display: flex; flex-direction: column; padding: var(--oka-sp-6); }
+.app__top { display: flex; gap: 14px; align-items: flex-start; }
+.app__top .oka-card__icon { margin: 0; flex: none; }
+.app .oka-card__title { font-size: var(--oka-fs-xl); }
+.app .oka-card__title a { color: var(--oka-text); }
+.app__who { display: inline-block; margin-top: 2px; font-size: var(--oka-fs-sm); color: var(--oka-text-2); }
+.app__who b { color: var(--oka-text); font-weight: 600; }
+.app .oka-bullets { margin: var(--oka-sp-4) 0 0; flex: 1; font-size: var(--oka-fs-md); color: var(--oka-text-2); }
+.app__try { margin-top: var(--oka-sp-5); padding-top: var(--oka-sp-4); border-top: 1px solid var(--oka-border); display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; justify-content: space-between; }
+.app__try-text { font-size: var(--oka-fs-sm); color: var(--oka-text-3); flex: 1 1 200px; }
+.app__try-text b { display: block; color: var(--oka-text); font-weight: 600; font-size: var(--oka-fs-md); }
+@media (max-width: 600px) { .app { padding: var(--oka-sp-5) var(--oka-sp-4); } .app__try .oka-btn { width: 100%; } }
+.promise { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--oka-sp-6); margin-top: var(--oka-sp-12); padding-top: var(--oka-sp-8); border-top: 1px solid var(--oka-border); }
+.promise h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 4px; font-size: var(--oka-fs-base); }
+.promise h3 svg { width: 18px; height: 18px; color: var(--oka-primary); flex: none; }
+.promise p { margin: 0; font-size: var(--oka-fs-md); color: var(--oka-text-2); }
+@media (max-width: 760px) { .promise { grid-template-columns: 1fr; gap: var(--oka-sp-4); margin-top: var(--oka-sp-8); } }
+</style>
+</head>
+<body>
+<a class="oka-skip" href="#main">跳到正文</a>
+<!--#oka-header-->
+
+<main id="main" class="oka-main">
+<div class="oka-container">
+  <ol class="oka-breadcrumb"><li><a href="/">首页</a></li><li aria-current="page">应用</li></ol>
+  <div class="oka-pagehead">
+    <div class="oka-pagehead__tags"><span class="oka-tag oka-tag--ai">AI 共创版</span></div>
+    <h1 class="oka-h1">四个应用，把图谱用到课堂里</h1>
+    <p class="oka-lede">备课、看监测、给家长写档案、做 AI 学伴，用的都是同一套能力点。每个应用都能一步试用，不用注册。</p>
+  </div>
+
+  <div class="apps">
+    <article class="oka-card app">
+      <div class="app__top">
+        <span class="oka-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg></span>
+        <div><h2 class="oka-card__title"><a href="/apps/teacher/">教师工作台</a></h2><span class="app__who">给 <b>任课老师</b>，备课和上课用</span></div>
+      </div>
+      <ul class="oka-bullets">
+        <li>五步备好一节课：选能力点、看量规、设计任务、记课堂证据、打印本课目标</li>
+        <li>课上用平板点一下学号，就记下这次做到第几级</li>
+        <li>记录只存在你自己的浏览器里，不上传</li>
+      </ul>
+      <div class="app__try"><span class="app__try-text"><b>一步体验</b>打开五年级「评价人物」这一课</span><a class="oka-btn oka-btn--primary" href="/apps/teacher/?id=ca_yZQfkeWm">打开示例 <span class="oka-arrow">→</span></a></div>
+    </article>
+
+    <article class="oka-card app">
+      <div class="app__top">
+        <span class="oka-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M6 20V10M10 20V6M14 20v-8M18 20V4"/></svg></span>
+        <div><h2 class="oka-card__title"><a href="/apps/monitoring/">监测结果翻译器</a></h2><span class="app__who">给 <b>教研组和学校</b>，看完监测报告用</span></div>
+      </div>
+      <ul class="oka-bullets">
+        <li>选一个偏弱的维度和年级，看对应课标里的哪几条</li>
+        <li>告诉你先补哪个前置、用哪一级量规给反馈</li>
+        <li>附一段教学建议，用不用由教研组决定</li>
+      </ul>
+      <div class="app__try"><span class="app__try-text"><b>一步体验</b>五年级阅读「作出评价」偏弱</span><a class="oka-btn" href="/apps/monitoring/?d=READ.UNV.4&amp;g=5">看翻译结果 <span class="oka-arrow">→</span></a></div>
+    </article>
+
+    <article class="oka-card app">
+      <div class="app__top">
+        <span class="oka-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
+        <div><h2 class="oka-card__title"><a href="/apps/portfolio/">成长档案示例</a></h2><span class="app__who">给 <b>家长</b>，也给写档案的学校</span></div>
+      </div>
+      <ul class="oka-bullets">
+        <li>一页看懂：会了什么、正在学什么、下一步学什么</li>
+        <li>不打分、不排名，附在家可以和孩子聊的一句话</li>
+        <li>老师可以用工作台的导出文件，在本机生成草稿</li>
+      </ul>
+      <div class="app__try"><span class="app__try-text"><b>一步体验</b>看一份五年级的示例档案</span><a class="oka-btn" href="/apps/portfolio/">看示例档案 <span class="oka-arrow">→</span></a></div>
+    </article>
+
+    <article class="oka-card app">
+      <div class="app__top">
+        <span class="oka-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.6A8 8 0 1 1 21 12z"/><path d="M9 10.5h.01M12 10.5h.01M15 10.5h.01"/></svg></span>
+        <div><h2 class="oka-card__title"><a href="/apps/companion/">学伴接入说明</a></h2><span class="app__who">给 <b>AI 学伴的开发者</b></span></div>
+      </div>
+      <ul class="oka-bullets">
+        <li>孩子卡住时，沿着「必须先会」一层层往回找</li>
+        <li>每个能力点自带提问，部分已有追问草稿</li>
+        <li>免密钥的静态接口和 MCP 工具，复制就能用</li>
+      </ul>
+      <div class="app__try"><span class="app__try-text"><b>一步体验</b>模拟一次：孩子卡在平行四边形面积</span><a class="oka-btn" href="/apps/companion/#demo">试一试演示 <span class="oka-arrow">→</span></a></div>
+    </article>
+  </div>
+
+  <div class="promise">
+    <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>学生数据不离开你的设备</h3><p>课堂记录只存在老师自己的浏览器里，这些页面没有任何上传入口。</p></div>
+    <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 8h14M7 8l-3 7a3 3 0 0 0 6 0zM17 8l-3 7a3 3 0 0 0 6 0z"/></svg>不给孩子贴标签</h3><p>只说这一次做到哪一步、下一步学什么，不打分、不排名。</p></div>
+    <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 4.6 5 .7-3.6 3.5.9 5L12 14.4 7.5 16.8l.9-5L4.8 8.3l5-.7z"/></svg>AI 给建议，老师来判断</h3><p>内容是 AI 共创版，尚未经过教研审定。参照 2025 年《中小学生成式人工智能使用指南》。</p></div>
+  </div>
 </div>
-<p class="privacy" style="margin-top:22px">学生数据只留在老师自己的浏览器里，不上传到任何服务器。AI 只做建议和记录，判断留给老师。</p>
 </main>
-<footer class="w"><p>浙江大学人工智能学院团队 × 超能教育 · 共创试点 杭州春芽实验学校</p><p class="sub">当前为 AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定，请勿作为唯一依据。</p></footer>
-</body></html>
+
+<!--#oka-footer-->
+<script src="/assets/oka/oka.js?v=__OKA_V__" defer></script>
+</body>
+</html>

@@ -2,10 +2,13 @@
 """build_apps.py — 打包 /apps/ 下的四个应用（教师工作台、监测翻译器、成长档案示例、学伴接入说明）。
 
 页面源码在 apps/，全是静态文件；运行时读 /api/v1/。这里只做三件事：
-  1. 把 apps/ 拷到输出目录，给 css/js 引用加版本号（__V__）；
+  1. 把 apps/ 拷到输出目录，给 css/js 引用加版本号（__V__ 是应用版本，__OKA_V__ 是设计系统 oka.css+oka.js 的短哈希，
+     与 deploy-home.sh 算法一致）；把设计规范页 web/design/index.html 里的顶栏、页脚、图标原样填进
+     <!--#oka-header--> <!--#oka-footer--> <!--#oka-icon-->（顶栏里「应用」标为当前页）；
   2. 打包三级量规 → apps/data/rubrics.json
      打包监测框架与映射 → apps/data/monitoring.json
      生成成长档案示例 → apps/data/portfolio.json
+     学伴追问库草稿 → apps/data/probes.json（索引）+ apps/data/probes/<编号>.json（每条一个文件）
   3. 写 apps/data/build.json，记下每份数据从哪来、有几条。
 
 量规、监测框架还在别的分支上生成。找数据的顺序：
@@ -14,7 +17,10 @@
             → atlas/ → 旁边的 atlas-frameworks 工作区 → 都没有就用本文件里的「临时框架」（关键词匹配）
 合并进 main 以后重新跑一遍即可，页面不用改。
 
-用法：python3 tools/atlas/build_apps.py [输出目录，默认 build/atlas-apps] [--rubrics DIR] [--frameworks DIR]
+  追问库  --probes 文件；不指定就在 atlas/companion/probes.jsonl 和主仓库（git common dir）里的同名文件中取行数多的；
+          都没有就跳过，页面优雅降级
+
+用法：python3 tools/atlas/build_apps.py [输出目录，默认 build/atlas-apps] [--rubrics DIR] [--frameworks DIR] [--probes FILE]
 """
 import argparse
 import collections
@@ -24,6 +30,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 import time
 
@@ -31,6 +38,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 A = os.path.join(ROOT, 'atlas')
 SRC = os.path.join(ROOT, 'apps')
 SIBLINGS = [os.path.join(ROOT, '..'), os.path.join(ROOT, '..', 'wt')]
+DESIGN = os.path.join(ROOT, 'web', 'design')
 
 
 def rows(path, warn=None):
@@ -273,13 +281,14 @@ def build_monitoring(arg, caps, warn):
 PORTFOLIO = {
     'name': '小禾', 'grade': 5, 'term': '五年级上学期',
     'mastered': [
-        ('ca_7VhGafE2', '能量出教室地面的长和宽，算出面积，并说出为什么用长乘宽。'),
-        ('ca_qVvsKLFD', '能在方格纸上找出互相平行和互相垂直的边。'),
-        ('ca_wn42zV7E', '读完一个故事，能选一个角度说说对人物的看法，并指出故事里的一处表现。'),
+        # (编号, 老师的备注, 这一次做到第几级)
+        ('ca_7VhGafE2', '能量出教室地面的长和宽，算出面积，并说出为什么用长乘宽。', 3),
+        ('ca_qVvsKLFD', '能在方格纸上找出互相平行和互相垂直的边。', 2),
+        ('ca_wn42zV7E', '读完一个故事，能选一个角度说说对人物的看法，并指出故事里的一处表现。', 2),
     ],
     'learning': [
-        ('ca_juXGkySv', '已经能把平行四边形剪拼成长方形；正在练习说清楚「底乘高」从哪里来。'),
-        ('ca_yZQfkeWm', '能说出自己的看法，也能找到一句原文；正在学着解释这句话为什么能支持自己的看法。'),
+        ('ca_juXGkySv', '已经能把平行四边形剪拼成长方形；正在练习说清楚「底乘高」从哪里来。', 1),
+        ('ca_yZQfkeWm', '能说出自己的看法，也能找到一句原文；正在学着解释这句话为什么能支持自己的看法。', 1),
     ],
 }
 
@@ -289,15 +298,15 @@ def build_portfolio(caps, rels, warn):
     for r in rels:
         nxt[r['from']].append(r['to'])
 
-    def item(cid, note):
+    def item(cid, note, level=0):
         c = caps[cid]
-        return {'id': cid, 'statement': c['statement'], 'subject': c['subject'], 'grades': c['grades'], 'note': note}
+        return {'id': cid, 'statement': c['statement'], 'subject': c['subject'], 'grades': c['grades'], 'note': note, 'level': level}
     P = dict(PORTFOLIO)
     for k in ('mastered', 'learning'):
-        ok = [(i, n) for i, n in P[k] if i in caps and not caps[i]['status']['deprecated']]
+        ok = [t for t in P[k] if t[0] in caps and not caps[t[0]]['status']['deprecated']]
         if len(ok) != len(P[k]):
             warn.append('成长档案示例：%s 里有编号不在能力档案中' % k)
-        P[k] = [item(i, n) for i, n in ok]
+        P[k] = [item(*t) for t in ok]
     have = {x['id'] for x in P['mastered'] + P['learning']}
     nexts = []
     for x in P['learning']:
@@ -309,12 +318,69 @@ def build_portfolio(caps, rels, warn):
     return P
 
 
+# ---------------------------------------------------------------- 学伴追问库（草稿）
+def main_checkout():
+    """在 git worktree 里时，找到主仓库目录（未提交的草稿文件通常在那里）。"""
+    try:
+        d = subprocess.run(['git', '-C', ROOT, 'rev-parse', '--path-format=absolute', '--git-common-dir'],
+                           capture_output=True, text=True, timeout=10).stdout.strip()
+        return os.path.dirname(d) if d else None
+    except (OSError, subprocess.SubprocessError):
+        return None
+
+
+def build_probes(arg, caps, warn):
+    mc = main_checkout()
+    cands = [arg, os.path.join(A, 'companion', 'probes.jsonl')] + ([os.path.join(mc, 'atlas', 'companion', 'probes.jsonl')] if mc else [])
+    # 草稿还在持续生成：指定了就用指定的，否则取行数最多（最新）的那份
+    found = [c for c in cands if c and os.path.isfile(c)]
+    if arg and arg in found:
+        f = arg
+    else:
+        f = max(found, key=lambda c: sum(1 for _ in open(c, 'rb'))) if found else None
+    items = {}
+    if f:
+        for r in rows(f, warn):
+            pr = [x.strip() for x in (r.get('probes') or []) if isinstance(x, str) and x.strip()]
+            cid = r.get('id')
+            if cid not in caps or caps[cid]['status']['deprecated'] or not pr:
+                continue
+            st = r.get('ifStuck') or ''
+            if isinstance(st, dict):  # 草稿里偶尔写成 {"tip": "…"}
+                st = next((v for v in st.values() if isinstance(v, str)), '')
+            items[cid] = {'id': cid, 'probes': pr[:3], 'ifStuck': st.strip() if isinstance(st, str) else '',
+                          'status': r.get('status') or '草稿·待审'}
+    else:
+        warn.append('追问库：没有找到 probes.jsonl，学伴演示只用能力点自带的提问')
+    status = collections.Counter(v['status'] for v in items.values()).most_common(1)
+    return {'source': os.path.relpath(f, ROOT) if f else None, 'status': status[0][0] if status else None,
+            'count': len(items), 'items': items}
+
+
+# ---------------------------------------------------------------- 顶栏、页脚（取自设计规范页）
+def oka_chrome():
+    html = open(os.path.join(DESIGN, 'index.html'), encoding='utf-8').read()
+    hd = re.search(r'<header class="oka-header">.*?</header>', html, re.S)
+    ft = re.search(r'<footer class="oka-footer">.*?</footer>', html, re.S)
+    ic = re.search(r'<link rel="icon"[^>]*>', html)
+    if not (hd and ft and ic):
+        raise SystemExit('✗ 设计规范页里找不到顶栏、页脚或图标')
+    header = hd.group(0).replace('<a href="/apps/">应用</a>', '<a href="/apps/" aria-current="page">应用</a>')
+    if 'aria-current="page">应用' not in header:
+        raise SystemExit('✗ 顶栏里没有「应用」入口')
+    v = hashlib.sha1()
+    for n in ('oka.css', 'oka.js'):
+        v.update(open(os.path.join(DESIGN, n), 'rb').read())
+    return {'<!--#oka-header-->': header, '<!--#oka-footer-->': ft.group(0), '<!--#oka-icon-->': ic.group(0)}, v.hexdigest()[:8]
+
+
 # ---------------------------------------------------------------- 主流程
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('out', nargs='?', default=os.path.join(ROOT, 'build', 'atlas-apps'))
     ap.add_argument('--rubrics')
     ap.add_argument('--frameworks')
+    ap.add_argument('--probes')
     a = ap.parse_args()
     out = os.path.join(os.path.abspath(a.out), 'apps')
     warn = []
@@ -327,7 +393,10 @@ def main():
     rub = build_rubrics(a.rubrics, caps, warn)
     mon = build_monitoring(a.frameworks, caps, warn)
     por = build_portfolio(caps, rels, warn)
-    data = {'rubrics': rub, 'monitoring': mon, 'portfolio': por}
+    pro = build_probes(a.probes, caps, warn)
+    chrome, oka_v = oka_chrome()
+    data = {'rubrics': rub, 'monitoring': mon, 'portfolio': por, 'probes': pro}
+    h.update(oka_v.encode())
     for v in data.values():
         h.update(json.dumps(v, ensure_ascii=False, sort_keys=True).encode('utf-8'))
     ver = h.hexdigest()[:8]
@@ -336,10 +405,25 @@ def main():
         shutil.rmtree(out)
     shutil.copytree(SRC, out)
     for f in glob.glob(os.path.join(out, '**', '*.html'), recursive=True):
-        s = open(f, encoding='utf-8').read().replace('__V__', ver)
+        s = open(f, encoding='utf-8').read().replace('__OKA_V__', oka_v).replace('__V__', ver)
+        for k, v in chrome.items():
+            s = s.replace(k, v)
+        if '__V__' in s or '__OKA_V__' in s or '<!--#oka-' in s:
+            raise SystemExit('✗ %s 里还有没替换的占位' % os.path.relpath(f, out))
+        # 国内可访问：不许引用外部样式、脚本、字体
+        if re.search(r'<link[^>]+rel="stylesheet"[^>]+href="(https?:)?//|<script[^>]+src="(https?:)?//|@import|url\((https?:)?//', s):
+            raise SystemExit('✗ %s 引用了外部资源' % os.path.relpath(f, out))
         open(f, 'w', encoding='utf-8').write(s)
     dd = os.path.join(out, 'data')
     os.makedirs(dd, exist_ok=True)
+    # 追问库：索引 + 每条一个文件（页面只取需要的那一条）
+    pd = os.path.join(dd, 'probes')
+    os.makedirs(pd, exist_ok=True)
+    for cid, v in pro['items'].items():
+        with open(os.path.join(pd, cid + '.json'), 'w', encoding='utf-8') as fh:
+            json.dump(v, fh, ensure_ascii=False, separators=(',', ':'))
+    data['probes'] = {'status': pro['status'], 'count': pro['count'], 'ids': sorted(pro['items']),
+                      'note': 'MiMo 起草的学伴追问库草稿，还在持续生成，未经审定。单条在 probes/<编号>.json。'}
     for k, v in data.items():
         with open(os.path.join(dd, k + '.json'), 'w', encoding='utf-8') as fh:
             json.dump(v, fh, ensure_ascii=False, separators=(',', ':'))
@@ -347,6 +431,7 @@ def main():
             'rubrics': {'source': rub['source'], 'count': rub['count']},
             'monitoring': {'source': mon['source'], 'frameworks': len(mon['frameworks']),
                            'items': sum(len(f['items']) for f in mon['frameworks']), 'capabilities': len(mon['caps'])},
+            'probes': {'source': pro['source'], 'count': pro['count'], 'status': pro['status']}, 'oka': oka_v,
             'warnings': warn}
     with open(os.path.join(dd, 'build.json'), 'w', encoding='utf-8') as fh:
         json.dump(info, fh, ensure_ascii=False, indent=1)
@@ -355,6 +440,7 @@ def main():
     print('  量规 %d 条（来源 %s）' % (rub['count'], rub['source'] or '无，页面显示建设中'))
     print('  监测 %s：%d 个框架、%d 个维度、%d 个能力点' % (mon['source'], info['monitoring']['frameworks'],
                                                    info['monitoring']['items'], info['monitoring']['capabilities']))
+    print('  追问库草稿 %d 条（来源 %s）· 设计系统 oka v=%s' % (pro['count'], pro['source'] or '无，页面降级', oka_v))
     for w in warn:
         print('  ! ' + w)
 

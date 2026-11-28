@@ -1,64 +1,177 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<html lang="zh-CN" class="oka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
 <title>教师工作台 · 中国 K12 素养图谱</title>
-<meta name="description" content="选一个能力点，看课标原文、三级量规和常见卡点，按「先定证据再设计任务」设计一节课，并在本机记录课堂证据。">
-<link rel="stylesheet" href="../assets/app.css?v=__V__"></head><body class="has-print">
-<header class="top"><div class="w"><a class="brand" href="/apps/">中国 K12 素养图谱 · 应用</a><nav><a class="on" href="/apps/teacher/">教师工作台</a><a href="/apps/monitoring/">监测翻译器</a><a href="/apps/portfolio/">成长档案</a><a href="/apps/companion/">学伴接入</a></nav></div></header>
-<main class="w">
-<div><span class="badge">AI 共创版</span></div>
-<h1>教师工作台</h1>
-<p class="lede">选一个能力点，看清课标要什么、学到哪一步算会；先定证据，再设计任务；课上随手记下学生这一次做到第几级。</p>
-<p class="privacy"><b>数据只保存在你的电脑上。</b>你写的任务设计和课堂记录只存在这个浏览器里，不会上传到任何服务器。换电脑或清理浏览器数据会丢失，请定期导出。</p>
+<meta name="description" content="五步备好一节课：选能力点、看量规、设计任务、记录课堂证据、打印本课目标。课堂记录只存在你的浏览器里。">
+<!--#oka-icon-->
+<link rel="stylesheet" href="/assets/oka/oka.css?v=__OKA_V__">
+<link rel="stylesheet" href="/apps/assets/apps.css?v=__V__">
+<style>
+.wb-steps { position: sticky; top: var(--oka-header-h); z-index: 20; margin: 0 calc(-1 * var(--oka-gutter)) var(--oka-sp-6); padding: 14px var(--oka-gutter) 12px; background: color-mix(in srgb, var(--oka-bg) 94%, transparent); border-bottom: 1px solid var(--oka-border); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+@supports not (background: color-mix(in srgb, red 50%, blue)) { .wb-steps { background: var(--oka-bg); } }
+.wb-step { display: none; }
+.wb-step.is-on { display: block; animation: wb-in .25s ease-out; }
+@keyframes wb-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .wb-step.is-on { animation: none; } }
+.wb-step__head { margin: 0 0 var(--oka-sp-4); }
+.wb-step__head .oka-h2 { font-size: var(--oka-fs-xl); }
+.wb-step__head p { margin: 6px 0 0; color: var(--oka-text-2); }
+.wb-pick { max-height: 520px; margin-top: 12px; }
+.wb-recent { margin-top: var(--oka-sp-6); }
+.wb-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--oka-sp-4); margin-top: var(--oka-sp-4); }
+.wb-two .oka-panel + .oka-panel { margin-top: 0; }
+@media (max-width: 760px) { .wb-two { grid-template-columns: 1fr; } }
+.wb-design { counter-reset: d; list-style: none; margin: 0; padding: 0; }
+.wb-design > li { position: relative; padding-left: 44px; }
+.wb-design > li + li { margin-top: var(--oka-sp-6); }
+.wb-design > li::before { counter-increment: d; content: counter(d); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--oka-primary-soft); color: var(--oka-primary); font-weight: 650; display: flex; align-items: center; justify-content: center; font-size: var(--oka-fs-sm); }
+.wb-design > li.is-locked::before { background: var(--oka-surface-2); color: var(--oka-text-3); }
+.wb-design h3 { margin: 3px 0 4px; font-size: var(--oka-fs-base); }
+.wb-design .oka-field__hint { margin-bottom: 8px; }
+.wb-design .oka-chips { margin-bottom: 10px; }
+@media (max-width: 480px) { .wb-design > li { padding-left: 0; } .wb-design > li::before { position: static; display: inline-flex; margin-bottom: 6px; } }
+.wb-saved { display: inline-flex; align-items: center; gap: 6px; font-size: var(--oka-fs-sm); color: var(--oka-text-3); margin-top: var(--oka-sp-4); }
+.wb-saved.is-ok { color: var(--oka-ok); }
+.wb-class h3 { margin: 0 0 10px; font-size: var(--oka-fs-base); }
+.wb-class h3 small { font-weight: 400; color: var(--oka-text-3); font-size: var(--oka-fs-sm); margin-left: 6px; }
+.wb-class + .wb-class { margin-top: var(--oka-sp-6); }
+.wb-last { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; min-height: 52px; margin-top: var(--oka-sp-4); padding: 10px 14px; border-radius: var(--oka-r-md); background: var(--oka-surface-2); font-size: var(--oka-fs-md); }
+.wb-last__text { flex: 1 1 200px; }
+.wb-last__note { display: flex; gap: 8px; flex: 1 1 100%; }
+.wb-last__note .oka-input { min-height: 40px; }
+.wb-roster-setup { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
+.wb-roster-setup .oka-field { flex: 0 1 180px; }
+.wb-sum { margin-top: var(--oka-sp-6); }
+.wb-sum__line { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 8px; font-size: var(--oka-fs-md); }
+.wb-tools { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.wb-print-intro { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: var(--oka-sp-5); }
+.wb-print-intro p { margin: 0; color: var(--oka-text-2); flex: 1 1 280px; }
+</style>
+</head>
+<body>
+<a class="oka-skip" href="#main">跳到正文</a>
+<!--#oka-header-->
 
-<section id="pick">
-<h2>① 选能力点</h2>
-<div class="row">
-<label class="f">学科<select id="subject"><option value="">全部学科</option></select></label>
-<label class="f">年级<select id="grade"><option value="">全部年级</option></select></label>
-<label class="f" style="flex:2 1 240px">搜索<input id="q" type="search" placeholder="关键词或编号，比如：评价人物、平行四边形" autocomplete="off"></label>
-</div>
-<p class="hint" id="count"></p>
-<div class="hits" id="hits"></div>
-</section>
+<main id="main" class="oka-main">
+<div class="oka-container">
+  <ol class="oka-breadcrumb oka-noprint"><li><a href="/">首页</a></li><li><a href="/apps/">应用</a></li><li aria-current="page">教师工作台</li></ol>
+  <div class="oka-pagehead oka-noprint">
+    <div class="oka-pagehead__tags"><span class="oka-tag oka-tag--ai">AI 共创版</span><span class="oka-tag">记录只存在本机</span></div>
+    <h1 class="oka-h1">教师工作台</h1>
+    <p class="oka-lede">五步备好一节课：选能力点，看清学到哪一步算会，先定证据再设计任务，课上点一下就记下学生的表现，最后打印本课目标。</p>
+  </div>
 
-<div id="work" class="hidden">
-<section class="cap" id="capbox"></section>
+  <nav class="wb-steps oka-noprint" aria-label="备课步骤">
+    <ol class="oka-stepper" id="stepper">
+      <li class="oka-stepper__item"><button class="oka-stepper__btn" type="button" data-go="1"><span class="oka-stepper__no">1</span><span class="oka-stepper__label">选能力点</span></button></li>
+      <li class="oka-stepper__item"><button class="oka-stepper__btn" type="button" data-go="2"><span class="oka-stepper__no">2</span><span class="oka-stepper__label">看量规</span></button></li>
+      <li class="oka-stepper__item"><button class="oka-stepper__btn" type="button" data-go="3"><span class="oka-stepper__no">3</span><span class="oka-stepper__label">设计任务</span></button></li>
+      <li class="oka-stepper__item"><button class="oka-stepper__btn" type="button" data-go="4"><span class="oka-stepper__no">4</span><span class="oka-stepper__label">记录课堂证据</span></button></li>
+      <li class="oka-stepper__item"><button class="oka-stepper__btn" type="button" data-go="5"><span class="oka-stepper__no">5</span><span class="oka-stepper__label">打印本课目标</span></button></li>
+    </ol>
+    <p class="oka-stepper__now" id="step-now" aria-live="polite"></p>
+  </nav>
 
-<section id="design">
-<h2>② 设计任务 <span class="n">先定证据，再设计任务</span></h2>
-<ol class="steps">
-<li><b>目标：这节课要学生学会什么？</b><p class="hint">默认用课标语言，可以改成本课的说法。</p><textarea id="d-goal" rows="2"></textarea></li>
-<li><b>证据：学生做出什么，你就能判断他达到了第 2 级「基本达到」？</b><p class="hint">写看得见的表现：说出、写出、找出、算出……点下面的建议可以直接填入。</p><div id="d-sugg"></div><textarea id="d-evidence" rows="3"></textarea></li>
-<li id="d-task-li" class="locked"><b>任务：设计一个能让学生拿出这份证据的课堂任务</b><p class="hint" id="d-task-hint">先写好第 2 步的证据，这里才会打开。</p><textarea id="d-task" rows="3" disabled placeholder="课堂任务"></textarea>
-<h3>作业</h3><textarea id="d-homework" rows="2" disabled placeholder="课后作业：同一份证据，换一个情境再做一次"></textarea></li>
-</ol>
-<p class="hint" id="d-saved"></p>
-<div class="btns"><button class="btn primary" id="print-btn" type="button">打印「本课目标与量规」</button></div>
-</section>
+  <div class="oka-capbar oka-hidden oka-noprint" id="capbar"></div>
 
-<section id="evidence">
-<h2>③ 课堂证据</h2>
-<p class="hint">记的是<b>这一次的表现</b>落在第几级，不是给孩子定性。建议用学号或代号，不写全名。</p>
-<div class="row">
-<label class="f">学生（学号或代号）<input id="e-student" type="text" maxlength="20" list="e-students" autocomplete="off" placeholder="比如 05 号"></label>
-<datalist id="e-students"></datalist>
-<label class="f" style="flex:2 1 260px">一句话备注<input id="e-note" type="text" maxlength="60" autocomplete="off" placeholder="比如：能引用原文，但还没说清为什么"></label>
-</div>
-<div class="levels" id="e-levels"></div>
-<div class="btns"><button class="btn primary" id="e-add" type="button">记一条</button><span class="hint" id="e-msg" role="status"></span></div>
-<div class="scroll"><table class="tbl" id="e-table"></table></div>
-<h3>全部记录</h3>
-<p class="hint" id="e-total"></p>
-<div class="btns">
-<button class="btn" id="exp-json" type="button">导出（JSON，可用于成长档案）</button>
-<button class="btn" id="exp-csv" type="button">导出（表格 CSV）</button>
-<button class="btn danger" id="clear" type="button">清空本机全部数据</button>
-</div>
-</section>
+  <!-- 1 选能力点 -->
+  <section class="wb-step" data-step="1" aria-labelledby="s1-h">
+    <div class="wb-step__head"><h2 class="oka-h2" id="s1-h">这节课要教哪一条？</h2><p>按学科、年级找，或者直接搜。已有三级量规的排在前面。</p></div>
+    <div class="oka-panel">
+      <div class="oka-form-row">
+        <label class="oka-field"><span class="oka-field__label">学科</span><span class="oka-select-wrap"><select class="oka-select" id="subject"><option value="">全部学科</option></select></span></label>
+        <label class="oka-field"><span class="oka-field__label">年级</span><span class="oka-select-wrap"><select class="oka-select" id="grade"><option value="">全部年级</option></select></span></label>
+        <label class="oka-field oka-field--wide"><span class="oka-field__label">搜索</span><input class="oka-input" id="q" type="search" placeholder="关键词或编号，如：评价人物、平行四边形" autocomplete="off" enterkeyhint="search"></label>
+      </div>
+      <p class="oka-field__hint" id="count" style="margin-top:12px" aria-live="polite"></p>
+      <ul class="oka-pick wb-pick" id="hits" aria-label="能力点"></ul>
+    </div>
+    <div class="wb-recent oka-hidden" id="recent"><h3 class="oka-sub">最近备过的课 <small>只存在本机</small></h3><div class="oka-chips" id="recent-list"></div></div>
+  </section>
+
+  <!-- 2 看量规 -->
+  <section class="wb-step" data-step="2" aria-labelledby="s2-h">
+    <div class="wb-step__head"><h2 class="oka-h2" id="s2-h">学到哪一步算会？</h2></div>
+    <div id="s2"></div>
+  </section>
+
+  <!-- 3 设计任务 -->
+  <section class="wb-step" data-step="3" aria-labelledby="s3-h">
+    <div class="wb-step__head"><h2 class="oka-h2" id="s3-h">先定证据，再设计任务</h2><p>先想清楚学生拿出什么就算会了，再设计能让他拿出这份证据的任务。</p></div>
+    <div class="oka-panel">
+      <ol class="wb-design">
+        <li><h3>目标：这节课学生要学会什么？</h3><p class="oka-field__hint">默认用课标的话，可以改成本课的说法。</p><textarea class="oka-textarea" id="d-goal" rows="2" aria-label="目标"></textarea></li>
+        <li><h3>证据：学生做出什么，就算「基本达到」？</h3><p class="oka-field__hint">写看得见的表现：说出、写出、找出、算出……点下面的建议可以直接填入。</p><div class="oka-chips" id="d-sugg"></div><textarea class="oka-textarea" id="d-evidence" rows="3" aria-label="证据"></textarea></li>
+        <li id="d-task-li" class="is-locked"><h3>任务：用什么活动让学生拿出这份证据？</h3><p class="oka-field__hint" id="d-task-hint">先写好上一步的证据，这里才会打开。</p>
+          <textarea class="oka-textarea" id="d-task" rows="3" disabled placeholder="课堂任务" aria-label="课堂任务"></textarea>
+          <textarea class="oka-textarea" id="d-homework" rows="2" disabled placeholder="课后作业：换一个情境，再看一次同一份证据" aria-label="课后作业" style="margin-top:10px"></textarea></li>
+      </ol>
+      <span class="wb-saved" id="d-saved" aria-live="polite"></span>
+    </div>
+  </section>
+
+  <!-- 4 记录课堂证据 -->
+  <section class="wb-step" data-step="4" aria-labelledby="s4-h">
+    <div class="wb-step__head"><h2 class="oka-h2" id="s4-h">课上点一下，记下这一次的表现</h2><p>先点这次落在哪一级，再点学生。同一名学生再点一次同一级就取消。</p></div>
+    <div class="oka-alert" role="note" style="margin-bottom:var(--oka-sp-4)">
+      <svg class="oka-alert__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+      <div><span class="oka-alert__title">记录只保存在这台设备的浏览器里，不会上传。</span><p>换设备或清理浏览器数据会丢失，下课后可以导出备份。建议用学号，不写全名。记的是这一次的表现，不是给孩子定性。</p></div>
+    </div>
+    <div class="oka-panel">
+      <div class="wb-class"><h3>① 这一次落在哪一级</h3><div class="oka-levelpick" id="e-levels" role="group" aria-label="选择这一次的表现"></div></div>
+      <div class="wb-class"><h3>② 点学生 <small id="e-roster-info"></small></h3>
+        <div id="e-roster-setup" class="oka-hidden">
+          <p class="oka-field__hint" style="margin-bottom:10px">先建一份学号名单（只存在本机）。</p>
+          <div class="wb-roster-setup">
+            <label class="oka-field"><span class="oka-field__label">全班人数</span><input class="oka-input" id="e-n" type="number" inputmode="numeric" min="1" max="80" value="40"></label>
+            <button class="oka-btn oka-btn--primary" id="e-gen" type="button">生成 01 到 40 号</button>
+          </div>
+        </div>
+        <div class="oka-roster" id="e-roster" aria-label="学生学号"></div>
+        <div class="wb-last" id="e-last" aria-live="polite"><span class="wb-last__text oka-muted">点一个学号就会记下一条。</span></div>
+        <details class="oka-disclosure oka-disclosure--plain" style="margin-top:8px"><summary>管理名单</summary><div class="oka-disclosure__body">
+          <div class="wb-roster-setup">
+            <label class="oka-field"><span class="oka-field__label">添加一名（学号或代号）</span><input class="oka-input" id="e-add-name" type="text" maxlength="12" placeholder="如 41 或 A3" autocomplete="off"></label>
+            <button class="oka-btn" id="e-add" type="button">添加</button>
+            <button class="oka-btn oka-btn--ghost" id="e-reset-roster" type="button">重建名单</button>
+          </div></div></details>
+      </div>
+      <div class="wb-sum" id="e-sum"></div>
+    </div>
+    <details class="oka-disclosure" style="margin-top:var(--oka-sp-4)" id="e-all">
+      <summary><span class="oka-disclosure__main"><span class="oka-disclosure__title">全部记录与导出</span><span class="oka-disclosure__meta" id="e-total"></span></span></summary>
+      <div class="oka-disclosure__body">
+        <div class="oka-table-wrap"><table class="oka-table" id="e-table"></table></div>
+        <div class="wb-tools">
+          <button class="oka-btn" id="exp-json" type="button">导出 JSON（可生成成长档案）</button>
+          <button class="oka-btn" id="exp-csv" type="button">导出表格 CSV</button>
+          <button class="oka-btn oka-btn--ghost" id="clear" type="button">清空本机全部数据</button>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <!-- 5 打印 -->
+  <section class="wb-step" data-step="5" aria-labelledby="s5-h">
+    <div class="wb-step__head oka-noprint"><h2 class="oka-h2" id="s5-h">打印本课目标</h2></div>
+    <div class="wb-print-intro oka-noprint"><p>下面就是打印出来的样子，可以夹进教案，或发给同组老师。不含任何学生记录。</p><button class="oka-btn oka-btn--primary" id="print-btn" type="button">打印这一页</button></div>
+    <div class="oka-paper" id="paper"></div>
+  </section>
+
+  <div class="oka-actionbar oka-noprint" id="actionbar">
+    <button class="oka-btn" type="button" id="prev">上一步</button>
+    <span class="oka-actionbar__info" id="bar-info"></span>
+    <button class="oka-btn oka-btn--primary" type="button" id="next">下一步</button>
+  </div>
 </div>
 </main>
-<div id="print"></div>
-<footer class="w"><p>浙江大学人工智能学院团队 × 超能教育 · 共创试点 杭州春芽实验学校</p><p class="sub">当前为 AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定。AI 只做建议和记录，判断留给老师（参照 2025 年《中小学生成式人工智能使用指南》）。</p></footer>
-<script src="../assets/atlas.js?v=__V__"></script>
-<script src="teacher.js?v=__V__"></script>
-</body></html>
+
+<!--#oka-footer-->
+<script src="/assets/oka/oka.js?v=__OKA_V__" defer></script>
+<script src="/apps/assets/atlas.js?v=__V__" defer></script>
+<script src="/apps/teacher/teacher.js?v=__V__" defer></script>
+</body>
+</html>

@@ -1,39 +1,108 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<html lang="zh-CN" class="oka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
 <title>成长档案示例 · 中国 K12 素养图谱</title>
-<meta name="description" content="用课标语言写的一页成长档案：会了什么、正在学什么、下一步学什么。示例为虚构学生。">
-<link rel="stylesheet" href="../assets/app.css?v=__V__"></head><body>
-<header class="top"><div class="w"><a class="brand" href="/apps/">中国 K12 素养图谱 · 应用</a><nav><a href="/apps/teacher/">教师工作台</a><a href="/apps/monitoring/">监测翻译器</a><a class="on" href="/apps/portfolio/">成长档案</a><a href="/apps/companion/">学伴接入</a></nav></div></header>
-<main class="w">
-<div><span class="badge">AI 共创版</span><span class="badge demo">示例，非真实学生</span></div>
-<h1>成长档案示例</h1>
-<p class="lede">不打分、不排名，用课标的话说清楚三件事：已经会了什么、正在学什么、下一步学什么。每一条都能点开看课标原文。</p>
+<meta name="description" content="一页写给家长的成长档案示例：会了什么、正在学什么、下一步学什么。不打分、不排名。示例，非真实学生。">
+<!--#oka-icon-->
+<link rel="stylesheet" href="/assets/oka/oka.css?v=__OKA_V__">
+<link rel="stylesheet" href="/apps/assets/apps.css?v=__V__">
+<style>
+.pf-demo { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; margin-bottom: var(--oka-sp-5); padding: 12px 16px; border: 1px dashed var(--oka-warn); border-radius: var(--oka-r-md); background: var(--oka-warn-soft); color: var(--oka-warn); font-size: var(--oka-fs-md); }
+.pf-demo b { white-space: nowrap; }
+.pf-demo span { color: var(--oka-text-2); }
+.pf-sheet { background: var(--oka-surface); border: 1px solid var(--oka-border); border-radius: var(--oka-r-lg); padding: 36px 40px; box-shadow: var(--oka-shadow-sm); }
+@media (max-width: 600px) { .pf-sheet { padding: 22px 16px; border-radius: var(--oka-r-md); } }
+.pf-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px 24px; padding-bottom: 20px; border-bottom: 1px solid var(--oka-border); }
+.pf-head h2 { margin: 0; font-size: var(--oka-fs-3xl); line-height: 1.2; }
+.pf-head h2 small { font-size: var(--oka-fs-base); font-weight: 500; color: var(--oka-text-3); margin-left: 8px; }
+.pf-head p { margin: 6px 0 0; color: var(--oka-text-2); }
+.pf-rings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 24px 0; }
+.pf-ring { display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: var(--oka-surface-2); border-radius: var(--oka-r-md); }
+.pf-ring b { display: block; font-size: var(--oka-fs-base); }
+.pf-ring span { font-size: var(--oka-fs-sm); color: var(--oka-text-3); line-height: 1.5; }
+@media (max-width: 680px) { .pf-rings { grid-template-columns: 1fr; gap: 8px; } .pf-ring { padding: 10px 14px; } .pf-ring .oka-ring { width: 60px; height: 60px; } .pf-ring .oka-ring__val { font-size: var(--oka-fs-xl); } }
+.pf-lead { font-size: var(--oka-fs-lg); line-height: 1.8; margin: 0 0 24px; }
+.pf-subjects { display: grid; gap: 12px; margin: 0 0 32px; padding: 0; list-style: none; }
+.pf-subjects li { display: grid; grid-template-columns: 110px minmax(0, 1fr) auto; gap: 14px; align-items: center; font-size: var(--oka-fs-md); }
+.pf-track { position: relative; display: flex; height: 12px; border-radius: var(--oka-r-full); background: var(--oka-surface-2); overflow: hidden; gap: 2px; }
+.pf-track i { display: block; height: 100%; }
+.pf-track .m { background: var(--subj, var(--oka-primary)); }
+.pf-track .l { background: var(--subj, var(--oka-primary)); opacity: .45; }
+.pf-track .n { background: var(--oka-border); }
+.pf-subjects small { color: var(--oka-text-3); white-space: nowrap; }
+@media (max-width: 520px) { .pf-subjects li { grid-template-columns: 1fr auto; } .pf-track { grid-column: 1 / -1; order: 3; } }
+.pf-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
+@media (max-width: 900px) { .pf-cols { grid-template-columns: 1fr; } }
+.pf-col h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: var(--oka-fs-lg); }
+.pf-col h3 .oka-tag { font-weight: 600; }
+.pf-col__hint { margin: -6px 0 12px; font-size: var(--oka-fs-sm); color: var(--oka-text-3); }
+.pf-item { position: relative; display: block; padding: 0 0 14px; margin: 0 0 12px; background: var(--oka-surface); border: 1px solid var(--oka-border); border-radius: var(--oka-r-md); overflow: hidden; }
+.pf-item .oka-subj-bar { border-radius: 0; height: 4px; }
+.pf-item__body { padding: 12px 16px 0; }
+.pf-item__top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: var(--oka-fs-xs); color: var(--oka-text-3); }
+.pf-item__text { display: block; margin: 6px 0 0; font-weight: 600; line-height: 1.65; color: var(--oka-text) !important; }
+.pf-item__level { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: var(--oka-fs-sm); color: var(--oka-text-2); }
+.pf-item__note { margin: 10px 0 0; padding: 8px 12px; background: var(--oka-surface-2); border-radius: var(--oka-r-sm); font-size: var(--oka-fs-sm); line-height: 1.7; color: var(--oka-text-2); }
+.pf-item__note b { color: var(--oka-text); font-weight: 600; }
+.pf-item--next { border-style: dashed; background: none; }
+.pf-talk { margin-top: 28px; padding: 18px 20px; border-radius: var(--oka-r-md); background: var(--oka-primary-soft); }
+.pf-talk h3 { margin: 0 0 8px; font-size: var(--oka-fs-base); }
+.pf-talk ul { margin: 0; }
+.pf-foot { margin: 24px 0 0; padding-top: 16px; border-top: 1px solid var(--oka-border); font-size: var(--oka-fs-sm); color: var(--oka-text-3); }
+.pf-tools { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; margin: 16px 0 var(--oka-sp-8); }
+.pf-how { counter-reset: h; list-style: none; padding: 0; margin: 0 0 16px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.pf-how li { position: relative; padding: 14px; background: var(--oka-surface-2); border-radius: var(--oka-r-md); font-size: var(--oka-fs-sm); color: var(--oka-text-2); line-height: 1.7; }
+.pf-how b { display: block; color: var(--oka-text); font-size: var(--oka-fs-md); margin-bottom: 2px; }
+.pf-how b::before { counter-increment: h; content: counter(h) "  "; color: var(--oka-primary); }
+@media (max-width: 760px) { .pf-how { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .pf-how { grid-template-columns: 1fr; } }
+@media print { .pf-sheet { border: 0; box-shadow: none; padding: 0; } .pf-cols { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } .pf-item { break-inside: avoid; } .pf-demo { color: var(--oka-gray-900); } }
+</style>
+</head>
+<body>
+<a class="oka-skip" href="#main">跳到正文</a>
+<!--#oka-header-->
 
-<div id="sheet"></div>
+<main id="main" class="oka-main">
+<div class="oka-container">
+  <ol class="oka-breadcrumb oka-noprint"><li><a href="/">首页</a></li><li><a href="/apps/">应用</a></li><li aria-current="page">成长档案示例</li></ol>
+  <div class="oka-pagehead oka-noprint">
+    <div class="oka-pagehead__tags"><span class="oka-tag oka-tag--warn">示例，非真实学生</span><span class="oka-tag oka-tag--ai">AI 共创版</span></div>
+    <h1 class="oka-h1">成长档案示例</h1>
+    <p class="oka-lede">一页写给家长的档案：会了什么、正在学什么、下一步学什么。不打分、不排名，每一条都能翻回课标原文。</p>
+  </div>
 
-<section id="how" class="noprint">
-<h2>学校怎样生成这样一页</h2>
-<ol class="steps">
-<li><b>老师在课上记</b><a href="/apps/teacher/">教师工作台</a>里选能力点，给学生记下这一次做到第几级，写一句备注。记录只存在老师自己的浏览器里。</li>
-<li><b>老师导出</b>在工作台点「导出（JSON）」，得到一个文件，保存在学校规定的地方。</li>
-<li><b>在本页生成</b>在下面选这个文件，再选一名学生。文件只在你的浏览器里读取，<b>不会上传</b>。</li>
-<li><b>老师看过再给家长</b>生成的是草稿。老师核对、改写后，打印或存成 PDF 交给家长。</li>
-</ol>
-<p class="hint">归类规则：同一个能力点取最近一次记录；第 2、3 级算「会了」，第 1 级算「正在学」；「下一步」取图谱里接在这些内容后面、还没有记录的能力点。</p>
-</section>
+  <div id="sheet">
+    <div class="pf-sheet"><span class="oka-skeleton" style="width:40%;height:28px"></span><span class="oka-skeleton" style="width:70%"></span><span class="oka-skeleton"></span><span class="oka-skeleton" style="width:85%"></span></div>
+  </div>
+  <div class="pf-tools oka-noprint"><button class="oka-btn oka-hidden" id="back" type="button">回到示例</button><button class="oka-btn" type="button" id="print">打印或存成 PDF</button></div>
 
-<section id="gen" class="noprint">
-<h2>用导出文件生成</h2>
-<p class="privacy small">文件只在这个页面里读取，不上传到任何服务器；关掉页面就没有了。</p>
-<div class="row">
-<label class="f">工作台导出的文件<input id="file" type="file" accept=".json,application/json"></label>
-<label class="f">学生<select id="who" disabled><option>先选文件</option></select></label>
+  <details class="oka-disclosure oka-noprint" id="gen">
+    <summary><span class="oka-disclosure__main"><span class="oka-disclosure__title">老师：用工作台的记录生成一份</span><span class="oka-disclosure__meta">文件只在你的浏览器里读取，不上传</span></span></summary>
+    <div class="oka-disclosure__body">
+      <ol class="pf-how">
+        <li><b>课上记</b>在<a href="/apps/teacher/">教师工作台</a>点学号，记下这一次做到第几级。</li>
+        <li><b>导出</b>在工作台「全部记录与导出」里点「导出 JSON」。</li>
+        <li><b>在这里选文件</b>再选一名学生。文件不会上传，关掉页面就没有了。</li>
+        <li><b>看过再给家长</b>生成的是草稿，老师核对、改写后再打印。</li>
+      </ol>
+      <div class="oka-form-row">
+        <label class="oka-field"><span class="oka-field__label">工作台导出的文件</span><input class="oka-input" id="file" type="file" accept=".json,application/json"></label>
+        <label class="oka-field"><span class="oka-field__label">学生</span><span class="oka-select-wrap"><select class="oka-select" id="who" disabled><option>先选文件</option></select></span></label>
+      </div>
+      <p class="oka-field__hint" id="genmsg" role="status" style="margin-top:10px"></p>
+      <p class="oka-field__hint" style="margin-top:6px">归类规则：同一个能力点取最近一次记录；第 2、3 级算「会了」，第 1 级算「正在学」；「下一步」取图谱里接在这些内容后面、还没有记录的能力点。</p>
+    </div>
+  </details>
 </div>
-<p class="hint" id="genmsg" role="status"></p>
-<div class="btns"><button class="btn" id="back" type="button">回到示例</button><button class="btn" type="button" onclick="window.print()">打印这一页</button></div>
-</section>
 </main>
-<footer class="w"><p>浙江大学人工智能学院团队 × 超能教育 · 共创试点 杭州春芽实验学校</p><p class="sub">当前为 AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定。档案只描述学到了哪一步，不给孩子贴标签；最终内容由老师判断。</p></footer>
-<script src="../assets/atlas.js?v=__V__"></script>
-<script src="portfolio.js?v=__V__"></script>
-</body></html>
+
+<!--#oka-footer-->
+<script src="/assets/oka/oka.js?v=__OKA_V__" defer></script>
+<script src="/apps/assets/atlas.js?v=__V__" defer></script>
+<script src="/apps/portfolio/portfolio.js?v=__V__" defer></script>
+</body>
+</html>

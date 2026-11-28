@@ -1,30 +1,79 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<html lang="zh-CN" class="oka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
 <title>监测结果翻译器 · 中国 K12 素养图谱</title>
-<meta name="description" content="把监测报告里的一个领域或维度，翻译成能力点、前置链、三级量规、常见卡点和一段教学建议。">
-<link rel="stylesheet" href="../assets/app.css?v=__V__"></head><body>
-<header class="top"><div class="w"><a class="brand" href="/apps/">中国 K12 素养图谱 · 应用</a><nav><a href="/apps/teacher/">教师工作台</a><a class="on" href="/apps/monitoring/">监测翻译器</a><a href="/apps/portfolio/">成长档案</a><a href="/apps/companion/">学伴接入</a></nav></div></header>
-<main class="w">
-<div><span class="badge">AI 共创版</span></div>
-<h1>监测结果翻译器</h1>
-<p class="lede">监测报告说某个维度偏弱，课堂上该从哪里下手？选维度和年级，这里把它翻译成课标里的能力点、要先补的前置、反馈用的量规和一段教学建议。</p>
+<meta name="description" content="把监测报告里偏弱的一个维度，翻译成课标里的能力点、要先补的前置、反馈用的量规和一段教学建议。">
+<!--#oka-icon-->
+<link rel="stylesheet" href="/assets/oka/oka.css?v=__OKA_V__">
+<link rel="stylesheet" href="/apps/assets/apps.css?v=__V__">
+<style>
+.mt-controls .oka-field--wide { flex: 3 1 300px; }
+.mt-desc { margin: 12px 0 0; }
+.mt-summary { margin: var(--oka-sp-6) 0 var(--oka-sp-4); }
+.mt-summary .oka-answer { margin: 0; }
+.mt-summary__h { margin: 0 0 6px; font-size: var(--oka-fs-xl); line-height: 1.45; }
+.mt-route { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 14px; list-style: none; padding: 0; }
+.mt-route li { background: var(--oka-surface); border: 1px solid var(--oka-primary-line); border-radius: var(--oka-r-md); padding: 10px 12px; font-size: var(--oka-fs-sm); line-height: 1.6; min-width: 0; }
+.mt-route b { display: block; font-size: var(--oka-fs-xs); color: var(--oka-primary); letter-spacing: .02em; margin-bottom: 2px; }
+.mt-route span { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; color: var(--oka-text); }
+@media (max-width: 860px) { .mt-route { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .mt-route { grid-template-columns: 1fr; } }
+.mt-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin: var(--oka-sp-8) 0 12px; }
+.mt-bar h2 { margin: 0; font-size: var(--oka-fs-lg); }
+.mt-cap .oka-disclosure__body { padding-top: 22px; }
+.mt-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.mt-pick-tag { margin-left: 4px; }
+.mt-deeper { margin-top: 6px; }
+.mt-deeper > summary { font-size: var(--oka-fs-sm); }
+.mt-say { margin: 0 0 10px; }
+.mt-more { display: flex; justify-content: center; margin-top: 14px; }
+.mt-notes { margin-top: var(--oka-sp-10); display: grid; gap: 10px; }
+</style>
+</head>
+<body>
+<a class="oka-skip" href="#main">跳到正文</a>
+<!--#oka-header-->
 
-<section>
-<div class="row">
-<label class="f" style="flex:2 1 260px">监测领域或维度<select id="dim"></select></label>
-<label class="f">年级<select id="grade"></select></label>
+<main id="main" class="oka-main">
+<div class="oka-container">
+  <ol class="oka-breadcrumb"><li><a href="/">首页</a></li><li><a href="/apps/">应用</a></li><li aria-current="page">监测结果翻译器</li></ol>
+  <div class="oka-pagehead">
+    <div class="oka-pagehead__tags"><span class="oka-tag oka-tag--ai">AI 共创版</span><span class="oka-tag">不读取学生数据</span></div>
+    <h1 class="oka-h1">监测结果翻译器</h1>
+    <p class="oka-lede">监测报告说某个维度偏弱，下节课从哪里下手？选维度和年级，按「对应能力点 → 先补哪个前置 → 用哪一级量规反馈 → 教学建议」的顺序给出答案。</p>
+  </div>
+
+  <div class="oka-panel mt-controls">
+    <div class="oka-form-row">
+      <label class="oka-field oka-field--wide"><span class="oka-field__label">哪个维度偏弱</span><span class="oka-select-wrap"><select class="oka-select" id="dim"></select></span></label>
+      <label class="oka-field"><span class="oka-field__label">年级</span><span class="oka-select-wrap"><select class="oka-select" id="grade"></select></span></label>
+    </div>
+    <p class="oka-field__hint mt-desc" id="dimdesc"></p>
+    <p class="oka-field__hint mt-desc oka-hidden" id="seednote"></p>
+  </div>
+
+  <div class="mt-summary" id="summary" aria-live="polite"></div>
+
+  <div class="mt-bar oka-hidden" id="bar">
+    <h2 id="bar-h"></h2>
+    <div class="oka-row"><button class="oka-btn oka-btn--sm" type="button" id="expand">全部展开</button><button class="oka-btn oka-btn--sm" type="button" id="collapse">全部收起</button></div>
+  </div>
+  <div id="out"></div>
+
+  <div class="mt-notes">
+    <div class="oka-alert oka-alert--warn"><svg class="oka-alert__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17.5h.01"/></svg>
+      <div><span class="oka-alert__title">这是 AI 共创版的建议，需要教研组判断。</span><p>能力点、前置关系、量规和教学建议都由规则从图谱里拼出来，没有经过教研审定，也不针对任何具体学生。用不用、怎么用，由教研组和老师决定。</p></div></div>
+    <p class="oka-small oka-muted" style="margin:0">国家义务教育质量监测只测四年级和八年级，结果报到区县，不到个人。这里按年级把维度翻译成课标要求，供教研组备课参考，不用来评价某个学生。</p>
+  </div>
 </div>
-<p class="hint" id="dimdesc"></p>
-<p class="notice small hidden" id="seednote"></p>
-</section>
-
-<p class="note" id="example">示例：杭州春芽实验学校，五年级语文阅读「作出评价」。下面的结果就是这个例子，可以换维度和年级再看。</p>
-<div id="out"></div>
-
-<p class="hint">国家义务教育质量监测只测四年级和八年级，结果报到区县，不到个人。这里按年级把维度翻译成课标要求，供教研组备课参考，不用来评价某个学生。</p>
-<p class="notice"><b>这是 AI 共创版的建议，需要教研组判断。</b>能力点、前置关系、量规和下面的教学建议都由规则从图谱里拼出来，没有经过教研审定，也不针对任何具体学生。用不用、怎么用，由教研组和老师决定。</p>
 </main>
-<footer class="w"><p>浙江大学人工智能学院团队 × 超能教育 · 共创试点 杭州春芽实验学校</p><p class="sub">当前为 AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定。本页不读取、不保存任何学生数据。</p></footer>
-<script src="../assets/atlas.js?v=__V__"></script>
-<script src="monitoring.js?v=__V__"></script>
-</body></html>
+
+<!--#oka-footer-->
+<script src="/assets/oka/oka.js?v=__OKA_V__" defer></script>
+<script src="/apps/assets/atlas.js?v=__V__" defer></script>
+<script src="/apps/monitoring/monitoring.js?v=__V__" defer></script>
+</body>
+</html>
