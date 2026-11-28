@@ -2,7 +2,7 @@
 """check_rubrics.py — 三级量规草稿（atlas/rubrics/*.jsonl）的检查。任何一道不过就退出码 1。
 
 1 编号    每条的 id 都在 atlas/capabilities 里，且学科对得上文件；不重复
-2 覆盖    试点范围（数学、语文、英语，grades.from ≤ 9，未弃用）每条都有量规
+2 覆盖    试点范围（数学、语文、英语、科学，grades.from ≤ 9，未弃用）每条都有量规
 3 结构    三级齐全且顺序固定：正在形成 → 基本达到 → 熟练运用；卡点 1–2 条；有依据；状态是允许的几种之一（草稿·待审、已交叉审定、已按审定修订等）
 4 长度    每级 12–80 字，卡点 12–90 字，三级不能互相重复
 5 用词    不出现标签词（差生、笨……），见 LABEL_WORDS
@@ -23,7 +23,7 @@ import sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 CAP = os.path.join(ROOT, 'atlas', 'capabilities')
 RUB = os.path.join(ROOT, 'atlas', 'rubrics')
-PILOT = {'math': '数学', 'chinese': '语文', 'english': '英语'}
+PILOT = {'math': '数学', 'chinese': '语文', 'english': '英语', 'science': '科学'}
 LABELS = ['正在形成', '基本达到', '熟练运用']
 STATUS = ('AI 草稿·待审', 'AI 共创版·待审', 'AI 共创版·已按审定修订', 'AI 共创版·已交叉审定', 'AI 共创版')
 LEVEL_LEN = (12, 80)
