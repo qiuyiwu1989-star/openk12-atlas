@@ -12,6 +12,7 @@
 """
 import collections
 import glob
+import hashlib
 import json
 import os
 import shutil
@@ -119,7 +120,12 @@ def main():
         },
         'license': '数据 CC BY 4.0（2.0 正式发布时生效；此前沿用 ODbL 1.0 + CC BY-SA 4.0）',
     })
-    shutil.copy(os.path.join(os.path.dirname(__file__), 'api-index.html'), os.path.join(OUT, 'index.html'))
+    # 开发者中心页：引用 /assets/oka/ 设计系统，?v= 用 oka.css + oka.js 的内容哈希（与 deploy-home.sh 相同算法）
+    design = os.path.join(ROOT, 'web', 'design')
+    oka_v = hashlib.sha1(b''.join(open(os.path.join(design, f), 'rb').read() for f in ('oka.css', 'oka.js'))).hexdigest()[:8]
+    page = open(os.path.join(os.path.dirname(__file__), 'api-index.html'), encoding='utf-8').read().replace('__OKA_V__', oka_v)
+    with open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8') as fh:
+        fh.write(page)
     n = sum(len(fs) for _, _, fs in os.walk(V1))
     size = sum(os.path.getsize(os.path.join(d, f)) for d, _, fs in os.walk(V1) for f in fs)
     print('✓ 接口文件 %d 个，%.1f MB → %s' % (n, size / 1e6, OUT))
