@@ -15,6 +15,7 @@
 import argparse
 import collections
 import datetime
+import hashlib
 import json
 import os
 import subprocess
@@ -135,15 +136,20 @@ def leaves(nodes, path=()):
 
 def build(cache):
     idx = json.load(open(os.path.join(cache, 'index.json')))
-    out, stat = [], collections.Counter()
-    for v in idx['volumes']:
-        if v.get('error'):
+    out, stat, seen = [], collections.Counter(), set()
+    # 人音版简谱、五线谱两套共用一棵章节树：只留一套（简谱排前）
+    vols = sorted((v for v in idx['volumes'] if not v.get('error')), key=lambda v: '五线谱' in (v.get('title') or ''))
+    for v in vols:
+        if v['ebook_id'] in seen:
             continue
+        seen.add(v['ebook_id'])
         tree = json.load(open(os.path.join(cache, 'tree_%s.json' % v['ebook_id'])))
         nodes = tree.get('child_nodes') if isinstance(tree, dict) else tree
         g = GRADE.get(v['grade'])
         for n, (path, title) in enumerate(leaves(nodes), 1):
-            out.append({'id': '%s-%03d' % (v['ebook_id'][:8], n), 'volume': v['title'], 'resource_id': v['resource_id'],
+            # 编号 = 电子书编号的哈希前 10 位 + 第几课（平台同一批上架的书编号前缀相同，不能只截前几位）
+            out.append({'id': '%s-%03d' % (hashlib.sha1(v['ebook_id'].encode()).hexdigest()[:10], n), 'ebook_id': v['ebook_id'],
+                        'volume': v['title'], 'resource_id': v['resource_id'],
                         'stage': v['stage'], 'subject': SUBJECT.get(v['platformSubject'], v['platformSubject']),
                         'platformSubject': v['platformSubject'], 'publisher': v['publisher'],
                         'grade': g, 'term': v['term'], 'unit': ' / '.join(p for p in path if p), 'title': title,
