@@ -66,9 +66,13 @@ def gtext(c):
 
 
 def head(c):
-    return '【能力点】%s · %s：%s\n【课标原文】%s' % (c['subject'], gtext(c), c['statement'], c['standard'].get('text') or '（无）')
+    st = c['standard']
+    src = ('\n【出处】%s%s' % (st.get('doc') or '', ' · ' + st['course'] if st.get('course') else '')) if (c['grades']['from'] or 0) >= 10 else ''
+    return '【能力点】%s · %s：%s\n【课标原文】%s%s' % (c['subject'], gtext(c), c['statement'], st.get('text') or '（无）', src)
 
 
+SYSTEM_HIGH = ('你是中国普通高中一线教研专家，熟悉普通高中各学科课程标准（2017 年版 2020 年修订）和学业质量水平。'
+               '写给老师和学生看的内容要具体、准确、符合高中要求，不给学生贴标签，不评价人格。只输出一个 JSON 对象。')
 SYSTEM = ('你是中国中小学一线教研专家，熟悉 2022 年版义务教育课程标准。写给老师和孩子看的内容要具体、准确、'
           '符合年级，不给孩子贴标签，不评价人格。只输出一个 JSON 对象。')
 
@@ -77,10 +81,12 @@ TASKS = {
         head(c), '',
         '为这个能力点写三级量规和常见卡点：',
         '  第 1 级「正在形成」：已经开始做，但还缺关键一步。',
-        '  第 2 级「基本达到」：正好达到课标原文的要求——不高也不低，这一级最重要。',
+        '  第 2 级「基本达到」：正好达到课标原文的要求——不高也不低，这一级最重要。'
+        + ('高中按「出处」里的模块要求写：必修对应学业质量合格水平，选择性必修、选修不要拔高到竞赛或大学内容。' if (c['grades']['from'] or 0) >= 10 else ''),
         '  第 3 级「熟练运用」：能讲清理由，或迁移到新情境。',
         '  每级一句话，写老师在课堂上能观察到的行为，可以带一个本年级的具体例子；例子不能超出本年级。',
         '  卡点 1–2 条：学生最常卡在哪一步、表现成什么样。',
+        '  长度：每级不超过 80 字，每条卡点不超过 60 字。写一个最典型的例子就够，不要罗列。',
         '只输出 JSON：{"levels":[{"level":1,"label":"正在形成","text":"…"},{"level":2,"label":"基本达到","text":"…"},'
         '{"level":3,"label":"熟练运用","text":"…"}],"pitfalls":["…"],"basis":"第 2 级对应的课标要点，一句"}']),
     'probes': lambda c: '\n'.join([
@@ -195,6 +201,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('task', choices=sorted(TASKS))
     ap.add_argument('--subjects', help='逗号分隔；不给则按任务默认范围')
+    ap.add_argument('--stage', choices=('compulsory', 'high'), default='compulsory',
+                    help='rubric/probes/diag 的范围：compulsory 义务段（默认），high 高中')
     ap.add_argument('--limit', type=int)
     ap.add_argument('--concurrency', type=int, default=6)
     ap.add_argument('--max-tokens', type=int, default=4000)
@@ -209,7 +217,10 @@ def main():
     subjects = set(args.subjects.split(',')) if args.subjects else None
     scope = [c for c in CAPS.values() if not c['status']['deprecated']]
     if args.task in ('rubric', 'probes', 'diag'):
-        scope = [c for c in scope if (c['grades']['from'] or 99) <= 9]
+        if args.stage == 'high':
+            scope = [c for c in scope if (c['grades']['from'] or 0) >= 10]
+        else:
+            scope = [c for c in scope if (c['grades']['from'] or 99) <= 9]
     if subjects:
         scope = [c for c in scope if c['subject'] in subjects]
     have = set()
@@ -227,7 +238,7 @@ def main():
     stat = collections.Counter()
 
     def one(c):
-        msgs = [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': TASKS[args.task](c)}]
+        msgs = [{'role': 'system', 'content': SYSTEM_HIGH if (c['grades']['from'] or 0) >= 10 else SYSTEM}, {'role': 'user', 'content': TASKS[args.task](c)}]
         errs = []
         for attempt in range(1, args.retries + 2):
             try:
