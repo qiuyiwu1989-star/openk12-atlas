@@ -471,7 +471,7 @@ def profile_page(c, by_id, pre, nxt, slug_of, rel):
                          '<span class="oka-tag oka-tag--ai">%s</span>' % e(a.get('levelsStatus') or 'AI 共创版'),
                          '从左到右越来越熟练。达到第 2 级「基本达到」就算学会了。'))
     else:
-        parts.append(sec('s-levels', '三级量规', empty('这一条还没有三级量规。目前义务段都有了，高中的还在写。')))
+        parts.append(sec('s-levels', '三级量规', empty('这一条还没有三级量规（还在审，审过才显示）。')))
     toc.append(('s-levels', '三级量规'))
 
     if pit:
