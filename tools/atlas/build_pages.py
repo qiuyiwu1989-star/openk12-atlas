@@ -267,6 +267,11 @@ def rel_list(items, by_id, side, slug_of):
             meta.append('<span>跨学科</span>')
         if c['status']['deprecated']:
             meta.append('<span class="oka-tag oka-tag--danger">已弃用</span>')
+        tv = TB_ORDER.get((r['from'], r['to']))
+        if tv == '印证':
+            meta.append('<span class="oka-tag oka-tag--ok" title="教材里先教前面这个">教材顺序相符</span>')
+        elif tv == '倒序':
+            meta.append('<span class="oka-tag oka-tag--ai" title="教材里先教后面这个，这条前置可能要改">教材顺序相反</span>')
         note = ('<span class="oka-caps__note">%s</span>' % e(r['reason'])) if r.get('reason') else ''
         out.append('<li><a class="oka-list__item" href="%s/%s/"><span class="oka-list__main"><span class="oka-list__title">%s</span>'
                    '<span class="oka-list__meta">%s</span>%s</span></a></li>' % (
@@ -312,6 +317,7 @@ def feedback_block(c):
 
 
 PROBES, EN, DIAG, SAMPLES = {}, {}, {}, {}
+TB_ORDER = {}  # (前置, 后学) → 印证 / 同单元 / 倒序，来自 tools/atlas/quality/textbook_order.py
 
 
 def samples_html(sp):
@@ -769,6 +775,9 @@ def main():
                         (os.path.join(A, 'samples', 'anchors.jsonl'), SAMPLES)):
         if os.path.exists(path):
             store.update({r['id']: r for r in rows(path) if r.get('status') in ready})
+    tbo = os.path.join(A, 'quality', 'textbook-order.jsonl')
+    if os.path.exists(tbo):
+        TB_ORDER.update({(r['from'], r['to']): r['verdict'] for r in rows(tbo)})
     related = collections.defaultdict(list)
     for r in rows(os.path.join(A, 'related.jsonl')):
         related[r['a']].append((r['b'], r))

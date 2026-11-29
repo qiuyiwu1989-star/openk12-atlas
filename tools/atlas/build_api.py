@@ -70,8 +70,11 @@ def main():
     def brief(c):
         return {'id': c['id'], 'statement': c['statement'], 'subject': c['subject'], 'grades': c['grades']}
 
+    tbp = os.path.join(A, 'quality', 'textbook-order.jsonl')
+    tbo = {(r['from'], r['to']): r['verdict'] for r in (rows(tbp) if os.path.exists(tbp) else [])}
     for r in rels:
-        link = {'strength': r['strength'], 'kind': r['kind'], 'reason': r['reason'], 'crossSubject': r['crossSubject']}
+        link = {'strength': r['strength'], 'kind': r['kind'], 'reason': r['reason'], 'crossSubject': r['crossSubject'],
+                'textbookOrder': tbo.get((r['from'], r['to']))}
         pre[r['to']].append(dict(brief(by_id[r['from']]), **link))
         nxt[r['from']].append(dict(brief(by_id[r['to']]), **link))
 
