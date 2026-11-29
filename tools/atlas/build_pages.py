@@ -311,7 +311,37 @@ def feedback_block(c):
             '</form></details>') % (I_FLAG, FEEDBACK_URL, c['id'], c['id'], radios, e(issue))
 
 
-PROBES, EN = {}, {}
+PROBES, EN, DIAG = {}, {}, {}
+
+
+def diag_back(pid, by_id):
+    """错误选项对应的前置：给一个回去看的链接。"""
+    if not pid or pid not in by_id:
+        return ''
+    return '<span class="oka-diag__back">先回到：<a href="%s/%s/">%s</a></span>' % (BASE, pid, e(by_id[pid]['statement']))
+
+
+def diag_html(dg, by_id):
+    out = []
+    for n, it in enumerate(dg['items'], 1):
+        no = ('<span class="oka-diag__no">第 %d 题</span>' % n) if len(dg['items']) > 1 else ''
+        if it['type'] == 'choice':
+            opts = ''.join('<li><b>%s</b>%s</li>' % (k, e(v)) for k, v in sorted(it['options'].items()))
+            why = ''.join('<li><b>选 %s</b>多半是因为：%s%s</li>' % (k, e(v['why']), diag_back(v.get('prereq'), by_id))
+                          for k, v in sorted(it['distractors'].items()))
+            out.append('<div class="oka-diag">%s<p class="oka-diag__stem">%s</p><ol class="oka-diag__opts">%s</ol>'
+                       '<details class="oka-fold"><summary>看答案和每个选项说明</summary>'
+                       '<p class="oka-diag__ans">正确答案：<b>%s</b></p><ul class="oka-diag__why">%s</ul></details></div>' % (
+                           no, e(it['stem']), opts, e(it['answer']), why))
+        else:
+            look = ''.join('<li>%s</li>' % e(x) for x in it['lookFor'])
+            stuck = ''.join('<li><b>%s</b>%s%s</li>' % (e(x['sign']), e(x['why']), diag_back(x.get('prereq'), by_id))
+                            for x in it['stuck'])
+            out.append('<div class="oka-diag">%s<p class="oka-diag__stem"><span class="oka-tag">让孩子做一做</span>%s</p>'
+                       '<p class="oka-diag__h">老师看什么</p><ul class="oka-bullets oka-bullets--check">%s</ul>'
+                       '<p class="oka-diag__h">常见的卡住表现</p><ul class="oka-diag__why">%s</ul></div>' % (
+                           no, e(it['stem']), look, stuck))
+    return ''.join(out)
 
 
 def sec(sid, title, inner, extra='', sub=''):
@@ -431,6 +461,12 @@ def profile_page(c, by_id, pre, nxt, slug_of, rel):
         parts.append(sec('s-pitfalls', '常见卡点', '<ul class="oka-bullets oka-bullets--warn">%s</ul>' % ''.join(
             '<li>%s</li>' % e(x) for x in pit)))
         toc.append(('s-pitfalls', '常见卡点'))
+
+    dg = DIAG.get(c['id'])
+    if dg:
+        parts.append(sec('s-diag', '课堂小诊断', diag_html(dg, by_id), '',
+                         '不是考分数，是看孩子卡在哪一步。选错的选项各自对应一个卡点。'))
+        toc.append(('s-diag', '课堂小诊断'))
 
     prompt = a.get('prompt')
     if prompt:
@@ -717,7 +753,8 @@ def main():
     rels = rows(os.path.join(A, 'relations.jsonl'))
     # 学伴追问、英文说法：只显示换家审过的
     ready = ('AI 共创版·已交叉审定', 'AI 共创版·已按审定修订')
-    for path, store in ((os.path.join(A, 'companion', 'probes.jsonl'), PROBES), (os.path.join(A, 'i18n', 'en.jsonl'), EN)):
+    for path, store in ((os.path.join(A, 'companion', 'probes.jsonl'), PROBES), (os.path.join(A, 'i18n', 'en.jsonl'), EN),
+                        (os.path.join(A, 'companion', 'diagnostics.jsonl'), DIAG)):
         if os.path.exists(path):
             store.update({r['id']: r for r in rows(path) if r.get('status') in ready})
     related = collections.defaultdict(list)

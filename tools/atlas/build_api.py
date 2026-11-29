@@ -60,6 +60,9 @@ def main():
               for r in (rows(probp) if os.path.exists(probp) else []) if r.get('status') in READY}
     en = {r['id']: {'statement': r['statementEn'], 'subject': r['subjectEn'], 'status': r['status']}
           for r in (rows(enp) if os.path.exists(enp) else []) if r.get('status') in READY}
+    diagp = os.path.join(A, 'companion', 'diagnostics.jsonl')
+    diag = {r['id']: {'items': r['items'], 'status': r['status']}
+            for r in (rows(diagp) if os.path.exists(diagp) else []) if r.get('status') in READY}
 
     def brief(c):
         return {'id': c['id'], 'statement': c['statement'], 'subject': c['subject'], 'grades': c['grades']}
@@ -75,7 +78,7 @@ def main():
     for c in caps:
         put('capabilities/%s.json' % c['id'], dict(c, prerequisites=pre[c['id']], next=nxt[c['id']],
                                                     related=[brief(by_id[x]) for x in rel_of[c['id']] if x in by_id],
-                                                    companion=probes.get(c['id']), en=en.get(c['id']),
+                                                    companion=probes.get(c['id']), diagnostics=diag.get(c['id']), en=en.get(c['id']),
                                                     version=manifest['version']))
 
     def light(c):
@@ -113,7 +116,7 @@ def main():
     if os.path.exists(relp):
         shutil.copy(relp, os.path.join(dl, 'related.jsonl'))
     shutil.copy(os.path.join(A, 'manifest.json'), os.path.join(dl, 'manifest.json'))
-    for src, name in ((probp, 'probes.jsonl'), (enp, 'en.jsonl')):
+    for src, name in ((probp, 'probes.jsonl'), (enp, 'en.jsonl'), (diagp, 'diagnostics.jsonl')):
         if os.path.exists(src):
             with open(os.path.join(dl, name), 'w', encoding='utf-8') as fh:
                 for r in rows(src):

@@ -1,21 +1,24 @@
 #!/usr/bin/env python3
 """draft.py — 让小米 MiMo 批量起草（起草者 = mimo，之后必须由别家审：Claude 或通义）。
 
-三种任务：
+四种任务：
   rubric   义务段量规（三级 + 卡点），写到 atlas/rubrics/<学科代号>.jsonl，status「MiMo 草稿·待审」
   probes   学伴追问库：3 个循序渐进的追问 + 卡住时往回退的提示，写到 atlas/companion/probes.jsonl
   en       英文版说法，写到 atlas/i18n/en.jsonl
+  diag     诊断题：1–2 道，每个错误选项对应一个卡点或一个缺失的前置，写到 atlas/companion/diagnostics.jsonl
 
 用法：
   . ~/.config/openk12/review.env
   python3 tools/atlas/mimo/draft.py rubric --subjects 物理,化学 [--limit 3] [--concurrency 6]
   python3 tools/atlas/mimo/draft.py probes [--limit 3]
   python3 tools/atlas/mimo/draft.py en [--limit 3]
+  python3 tools/atlas/mimo/draft.py diag [--limit 3]
 支持断点续跑：已经写过的编号会跳过。只用标准库。
 """
 import argparse
 import collections
 import glob
+import hashlib
 import json
 import os
 import sys
@@ -47,6 +50,14 @@ PRE = collections.defaultdict(list)
 for r in rows(os.path.join(A, 'relations.jsonl')):
     if r['from'] in CAPS:
         PRE[r['to']].append(CAPS[r['from']])
+
+# 审定过的量规卡点：诊断题的错误选项优先对应这些卡点
+READY = ('AI 共创版·已交叉审定', 'AI 共创版·已按审定修订')
+PITFALLS = {}
+for f in glob.glob(os.path.join(A, 'rubrics', '*.jsonl')):
+    for r in rows(f):
+        if r.get('status') in READY:
+            PITFALLS[r['id']] = r.get('pitfalls') or []
 
 
 def gtext(c):
@@ -84,15 +95,79 @@ TASKS = {
         '把这个能力点的「说法」译成简洁、准确的英文，供国际研究者和开发者使用：',
         '用 "Can …" 开头；学科术语用国际通行的教育术语；不要意译成别的意思，也不要增加原文没有的内容。',
         '只输出 JSON：{"statementEn":"Can …","subjectEn":"…"}']),
+    'diag': lambda c: '\n'.join([
+        head(c),
+        '【常见卡点】' + ('；'.join(PITFALLS.get(c['id'], [])) or '（无）'),
+        '【图谱里记录的前置】' + ('；'.join('%s（编号 %s）' % (p['statement'], p['id']) for p in PRE.get(c['id'], [])[:5]) or '（无）'), '',
+        '为这个能力点出诊断题，给老师在课堂上用：不是考分数，而是看出孩子卡在哪一步。',
+        '通常只出 1 道；只有这个能力点明显包含两个不同部分、一道题看不全时，才出第 2 道。',
+        '能用选择题看出来的，出单选题（type "choice"）：4 个选项，只有一个正确；',
+        '  每个错误选项都要对应一个具体的卡点或前置缺失——「选这个，多半是因为……」，要像孩子真会犯的错，不要明显荒谬。',
+        '  4 个选项长短相近，正确选项不能明显最长、最完整；不要出「以上都对」「以上都不对」这类选项（选项顺序之后会打乱）。',
+        '  错误选项如果是因为没掌握上面某个前置，在 prereq 里填那个前置的编号；否则填 null。不要编造编号。',
+        '选择题看不出来的（动作技能、实验操作、表演创作、口头表达、劳动实践等），出观察任务（type "task"）：',
+        '  让孩子做一件具体的小事，写老师要看什么（lookFor，2–3 条），以及常见的卡住表现和原因（stuck，1–3 条）。',
+        '长度：题干不超过 80 字（观察任务不超过 120 字）；每个选项不超过 30 字；why、sign、lookFor 每条不超过 50 字。',
+        '要求：题目必须严格在本年级、本能力点范围内；用本年级孩子读得懂的话；数字和事实必须正确；',
+        '  不出偏题怪题；不涉及孩子隐私和家庭情况；不给孩子贴标签。',
+        '只输出 JSON：{"items":[',
+        '  {"type":"choice","stem":"…","options":{"A":"…","B":"…","C":"…","D":"…"},"answer":"B",',
+        '   "distractors":{"A":{"why":"…","prereq":null},"C":{"why":"…","prereq":"ca_xxx"},"D":{"why":"…","prereq":null}}},',
+        '  {"type":"task","stem":"…","lookFor":["…"],"stuck":[{"sign":"…","why":"…","prereq":null}]}',
+        ']}（items 里 1–2 道，类型按需选）']),
 }
 OUT = {
     'rubric': lambda c: os.path.join(A, 'rubrics', SUBJ2SLUG[c['subject']] + '.jsonl'),
     'probes': lambda c: os.path.join(A, 'companion', 'probes.jsonl'),
     'en': lambda c: os.path.join(A, 'i18n', 'en.jsonl'),
+    'diag': lambda c: os.path.join(A, 'companion', 'diagnostics.jsonl'),
 }
 
 
-def valid(task, d):
+def shuffle(cid, i, it):
+    """选择题选项按编号确定地打乱，避免正确答案总在同一个位置（同一编号每次结果相同）。"""
+    if it.get('type') != 'choice':
+        return it
+    keys = sorted(it['options'])
+    order = sorted(keys, key=lambda k: hashlib.sha1(('%s|%d|%s' % (cid, i, it['options'][k])).encode()).hexdigest())
+    new = dict(zip(order, 'ABCD'))  # 旧字母 → 新字母
+    return dict(it, options={new[k]: it['options'][k] for k in order},
+                answer=new[it['answer']],
+                distractors={new[k]: v for k, v in sorted(it['distractors'].items(), key=lambda kv: new[kv[0]])})
+
+
+def valid_diag(c, d):
+    items = d.get('items')
+    if not isinstance(items, list) or not 1 <= len(items) <= 2:
+        return False
+    pre = {p['id'] for p in PRE.get(c['id'], [])}
+    for it in items:
+        if not isinstance(it, dict) or not str(it.get('stem', '')).strip():
+            return False
+        if it.get('type') == 'choice':
+            op, ans, ds = it.get('options') or {}, it.get('answer'), it.get('distractors') or {}
+            if sorted(op) != ['A', 'B', 'C', 'D'] or ans not in op or not all(str(v).strip() for v in op.values()):
+                return False
+            if sorted(ds) != sorted(k for k in op if k != ans):
+                return False
+            for v in ds.values():
+                if not isinstance(v, dict) or not str(v.get('why', '')).strip() or v.get('prereq') not in pre | {None}:
+                    return False
+        elif it.get('type') == 'task':
+            st = it.get('stuck') or []
+            if not 1 <= len(it.get('lookFor') or []) <= 3 or not 1 <= len(st) <= 3:
+                return False
+            for v in st:
+                if not isinstance(v, dict) or not v.get('sign') or not v.get('why') or v.get('prereq') not in pre | {None}:
+                    return False
+        else:
+            return False
+    return True
+
+
+def valid(task, d, c=None):
+    if task == 'diag':
+        return valid_diag(c, d)
     if task == 'rubric':
         lv = d.get('levels') or []
         return len(lv) == 3 and all(isinstance(x, dict) and x.get('text') for x in lv) and 1 <= len(d.get('pitfalls') or []) <= 2
@@ -109,6 +184,9 @@ def record(task, c, d, model):
                 'draftedBy': model}
     if task == 'probes':
         return {'id': c['id'], 'probes': d['probes'], 'ifStuck': d['ifStuck'], 'status': 'MiMo 草稿·待审', 'draftedBy': model}
+    if task == 'diag':
+        return {'id': c['id'], 'items': [shuffle(c['id'], i, it) for i, it in enumerate(d['items'])],
+                'status': 'MiMo 草稿·待审', 'draftedBy': model}
     return {'id': c['id'], 'statementEn': d['statementEn'].strip(), 'subjectEn': d.get('subjectEn', ''),
             'status': 'MiMo 草稿·待审', 'draftedBy': model}
 
@@ -130,7 +208,7 @@ def main():
 
     subjects = set(args.subjects.split(',')) if args.subjects else None
     scope = [c for c in CAPS.values() if not c['status']['deprecated']]
-    if args.task in ('rubric', 'probes'):
+    if args.task in ('rubric', 'probes', 'diag'):
         scope = [c for c in scope if (c['grades']['from'] or 99) <= 9]
     if subjects:
         scope = [c for c in scope if c['subject'] in subjects]
@@ -157,7 +235,7 @@ def main():
                 if not content.strip():
                     raise xr.Failed('正文为空（%s）' % finish)
                 d = xr.parse_json(content)
-                if not valid(args.task, d):
+                if not valid(args.task, d, c):
                     raise xr.Failed('格式不合要求')
                 return c, record(args.task, c, d, env[2]), usage.get('total_tokens') or 0
             except xr.Failed as e:
@@ -165,7 +243,7 @@ def main():
                 time.sleep(min(30, 2 ** attempt))
         raise xr.Failed('%s：%s' % (c['id'], ' | '.join(errs)))
 
-    with ThreadPoolExecutor(max(1, min(12, args.concurrency))) as pool:
+    with ThreadPoolExecutor(max(1, min(16, args.concurrency))) as pool:
         futs = [pool.submit(one, c) for c in todo]
         for f in as_completed(futs):
             try:

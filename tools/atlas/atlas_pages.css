@@ -306,3 +306,16 @@
 .oka-probes__stuck { margin: 0; padding: 10px 14px; border-radius: 10px; background: var(--oka-surface-2, var(--oka-surface)); font-size: var(--oka-fs-sm); line-height: 1.7; }
 .oka-probes__stuck b { margin-right: 8px; color: var(--oka-text); }
 .oka-ask + .oka-cap__sub { margin-top: var(--oka-sp-3); }
+
+/* 课堂小诊断 */
+.oka-diag + .oka-diag { margin-top: var(--oka-sp-4); padding-top: var(--oka-sp-4); border-top: 1px solid var(--oka-border); }
+.oka-diag__no { display: inline-block; margin-bottom: 4px; font-size: var(--oka-fs-sm); color: var(--oka-text-3); }
+.oka-diag__stem { margin: 0 0 10px; line-height: 1.75; font-weight: 600; color: var(--oka-text); }
+.oka-diag__stem .oka-tag { margin-right: 8px; font-weight: 400; }
+.oka-diag__opts { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 6px; }
+.oka-diag__opts li { padding: 8px 12px; border: 1px solid var(--oka-border); border-radius: 10px; line-height: 1.6; }
+.oka-diag__opts b, .oka-diag__why b { margin-right: 10px; color: var(--oka-text); }
+.oka-diag__ans { margin: 0 0 8px; }
+.oka-diag__h { margin: 12px 0 6px; font-size: var(--oka-fs-sm); font-weight: 600; color: var(--oka-text-2); }
+.oka-diag__why { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; line-height: 1.7; }
+.oka-diag__back { display: block; font-size: var(--oka-fs-sm); color: var(--oka-text-3); }
