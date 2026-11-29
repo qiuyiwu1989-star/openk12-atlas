@@ -23,7 +23,11 @@ import sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 CAP = os.path.join(ROOT, 'atlas', 'capabilities')
 RUB = os.path.join(ROOT, 'atlas', 'rubrics')
-PILOT = {'math': '数学', 'chinese': '语文', 'english': '英语', 'science': '科学'}
+# 覆盖范围：所有有义务段能力点的学科（11-29 起从 4 个试点学科扩到全部 15 个）
+PILOT = {'math': '数学', 'chinese': '语文', 'english': '英语', 'science': '科学',
+         'physics': '物理', 'chemistry': '化学', 'biology': '生物学', 'geography': '地理', 'history': '历史',
+         'morality-law': '道德与法治', 'arts': '艺术', 'pe-health': '体育与健康', 'labor': '劳动',
+         'info-tech': '信息科技', 'mental-health': '心理健康'}
 LABELS = ['正在形成', '基本达到', '熟练运用']
 STATUS = ('AI 草稿·待审', 'AI 共创版·待审', 'AI 共创版·已按审定修订', 'AI 共创版·已交叉审定', 'AI 共创版')
 LEVEL_LEN = (12, 80)
