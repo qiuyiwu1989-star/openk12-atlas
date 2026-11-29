@@ -319,3 +319,13 @@
 .oka-diag__h { margin: 12px 0 6px; font-size: var(--oka-fs-sm); font-weight: 600; color: var(--oka-text-2); }
 .oka-diag__why { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; line-height: 1.7; }
 .oka-diag__back { display: block; font-size: var(--oka-fs-sm); color: var(--oka-text-3); }
+
+/* 样例作答（折叠在三级量规下面） */
+.oka-sample { margin-top: var(--oka-sp-3); }
+.oka-sample__task { margin: 0 0 10px; line-height: 1.7; }
+.oka-sample__task b { margin-right: 8px; }
+.oka-sample__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.oka-sample__list li { padding: 10px 14px; border: 1px solid var(--oka-border); border-radius: 10px; }
+.oka-sample__lv { font-size: var(--oka-fs-sm); font-weight: 600; color: var(--oka-text-2); }
+.oka-sample__ans { margin: 4px 0; line-height: 1.75; white-space: pre-line; }
+.oka-sample__why { margin: 0; font-size: var(--oka-fs-sm); color: var(--oka-text-3); line-height: 1.6; }

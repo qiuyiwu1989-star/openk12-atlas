@@ -311,7 +311,17 @@ def feedback_block(c):
             '</form></details>') % (I_FLAG, FEEDBACK_URL, c['id'], c['id'], radios, e(issue))
 
 
-PROBES, EN, DIAG = {}, {}, {}
+PROBES, EN, DIAG, SAMPLES = {}, {}, {}, {}
+
+
+def samples_html(sp):
+    """样例作答：同一个任务，三级各一份学生作答，折叠在量规下面。"""
+    if not sp:
+        return ''
+    li = ''.join('<li><span class="oka-sample__lv">第 %d 级</span><p class="oka-sample__ans">%s</p><p class="oka-sample__why">%s</p></li>' % (
+        a['level'], e(a['answer']), e(a['why'])) for a in sp['answers'])
+    return ('<details class="oka-fold oka-sample"><summary>每一级长什么样<span>同一个任务，三份样例作答</span></summary>'
+            '<p class="oka-sample__task"><b>任务</b>%s</p><ol class="oka-sample__list">%s</ol></details>') % (e(sp['task']), li)
 
 
 def diag_back(pid, by_id):
@@ -450,7 +460,8 @@ def profile_page(c, by_id, pre, nxt, slug_of, rel):
                 '<span class="oka-tag oka-tag--ok">达标</span>' if i == 1 else '',
                 e(x.get('label') or ''), e(x.get('text') or ''))
             for i, x in enumerate(levels))
-        parts.append(sec('s-levels', '三级量规', '<ol class="oka-ladder">%s</ol>' % steps,
+        sp = SAMPLES.get(c['id'])
+        parts.append(sec('s-levels', '三级量规', '<ol class="oka-ladder">%s</ol>' % steps + samples_html(sp),
                          '<span class="oka-tag oka-tag--ai">%s</span>' % e(a.get('levelsStatus') or 'AI 共创版'),
                          '从左到右越来越熟练。达到第 2 级「基本达到」就算学会了。'))
     else:
@@ -754,7 +765,8 @@ def main():
     # 学伴追问、英文说法：只显示换家审过的
     ready = ('AI 共创版·已交叉审定', 'AI 共创版·已按审定修订')
     for path, store in ((os.path.join(A, 'companion', 'probes.jsonl'), PROBES), (os.path.join(A, 'i18n', 'en.jsonl'), EN),
-                        (os.path.join(A, 'companion', 'diagnostics.jsonl'), DIAG)):
+                        (os.path.join(A, 'companion', 'diagnostics.jsonl'), DIAG),
+                        (os.path.join(A, 'samples', 'anchors.jsonl'), SAMPLES)):
         if os.path.exists(path):
             store.update({r['id']: r for r in rows(path) if r.get('status') in ready})
     related = collections.defaultdict(list)
