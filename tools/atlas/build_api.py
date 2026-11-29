@@ -53,6 +53,13 @@ def main():
         rel_of[r['a']].append(r['b'])
         rel_of[r['b']].append(r['a'])
     pre, nxt = collections.defaultdict(list), collections.defaultdict(list)
+    # 学伴追问、英文说法：只发布换家审过的（「待审」的不出现在接口里）
+    READY = ('AI 共创版·已交叉审定', 'AI 共创版·已按审定修订')
+    probp, enp = os.path.join(A, 'companion', 'probes.jsonl'), os.path.join(A, 'i18n', 'en.jsonl')
+    probes = {r['id']: {'probes': r['probes'], 'ifStuck': r['ifStuck'], 'status': r['status']}
+              for r in (rows(probp) if os.path.exists(probp) else []) if r.get('status') in READY}
+    en = {r['id']: {'statement': r['statementEn'], 'subject': r['subjectEn'], 'status': r['status']}
+          for r in (rows(enp) if os.path.exists(enp) else []) if r.get('status') in READY}
 
     def brief(c):
         return {'id': c['id'], 'statement': c['statement'], 'subject': c['subject'], 'grades': c['grades']}
@@ -68,6 +75,7 @@ def main():
     for c in caps:
         put('capabilities/%s.json' % c['id'], dict(c, prerequisites=pre[c['id']], next=nxt[c['id']],
                                                     related=[brief(by_id[x]) for x in rel_of[c['id']] if x in by_id],
+                                                    companion=probes.get(c['id']), en=en.get(c['id']),
                                                     version=manifest['version']))
 
     def light(c):
@@ -105,6 +113,12 @@ def main():
     if os.path.exists(relp):
         shutil.copy(relp, os.path.join(dl, 'related.jsonl'))
     shutil.copy(os.path.join(A, 'manifest.json'), os.path.join(dl, 'manifest.json'))
+    for src, name in ((probp, 'probes.jsonl'), (enp, 'en.jsonl')):
+        if os.path.exists(src):
+            with open(os.path.join(dl, name), 'w', encoding='utf-8') as fh:
+                for r in rows(src):
+                    if r.get('status') in READY:
+                        fh.write(json.dumps(r, ensure_ascii=False) + '\n')
 
     put('index.json', {
         'name': manifest['name'], 'version': manifest['version'], 'status': manifest['status'],

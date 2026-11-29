@@ -298,3 +298,11 @@
 .oka-goal__label { display: block; font-size: var(--oka-fs-xs); color: var(--oka-text-3); font-weight: 600; letter-spacing: .04em; margin-bottom: 2px; }
 .oka-status-foot { margin: var(--oka-sp-8) 0 0; font-size: var(--oka-fs-sm); color: var(--oka-text-3); }
 @media (max-width: 860px) { .oka-status-top, .oka-goals { grid-template-columns: minmax(0, 1fr); } .oka-status-top { gap: var(--oka-sp-5); } }
+
+/* 能力档案页：英文说法、学伴追问（11-29） */
+.oka-cap__en { margin: 6px 0 0; font-size: var(--oka-fs-sm); color: var(--oka-text-3); font-style: italic; }
+.oka-probes { margin: 0 0 var(--oka-sp-3); padding-left: 1.4em; display: grid; gap: 8px; }
+.oka-probes li { line-height: 1.7; }
+.oka-probes__stuck { margin: 0; padding: 10px 14px; border-radius: 10px; background: var(--oka-surface-2, var(--oka-surface)); font-size: var(--oka-fs-sm); line-height: 1.7; }
+.oka-probes__stuck b { margin-right: 8px; color: var(--oka-text); }
+.oka-ask + .oka-cap__sub { margin-top: var(--oka-sp-3); }

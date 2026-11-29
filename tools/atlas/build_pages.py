@@ -311,6 +311,9 @@ def feedback_block(c):
             '</form></details>') % (I_FLAG, FEEDBACK_URL, c['id'], c['id'], radios, e(issue))
 
 
+PROBES, EN = {}, {}
+
+
 def sec(sid, title, inner, extra='', sub=''):
     return ('<section class="oka-card oka-cap__sec" id="%s"><div class="oka-cap__sechead"><h2 class="oka-cap__h">%s</h2>%s</div>'
             '%s%s</section>') % (sid, e(title), extra, ('<p class="oka-cap__sub">%s</p>' % sub) if sub else '', inner)
@@ -421,7 +424,7 @@ def profile_page(c, by_id, pre, nxt, slug_of, rel):
                          '<span class="oka-tag oka-tag--ai">%s</span>' % e(a.get('levelsStatus') or 'AI 共创版'),
                          '从左到右越来越熟练。达到第 2 级「基本达到」就算学会了。'))
     else:
-        parts.append(sec('s-levels', '三级量规', empty('这一条还没有三级量规。目前先做了义务段数学、语文。')))
+        parts.append(sec('s-levels', '三级量规', empty('这一条还没有三级量规。目前义务段都有了，高中的还在写。')))
     toc.append(('s-levels', '三级量规'))
 
     if pit:
@@ -435,8 +438,13 @@ def profile_page(c, by_id, pre, nxt, slug_of, rel):
         ask = ('<div class="oka-ask"><p class="oka-ask__q">%s</p><button class="oka-btn oka-btn--ghost oka-btn--sm" type="button" '
                'data-oka-copy="%s">%s<span data-oka-copy-label>复制这句话</span></button></div>') % (e(q), e(q), I_COPY)
     else:
-        ask = empty('还没有写。')
-    parts.append(sec('s-ask', '可以这样问孩子', ask))
+        ask = ''
+    pr = PROBES.get(c['id'])
+    if pr:
+        ask += ('<p class="oka-cap__sub">学伴追问：一步一步引导，不直接给答案。</p><ol class="oka-probes">%s</ol>'
+                '<p class="oka-probes__stuck"><b>卡住时</b>%s</p>') % (
+            ''.join('<li>%s</li>' % e(q) for q in pr['probes']), e(pr['ifStuck']))
+    parts.append(sec('s-ask', '可以这样问孩子', ask or empty('还没有写。')))
     toc.append(('s-ask', '可以这样问孩子'))
 
     parts.append(sec('s-pre', '学之前要先会', rel_list(P, by_id, 'from', slug_of) if P else
@@ -483,6 +491,7 @@ def profile_page(c, by_id, pre, nxt, slug_of, rel):
         '<div class="oka-cap"><div class="oka-cap__main">',
         '<header class="oka-cap__head"><div class="oka-cap__tags">%s</div>' % ''.join(tags),
         '<h1 class="oka-cap__title">%s</h1>' % e(c['statement']),
+        ('<p class="oka-cap__en" lang="en">%s</p>' % e(EN[c['id']]['statementEn'])) if c['id'] in EN else '',
         '<div class="oka-cap__bar"><span class="oka-cap__idwrap"><span class="oka-cap__idlabel">编号</span>%s</span>'
         '<span class="oka-cap__actions">%s</span></div>' % (id_chip(c['id']), ''.join(actions)),
         '' if dep else '<nav class="oka-glance" aria-label="一眼看">%s</nav>' % ''.join(glance),
@@ -706,6 +715,11 @@ def main():
             slug_of[c['subject']] = slug
     by_id = {c['id']: c for c in caps}
     rels = rows(os.path.join(A, 'relations.jsonl'))
+    # 学伴追问、英文说法：只显示换家审过的
+    ready = ('AI 共创版·已交叉审定', 'AI 共创版·已按审定修订')
+    for path, store in ((os.path.join(A, 'companion', 'probes.jsonl'), PROBES), (os.path.join(A, 'i18n', 'en.jsonl'), EN)):
+        if os.path.exists(path):
+            store.update({r['id']: r for r in rows(path) if r.get('status') in ready})
     related = collections.defaultdict(list)
     for r in rows(os.path.join(A, 'related.jsonl')):
         related[r['a']].append((r['b'], r))
