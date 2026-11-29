@@ -317,6 +317,7 @@ def feedback_block(c):
 
 
 PROBES, EN, DIAG, SAMPLES = {}, {}, {}, {}
+LESSONS = {}  # 能力点 → [(册名, 单元, 课名, 平台链接)]，来自审过的教材课时标注
 TB_ORDER = {}  # (前置, 后学) → 印证 / 同单元 / 倒序，来自 tools/atlas/quality/textbook_order.py
 
 
@@ -358,6 +359,14 @@ def diag_html(dg, by_id):
                        '<p class="oka-diag__h">常见的卡住表现</p><ul class="oka-diag__why">%s</ul></div>' % (
                            no, e(it['stem']), look, stuck))
     return ''.join(out)
+
+
+def vol_short(x):
+    """册名去掉「（根据2022年版课程标准修订）义务教育教科书·」这类前缀，前面加出版社。"""
+    import re as _re
+    t = _re.sub(r'^（[^）]*修订）', '', x['volume'] or '')
+    t = _re.sub(r'^(义务教育教科书|普通高中教科书)\s*[•·]?\s*', '', t).replace('•', '·')
+    return '%s %s' % (x.get('publisher') or '', t)
 
 
 def sec(sid, title, inner, extra='', sub=''):
@@ -522,7 +531,13 @@ def profile_page(c, by_id, pre, nxt, slug_of, rel):
     # 教材、发展、监测
     tb_html = ('<ul class="oka-plain">%s</ul>' % ''.join('<li><b>%s</b><span>%s</span></li>' % (
         e(x.get('book') or ''), e(x.get('unit') or '')) for x in tb)) if tb else \
-        '<span class="oka-muted">还没对上。第一批是人教版数学、语文和初中物理。</span>'
+        ''
+    ls = LESSONS.get(c['id']) or []
+    if ls:
+        tb_html += ('<ul class="oka-plain" data-clip="6">%s</ul><p class="oka-cap__sub">按国家中小学智慧教育平台教材目录标注（AI 共创版，已交叉审定）。</p>' % ''.join(
+            '<li><b><a href="%s" rel="noopener">%s</a></b><span>%s</span></li>' % (e(x[3]), e(x[0]), e(' · '.join(y for y in (x[1], x[2]) if y))) for x in ls))
+    if not tb_html:
+        tb_html = '<span class="oka-muted">还没对上。</span>'
     dv = c.get('development') or []
     dv_html = ('<ul class="oka-plain">%s</ul><p class="oka-cap__sub">只描述这项任务需要什么，不用来评价孩子。</p>' % ''.join(
         '<li><b>%s%s</b>%s</li>' % (e(x.get('demand') or ''), ('<span class="oka-tag">%s</span>' % e(x['dimension'])) if x.get('dimension') else '',
@@ -775,6 +790,16 @@ def main():
                         (os.path.join(A, 'samples', 'anchors.jsonl'), SAMPLES)):
         if os.path.exists(path):
             store.update({r['id']: r for r in rows(path) if r.get('status') in ready})
+    lp, lcp = os.path.join(A, 'textbooks', 'lessons.jsonl'), os.path.join(A, 'mappings', 'lesson-capabilities.jsonl')
+    if os.path.exists(lp) and os.path.exists(lcp):
+        L = {x['id']: x for x in rows(lp)}
+        for r in rows(lcp):
+            x = L.get(r['lesson'])
+            if not x or r.get('status') not in ready or r.get('kind') not in ('teach', 'review'):
+                continue
+            for cp in r['caps']:
+                if cp.get('fit') == 'main':
+                    LESSONS.setdefault(cp['id'], []).append((vol_short(x), x['unit'], x['title'], x['page']))
     tbo = os.path.join(A, 'quality', 'textbook-order.jsonl')
     if os.path.exists(tbo):
         TB_ORDER.update({(r['from'], r['to']): r['verdict'] for r in rows(tbo)})

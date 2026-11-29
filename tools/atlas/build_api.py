@@ -67,6 +67,19 @@ def main():
     diag = {r['id']: {'items': r['items'], 'status': r['status']}
             for r in (rows(diagp) if os.path.exists(diagp) else []) if r.get('status') in READY}
 
+    # 教材课时：审过的标注里「这一课的核心内容」（fit = main）
+    lessons = collections.defaultdict(list)
+    lp, lcp = os.path.join(A, 'textbooks', 'lessons.jsonl'), os.path.join(A, 'mappings', 'lesson-capabilities.jsonl')
+    if os.path.exists(lp) and os.path.exists(lcp):
+        L = {x['id']: x for x in rows(lp)}
+        for r in rows(lcp):
+            x = L.get(r['lesson'])
+            if x and r.get('status') in READY and r.get('kind') in ('teach', 'review'):
+                for cp in r['caps']:
+                    if cp.get('fit') == 'main':
+                        lessons[cp['id']].append({'lesson': x['id'], 'volume': x['volume'], 'publisher': x['publisher'],
+                                                  'unit': x['unit'], 'title': x['title'], 'kind': r['kind'], 'page': x['page']})
+
     def brief(c):
         return {'id': c['id'], 'statement': c['statement'], 'subject': c['subject'], 'grades': c['grades']}
 
@@ -84,7 +97,7 @@ def main():
     for c in caps:
         put('capabilities/%s.json' % c['id'], dict(c, prerequisites=pre[c['id']], next=nxt[c['id']],
                                                     related=[brief(by_id[x]) for x in rel_of[c['id']] if x in by_id],
-                                                    companion=probes.get(c['id']), diagnostics=diag.get(c['id']), samples=samples.get(c['id']), en=en.get(c['id']),
+                                                    companion=probes.get(c['id']), diagnostics=diag.get(c['id']), samples=samples.get(c['id']), lessons=lessons.get(c['id'], []), en=en.get(c['id']),
                                                     version=manifest['version']))
 
     def light(c):
@@ -122,7 +135,9 @@ def main():
     if os.path.exists(relp):
         shutil.copy(relp, os.path.join(dl, 'related.jsonl'))
     shutil.copy(os.path.join(A, 'manifest.json'), os.path.join(dl, 'manifest.json'))
-    for src, name in ((probp, 'probes.jsonl'), (enp, 'en.jsonl'), (diagp, 'diagnostics.jsonl'), (sampp, 'samples.jsonl')):
+    if os.path.exists(lp):
+        shutil.copy(lp, os.path.join(dl, 'lessons.jsonl'))
+    for src, name in ((lcp, 'lesson-capabilities.jsonl'), (probp, 'probes.jsonl'), (enp, 'en.jsonl'), (diagp, 'diagnostics.jsonl'), (sampp, 'samples.jsonl')):
         if os.path.exists(src):
             with open(os.path.join(dl, name), 'w', encoding='utf-8') as fh:
                 for r in rows(src):
