@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """draft.py — 让小米 MiMo 批量起草（起草者 = mimo，之后必须由别家审：Claude 或通义）。
 
-四种任务：
+五种任务：
   rubric   义务段量规（三级 + 卡点），写到 atlas/rubrics/<学科代号>.jsonl，status「MiMo 草稿·待审」
   probes   学伴追问库：3 个循序渐进的追问 + 卡住时往回退的提示，写到 atlas/companion/probes.jsonl
   en       英文版说法，写到 atlas/i18n/en.jsonl
+  samples  样例作答：同一个任务，三个学生分别答到量规第 1、2、3 级的样子，写到 atlas/samples/anchors.jsonl
+           （只给已经审定过三级量规的能力点写）
   diag     诊断题：1–2 道，每个错误选项对应一个卡点或一个缺失的前置，写到 atlas/companion/diagnostics.jsonl
 
 用法：
@@ -53,11 +55,12 @@ for r in rows(os.path.join(A, 'relations.jsonl')):
 
 # 审定过的量规卡点：诊断题的错误选项优先对应这些卡点
 READY = ('AI 共创版·已交叉审定', 'AI 共创版·已按审定修订')
-PITFALLS = {}
+PITFALLS, RUBRIC = {}, {}
 for f in glob.glob(os.path.join(A, 'rubrics', '*.jsonl')):
     for r in rows(f):
         if r.get('status') in READY:
             PITFALLS[r['id']] = r.get('pitfalls') or []
+            RUBRIC[r['id']] = r
 
 
 def gtext(c):
@@ -101,6 +104,19 @@ TASKS = {
         '把这个能力点的「说法」译成简洁、准确的英文，供国际研究者和开发者使用：',
         '用 "Can …" 开头；学科术语用国际通行的教育术语；不要意译成别的意思，也不要增加原文没有的内容。',
         '只输出 JSON：{"statementEn":"Can …","subjectEn":"…"}']),
+    'samples': lambda c: '\n'.join([
+        head(c),
+        '【三级量规】' + '；'.join('第 %d 级「%s」：%s' % (x['level'], x['label'], x['text']) for x in RUBRIC[c['id']]['levels']),
+        '【常见卡点】' + ('；'.join(RUBRIC[c['id']].get('pitfalls') or []) or '（无）'), '',
+        '为老师写一组「样例作答」：同一个任务，三个学生分别答到第 1、2、3 级的样子，让老师一眼看出每一级长什么样。',
+        'task：本年级课堂上会布置的一个具体小任务（一道题、一个问题、一个写作或口语要求），不超过 80 字；三级都答这同一个任务。',
+        'answer：像这个年级的学生真会写、真会说的样子，可以有错，不超过 120 字；口头任务写成学生说的原话。',
+        '  数学要写出过程；英语的听说读写任务用英文作答，用词和句子符合本年级水平（学习策略、文化理解类可以用中文说明）；不要写成标准答案的腔调。',
+        '  第 1 级要体现量规第 1 级「还缺关键一步」，最好正好是一个常见卡点；第 2 级正好达到课标要求；第 3 级能讲理由或迁移。',
+        'why：一句话说为什么是这一级，对着量规的说法讲，不超过 50 字。',
+        '不出现学生姓名、真实学校和家庭情况，不评价人格。数字和事实必须正确（第 1 级里故意写错的地方除外，why 里要点明）。',
+        '只输出 JSON：{"task":"…","answers":[{"level":1,"answer":"…","why":"…"},{"level":2,"answer":"…","why":"…"},'
+        '{"level":3,"answer":"…","why":"…"}]}']),
     'diag': lambda c: '\n'.join([
         head(c),
         '【常见卡点】' + ('；'.join(PITFALLS.get(c['id'], [])) or '（无）'),
@@ -127,6 +143,7 @@ OUT = {
     'probes': lambda c: os.path.join(A, 'companion', 'probes.jsonl'),
     'en': lambda c: os.path.join(A, 'i18n', 'en.jsonl'),
     'diag': lambda c: os.path.join(A, 'companion', 'diagnostics.jsonl'),
+    'samples': lambda c: os.path.join(A, 'samples', 'anchors.jsonl'),
 }
 
 
@@ -174,6 +191,11 @@ def valid_diag(c, d):
 def valid(task, d, c=None):
     if task == 'diag':
         return valid_diag(c, d)
+    if task == 'samples':
+        an = d.get('answers') or []
+        return (bool(str(d.get('task', '')).strip()) and len(an) == 3
+                and [x.get('level') for x in an if isinstance(x, dict)] == [1, 2, 3]
+                and all(str(x.get('answer', '')).strip() and str(x.get('why', '')).strip() for x in an))
     if task == 'rubric':
         lv = d.get('levels') or []
         return len(lv) == 3 and all(isinstance(x, dict) and x.get('text') for x in lv) and 1 <= len(d.get('pitfalls') or []) <= 2
@@ -190,6 +212,10 @@ def record(task, c, d, model):
                 'draftedBy': model}
     if task == 'probes':
         return {'id': c['id'], 'probes': d['probes'], 'ifStuck': d['ifStuck'], 'status': 'MiMo 草稿·待审', 'draftedBy': model}
+    if task == 'samples':
+        return {'id': c['id'], 'task': d['task'].strip(),
+                'answers': [{'level': x['level'], 'answer': x['answer'].strip(), 'why': x['why'].strip()} for x in d['answers']],
+                'status': 'MiMo 草稿·待审', 'draftedBy': model}
     if task == 'diag':
         return {'id': c['id'], 'items': [shuffle(c['id'], i, it) for i, it in enumerate(d['items'])],
                 'status': 'MiMo 草稿·待审', 'draftedBy': model}
@@ -216,7 +242,9 @@ def main():
 
     subjects = set(args.subjects.split(',')) if args.subjects else None
     scope = [c for c in CAPS.values() if not c['status']['deprecated']]
-    if args.task in ('rubric', 'probes', 'diag'):
+    if args.task == 'samples':
+        scope = [c for c in scope if c['id'] in RUBRIC]
+    if args.task in ('rubric', 'probes', 'diag', 'samples'):
         if args.stage == 'high':
             scope = [c for c in scope if (c['grades']['from'] or 0) >= 10]
         else:
