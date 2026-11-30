@@ -1,0 +1,31 @@
+{"kind": "rubric", "id": "ca_KqbuJ6Hc", "verdict": "pass", "problems": [], "suggest": "三级递进清晰，例证适切，常见卡点具体可辨。可保留。", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "diag", "id": "ca_erRctL2L", "verdict": "revise", "problems": ["未提供标准照片，教师自选图难度不一，判断不统一"], "suggest": "附同一领导人两张不同场合的标准照片，并注明答案要点即可。", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "probes", "id": "ca_WaXwTAwd", "verdict": "revise", "problems": ["追问一说“这几面旗子”，但未提供国旗等图片素材", "选项“这几面”暗示多图对比，无图无法作答"], "suggest": "注明需配国旗等图片；或改为“教室里这面旗是什么旗？你从颜色和星星认出来的吗？”", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "samples", "id": "ca_O4cygnKc", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_4WGffii4", "verdict": "revise", "problems": ["能力点只译了前半句，缺学习目标，看不出能力落点", "仅说观看欣赏，未体现了解设计概念等要求", "view and appreciate 搭配生硬，宜用 observe"], "suggest": "补全后半句目标，如 Can observe and appreciate outstanding design works to understand the concept, scope and characteristics of design and its relation to life.", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_7acehpRb", "verdict": "pass", "problems": [], "suggest": "译文准确，语义完整；“gathering”与“以往的说法”可略作润饰，但不影响判定。", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_CEpuQcVh", "verdict": "pass", "problems": [], "suggest": "可选优化：将方案译为scheme，如according to the scheme design requirements，以区分方案与设计。", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_FGjryj2t", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_PXyzE32q", "verdict": "pass", "problems": [], "suggest": "如需润色，可改为：Can, to a certain extent, reasonably describe and explain natural phenomena in a specific region and state their impacts on humans.", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_Prr4XaFi", "verdict": "pass", "problems": [], "suggest": "译文准确完整，无需修改。", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_PxbbTAe8", "verdict": "pass", "problems": [], "suggest": "译文准确完整，无需修改。", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_RG9sznx6", "verdict": "pass", "problems": [], "suggest": "技术内涵可译为technical substance/implications，correct views可保留，但均属细微措辞，不影响准确性。", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_SBtAgdRe", "verdict": "pass", "problems": [], "suggest": "无需修改，译文准确对应能力点，年级与学科表述无误。", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_SUX99YF4", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_UrKVjnX8", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_VbrVGYGs", "verdict": "pass", "problems": [], "suggest": "可改为“Can correctly write the Japanese kanji appearing in the 400 words...”，以更贴合“书写方式”。", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_YwuNByYy", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_bJPvkCgt", "verdict": "pass", "problems": [], "suggest": "可将“share”改为“communicate”，或“speaking”改为“oral description”，更贴近原文，非必须。", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_bgDFiwSp", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_iD56qWCt", "verdict": "pass", "problems": [], "suggest": "译文忠实准确，无需修改。如追求更学术的表达，可将state改为identify与explain。", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_nhKNJpSn", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_qAxdDpdP", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_sMAnnNDe", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_sSRzpqpE", "verdict": "pass", "problems": [], "suggest": "译文准确完整，可保持现状。", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_suGrpntj", "verdict": "pass", "problems": [], "suggest": "译文准确无误，可微调语序使英文更自然，如将 based on 前置。", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_sujnkwa3", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_tAdgFGLG", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_tV2fWetY", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_4Enux8aj", "verdict": "pass", "problems": [], "suggest": "可将 folk craft 改为 folk traditional craft，并把 customs 扩为 local customs and traditions，更贴合原文。", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_ihBbyX6X", "verdict": "revise", "problems": ["漏译“描述人或事物的特征”整句，能力点缺失。", "漏译“自己或他人的”，经历归属不明。", "“justify viewpoints”有“辩护”义，与“阐释和说明”不符。"], "suggest": "补译：“...describe one's own or others' experiences, express feelings and attitudes, describe how events unfold, describe characteristics of people or things, and explain and elaborate on viewpoints.”", "reviewedBy": "mimo-v2.6-pro"}
+{"kind": "en", "id": "ca_qnw8x5hm", "verdict": "pass", "problems": [], "suggest": "译文准确完整，可保持现状；如需更贴合课标术语，可将 processes 改为 process。", "reviewedBy": "mimo-v2.6-pro"}

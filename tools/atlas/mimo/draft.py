@@ -138,6 +138,24 @@ TASKS = {
         '  {"type":"task","stem":"…","lookFor":["…"],"stuck":[{"sign":"…","why":"…","prereq":null}]}',
         ']}（items 里 1–2 道，类型按需选）']),
 }
+LANGS = ('英语', '日语', '俄语', '德语', '法语', '西班牙语')
+HS_NOTE = {
+    'diag': '【高中补充】题目按「出处」里的模块要求出：必修不出选择性必修的内容，不出竞赛题、大学内容；'
+            '外语学科的题干和选项用该外语写（说明性的话可以用中文），选项按单词数长短相近，每个选项不超过 12 个词。'
+            '没有配图和录音：不要写「如图」「听录音」，需要的数据、短文、对话直接写进题干。',
+    'samples': '【高中补充】作答像这个模块的高中生真会写的样子；外语学科（英、日、俄、德、法、西）的语言技能任务用该外语作答，'
+               '每条不超过 60 个词；数学、物理、化学写出关键步骤。'
+               '没有配图：任务里不要写「如图」，需要的数据、图形条件、短文直接用文字写进任务。',
+}
+
+
+def user_prompt(task, c):
+    t = TASKS[task](c)
+    if (c['grades']['from'] or 0) >= 10 and task in HS_NOTE:
+        t = t.replace('孩子', '学生').replace('本年级', '本模块') + '\n' + HS_NOTE[task]
+    return t
+
+
 OUT = {
     'rubric': lambda c: os.path.join(A, 'rubrics', SUBJ2SLUG[c['subject']] + '.jsonl'),
     'probes': lambda c: os.path.join(A, 'companion', 'probes.jsonl'),
@@ -266,7 +284,7 @@ def main():
     stat = collections.Counter()
 
     def one(c):
-        msgs = [{'role': 'system', 'content': SYSTEM_HIGH if (c['grades']['from'] or 0) >= 10 else SYSTEM}, {'role': 'user', 'content': TASKS[args.task](c)}]
+        msgs = [{'role': 'system', 'content': SYSTEM_HIGH if (c['grades']['from'] or 0) >= 10 else SYSTEM}, {'role': 'user', 'content': user_prompt(args.task, c)}]
         errs = []
         for attempt in range(1, args.retries + 2):
             try:
