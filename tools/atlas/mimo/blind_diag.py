@@ -7,7 +7,7 @@ Claude 审诊断题时优先看。只是给审题的人提示，本身不改题�
 输出 atlas/companion/diag-blind.jsonl：{id, item, key, blind, alsoOk, unclear, note, flag}
 用法：
   . ~/.config/openk12/review.env
-  python3 tools/atlas/mimo/blind_diag.py [--limit 5] [--concurrency 6]
+  python3 tools/atlas/mimo/blind_diag.py [--limit 5] [--concurrency 6] [--set 2]
 支持断点续跑。只用标准库。
 """
 import argparse
@@ -58,7 +58,11 @@ def main():
     ap.add_argument('--max-tokens', type=int, default=6000)
     ap.add_argument('--timeout', type=int, default=180)
     ap.add_argument('--retries', type=int, default=3)
+    ap.add_argument('--set', type=int, default=1, help='1 = 第一套（diagnostics.jsonl），2 = 第二套（diagnostics-2.jsonl）')
     args = ap.parse_args()
+    global IN, OUT
+    if args.set == 2:
+        IN, OUT = (os.path.join(A, 'companion', 'diagnostics-2.jsonl'), os.path.join(A, 'companion', 'diag-blind-2.jsonl'))
     args.temperature, args.json_mode = 0.0, False
     env = [os.environ.get(k, '').strip() for k in xr.ENV]
     if not all(env):

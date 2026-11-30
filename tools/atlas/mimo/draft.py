@@ -8,6 +8,9 @@
   samples  样例作答：同一个任务，三个学生分别答到量规第 1、2、3 级的样子，写到 atlas/samples/anchors.jsonl
            （只给已经审定过三级量规的能力点写）
   diag     诊断题：1–2 道，每个错误选项对应一个卡点或一个缺失的前置，写到 atlas/companion/diagnostics.jsonl
+  diag2    第二套诊断题：已审定第一套的义务段能力点再出 1 道考法不同的题，写到 atlas/companion/diagnostics-2.jsonl
+  dev      发展维度标注：从 atlas/frameworks/task-demands.json 的任务要求词表里选 0–3 项，写到 atlas/mappings/development-mimo.jsonl
+  search   搜索说法：老师、家长、学生找这个能力点时会输入的 5 种说法，写到 atlas/i18n/search-terms.jsonl（站内搜索用）
 
 用法：
   . ~/.config/openk12/review.env
@@ -61,6 +64,21 @@ for f in glob.glob(os.path.join(A, 'rubrics', '*.jsonl')):
         if r.get('status') in READY:
             PITFALLS[r['id']] = r.get('pitfalls') or []
             RUBRIC[r['id']] = r
+
+
+DIAG1 = {r['id']: r for r in rows(os.path.join(A, 'companion', 'diagnostics.jsonl')) if r.get('status') in READY}
+TD = {x['id']: x for x in json.load(open(os.path.join(A, 'frameworks', 'task-demands.json'), encoding='utf-8'))['items']
+      if x['level'] == '任务要求'}
+
+
+def show_items(items):
+    out = []
+    for it in items:
+        if it.get('type') == 'choice':
+            out.append('选择题：%s %s（答案 %s）' % (it['stem'], ' '.join('%s.%s' % kv for kv in sorted(it['options'].items())), it['answer']))
+        else:
+            out.append('观察任务：%s' % it['stem'])
+    return '；'.join(out)
 
 
 def gtext(c):
@@ -137,12 +155,36 @@ TASKS = {
         '   "distractors":{"A":{"why":"…","prereq":null},"C":{"why":"…","prereq":"ca_xxx"},"D":{"why":"…","prereq":null}}},',
         '  {"type":"task","stem":"…","lookFor":["…"],"stuck":[{"sign":"…","why":"…","prereq":null}]}',
         ']}（items 里 1–2 道，类型按需选）']),
+    'diag2': lambda c: TASKS['diag'](c).replace('通常只出 1 道；只有这个能力点明显包含两个不同部分、一道题看不全时，才出第 2 道。',
+        '【已经有的诊断题】' + show_items(DIAG1[c['id']]['items']) + '\n'
+        '再出 1 道新题，给老师换着用或做前后测：换一个情境，最好对准已有题没覆盖的卡点；考法和已有的题不能雷同，'
+        '不能只是换数字或换人名。已有题是观察任务、而这个能力点其实能用选择题看出来的，就出选择题。').replace(
+        '（items 里 1–2 道，类型按需选）', '（items 里只出 1 道）'),
+    'dev': lambda c: '\n'.join([
+        head(c), '',
+        '这是「发展维度」标注：只描述这项学习任务本身对孩子提出了哪些认知、执行功能、社会情感、创造实践或身体方面的要求，'
+        '帮老师预判难点。绝不描述、评定或给孩子贴标签。',
+        '【任务要求词表】（只能从这里选编号）',
+        '\n'.join('  %s %s：%s' % (k, v['name'], v['describes']) for k, v in TD.items()), '',
+        '选出这个能力点最突出的 1–3 项（按突出程度排序）；只是背诵、说出事实这类简单回忆、没有明显额外要求的，可以一项不选。',
+        '每项写 reason：这项任务里具体是哪一步提出了这个要求，不超过 40 字，要对着这个能力点说，不要泛泛而谈。',
+        '只输出 JSON：{"demands":[{"id":"TD.COG.WM","reason":"…"}]}']),
+    'search': lambda c: '\n'.join([
+        head(c), '',
+        '老师、家长或学生想在能力图谱里找到这个能力点，会在搜索框里输入什么？写 5 种不同的说法：',
+        '  ① 老师备课时的叫法（教材单元、课题、知识点名称）；② 关键词式短语；③ 家长或学生的口语问法；',
+        '  ④ 常见的别称、旧称或简称；⑤ 和这个能力点最相关的具体内容（如某个公式、某篇课文、某个实验）。',
+        '每种 2–16 个字，不要照抄能力点原话，不要编造教材里没有的名称；外语学科可以有一个外语说法。',
+        '只输出 JSON：{"terms":["…","…","…","…","…"]}']),
 }
 LANGS = ('英语', '日语', '俄语', '德语', '法语', '西班牙语')
 HS_NOTE = {
     'diag': '【高中补充】题目按「出处」里的模块要求出：必修不出选择性必修的内容，不出竞赛题、大学内容；'
             '外语学科的题干和选项用该外语写（说明性的话可以用中文），选项按单词数长短相近，每个选项不超过 12 个词。'
             '没有配图和录音：不要写「如图」「听录音」，需要的数据、短文、对话直接写进题干。',
+    'probes': '【高中补充】追问面向高中生，可以更有思辨性，按「出处」里的模块要求，不超出本模块；'
+              '不要写「如图」；每个追问不超过 50 字（外语不超过 30 个词），外语学科的追问可以用该外语，'
+              'ifStuck 是给老师和学伴看的提示，一律用中文写，不超过 80 字。',
     'samples': '【高中补充】作答像这个模块的高中生真会写的样子；外语学科（英、日、俄、德、法、西）的语言技能任务用该外语作答，'
                '每条不超过 60 个词；数学、物理、化学写出关键步骤。'
                '没有配图：任务里不要写「如图」，需要的数据、图形条件、短文直接用文字写进任务。',
@@ -162,6 +204,9 @@ OUT = {
     'en': lambda c: os.path.join(A, 'i18n', 'en.jsonl'),
     'diag': lambda c: os.path.join(A, 'companion', 'diagnostics.jsonl'),
     'samples': lambda c: os.path.join(A, 'samples', 'anchors.jsonl'),
+    'search': lambda c: os.path.join(A, 'i18n', 'search-terms.jsonl'),
+    'diag2': lambda c: os.path.join(A, 'companion', 'diagnostics-2.jsonl'),
+    'dev': lambda c: os.path.join(A, 'mappings', 'development-mimo.jsonl'),
 }
 
 
@@ -209,6 +254,12 @@ def valid_diag(c, d):
 def valid(task, d, c=None):
     if task == 'diag':
         return valid_diag(c, d)
+    if task == 'diag2':
+        return valid_diag(c, d) and len(d['items']) == 1
+    if task == 'dev':
+        dm = d.get('demands')
+        return (isinstance(dm, list) and len(dm) <= 3 and len({x.get('id') for x in dm}) == len(dm)
+                and all(isinstance(x, dict) and x.get('id') in TD and str(x.get('reason', '')).strip() for x in dm))
     if task == 'samples':
         an = d.get('answers') or []
         return (bool(str(d.get('task', '')).strip()) and len(an) == 3
@@ -219,6 +270,9 @@ def valid(task, d, c=None):
         return len(lv) == 3 and all(isinstance(x, dict) and x.get('text') for x in lv) and 1 <= len(d.get('pitfalls') or []) <= 2
     if task == 'probes':
         return len(d.get('probes') or []) == 3 and bool(d.get('ifStuck'))
+    if task == 'search':
+        t = d.get('terms') or []
+        return 3 <= len(t) <= 6 and all(isinstance(x, str) and 1 < len(x.strip()) <= 30 for x in t)
     return str(d.get('statementEn', '')).startswith('Can ')
 
 
@@ -228,13 +282,25 @@ def record(task, c, d, model):
         return {'id': c['id'], 'levels': [{'level': i + 1, 'label': labels[i], 'text': x['text'].strip()} for i, x in enumerate(d['levels'])],
                 'pitfalls': [p.strip() for p in d['pitfalls']], 'basis': d.get('basis', ''), 'status': 'MiMo 草稿·待审',
                 'draftedBy': model}
+    if task == 'search':
+        seen, terms = set(), []
+        for x in d['terms']:
+            x = x.strip()
+            if x and x not in seen and x != c['statement']:
+                seen.add(x)
+                terms.append(x)
+        return {'id': c['id'], 'terms': terms, 'status': 'MiMo 草稿·待审', 'draftedBy': model}
     if task == 'probes':
         return {'id': c['id'], 'probes': d['probes'], 'ifStuck': d['ifStuck'], 'status': 'MiMo 草稿·待审', 'draftedBy': model}
     if task == 'samples':
         return {'id': c['id'], 'task': d['task'].strip(),
                 'answers': [{'level': x['level'], 'answer': x['answer'].strip(), 'why': x['why'].strip()} for x in d['answers']],
                 'status': 'MiMo 草稿·待审', 'draftedBy': model}
-    if task == 'diag':
+    if task == 'dev':
+        return {'id': c['id'], 'demands': [{'demand': x['id'], 'dimension': TD[x['id']]['parent'], 'refs': TD[x['id']].get('anchors', []),
+                                            'reason': x['reason'].strip()} for x in d['demands']],
+                'status': 'MiMo 草稿·待审', 'draftedBy': model}
+    if task in ('diag', 'diag2'):
         return {'id': c['id'], 'items': [shuffle(c['id'], i, it) for i, it in enumerate(d['items'])],
                 'status': 'MiMo 草稿·待审', 'draftedBy': model}
     return {'id': c['id'], 'statementEn': d['statementEn'].strip(), 'subjectEn': d.get('subjectEn', ''),
@@ -262,7 +328,9 @@ def main():
     scope = [c for c in CAPS.values() if not c['status']['deprecated']]
     if args.task == 'samples':
         scope = [c for c in scope if c['id'] in RUBRIC]
-    if args.task in ('rubric', 'probes', 'diag', 'samples'):
+    if args.task == 'diag2':
+        scope = [c for c in scope if c['id'] in DIAG1]
+    if args.task in ('rubric', 'probes', 'diag', 'samples', 'diag2', 'dev'):
         if args.stage == 'high':
             scope = [c for c in scope if (c['grades']['from'] or 0) >= 10]
         else:
