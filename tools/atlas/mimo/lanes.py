@@ -3,6 +3,7 @@
 
 队列文件每行一个任务（# 开头是注释），每 30 秒重读一次，可以随时往里加：
     名字|并发|前置任务（逗号分隔，可空）|命令
+并发可以写成「10-6」：最多 10，至少要有 6 个空位才开始（不写下限就是 3）。
 命令里的 {C} 换成实际分到的并发数；命令写成 pid:12345 表示「已经在跑的进程」，只占并发、等它结束。
 空闲并发不够时，至少有 3 个空位也会先开跑（并发按空位数给）。
 状态写在 <队列文件>.state.json，每个任务的输出在 <日志目录>/<名字>.log。所有任务跑完就退出。
@@ -24,7 +25,8 @@ def parse(path):
         if not line or line.startswith('#'):
             continue
         name, lanes, after, cmd = line.split('|', 3)
-        jobs.append({'name': name.strip(), 'lanes': int(lanes), 'after': [x.strip() for x in after.split(',') if x.strip()],
+        hi, _, lo = lanes.partition('-')
+        jobs.append({'name': name.strip(), 'lanes': int(hi), 'min': int(lo) if lo else min(3, int(hi)), 'after': [x.strip() for x in after.split(',') if x.strip()],
                      'cmd': cmd.strip()})
     return jobs
 
@@ -72,7 +74,7 @@ def main():
                 state['running'][j['name']] = {'pid': pid, 'lanes': j['lanes'], 'at': time.strftime('%m-%d %H:%M')}
                 used += j['lanes']
                 continue
-            if free < min(3, j['lanes']):
+            if free < j['min']:
                 continue
             c = min(j['lanes'], free)
             log = open(os.path.join(args.logdir, j['name'] + '.log'), 'a')
