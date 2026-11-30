@@ -91,9 +91,10 @@
       loading = fetch(SEARCH_URL).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
         var f = j.fields, ix = {}; f.forEach(function (k, i) { ix[k] = i; });
         data = j.rows.map(function (r) {
-          return { id: r[ix.id], s: r[ix.statement] || '', sub: r[ix.subject] || '', from: r[ix.from], to: r[ix.to], dep: !!r[ix.deprecated] };
+          return { id: r[ix.id], s: r[ix.statement] || '', sub: r[ix.subject] || '', from: r[ix.from], to: r[ix.to], dep: !!r[ix.deprecated], tm: ix.terms != null ? r[ix.terms] || '' : '' };
         });
-        data.forEach(function (x) { x.hay = (x.s + '\u0001' + x.sub + '\u0001' + x.id).toLowerCase(); });
+        // 搜索说法（老师、家长常用的叫法）放在最后：说法里直接命中的排在前面
+        data.forEach(function (x) { x.hay = (x.s + '\u0001' + x.sub + '\u0001' + x.id + '\u0001' + x.tm).toLowerCase(); });
         return data;
       });
       loading.catch(function () { loading = null; });

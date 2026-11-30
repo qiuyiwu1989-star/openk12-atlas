@@ -3,7 +3,8 @@
 
 图层（各自是源头，可以单独审、单独改；本脚本可反复运行，结果只由图层决定）：
   教材来源   atlas/mappings/textbook-chapters.jsonl + atlas/textbooks/*.json   → textbook
-  发展来源   atlas/mappings/development-pilot.jsonl + atlas/frameworks/task-demands.json → development
+  发展来源   atlas/mappings/development-pilot.jsonl（关键词规则）+ development-mimo.jsonl（MiMo 起草、Claude 审定，审过的优先）
+             + atlas/frameworks/task-demands.json → development
   核心素养   atlas/mappings/literacy-canonical.jsonl                         → standard.literacy（规范名；原写法留在 literacyOriginal）
   监测对照   atlas/mappings/monitoring-domains.jsonl + atlas/frameworks/monitoring.json → assess.monitoring
   量规卡点   atlas/rubrics/*.jsonl（status 为「AI 草稿·待审」的不并入，审过、修订过的才并入）→ assess.levels / assess.pitfalls
@@ -84,6 +85,12 @@ for r in rows(os.path.join(A, 'mappings', 'development-pilot.jsonl')):
         dev[r['id']] = [{'demand': names.get(x['demand'], x['demand']), 'dimension': names.get(x.get('dimension'), x.get('dimension')),
                          'reason': x.get('reason'), 'refs': x.get('refs', []), 'status': r.get('status', 'AI 草稿·待审')}
                         for x in r['demands']]
+
+# MiMo 起草、Claude 审定过的发展标注：覆盖关键词规则的结果（审定为「不标」的也覆盖）
+for r in rows(os.path.join(A, 'mappings', 'development-mimo.jsonl')) if os.path.exists(os.path.join(A, 'mappings', 'development-mimo.jsonl')) else []:
+    if r.get('status') in ('AI 共创版·已交叉审定', 'AI 共创版·已按审定修订'):
+        dev[r['id']] = [{'demand': names.get(x['demand'], x['demand']), 'dimension': names.get(x.get('dimension'), x.get('dimension')),
+                         'reason': x.get('reason'), 'refs': x.get('refs', []), 'status': r['status']} for x in r.get('demands') or []]
 
 # ── 核心素养 ──
 lit = {}

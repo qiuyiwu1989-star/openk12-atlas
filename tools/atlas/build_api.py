@@ -66,6 +66,13 @@ def main():
     diagp = os.path.join(A, 'companion', 'diagnostics.jsonl')
     diag = {r['id']: {'items': r['items'], 'status': r['status']}
             for r in (rows(diagp) if os.path.exists(diagp) else []) if r.get('status') in READY}
+    # 第二套诊断题（换着用、做前后测）：单独一个字段
+    diag2p = os.path.join(A, 'companion', 'diagnostics-2.jsonl')
+    diag2 = {r['id']: {'items': r['items'], 'status': r['status']}
+             for r in (rows(diag2p) if os.path.exists(diag2p) else []) if r.get('status') in READY}
+    # 搜索说法：老师、家长常用的叫法，只进搜索索引
+    termp = os.path.join(A, 'i18n', 'search-terms.jsonl')
+    terms = {r['id']: r['terms'] for r in (rows(termp) if os.path.exists(termp) else []) if r.get('status') in READY}
 
     # 教材课时：审过的标注里「这一课的核心内容」（fit = main）
     lessons = collections.defaultdict(list)
@@ -97,7 +104,7 @@ def main():
     for c in caps:
         put('capabilities/%s.json' % c['id'], dict(c, prerequisites=pre[c['id']], next=nxt[c['id']],
                                                     related=[brief(by_id[x]) for x in rel_of[c['id']] if x in by_id],
-                                                    companion=probes.get(c['id']), diagnostics=diag.get(c['id']), samples=samples.get(c['id']), lessons=lessons.get(c['id'], []), en=en.get(c['id']),
+                                                    companion=probes.get(c['id']), diagnostics=diag.get(c['id']), diagnostics2=diag2.get(c['id']), searchTerms=terms.get(c['id'], []), samples=samples.get(c['id']), lessons=lessons.get(c['id'], []), en=en.get(c['id']),
                                                     version=manifest['version']))
 
     def light(c):
@@ -123,9 +130,9 @@ def main():
         items.sort(key=lambda x: (x['subject'], x['id']))
         put('grades/%d.json' % g, {'grade': g, 'count': len(items), 'items': items})
 
-    put('search.json', {'fields': ['id', 'statement', 'subject', 'from', 'to', 'deprecated'],
+    put('search.json', {'fields': ['id', 'statement', 'subject', 'from', 'to', 'deprecated', 'terms'],
                         'rows': [[c['id'], c['statement'], c['subject'], c['grades']['from'], c['grades']['to'],
-                                  c['status']['deprecated']] for c in caps]})
+                                  c['status']['deprecated'], '、'.join(terms.get(c['id'], []))] for c in caps]})
 
     dl = os.path.join(V1, 'download')
     os.makedirs(os.path.join(dl, 'capabilities'), exist_ok=True)
@@ -137,7 +144,8 @@ def main():
     shutil.copy(os.path.join(A, 'manifest.json'), os.path.join(dl, 'manifest.json'))
     if os.path.exists(lp):
         shutil.copy(lp, os.path.join(dl, 'lessons.jsonl'))
-    for src, name in ((lcp, 'lesson-capabilities.jsonl'), (probp, 'probes.jsonl'), (enp, 'en.jsonl'), (diagp, 'diagnostics.jsonl'), (sampp, 'samples.jsonl')):
+    for src, name in ((lcp, 'lesson-capabilities.jsonl'), (probp, 'probes.jsonl'), (enp, 'en.jsonl'), (diagp, 'diagnostics.jsonl'), (diag2p, 'diagnostics-2.jsonl'),
+                      (termp, 'search-terms.jsonl'), (sampp, 'samples.jsonl')):
         if os.path.exists(src):
             with open(os.path.join(dl, name), 'w', encoding='utf-8') as fh:
                 for r in rows(src):

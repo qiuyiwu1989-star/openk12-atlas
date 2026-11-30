@@ -316,7 +316,7 @@ def feedback_block(c):
             '</form></details>') % (I_FLAG, FEEDBACK_URL, c['id'], c['id'], radios, e(issue))
 
 
-PROBES, EN, DIAG, SAMPLES = {}, {}, {}, {}
+PROBES, EN, DIAG, DIAG2, SAMPLES = {}, {}, {}, {}, {}
 LESSONS = {}  # 能力点 → [(册名, 单元, 课名, 平台链接)]，来自审过的教材课时标注
 TB_ORDER = {}  # (前置, 后学) → 印证 / 同单元 / 倒序，来自 tools/atlas/quality/textbook_order.py
 
@@ -489,6 +489,8 @@ def profile_page(c, by_id, pre, nxt, slug_of, rel):
         toc.append(('s-pitfalls', '常见卡点'))
 
     dg = DIAG.get(c['id'])
+    if dg and DIAG2.get(c['id']):  # 第二套接在后面，统一编号
+        dg = dict(dg, items=dg['items'] + DIAG2[c['id']]['items'])
     if dg:
         parts.append(sec('s-diag', '课堂小诊断', diag_html(dg, by_id), '',
                          '不是考分数，是看孩子卡在哪一步。选错的选项各自对应一个卡点。'))
@@ -542,7 +544,7 @@ def profile_page(c, by_id, pre, nxt, slug_of, rel):
     dv_html = ('<ul class="oka-plain">%s</ul><p class="oka-cap__sub">只描述这项任务需要什么，不用来评价孩子。</p>' % ''.join(
         '<li><b>%s%s</b>%s</li>' % (e(x.get('demand') or ''), ('<span class="oka-tag">%s</span>' % e(x['dimension'])) if x.get('dimension') else '',
                                    ('<span>%s</span>' % e(x['reason'])) if x.get('reason') else '') for x in dv)) if dv else \
-        '<span class="oka-muted">还没标。试点先做小学数学、语文。</span>'
+        '<span class="oka-muted">还没标。</span>'
     mo = a.get('monitoring') or {}
     mo_html = (e(mo.get('domain') or '') + (('<span class="oka-cap__sub">阅读理解过程：%s</span>' % e('、'.join(mo['reading'])))
                                           if mo.get('reading') else '')) if mo.get('domain') else '<span class="oka-muted">暂无</span>'
@@ -787,6 +789,7 @@ def main():
     ready = ('AI 共创版·已交叉审定', 'AI 共创版·已按审定修订')
     for path, store in ((os.path.join(A, 'companion', 'probes.jsonl'), PROBES), (os.path.join(A, 'i18n', 'en.jsonl'), EN),
                         (os.path.join(A, 'companion', 'diagnostics.jsonl'), DIAG),
+                        (os.path.join(A, 'companion', 'diagnostics-2.jsonl'), DIAG2),
                         (os.path.join(A, 'samples', 'anchors.jsonl'), SAMPLES)):
         if os.path.exists(path):
             store.update({r['id']: r for r in rows(path) if r.get('status') in ready})
