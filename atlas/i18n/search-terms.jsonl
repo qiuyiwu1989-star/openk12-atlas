@@ -5165,3 +5165,47 @@
 {"id": "ca_j8SFu7tP", "terms": ["生态系统的能量流动", "能量金字塔与传递效率", "能量为什么越传越少", "林德曼效率", "赛达伯格湖能量流动研究"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_j8g28KBb", "terms": ["法语语调升调教学", "句子升调朗读", "法语句子怎么读出上扬调", "语调上扬", "一般疑问句升调"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_j7tLxr28", "terms": ["《天气的影响》课题", "天气与动植物", "为什么下雨天要带伞", "气象与生活", "观察雨天蚂蚁和蜗牛"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_juXGkySv", "terms": ["平行四边形的面积", "平行四边形底和高", "斜着的平行四边形怎么求面积", "剪拼法求平行四边形面积", "平行四边形面积等于底乘高"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_k7qCmUeu", "terms": ["正比例的应用", "按正比例求未知量", "速度不变怎样按时间算路程", "正比例问题", "单价一定按数量求总价"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_kG8p4kX5", "terms": ["三种多边形的面积计算", "平行四边形三角形梯形面积", "这三种图形求面积哪些要除以二", "多边形面积公式", "梯形上下底之和乘高除以二"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_kgifUtfv", "terms": ["不规则图形的面积", "方格纸估面积", "叶子占了多少个方格", "数格子估面积", "不满一格的面积怎么估"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_khBk8JSQ", "terms": ["长方形的面积", "长和宽求面积", "长方形桌面有多大怎么算", "矩形面积", "长方形面积等于长乘宽"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_kkpaYLLQ", "terms": ["一位小数的加减法", "小数点对齐", "三元五角加两元八角怎么算", "十分位加减", "3.5加2.8"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_kwyViDAz", "terms": ["用乘法说明除法", "乘除算式对应", "为什么三四十二能算十二除以三", "想乘法算除法", "从四乘六写两道除法"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_maAjVk2r", "terms": ["认识图形", "平面图形和立体图形", "罐头盒和圆纸片哪里不一样", "平面与立体", "皮球是球体纸面上画的是圆"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_mvps8H7y", "terms": ["百以内加减法口算", "两位数口算", "不用列竖式怎么算四十六加二十", "口头计算加减法", "七十八减三十"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_nM8mQ6t7", "terms": ["运算律与简便计算", "凑整计算", "算四乘三十七乘二十五怎样凑整", "简算应用题", "四乘二十五凑整百"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_nMYCawbc", "terms": ["小数的表示", "数轴上找小数", "零点三在数轴的哪儿", "小数的直观表示", "十等分涂七格表示零点七"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_pOb30KtA", "terms": ["圆周率的认识", "圆周长与直径的比", "圆变大后一圈还是直径的几倍", "周径比", "圆的周长除以直径"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_pRAKkUk9", "terms": ["加法和减法的关系", "由加法算式写减法算式", "已知和与一个加数怎么求另一个", "减法是加法的逆运算", "用加法检查减法"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_pWXmd77P", "terms": ["分数单位", "几个几分之一", "七分之三里有几个七分之一", "认识单位分数", "五分之四的分数单位"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_pyVcUFFM", "terms": ["平均数的意义", "平均数代表整体水平", "班级平均身高是指每个人都那么高吗", "一组数的代表值", "用平均成绩描述全组水平"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_qQ67Ksuv", "terms": ["认识东北东南西北西南", "平面图八个方向", "地图上北和东之间是哪边", "八方位辨认", "上北下南图上找西南"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_qRtVPjsA", "terms": ["统计图的选择", "条形折线扇形图用途", "看气温怎么变该用什么图", "三种统计图的特点", "用扇形图表示各部分占比"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_qSCFVPLu", "terms": ["亿位的意义", "亿位上的数字", "亿位上写三表示多少", "亿位的位值", "三亿里有几个一亿"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_qVvsKLFD", "terms": ["平行与垂直", "同一平面两直线的位置", "两条线相交就一定垂直吗", "平行线和垂线", "两条直线相交成直角"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_qaCBdY9k", "terms": ["分数和小数的大小比较", "小数分数比大小", "二分之一和零点四哪个大", "分数小数互化比大小", "把二分之一化成小数再比较"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_qjgN2UYg", "terms": ["统一长度单位", "长度测量单位统一", "为什么你量五拃我量六拃", "用同一个单位量长度", "用不同尺子量同一张桌子"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_qrDcrRyJ", "terms": ["四边形的分类", "按边和角给四边形分类", "正方形也算长方形吗", "四边形家族", "按对边是否平行分类"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_r4hvyjyX", "terms": ["相同加数与乘法", "乘法写成连加", "四个三相加能写成什么乘法", "相同加数连加", "把二乘五写成连加"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_rPxJpUD7", "terms": ["认识圆的各部分", "半径直径和周长", "圆上两点的连线经过圆心叫什么", "圆周的长度", "从圆心到圆边的线段"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_rjapWFfz", "terms": ["米与厘米的选用", "选择长度单位", "教室长用米还是厘米", "长度单位的选用", "铅笔长度用厘米表示"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_rq2ZpXT6", "terms": ["万位的意义", "万位上的数字", "万位上写六这个六有多大", "万位的位值", "六万里有几个一万"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_s9Z7bNDm", "terms": ["速度时间路程", "行程问题数量关系", "每小时走四千米三小时走多远", "行程应用题", "路程等于速度乘时间"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_svwCiC3k", "terms": ["从立体图形中找平面图形", "立体图形的面", "把盒子的一个面描下来是什么形状", "体与面的关系", "圆柱底面是圆形"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_t9nf7C9k", "terms": ["身体上的尺子", "用一拃量长度", "没有尺子怎么量桌边有多长", "用步子量距离", "一步一步量走廊长度"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_tV2fWetY", "terms": ["负数的意义", "相反意义的量", "收入和支出为什么能用正负数表示", "正负数表示相反的量", "零上五度和零下五度"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_tmBbd6J5", "terms": ["除数是小数的除法", "除数化成整数", "除数小数点移动被除数怎么动", "小数除以小数", "把一点二除以零点三改写"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_v24fqpCJ", "terms": ["测量长方形和正方形", "用尺量边算周长和面积", "一张卡片多大和一圈多长怎么量", "先测量再计算", "量出正方形边长求周长和面积"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_vQgMrPTN", "terms": ["绘制条形统计图和折线统计图", "数据制图", "怎样把一周气温描成折线", "用柱状图或折线图展示数据", "把人数按类别画成直条"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_wBxFcaY6", "terms": ["整数四则混合运算", "中括号小括号运算顺序", "算式里有两种括号先算哪层", "脱式计算", "先算小括号再算中括号"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_wZVh8fyL", "terms": ["角的大小比较", "比较两角张口大小", "角的两条边长一些角就更大吗", "重叠法比角", "顶点重合一条边对齐"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_wqFgDKie", "terms": ["在方格纸上平移和旋转图形", "方格纸平移旋转", "图形右移三格后怎么画", "图形转四分之一圈", "绕给定点顺时针旋转九十度"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_wuucjwD4", "terms": ["圆锥的认识", "圆锥的顶点和底面", "圆锥的底面是什么形状", "圆锥体的特征", "圆锥有一个圆形底面"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_x7bwcn4T", "terms": ["除数是一位数的笔算除法", "列竖式除法验算", "有余数的除法怎么用乘法查一遍", "一位数除法竖式", "除数乘商加余数"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_x8EQvCyi", "terms": ["立体图形的展开图", "长方体正方体圆柱展开", "哪些纸片能折成正方体", "立体图形展开与折叠", "圆柱侧面沿高剪开"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_xLmq8gwy", "terms": ["图形的拼组", "平面图形拼搭", "两个一样的直角三角形能拼成什么", "拼一拼摆一摆", "用长方形和三角形拼小屋"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_xwDftjbD", "terms": ["编乘法口诀", "连加编口诀", "四个五相加怎么编一句口诀", "乘法口诀的由来", "从五加五加五编出三五十五"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_yzQUSDWj", "terms": ["用字母呈现运算定律", "运算律字母表达式", "乘法分配律用字母怎么写", "运算定律的字母形式", "a×b等于b×a"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_z5thZXiz", "terms": ["圆柱的体积和表面积", "圆柱底面积和高", "知道圆柱底面和高能算什么", "圆柱体积公式", "圆柱侧面积加两个底面积"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
+{"id": "ca_zuvjgu93", "terms": ["扇形统计图", "调查结果按占比制图", "怎么把全班爱好调查画成一个圆", "调查数据做成饼图", "把人数换成百分比画扇形"], "status": "Codex 草稿·待审", "draftedBy": "codex-gpt-6"}
