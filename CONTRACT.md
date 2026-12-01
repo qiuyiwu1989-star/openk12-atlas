@@ -27,7 +27,7 @@
 **ID 永不改指向。** 同一个 ID 永远指向课标同一处出处。判据是
 `(srcSubject, srcPage)` 而不是断言原文 —— 原文会合法地改（我们修过 CID 字体抽出来的
 乱码），改字不算换锚点，换锚点一定换出处。台账在 `ledger/ids.jsonl`，
-目前 <!--N:ledgerIds-->5990<!--/N--> 条，只增不改。（`no-id-reuse`）
+目前 <!--N:ledgerIds-->7696<!--/N--> 条，只增不改。（`no-id-reuse`）
 
 **ID 永不复用。** 弃用的 ID 也不许被新记录占用。（`no-id-reuse` + `validate`）
 
