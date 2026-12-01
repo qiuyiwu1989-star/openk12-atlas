@@ -1,0 +1,118 @@
+// 运行前先构建 API 与应用并启动本地预览，确保 Node 可以加载 playwright。
+const {chromium} = require('playwright');
+const assert = require('node:assert/strict');
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const os = require('node:os');
+
+async function run() {
+  const base = process.env.ATLAS_BASE_URL || 'http://127.0.0.1:8000';
+  const dir = await fs.mkdtemp(path.join(os.tmpdir(),'atlas-unit-'));
+  const key = 'ok12.teacher.unit.v1';
+  const shots = process.env.ATLAS_SCREENSHOTS;
+  const errors = [], writes = [];
+  let context;
+  async function open() {
+    context = await chromium.launchPersistentContext(dir, {viewport:{width:1280,height:860}});
+    const page = await context.newPage();
+    page.on('pageerror',e => errors.push(e.message));
+    page.on('request',r => { if (!['GET','HEAD'].includes(r.method())) writes.push(r.method()); });
+    await page.goto(base+'/apps/teacher/');
+    await page.getByRole('link',{name:/进入单元前测与后测/}).click();
+    return page;
+  }
+  const state = page => page.evaluate(k => JSON.parse(localStorage.getItem(k)),key);
+  async function clear(page) {
+    let confirmations = 0;
+    const accept = async d => { confirmations++; await d.accept(); };
+    page.on('dialog',accept); await page.locator('#clear').click(); page.off('dialog',accept);
+    assert.equal(confirmations,2); assert.equal(await state(page),null);
+  }
+  try {
+    let page = await open();
+    await page.locator('#demo').click();
+    await page.locator('#summary table').waitFor();
+    let db = await state(page);
+    assert.equal(db.size,30);
+    for (const p of ['pre','post']) {
+      const values = Object.values(db.responses[p]);
+      assert.ok(values.length > 0);
+      assert.ok(values.every(map => Object.keys(map).length === 30));
+    }
+    const printed = await page.locator('#paper').innerText();
+    await page.locator('#post').click();
+    assert.notEqual(await page.locator('#paper').innerText(),printed);
+    await page.locator('#student').selectOption('30');
+    await page.locator('#entry select').first().selectOption('D');
+    await page.locator('#present').click();
+    assert.equal(await page.locator('#summary').isVisible(),false);
+    await page.keyboard.press('Escape');
+    await page.emulateMedia({media:'print'});
+    assert.equal(await page.locator('#paper').isVisible(),true);
+    assert.equal(await page.locator('#summary').isVisible(),false);
+    await page.emulateMedia({media:'screen'});
+    db = await state(page);
+    const [file] = await Promise.all([page.waitForEvent('download'),page.locator('#save').click()]);
+    const csv = await fs.readFile(await file.path(),'utf8');
+    assert.ok(csv.includes('"作答","30"'));
+    await context.close(); context=null;
+    page = await open();
+    await page.locator('#summary').waitFor();
+    assert.deepEqual(await state(page),db);
+    page.once('dialog',d => d.dismiss());
+    await page.locator('#clear').click();
+    assert.deepEqual(await state(page),db);
+    await clear(page);
+    await page.locator('#restore').setInputFiles({name:'班级.csv',mimeType:'text/csv',buffer:Buffer.from(csv)});
+    await page.locator('#summary').waitFor();
+    assert.deepEqual(await state(page),db);
+    await page.locator('#restore').setInputFiles({name:'坏.csv',mimeType:'text/csv',buffer:Buffer.from('坏数据')});
+    await page.getByRole('status').filter({hasText:'操作未完成'}).waitFor();
+    assert.deepEqual(await state(page),db);
+    await page.locator('#post').click();
+    if (shots) {
+      await fs.mkdir(shots,{recursive:true});
+      await page.locator('#summary').evaluate(node => window.scrollTo(0,scrollY + node.getBoundingClientRect().top - 80));
+      await page.screenshot({path:path.join(shots,'desktop.png')});
+    }
+    await page.setViewportSize({width:390,height:844});
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    if (shots) {
+      await page.evaluate(() => scrollTo(0,0));
+      await page.screenshot({path:path.join(shots,'mobile.png')});
+    }
+    await clear(page);
+    await page.locator('#search').fill('百分数');
+    await page.locator('#matches button').first().click();
+    await page.locator('#create').click();
+    await page.locator('#assessment').waitFor();
+    assert.equal((await state(page)).questions.length,1);
+    await clear(page);
+    await page.locator('#volume').selectOption({index:1});
+    await page.waitForFunction(() => !document.getElementById('unit').disabled);
+    await page.locator('#unit').selectOption({index:1});
+    await page.locator('#add-unit').click();
+    await page.locator('#picked li').first().waitFor();
+    await page.locator('#create').click();
+    await page.locator('#assessment').waitFor();
+    assert.ok((await state(page)).questions.length);
+    const before = await state(page);
+    const iframe = await page.evaluateHandle(() => {
+      const frame = document.createElement('iframe');
+      frame.src = '/apps/teacher/unit-tests/?workbench=1&ids=ca_9utLFQYK,ca_aZFBQdz2';
+      document.body.append(frame);
+      return frame;
+    });
+    const child = await iframe.asElement().contentFrame();
+    await child.waitForFunction(() => document.querySelectorAll('#picked li').length === 2);
+    assert.ok(await child.locator('#setup').isVisible());
+    assert.equal(await child.locator('.oka-header').isVisible(),false);
+    assert.deepEqual(await state(page),before);
+    assert.deepEqual(errors,[]); assert.deepEqual(writes,[]);
+    console.log('通过：选课与手选、30 名虚构学生、重开浏览器、CSV 恢复、损坏保护、清空确认、展示打印及手机宽度。');
+  } finally {
+    if (context) await context.close();
+    await fs.rm(dir,{recursive:true,force:true});
+  }
+}
+run().catch(error => { console.error(error); process.exitCode=1; });
