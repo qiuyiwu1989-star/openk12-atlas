@@ -24,6 +24,7 @@ STATUS = 'AI 共创版，尚未教研审定'
 LIMIT = 64 * 1024          # 单次返回上限（整个 HTTP 响应体）
 MAX_BODY = 64 * 1024       # 请求体上限
 API = 'https://k12.chaoneng.net/api/v1/capabilities/%s.json'
+READY = {'AI 共创版·已交叉审定', 'AI 共创版·已按审定修订'}
 LABEL = {'hard': '必须先会', 'soft': '最好先会'}
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -36,7 +37,8 @@ class ToolError(Exception):
 
 class Atlas:
     def __init__(self, root):
-        man = json.load(open(os.path.join(root, 'manifest.json'), encoding='utf-8'))
+        with open(os.path.join(root, 'manifest.json'), encoding='utf-8') as fh:
+            man = json.load(fh)
         self.version = man['version']
         self.manifest = man
         self.caps, self.slug_of, self.name_of = {}, {}, {}
@@ -53,6 +55,31 @@ class Atlas:
                 self.nxt[r['from']].append(r)
                 n += 1
         self.n_rel = n
+        # 教学材料以 UTF-8 保存，仅在按编号读取时解码，适应现有 256 MiB 服务上限。
+        self.materials = {}
+        for key, path, fields in (
+            ('diagnostics', 'companion/diagnostics.jsonl', ('items', 'status')),
+            ('diagnostics2', 'companion/diagnostics-2.jsonl', ('items', 'status')),
+            ('samples', 'samples/anchors.jsonl', ('task', 'answers', 'status')),
+        ):
+            self.materials[key] = {
+                row['id']: json.dumps({f: row[f] for f in fields}, ensure_ascii=False,
+                                      separators=(',', ':')).encode('utf-8')
+                for row in _approved(root, path) if row['id'] in self.caps
+            }
+        self.terms = {r['id']: tuple(t.lower() for t in r['terms'])
+                      for r in _approved(root, 'i18n/search-terms.jsonl')}
+        mappings = {r['lesson']: r['caps'] for r in _approved(root, 'mappings/lesson-capabilities.jsonl')}
+        self.lessons = []
+        catalog = os.path.join(root, 'textbooks', 'lessons.jsonl')
+        for row in _rows(catalog) if os.path.isfile(catalog) else ():
+            if row['id'] not in mappings:
+                continue
+            lesson = {k: row[k] for k in ('id', 'ebook_id', 'title', 'unit', 'volume', 'subject',
+                                          'publisher', 'grade')}
+            lesson['caps'] = [{'id': c['id'], 'fit': c['fit'], 'statement': self.caps[c['id']]['statement']}
+                              for c in mappings[row['id']] if c['id'] in self.caps]
+            self.lessons.append(lesson)
         # 检索用的小写文本
         self.hay = {}
         for c in self.caps.values():
@@ -144,7 +171,7 @@ class Atlas:
         f, t = c['grades']['from'] or 0, c['grades']['to'] or c['grades']['from'] or 0
         return f <= g <= t
 
-    # ───────────────────────── 六个工具 ─────────────────────────
+    # ───────────────────────── 只读工具 ─────────────────────────
 
     def list_subjects(self, _a):
         out = []
@@ -186,12 +213,17 @@ class Atlas:
             if c['status']['deprecated'] or (subj and c['subject'] != subj) or (g and not self.in_grade(c, g)):
                 continue
             hs, ht, ho, he = self.hay[c['id']]
+            aliases = self.terms.get(c['id'], ())
             matched, score, fuzzy = 0, 0.0, False
             for t in terms:
                 if t == c['id'].lower():
                     matched, score = matched + 1, score + 100
+                elif t in aliases:
+                    matched, score = matched + 1, score + 12
                 elif t in hs:
                     matched, score = matched + 1, score + 10
+                elif any(t in alias for alias in aliases):
+                    matched, score = matched + 1, score + 7
                 elif t in ht:
                     matched, score = matched + 1, score + 4
                 elif t in ho:
@@ -278,6 +310,35 @@ class Atlas:
                           'betterKnowFirst＝最好先会（路径上有 soft 关系）。level 是往回第几层，'
                           'requiredFor 是它直接支撑的那一条。'}, ['betterKnowFirst', 'mustKnowFirst']
 
+    def get_diagnostics(self, a):
+        cid = self.cap(a.get('id'))['id']
+        return {'id': cid, **{key: json.loads(self.materials[key].get(cid, b'null'))
+                              for key in ('diagnostics', 'diagnostics2')}}, []
+
+    def get_samples(self, a):
+        cid = self.cap(a.get('id'))['id']
+        return {'id': cid, 'samples': json.loads(self.materials['samples'].get(cid, b'null'))}, []
+
+    def find_by_lesson(self, a):
+        query = str(a.get('query') or '').strip().casefold()
+        if not query:
+            raise ToolError('请提供课时编号或课名关键词 query。')
+        subject, grade = self.subject(a.get('subject')), self.grade(a.get('grade'))
+        volume = str(a.get('volume') or '').strip().casefold()
+        offset = self.number(a.get('offset'), 'offset', 0, 0, 10 ** 6)
+        limit = self.number(a.get('limit'), 'limit', 5, 1, 10)
+        hits = []
+        for lesson in self.lessons:
+            if (subject and subject != lesson['subject']) or (grade and grade != lesson['grade']):
+                continue
+            if volume and volume != lesson['ebook_id'] and volume not in lesson['volume'].casefold():
+                continue
+            if query == lesson['id'] or query in lesson['title'].casefold():
+                hits.append(lesson)
+        page = hits[offset:offset + limit]
+        return {'total': len(hits), 'items': page, 'offset': offset,
+                'nextOffset': offset + len(page) if offset + len(page) < len(hits) else None}, ['items']
+
     def get_standard_source(self, a):
         c = self.cap(a.get('id'))
         s = dict(c.get('standard') or {})
@@ -295,7 +356,15 @@ class Atlas:
 
 def _rows(path):
     with open(path, encoding='utf-8') as fh:
-        return [json.loads(l) for l in fh if l.strip()]
+        for line in fh:
+            if line.strip():
+                yield json.loads(line)
+
+
+def _approved(root, relative):
+    path = os.path.join(root, relative)
+    if os.path.isfile(path):
+        yield from (row for row in _rows(path) if row.get('status') in READY)
 
 
 # ───────────────────────────── 工具清单 ─────────────────────────────
@@ -310,7 +379,7 @@ TOOLS = [
      'description': '列出图谱覆盖的全部学科：中文名、slug、在用能力点数量、年级范围。不确定学科怎么写时先调它。',
      'inputSchema': {'type': 'object', 'properties': {}}},
     {'name': 'search_capabilities', 'title': '关键词检索能力点',
-     'description': '用关键词检索能力点（义务教育和高中课标拆出的「学到什么程度算会」）。'
+     'description': '用关键词或已审定的日常说法检索能力点（义务教育和高中课标拆出的「学到什么程度算会」）。'
                     '可按学科、年级过滤。多个关键词用空格分开。返回编号、说法、学科、年级和课标出处，最多 20 条。',
      'inputSchema': {'type': 'object', 'required': ['query'], 'properties': {
          'query': {'type': 'string', 'description': '关键词，例如 分数加减、浮力、评价人物'},
@@ -332,6 +401,20 @@ TOOLS = [
      'inputSchema': {'type': 'object', 'required': ['id'], 'properties': {
          'id': _ID,
          'depth': {'type': 'integer', 'minimum': 1, 'maximum': 3, 'default': 2, 'description': '往回追几层，1–3，默认 2'}}}},
+    {'name': 'get_diagnostics', 'title': '课堂诊断题',
+     'description': '按能力点编号取两套已审定的诊断题、答案、错项卡点或观察要点。缺少的题套返回 null。',
+     'inputSchema': {'type': 'object', 'required': ['id'], 'properties': {'id': _ID}}},
+    {'name': 'get_samples', 'title': '三级样例作答',
+     'description': '按能力点编号取已审定的任务、三级样例作答与理由。没有样例时返回 null。',
+     'inputSchema': {'type': 'object', 'required': ['id'], 'properties': {'id': _ID}}},
+    {'name': 'find_by_lesson', 'title': '按教材课时找能力点',
+     'description': '按课名关键词或完整课时编号查教材，返回审定过的核心（main）和部分涉及（part）能力点。',
+     'inputSchema': {'type': 'object', 'required': ['query'], 'properties': {
+         'query': {'type': 'string', 'description': '课时编号或课名关键词'},
+         'volume': {'type': 'string', 'description': '可选，教材册编号或书名关键词'},
+         'subject': _SUBJ, 'grade': _GRADE,
+         'limit': {'type': 'integer', 'minimum': 1, 'maximum': 10, 'default': 5},
+         'offset': {'type': 'integer', 'minimum': 0, 'default': 0}}}},
     {'name': 'get_standard_source', 'title': '课标出处',
      'description': '取一个能力点的课标出处：课程标准文件名、页码、学段或课程、逐字原文和对应的核心素养。引用课标时用它。',
      'inputSchema': {'type': 'object', 'required': ['id'], 'properties': {'id': _ID}}},
@@ -342,7 +425,8 @@ for _t in TOOLS:
 INSTRUCTIONS = (
     '中国 K12 素养图谱（OpenK12 Atlas）：把义务教育和普通高中课程标准逐字拆成能力点，写清楚学到什么程度算会、'
     '学之前要先会什么。用法：先 search_capabilities 或 list_capabilities 找到编号，再 get_capability 看档案、'
-    'get_prerequisites 往回找前置、get_standard_source 取课标原文。回答时请引用课标文件名和页码。'
+    'get_prerequisites 往回找前置、get_standard_source 取课标原文。也可按课名 find_by_lesson，'
+    '再用 get_diagnostics 或 get_samples 取诊断题和样例。引用课标时请写明文件名和页码。'
     '当前为 AI 共创版，尚未经过教研审定，请勿作为唯一依据。图谱不含任何学生数据。'
 )
 
@@ -454,7 +538,7 @@ def _err(mid, code, message):
 
 GET_NOTE = {'message': '这是中国 K12 素养图谱的 MCP 接口（Streamable HTTP，只接受 POST JSON-RPC）。'
                        '请在支持 MCP 的客户端里添加远程服务器地址 https://k12.chaoneng.net/mcp 。',
-            'docs': 'https://k12.chaoneng.net/api/'}
+            'docs': 'https://k12.chaoneng.net/api/#mcp'}
 
 
 def make_handler(server):
@@ -496,6 +580,8 @@ def make_handler(server):
                 return self._send(200, {'ok': True, 'version': server.atlas.version,
                                         'capabilities': len(server.atlas.caps), 'relations': server.atlas.n_rel})
             if p == '/mcp':
+                if 'text/html' in self.headers.get('Accept', ''):
+                    return self._send(303, extra={'Location': '/api/#mcp'})
                 return self._send(405, GET_NOTE, {'Allow': 'POST, OPTIONS'})
             self._send(404, {'error': 'not found'})
 

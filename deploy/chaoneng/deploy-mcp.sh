@@ -2,7 +2,7 @@
 # deploy-mcp.sh —— 把 AI 工具接口（远程 MCP，公开档，只读）发布到 https://k12.chaoneng.net/mcp
 #
 # 1. 本机：用 atlas/ 起一个临时服务，走真 HTTP 跑一遍 mcp-atlas/check.py
-# 2. 上传代码 + atlas 数据（只传 manifest、capabilities、relations）到服务器暂存目录
+# 2. 上传代码 + atlas 数据（能力档案、关系、诊断题、样例、搜索说法与教材映射）到服务器暂存目录
 # 3. 服务器：备份本模块自己的文件 → 换上新版 → systemd 重启并自检 → 装 nginx 片段 → nginx -t
 #    （不通过或告警数变多就只回滚本模块的文件）→ reload；顺带更新 /api/ 首页（tools/atlas/api-index.html）
 # 4. 外网核验：mcp-atlas/check.py（加 RATELIMIT=1 再测限流）
@@ -36,6 +36,11 @@ mkdir -p "$ST/pkg/app" "$ST/pkg/atlas" "$ST/conf"
 cp mcp-atlas/server.py "$ST/pkg/app/"
 cp atlas/manifest.json atlas/relations.jsonl "$ST/pkg/atlas/"
 cp -R atlas/capabilities "$ST/pkg/atlas/"
+for rel in companion/diagnostics.jsonl companion/diagnostics-2.jsonl samples/anchors.jsonl \
+           i18n/search-terms.jsonl textbooks/lessons.jsonl mappings/lesson-capabilities.jsonl; do
+  mkdir -p "$ST/pkg/atlas/$(dirname "$rel")"
+  cp "atlas/$rel" "$ST/pkg/atlas/$rel"
+done
 cp mcp-atlas/deploy/k12-atlas-mcp.service mcp-atlas/deploy/nginx-http.conf mcp-atlas/deploy/nginx-snippet.conf "$ST/conf/"
 cp tools/atlas/api-index.html "$ST/conf/"
 N=$(find "$ST/pkg" -type f | wc -l | tr -d ' ')

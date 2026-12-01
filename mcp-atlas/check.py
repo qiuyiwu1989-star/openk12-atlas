@@ -5,7 +5,7 @@
   python3 mcp-atlas/check.py --url http://127.0.0.1:18700/mcp  # 核验本机
   python3 mcp-atlas/check.py --ratelimit                       # 另外连发请求，确认会被限流（429）
 
-依次：initialize → notifications/initialized → tools/list → 六个工具各调一次（另加两个出错用例）。
+依次：initialize → notifications/initialized → tools/list → 九个工具、搜索说法、查课与缺项检查。
 """
 import argparse
 import json
@@ -64,7 +64,7 @@ def main():
     tl, _ = rpc('tools/list', pv=pv)
     names = [t['name'] for t in tl['tools']]
     ok(sorted(names) == sorted(['get_capability', 'search_capabilities', 'list_capabilities', 'get_prerequisites',
-                                'get_standard_source', 'list_subjects']), 'tools/list · %s' % ' '.join(names))
+                                'get_standard_source', 'list_subjects', 'get_diagnostics', 'get_samples', 'find_by_lesson']), 'tools/list · %s' % ' '.join(names))
 
     def call(name, args, expect_error=False):
         res, size = rpc('tools/call', {'name': name, 'arguments': args}, pv)
@@ -93,6 +93,23 @@ def main():
     st = d.get('standard') or {}
     ok(g and st.get('doc') and st.get('text'),
        'get_standard_source(%s) · %s 第 %s 页 ·「%s」' % (SAMPLE, st.get('doc'), st.get('page'), st.get('text')))
+    ready = {'AI 共创版·已交叉审定', 'AI 共创版·已按审定修订'}
+    d, _, g = call('search_capabilities', {'query': '孩子乘除法不会算', 'subject': 'math', 'limit': 5})
+    ok(g and SAMPLE in [item['id'] for item in d['items']], 'search_capabilities · 已审定的日常搜索说法')
+    d, _, g = call('get_diagnostics', {'id': SAMPLE})
+    ok(g and all(d[k] and d[k]['status'] in ready and d[k]['items']
+                 for k in ('diagnostics', 'diagnostics2')), 'get_diagnostics · 两套已审题')
+    d, _, g = call('get_samples', {'id': SAMPLE})
+    sample = d.get('samples') or {}
+    ok(g and sample.get('status') in ready and len(sample.get('answers', [])) == 3, 'get_samples · 三级样例作答')
+    d, _, g = call('find_by_lesson', {'query': 'd75f0b630a-017', 'subject': '数学', 'grade': 4})
+    links = d['items'][0]['caps'] if d.get('items') else []
+    ok(g and d['total'] == 1 and any(c['id'] == SAMPLE and c['fit'] == 'main' for c in links)
+       and any(c['fit'] == 'part' for c in links), 'find_by_lesson · 按课时编号取核心和部分涉及能力点')
+    d, _, g = call('find_by_lesson', {'query': '多位数乘两位数', 'limit': 1})
+    ok(g and len(d['items']) == 1 and d['nextOffset'] == 1, 'find_by_lesson · 按课名查找与分页')
+    d, _, g = call('find_by_lesson', {'query': ''}, expect_error=True)
+    ok(g and 'error' in d, 'find_by_lesson · 空查询')
     d, s, g = call('get_capability', {'id': 'ca_nope'}, expect_error=True)
     ok(g and 'error' in d, '错误用例 get_capability(ca_nope) → isError')
     d, s, g = call('get_capability', {'id': 'ca_H76eUtzw'})

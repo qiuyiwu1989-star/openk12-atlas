@@ -1,0 +1,996 @@
+openapi: 3.1.0
+info:
+  title: OpenK12 Atlas 公共只读接口
+  version: 2.0.0-dev
+  description: 静态 JSON、逐行 JSON 下载和教材压缩包。数据版本见接口总览。JSON Lines 媒体类型的 x-line-schema 指明单行对象的模式。
+servers:
+- url: https://k12.chaoneng.net/api/v1
+security: []
+paths:
+  /index.json:
+    get:
+      operationId: getIndex
+      summary: 读取接口总览
+      responses:
+        '200':
+          description: 读取接口总览
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/ApiIndex'}
+  /capabilities/{id}.json:
+    get:
+      operationId: getCapability
+      summary: 读取单个能力点及关联材料
+      description: 保留已弃用编号以便追溯。已审定的配套材料缺失时，单对象为 null，列表为空数组。
+      parameters:
+      - {$ref: '#/components/parameters/id'}
+      responses:
+        '200':
+          description: 读取单个能力点及关联材料
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Capability'}
+        '404': {$ref: '#/components/responses/NotFound'}
+  /subjects/{slug}.json:
+    get:
+      operationId: getSubject
+      summary: 按学科获取能力点清单
+      description: 其中包括已弃用条目，可查看 deprecated。
+      parameters:
+      - {$ref: '#/components/parameters/slug'}
+      responses:
+        '200':
+          description: 按学科获取能力点清单
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/SubjectCapabilities'}
+        '404': {$ref: '#/components/responses/NotFound'}
+  /grades/{grade}.json:
+    get:
+      operationId: getGrade
+      summary: 按年级获取在用能力点清单
+      parameters:
+      - {$ref: '#/components/parameters/grade'}
+      responses:
+        '200':
+          description: 按年级获取在用能力点清单
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/GradeCapabilities'}
+        '404': {$ref: '#/components/responses/NotFound'}
+  /search.json:
+    get:
+      operationId: getSearchIndex
+      summary: 下载全量搜索索引
+      description: 每行按 fields 的顺序编码。terms 是一个字符串。
+      responses:
+        '200':
+          description: 下载全量搜索索引
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/SearchIndex'}
+  /lessons/index.json:
+    get:
+      operationId: getLessonCatalog
+      summary: 按学段、学科、出版社查找教材
+      description: 按册保留教材目录；索引内的单元和课时仅列已有审定标注的课。
+      responses:
+        '200':
+          description: 按学段、学科、出版社查找教材
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/LessonCatalog'}
+  /lessons/{ebook_id}.json:
+    get:
+      operationId: getLessonVolume
+      summary: 读取分册全部单元、课时和已审标注
+      description: caps 中的 main 为核心能力点，part 为部分涉及。无已审能力点的课返回空数组。
+      parameters:
+      - {$ref: '#/components/parameters/ebook_id'}
+      responses:
+        '200':
+          description: 读取分册全部单元、课时和已审标注
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/LessonVolume'}
+        '404': {$ref: '#/components/responses/NotFound'}
+  /paths/{id}.json:
+    get:
+      operationId: getPrerequisitePath
+      summary: 读取目标能力点的前置路线
+      description: total 含目标节点。depth 是与目标之间最少的前置步数，以 0 表示目标。超过 200 个节点时只给出最近三层前置。边从前置指向后续。
+      parameters:
+      - {$ref: '#/components/parameters/id'}
+      responses:
+        '200':
+          description: 读取目标能力点的前置路线
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/PrerequisitePath'}
+        '404': {$ref: '#/components/responses/NotFound'}
+  /monitoring.json:
+    get:
+      operationId: getMonitoring
+      summary: 读取监测框架、指标及教学材料覆盖
+      description: caps 字典以能力点编号为键，每行依次给出能力表述、学科、起始年级和结束年级。coverage 按相同编号提供核心教材课时数及已审材料可用情况。
+      responses:
+        '200':
+          description: 读取监测框架、指标及教学材料覆盖
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Monitoring'}
+  /download/manifest.json:
+    get:
+      operationId: getDownloadManifest
+      summary: 下载数据清单与版本信息
+      responses:
+        '200':
+          description: 下载数据清单与版本信息
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Manifest'}
+  /download/capabilities/{slug}.jsonl:
+    get:
+      operationId: downloadCapabilities
+      summary: 按学科下载原始能力档案
+      description: UTF-8 JSON Lines，每个非空行是一个 CapabilityRecord 对象。
+      parameters:
+      - {$ref: '#/components/parameters/slug'}
+      responses:
+        '200':
+          description: 按学科下载原始能力档案
+          content:
+            application/x-ndjson:
+              schema: {type: string}
+              x-line-schema: {$ref: '#/components/schemas/CapabilityRecord'}
+        '404': {$ref: '#/components/responses/NotFound'}
+  /download/relations.jsonl:
+    get:
+      operationId: downloadRelations
+      summary: 下载有向前置关系
+      description: UTF-8 JSON Lines，每个非空行是一个 RelationRecord 对象。
+      responses:
+        '200':
+          description: 下载有向前置关系
+          content:
+            application/x-ndjson:
+              schema: {type: string}
+              x-line-schema: {$ref: '#/components/schemas/RelationRecord'}
+  /download/related.jsonl:
+    get:
+      operationId: downloadRelated
+      summary: 下载同主题相关关系
+      description: UTF-8 JSON Lines，每个非空行是一个 RelatedRecord 对象。
+      responses:
+        '200':
+          description: 下载同主题相关关系
+          content:
+            application/x-ndjson:
+              schema: {type: string}
+              x-line-schema: {$ref: '#/components/schemas/RelatedRecord'}
+  /download/lessons.jsonl:
+    get:
+      operationId: downloadLessons
+      summary: 下载教材来源目录
+      description: UTF-8 JSON Lines，每个非空行是一个 LessonSourceRecord 对象。
+      responses:
+        '200':
+          description: 下载教材来源目录
+          content:
+            application/x-ndjson:
+              schema: {type: string}
+              x-line-schema: {$ref: '#/components/schemas/LessonSourceRecord'}
+  /download/lesson-capabilities.jsonl:
+    get:
+      operationId: downloadLessonMappings
+      summary: 下载已审课时映射
+      description: UTF-8 JSON Lines，每个非空行是一个 LessonMappingRecord 对象。
+      responses:
+        '200':
+          description: 下载已审课时映射
+          content:
+            application/x-ndjson:
+              schema: {type: string}
+              x-line-schema: {$ref: '#/components/schemas/LessonMappingRecord'}
+  /download/probes.jsonl:
+    get:
+      operationId: downloadProbes
+      summary: 下载已审学伴追问
+      description: UTF-8 JSON Lines，每个非空行是一个 CompanionRecord 对象。
+      responses:
+        '200':
+          description: 下载已审学伴追问
+          content:
+            application/x-ndjson:
+              schema: {type: string}
+              x-line-schema: {$ref: '#/components/schemas/CompanionRecord'}
+  /download/en.jsonl:
+    get:
+      operationId: downloadTranslations
+      summary: 下载已审英文说法
+      description: UTF-8 JSON Lines，每个非空行是一个 TranslationRecord 对象。
+      responses:
+        '200':
+          description: 下载已审英文说法
+          content:
+            application/x-ndjson:
+              schema: {type: string}
+              x-line-schema: {$ref: '#/components/schemas/TranslationRecord'}
+  /download/diagnostics.jsonl:
+    get:
+      operationId: downloadDiagnostics
+      summary: 下载已审第一套诊断题
+      description: UTF-8 JSON Lines，每个非空行是一个 DiagnosticRecord 对象。
+      responses:
+        '200':
+          description: 下载已审第一套诊断题
+          content:
+            application/x-ndjson:
+              schema: {type: string}
+              x-line-schema: {$ref: '#/components/schemas/DiagnosticRecord'}
+  /download/diagnostics-2.jsonl:
+    get:
+      operationId: downloadSecondDiagnostics
+      summary: 下载已审第二套诊断题
+      description: UTF-8 JSON Lines，每个非空行是一个 DiagnosticRecord 对象。
+      responses:
+        '200':
+          description: 下载已审第二套诊断题
+          content:
+            application/x-ndjson:
+              schema: {type: string}
+              x-line-schema: {$ref: '#/components/schemas/DiagnosticRecord'}
+  /download/search-terms.jsonl:
+    get:
+      operationId: downloadSearchTerms
+      summary: 下载已审搜索说法
+      description: UTF-8 JSON Lines，每个非空行是一个 SearchTermsRecord 对象。
+      responses:
+        '200':
+          description: 下载已审搜索说法
+          content:
+            application/x-ndjson:
+              schema: {type: string}
+              x-line-schema: {$ref: '#/components/schemas/SearchTermsRecord'}
+  /download/samples.jsonl:
+    get:
+      operationId: downloadSamples
+      summary: 下载已审样例作答
+      description: UTF-8 JSON Lines，每个非空行是一个 SampleRecord 对象。
+      responses:
+        '200':
+          description: 下载已审样例作答
+          content:
+            application/x-ndjson:
+              schema: {type: string}
+              x-line-schema: {$ref: '#/components/schemas/SampleRecord'}
+  /download/lessons.zip:
+    get:
+      operationId: downloadLessonArchive
+      summary: 下载教材目录与分册 JSON 压缩包
+      description: 压缩包中的 JSON 保留 api/v1/lessons/ 路径，与对应接口内容一致。
+      responses:
+        '200':
+          description: 下载教材目录与分册 JSON 压缩包
+          content:
+            application/zip:
+              schema: {type: string, format: binary}
+components:
+  parameters:
+    id:
+      name: id
+      in: path
+      required: true
+      description: 能力点编号
+      schema: {$ref: '#/components/schemas/CapabilityId'}
+    slug:
+      name: slug
+      in: path
+      required: true
+      description: 学科文件名，可从总览的 subjects[].slug 获取。
+      schema: {type: string}
+    grade:
+      name: grade
+      in: path
+      required: true
+      description: 年级，高一至高三对应 10 至 12。
+      schema: {type: integer, minimum: 1, maximum: 12}
+    ebook_id:
+      name: ebook_id
+      in: path
+      required: true
+      description: 教材分册编号，可从教材目录的 volumes[].id 获取。
+      schema: {type: string}
+  responses:
+    NotFound:
+      description: 没有对应的静态文件。
+  schemas:
+    CapabilityId: {type: string, pattern: '^ca_[A-Za-z0-9]{8}$'}
+    ReviewedStatus: {type: string, enum: [AI 共创版·已交叉审定, AI 共创版·已按审定修订]}
+    CapabilityCounts:
+      type: object
+      required: [total, live, deprecated]
+      properties:
+        total: {type: integer, minimum: 0}
+        live: {type: integer, minimum: 0}
+        deprecated: {type: integer, minimum: 0}
+    RelationCounts:
+      type: object
+      required: [total, hard, soft]
+      properties:
+        total: {type: integer, minimum: 0}
+        hard: {type: integer, minimum: 0}
+        soft: {type: integer, minimum: 0}
+    SubjectSummary:
+      type: object
+      required: [slug, name, live, url]
+      properties:
+        slug: {type: string}
+        name: {type: string}
+        live: {type: integer, minimum: 0}
+        url: {type: string}
+    ApiIndex:
+      type: object
+      required: [name, version, status, note, capabilities, relations, subjects, endpoints, license]
+      properties:
+        name: {type: string}
+        version: {type: string}
+        status: {type: string}
+        note: {type: string}
+        capabilities: {$ref: '#/components/schemas/CapabilityCounts'}
+        relations: {$ref: '#/components/schemas/RelationCounts'}
+        subjects:
+          type: array
+          items: {$ref: '#/components/schemas/SubjectSummary'}
+        endpoints:
+          type: object
+          additionalProperties: {type: string}
+        license: {type: string}
+    Manifest:
+      type: object
+      required: [name, version, status, capabilities, relations, subjects, files]
+      properties:
+        name: {type: string}
+        version: {type: string}
+        status: {type: string}
+        capabilities: {$ref: '#/components/schemas/CapabilityCounts'}
+        relations: {$ref: '#/components/schemas/RelationCounts'}
+        subjects:
+          type: object
+          additionalProperties: {type: integer, minimum: 0}
+        files:
+          type: object
+          required: [capabilities, relations]
+          properties:
+            capabilities:
+              type: object
+              additionalProperties: {type: string}
+            relations: {type: string}
+            related: {type: string}
+        related:
+          type: object
+          required: [total, file]
+          properties:
+            total: {type: integer, minimum: 0}
+            file: {type: string}
+    Grades:
+      type: object
+      required: [from, to]
+      properties:
+        from: {type: integer, minimum: 1, maximum: 12}
+        to: {type: [integer, 'null'], minimum: 1, maximum: 12}
+    BriefCapability:
+      type: object
+      required: [id, statement, subject, grades]
+      properties:
+        id: {$ref: '#/components/schemas/CapabilityId'}
+        statement: {type: string}
+        subject: {type: string}
+        grades: {$ref: '#/components/schemas/Grades'}
+    ListCapability:
+      allOf:
+      - {$ref: '#/components/schemas/BriefCapability'}
+      - type: object
+        required: [kind, domain, deprecated]
+        properties:
+          kind: {type: string}
+          domain:
+            type: array
+            items: {type: string}
+          deprecated: {type: boolean}
+    SubjectCapabilities:
+      type: object
+      required: [subject, count, items]
+      properties:
+        subject: {type: string}
+        count: {type: integer, minimum: 0}
+        items:
+          type: array
+          items: {$ref: '#/components/schemas/ListCapability'}
+    GradeCapabilities:
+      type: object
+      required: [grade, count, items]
+      properties:
+        grade: {type: integer, minimum: 1, maximum: 12}
+        count: {type: integer, minimum: 0}
+        items:
+          type: array
+          items: {$ref: '#/components/schemas/ListCapability'}
+    LinkedCapability:
+      allOf:
+      - {$ref: '#/components/schemas/BriefCapability'}
+      - type: object
+        required: [strength, kind, reason, crossSubject, textbookOrder]
+        properties:
+          strength: {type: string, enum: [hard, soft]}
+          kind: {type: string}
+          reason: {type: string}
+          crossSubject: {type: boolean}
+          textbookOrder: {type: [string, 'null']}
+    Assessment:
+      type: object
+      required: [evidence, prompt, levels, pitfalls]
+      properties:
+        evidence:
+          type: array
+          items: {type: string}
+        prompt: {type: [string, 'null']}
+        levels:
+          type: array
+          items:
+            type: object
+            required: [level, label, text]
+            properties:
+              level: {type: integer}
+              label: {type: string}
+              text: {type: string}
+        pitfalls:
+          type: array
+          items: {type: string}
+        levelsStatus: {type: string}
+        monitoring:
+          type: object
+          required: [domain, confidence]
+          properties:
+            domain: {type: string}
+            confidence: {type: string}
+            reading:
+              type: array
+              items: {type: string}
+    Standard:
+      type: object
+      required: [doc, page, text, stage, course, literacy]
+      properties:
+        doc: {type: string}
+        page: {type: [integer, string, 'null']}
+        text: {type: [string, 'null']}
+        stage: {type: [string, 'null']}
+        course: {type: [string, 'null']}
+        literacy:
+          type: array
+          items: {type: string}
+        literacyOriginal:
+          type: array
+          items: {type: string}
+    TextbookChapter:
+      type: object
+      required: [book, chapter, unit, confidence]
+      properties:
+        book: {type: string}
+        chapter: {type: string}
+        unit: {type: string}
+        confidence: {type: string}
+    DevelopmentDemand:
+      type: object
+      required: [demand, dimension, reason, refs, status]
+      properties:
+        demand: {type: string}
+        dimension: {type: string}
+        reason: {type: string}
+        refs:
+          type: array
+          items: {type: string}
+        status: {type: string}
+    CapabilityRecord:
+      allOf:
+      - {$ref: '#/components/schemas/BriefCapability'}
+      - type: object
+        required: [kind, domain, assess, standard, textbook, development, status]
+        properties:
+          kind: {type: string}
+          domain:
+            type: array
+            items: {type: string}
+          assess: {$ref: '#/components/schemas/Assessment'}
+          standard: {$ref: '#/components/schemas/Standard'}
+          textbook:
+            type: array
+            items: {$ref: '#/components/schemas/TextbookChapter'}
+          development:
+            type: array
+            items: {$ref: '#/components/schemas/DevelopmentDemand'}
+          status:
+            type: object
+            required: [label, deprecated, replacedBy]
+            properties:
+              label: {type: string}
+              deprecated: {type: boolean}
+              replacedBy: {type: [string, 'null']}
+              fixes:
+                type: array
+                items: {type: string}
+    Companion:
+      type: object
+      required: [probes, ifStuck, status]
+      properties:
+        probes:
+          type: array
+          items: {type: string}
+        ifStuck: {type: string}
+        status: {$ref: '#/components/schemas/ReviewedStatus'}
+    Translation:
+      type: object
+      required: [statement, subject, status]
+      properties:
+        statement: {type: string}
+        subject: {type: string}
+        status: {$ref: '#/components/schemas/ReviewedStatus'}
+    SampleAnswer:
+      type: object
+      required: [level, answer, why]
+      properties:
+        level: {type: integer}
+        answer: {type: string}
+        why: {type: string}
+    Samples:
+      type: object
+      required: [task, answers, status]
+      properties:
+        task: {type: string}
+        answers:
+          type: array
+          items: {$ref: '#/components/schemas/SampleAnswer'}
+        status: {$ref: '#/components/schemas/ReviewedStatus'}
+    Distractor:
+      type: object
+      required: [why, prereq]
+      properties:
+        why: {type: string}
+        prereq: {type: [string, 'null']}
+        sign: {type: string}
+    ChoiceItem:
+      type: object
+      required: [type, stem, options, answer, distractors]
+      properties:
+        type: {const: choice}
+        stem: {type: string}
+        options:
+          type: object
+          required: [A, B, C, D]
+          properties:
+            A: {type: string}
+            B: {type: string}
+            C: {type: string}
+            D: {type: string}
+        answer: {type: string, enum: [A, B, C, D]}
+        distractors:
+          type: object
+          additionalProperties: {$ref: '#/components/schemas/Distractor'}
+        material: {type: string}
+    ObservationItem:
+      type: object
+      required: [type, stem, lookFor, stuck]
+      properties:
+        type: {const: task}
+        stem: {type: string}
+        lookFor:
+          type: array
+          items: {type: string}
+        stuck:
+          type: array
+          items:
+            type: object
+            required: [sign, why, prereq]
+            properties:
+              sign: {type: string}
+              why: {type: string}
+              prereq: {type: [string, 'null']}
+        material: {type: string}
+    DiagnosticItem:
+      oneOf:
+      - {$ref: '#/components/schemas/ChoiceItem'}
+      - {$ref: '#/components/schemas/ObservationItem'}
+    Diagnostics:
+      type: object
+      required: [items, status]
+      properties:
+        items:
+          type: array
+          items: {$ref: '#/components/schemas/DiagnosticItem'}
+        status: {$ref: '#/components/schemas/ReviewedStatus'}
+    CoreLesson:
+      type: object
+      required: [lesson, volume, publisher, unit, title, kind, page]
+      properties:
+        lesson: {type: string}
+        volume: {type: string}
+        publisher: {type: string}
+        unit: {type: string}
+        title: {type: string}
+        kind: {type: string}
+        page: {type: string}
+    Capability:
+      allOf:
+      - {$ref: '#/components/schemas/CapabilityRecord'}
+      - type: object
+        required: [prerequisites, next, related, companion, diagnostics, diagnostics2, samples, lessons, en, searchTerms,
+          version]
+        properties:
+          prerequisites:
+            type: array
+            items: {$ref: '#/components/schemas/LinkedCapability'}
+          next:
+            type: array
+            items: {$ref: '#/components/schemas/LinkedCapability'}
+          related:
+            type: array
+            items: {$ref: '#/components/schemas/BriefCapability'}
+          companion:
+            anyOf:
+            - {$ref: '#/components/schemas/Companion'}
+            - {type: 'null'}
+          diagnostics:
+            anyOf:
+            - {$ref: '#/components/schemas/Diagnostics'}
+            - {type: 'null'}
+          diagnostics2:
+            anyOf:
+            - {$ref: '#/components/schemas/Diagnostics'}
+            - {type: 'null'}
+          samples:
+            anyOf:
+            - {$ref: '#/components/schemas/Samples'}
+            - {type: 'null'}
+          lessons:
+            type: array
+            items: {$ref: '#/components/schemas/CoreLesson'}
+          en:
+            anyOf:
+            - {$ref: '#/components/schemas/Translation'}
+            - {type: 'null'}
+          searchTerms:
+            type: array
+            items: {type: string}
+          version: {type: string}
+    SearchRow:
+      description: 依次为编号、能力表述、学科、起始年级、结束年级、是否弃用、以顿号分隔的搜索说法。
+      type: array
+      minItems: 7
+      maxItems: 7
+      prefixItems:
+      - {$ref: '#/components/schemas/CapabilityId'}
+      - {type: string}
+      - {type: string}
+      - {type: integer, minimum: 1, maximum: 12}
+      - {type: [integer, 'null'], minimum: 1, maximum: 12}
+      - {type: boolean}
+      - {type: string}
+      items: false
+    SearchIndex:
+      type: object
+      required: [fields, rows]
+      properties:
+        fields:
+          const: [id, statement, subject, from, to, deprecated, terms]
+        rows:
+          type: array
+          items: {$ref: '#/components/schemas/SearchRow'}
+    LessonCapability:
+      type: object
+      required: [id, fit]
+      properties:
+        id: {$ref: '#/components/schemas/CapabilityId'}
+        fit: {type: string, enum: [main, part]}
+    LessonTitle:
+      type: object
+      required: [id, title]
+      properties:
+        id: {type: string}
+        title: {type: string}
+    LessonDetail:
+      allOf:
+      - {$ref: '#/components/schemas/LessonTitle'}
+      - type: object
+        required: [page, kind, caps]
+        properties:
+          page:
+            type: string
+            description: 教材来源的网址。
+          kind: {type: [string, 'null']}
+          caps:
+            type: array
+            items: {$ref: '#/components/schemas/LessonCapability'}
+    CatalogUnit:
+      type: object
+      required: [name, lessons]
+      properties:
+        name: {type: string}
+        lessons:
+          type: array
+          items: {$ref: '#/components/schemas/LessonTitle'}
+    VolumeUnit:
+      type: object
+      required: [name, lessons]
+      properties:
+        name: {type: string}
+        lessons:
+          type: array
+          items: {$ref: '#/components/schemas/LessonDetail'}
+    VolumeHeader:
+      type: object
+      required: [id, name, grade, term]
+      properties:
+        id: {type: string}
+        name: {type: string}
+        grade: {type: [integer, 'null'], minimum: 1, maximum: 12}
+        term: {type: [string, 'null']}
+    CatalogVolume:
+      allOf:
+      - {$ref: '#/components/schemas/VolumeHeader'}
+      - type: object
+        required: [url, units]
+        properties:
+          url: {type: string}
+          units:
+            type: array
+            items: {$ref: '#/components/schemas/CatalogUnit'}
+    LessonVolume:
+      allOf:
+      - {$ref: '#/components/schemas/VolumeHeader'}
+      - type: object
+        required: [units]
+        properties:
+          units:
+            type: array
+            items: {$ref: '#/components/schemas/VolumeUnit'}
+    CatalogPublisher:
+      type: object
+      required: [name, volumes]
+      properties:
+        name: {type: string}
+        volumes:
+          type: array
+          items: {$ref: '#/components/schemas/CatalogVolume'}
+    CatalogSubject:
+      type: object
+      required: [name, publishers]
+      properties:
+        name: {type: string}
+        publishers:
+          type: array
+          items: {$ref: '#/components/schemas/CatalogPublisher'}
+    CatalogStage:
+      type: object
+      required: [name, subjects]
+      properties:
+        name: {type: string}
+        subjects:
+          type: array
+          items: {$ref: '#/components/schemas/CatalogSubject'}
+    LessonCatalog:
+      type: object
+      required: [stages]
+      properties:
+        stages:
+          type: array
+          items: {$ref: '#/components/schemas/CatalogStage'}
+    MonitoringIndicator:
+      type: object
+      required: [id, name, desc, caps]
+      properties:
+        id: {type: string}
+        name: {type: string}
+        desc: {type: string}
+        caps:
+          type: array
+          items: {$ref: '#/components/schemas/CapabilityId'}
+    MonitoringFramework:
+      type: object
+      required: [id, name, subject, items]
+      properties:
+        id: {type: string}
+        name: {type: string}
+        subject: {type: [string, 'null']}
+        items:
+          type: array
+          items: {$ref: '#/components/schemas/MonitoringIndicator'}
+    MonitoringCoverage:
+      type: object
+      required: [lessons, rubric, diagnostics]
+      properties:
+        lessons: {type: integer, minimum: 0}
+        rubric: {type: boolean}
+        diagnostics: {type: boolean}
+    Monitoring:
+      type: object
+      required: [source, note, frameworks, caps, coverage]
+      properties:
+        source: {type: string}
+        note: {type: string}
+        frameworks:
+          type: array
+          items: {$ref: '#/components/schemas/MonitoringFramework'}
+        caps:
+          type: object
+          additionalProperties:
+            type: array
+            minItems: 4
+            maxItems: 4
+            prefixItems:
+            - {type: string}
+            - {type: string}
+            - {type: integer, minimum: 1, maximum: 12}
+            - {type: integer, minimum: 1, maximum: 12}
+            items: false
+        coverage:
+          type: object
+          additionalProperties: {$ref: '#/components/schemas/MonitoringCoverage'}
+    PathNode:
+      type: object
+      required: [id, statement, depth]
+      properties:
+        id: {$ref: '#/components/schemas/CapabilityId'}
+        statement: {type: string}
+        depth: {type: integer, minimum: 0}
+    PathEdge:
+      type: object
+      required: [from, to, strength, textbookOrder]
+      properties:
+        from: {$ref: '#/components/schemas/CapabilityId'}
+        to: {$ref: '#/components/schemas/CapabilityId'}
+        strength: {type: string, enum: [hard, soft]}
+        textbookOrder: {enum: [印证, 倒序, 同单元, 无法判断, null]}
+    PrerequisitePath:
+      type: object
+      required: [target, total, truncated, nodes, edges]
+      properties:
+        target: {$ref: '#/components/schemas/CapabilityId'}
+        total: {type: integer, minimum: 0}
+        truncated: {type: boolean}
+        nodes:
+          type: array
+          items: {$ref: '#/components/schemas/PathNode'}
+        edges:
+          type: array
+          items: {$ref: '#/components/schemas/PathEdge'}
+    LessonSourceRecord:
+      type: object
+      required: [id, ebook_id, volume, resource_id, stage, subject, platformSubject, publisher, grade, term, unit, title,
+        source, page]
+      properties:
+        id: {type: string}
+        ebook_id: {type: string}
+        volume: {type: string}
+        resource_id: {type: string}
+        stage: {type: string}
+        subject: {type: string}
+        platformSubject: {type: string}
+        publisher: {type: string}
+        grade: {type: [integer, 'null'], minimum: 1, maximum: 12}
+        term: {type: [string, 'null']}
+        unit: {type: string}
+        title: {type: string}
+        source: {type: string}
+        page: {type: string}
+    AuthorReview:
+      type: object
+      required: [draftedBy, reviewedBy, status]
+      properties:
+        draftedBy: {type: string}
+        reviewedBy: {type: string}
+        status: {$ref: '#/components/schemas/ReviewedStatus'}
+        reviewNote: {type: string}
+        recheck: {type: string}
+    LessonMappingRecord:
+      allOf:
+      - {$ref: '#/components/schemas/AuthorReview'}
+      - type: object
+        required: [lesson, subject, stage, kind, knowledge, caps, candidates]
+        properties:
+          lesson: {type: string}
+          subject: {type: string}
+          stage: {type: string}
+          kind: {type: string}
+          knowledge:
+            type: array
+            items: {type: string}
+          caps:
+            type: array
+            items: {$ref: '#/components/schemas/LessonCapability'}
+          candidates: {type: integer, minimum: 0}
+    DiagnosticRecord:
+      allOf:
+      - {$ref: '#/components/schemas/AuthorReview'}
+      - type: object
+        required: [id, items]
+        properties:
+          id: {$ref: '#/components/schemas/CapabilityId'}
+          items:
+            type: array
+            items: {$ref: '#/components/schemas/DiagnosticItem'}
+    TranslationRecord:
+      allOf:
+      - {$ref: '#/components/schemas/AuthorReview'}
+      - type: object
+        required: [id, statementEn, subjectEn]
+        properties:
+          id: {$ref: '#/components/schemas/CapabilityId'}
+          statementEn: {type: string}
+          subjectEn: {type: string}
+    CompanionRecord:
+      allOf:
+      - {$ref: '#/components/schemas/AuthorReview'}
+      - type: object
+        required: [id, probes, ifStuck]
+        properties:
+          id: {$ref: '#/components/schemas/CapabilityId'}
+          probes:
+            type: array
+            items: {type: string}
+          ifStuck: {type: string}
+    SampleRecord:
+      allOf:
+      - {$ref: '#/components/schemas/AuthorReview'}
+      - type: object
+        required: [id, task, answers]
+        properties:
+          id: {$ref: '#/components/schemas/CapabilityId'}
+          task: {type: string}
+          answers:
+            type: array
+            items: {$ref: '#/components/schemas/SampleAnswer'}
+    SearchTermsRecord:
+      allOf:
+      - {$ref: '#/components/schemas/AuthorReview'}
+      - type: object
+        required: [id, terms]
+        properties:
+          id: {$ref: '#/components/schemas/CapabilityId'}
+          terms:
+            type: array
+            items: {type: string}
+    RelationRecord:
+      type: object
+      required: [from, to, strength, kind, reason, signal, crossSubject, inference, status]
+      properties:
+        from: {$ref: '#/components/schemas/CapabilityId'}
+        to: {$ref: '#/components/schemas/CapabilityId'}
+        strength: {type: string}
+        kind: {type: string}
+        reason: {type: string}
+        signal: {type: string}
+        crossSubject: {type: boolean}
+        inference: {type: boolean}
+        status: {type: string}
+        downgraded:
+          type: array
+          items: {type: string}
+        fixed: {type: string}
+        proposedBy: {type: string}
+        reviewedBy:
+          type: array
+          items: {type: string}
+    RelatedRecord:
+      type: object
+      required: [a, b, reason, status, note, proposedBy, reviewedBy]
+      properties:
+        a: {$ref: '#/components/schemas/CapabilityId'}
+        b: {$ref: '#/components/schemas/CapabilityId'}
+        reason: {type: string}
+        status: {type: string}
+        note: {type: string}
+        proposedBy: {type: string}
+        reviewedBy:
+          type: array
+          items: {type: string}
+        link: {type: string}
