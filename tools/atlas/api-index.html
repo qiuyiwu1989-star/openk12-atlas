@@ -459,13 +459,17 @@ console.log(hits.length, "个能力点含「分数」");</code></pre>
           <p class="code-note">「配置文件」适用于 Cursor、Cherry Studio 等支持远程 MCP 的客户端，各家字段名略有出入，以客户端文档为准。Claude 桌面版和网页版可在「设置 → 连接器」里添加自定义连接器，填入上面的地址。</p>
         </div>
         <div>
-          <h3 class="oka-h4" style="margin:0 0 10px">六个工具，都返回 JSON</h3>
+          <h3 class="oka-h4" style="margin:0 0 10px">九个只读工具</h3>
+          <p><a href="https://github.com/qiuyiwu1989-star/openk12-atlas/blob/main/docs/api/openapi.yaml">OpenAPI 3.1 接口说明</a> · <a href="https://github.com/qiuyiwu1989-star/openk12-atlas/tree/main/sdk/js">JavaScript SDK</a> · <a href="https://github.com/qiuyiwu1989-star/openk12-atlas/tree/main/sdk/python">Python SDK</a></p>
           <ul class="tools">
             <li><code>list_subjects<i>()</i></code><p>全部学科：中文名、代号、在用能力点数、年级范围。</p></li>
-            <li><code>search_capabilities<i>(query, subject?, grade?, limit≤20)</i></code><p>关键词检索能力点，可按学科、年级过滤。</p></li>
+            <li><code>search_capabilities<i>(query, subject?, grade?, limit≤20)</i></code><p>用关键词或日常说法查能力点，可选学科和年级。</p></li>
             <li><code>list_capabilities<i>(subject, grade?, limit≤100, offset?)</i></code><p>列出某学科（某年级）的在用能力点，可翻页。</p></li>
             <li><code>get_capability<i>(id)</i></code><p>能力点档案：课标出处、学会了的样子，加直接前置和后继。</p></li>
             <li><code>get_prerequisites<i>(id, depth≤3)</i></code><p>往回追溯前置，分「必须先会」和「最好先会」，附理由。</p></li>
+            <li><code>find_by_lesson<i>(query, volume?, subject?, grade?)</i></code><p>输入课名或课时编号，查看教材和已审定的核心、部分涉及能力点。</p></li>
+            <li><code>get_diagnostics<i>(id)</i></code><p>取两套课堂诊断题及错项说明，缺少的题套返回 null。</p></li>
+            <li><code>get_samples<i>(id)</i></code><p>取任务、三级样例作答和判定理由。</p></li>
             <li><code>get_standard_source<i>(id)</i></code><p>课标文件、页码、学段和逐字原文。</p></li>
           </ul>
         </div>
