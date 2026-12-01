@@ -18,6 +18,8 @@ import os
 import shutil
 import sys
 
+from build_apps import parse_frameworks
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 A = os.path.join(ROOT, 'atlas')
 OUT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(ROOT, 'build', 'atlas-api')
@@ -126,6 +128,25 @@ def main():
         live = [x for x in items if not x['deprecated']]
         subjects.append({'slug': slug, 'name': items[0]['subject'], 'live': len(live),
                          'url': '%s/subjects/%s.json' % (BASE, slug)})
+    # 对外发布仓库正式框架与在用能力点的映射，从已审条目计算材料覆盖。
+    framework_file = os.path.join(A, 'frameworks', 'monitoring.json')
+    mapping_file = os.path.join(A, 'mappings', 'monitoring-domains.jsonl')
+    frameworks = []
+    if os.path.isfile(framework_file) and os.path.isfile(mapping_file):
+        with open(framework_file, encoding='utf-8') as fh:
+            frameworks = parse_frameworks(json.load(fh), rows(mapping_file))
+    monitoring_caps, coverage = {}, {}
+    for framework in frameworks:
+        for item in framework['items']:
+            item['caps'] = [cid for cid in item['caps'] if cid in by_id and not by_id[cid]['status']['deprecated']]
+            for cid in item['caps']:
+                c = by_id[cid]
+                monitoring_caps[cid] = [c['statement'], c['subject'], c['grades']['from'], c['grades']['to'] or c['grades']['from']]
+                coverage[cid] = {'lessons': len(lessons.get(cid, [])),
+                                 'rubric': c['assess'].get('levelsStatus') in READY and bool(c['assess'].get('levels')),
+                                 'diagnostics': bool(diag.get(cid) or diag2.get(cid))}
+    put('monitoring.json', {'source': 'atlas', 'note': '监测学科领域、阅读理解过程与区域阅读维度分别标注来源。',
+                            'frameworks': frameworks, 'caps': monitoring_caps, 'coverage': coverage})
     for g, items in sorted(by_grade.items()):
         items.sort(key=lambda x: (x['subject'], x['id']))
         put('grades/%d.json' % g, {'grade': g, 'count': len(items), 'items': items})
@@ -158,6 +179,7 @@ def main():
         'capabilities': manifest['capabilities'], 'relations': manifest['relations'],
         'subjects': subjects,
         'endpoints': {
+            'monitoring': BASE + '/monitoring.json',
             'capability': BASE + '/capabilities/{id}.json',
             'subject': BASE + '/subjects/{slug}.json',
             'grade': BASE + '/grades/{1-12}.json',

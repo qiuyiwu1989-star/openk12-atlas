@@ -1,0 +1,36 @@
+.rep-import { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:18px; }
+.rep-file { position:relative; cursor:pointer; }
+.rep-file:focus-within { outline:2px solid var(--oka-primary); outline-offset:2px; }
+.rep-file input { position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer; }
+.rep-explore { margin-top:28px; }
+.rep-section { margin-bottom:20px; }
+.rep-section > h3 { margin:14px 0 6px; font-size:var(--oka-fs-lg); }
+.rep-panel { border:1px solid var(--oka-border); border-radius:var(--oka-r-md); padding:16px; background:var(--oka-surface); overflow-wrap:anywhere; }
+.rep-panel + .rep-panel { margin-top:8px; }
+.rep-panel header { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.rep-panel h4 { margin:0; font-size:var(--oka-fs-lg); }
+.rep-panel h5 { margin:16px 0 4px; font-size:var(--oka-fs-base); }
+.rep-panel p { margin:6px 0 12px; }
+.rep-panel li { margin:4px 0; }
+.rep-panel details { margin-top:12px; }
+.rep-panel summary { cursor:pointer; }
+.rep-panel .rep-cap { border-top:1px solid var(--oka-border); margin-top:12px; padding-top:12px; }
+.rep-grid { display:grid; gap:8px 20px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+.rep-grid ul,.rep-grid ol { padding-left:1.4em; }
+#input-form .oka-form-row { align-items:end; }
+#input-form .oka-field { min-width:0; }
+#template { align-self:center; }
+#report-status:empty { display:none; }
+@media(max-width:700px) { .rep-grid { grid-template-columns:1fr; } }
+#print-report { display:none; }
+@page { size:A4; margin:15mm; }
+@media print {
+  body > :not(#print-report) { display:none !important; }
+  #print-report { display:block; color:#111; font-size:11pt; line-height:1.55; overflow-wrap:anywhere; }
+  .rep-sheet + .rep-sheet { break-before:page; }
+  .rep-sheet h1 { font-size:19pt; margin:0 0 3mm; }
+  .rep-sheet h2 { font-size:15pt; margin:2mm 0; }
+  .rep-sheet h3 { font-size:12pt; margin:5mm 0 1mm; }
+  .rep-sheet p { margin:0 0 2mm; }
+  .rep-sheet footer { margin-top:5mm; font-size:9pt; }
+}

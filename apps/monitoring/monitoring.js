@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   var $ = OK.$, $$ = OK.$$, esc = OK.esc;
-  var mon = null, rubrics = null, items = {}, run = 0, here = [], lower = [], shown = 0;
+  var mon = null, items = {}, run = 0, here = [], lower = [], shown = 0;
   var dimSel = $('#dim'), gradeSel = $('#grade');
   var PAGE = 20;
 
@@ -62,7 +62,7 @@
 
   function body(id) {
     return OK.walk(id, 2, 5).then(function (t) {
-      var c = t.cap, rb = OK.rubric(c, rubrics), pits = OK.pitfalls(c, rubrics), pick = pickPre(t), L = labels(rb);
+      var c = t.cap, rb = mon.coverage[c.id]?.rubric ? OK.rubric(c) : null, pits = rb ? OK.pitfalls(c) : [], pick = pickPre(t), L = labels(rb);
       var others = (t.pre || []).filter(function (n) { return n !== pick; });
       var s1 = OK.renderQuote(c) +
         '<div class="mt-links"><a class="oka-btn oka-btn--sm" href="/apps/teacher/?id=' + encodeURIComponent(c.id) + '">用它在教师工作台备课</a>' +
@@ -90,7 +90,7 @@
   }
 
   function capItem(r, i) {
-    var gr = OK.gradeRange({ from: r[2], to: r[3] }), has = rubrics && rubrics.items[r[4]];
+    var gr = OK.gradeRange({ from: r[2], to: r[3] }), has = mon.coverage[r[4]]?.rubric;
     return '<details class="oka-disclosure mt-cap" data-id="' + esc(r[4]) + '"' + OK.subjAttr(r[1]) + (i === 0 ? ' open' : '') + '><summary><span class="oka-disclosure__no">' + (i + 1) + '</span>' +
       '<span class="oka-disclosure__main"><span class="oka-disclosure__title">' + esc(r[0]) + '</span><span class="oka-disclosure__meta">' + OK.subj(r[1]) + '<span>' + gr + '</span>' +
       (has ? '<span class="oka-tag oka-tag--ok">有三级量规</span>' : '<span class="oka-tag">量规建设中</span>') + '</span></span></summary><div class="oka-disclosure__body"></div></details>';
@@ -121,7 +121,7 @@
       if (b[2] <= gr && gr <= b[3]) here.push(row);
       else if (b[3] < gr) lower.push(row);
     });
-    function score(r) { return rubrics && rubrics.items[r[4]] ? 0 : 1; }
+    function score(r) { return mon.coverage[r[4]]?.rubric ? 0 : 1; }
     // 同样有量规时，说法里带着维度名关键字（如「评价」）的排前面，再按起始年级从高到低
     var grams = [];
     for (var k = 0; k + 1 < it.name.length; k++) if (!/[（）()·\s]/.test(it.name.substr(k, 2))) grams.push(it.name.substr(k, 2));
@@ -136,7 +136,7 @@
       return;
     }
     var example = isEval(it) && gr === 5;
-    sum.innerHTML = '<div class="oka-answer">' + (example ? '<p class="oka-small oka-muted" style="margin:0 0 6px">示例：杭州春芽实验学校，五年级语文阅读「作出评价」偏弱。可以换维度和年级再看。</p>' : '') +
+    sum.innerHTML = '<div class="oka-answer">' + (example ? '<p class="oka-small oka-muted" style="margin:0 0 6px">示例：五年级语文阅读「作出评价」偏弱。可以换维度和年级再看。</p>' : '') +
       '<h2 class="mt-summary__h">' + OK.gradeName(gr) + q(it.name) + '偏弱，对应课标里的 ' + here.length + ' 个能力点</h2>' +
       '<p style="margin:0" class="oka-small oka-muted">建议从第 1 条入手：</p><ol class="mt-route" id="route">' +
       ['对应能力点', '先补哪个前置', '用哪一级量规反馈', '教学建议'].map(function (h) { return '<li><b>' + h + '</b><span><span class="oka-skeleton" style="width:80%"></span></span></li>'; }).join('') + '</ol></div>';
@@ -144,7 +144,7 @@
     more();
     body(here[0][4]).then(function (r) {
       if (my !== run) return;
-      var L = labels(r.rb), pits = OK.pitfalls(r.cap, rubrics), p = OK.prompt(r.cap, '同学');
+      var L = labels(r.rb), pits = r.rb ? OK.pitfalls(r.cap) : [], p = OK.prompt(r.cap, '同学');
       var cells = [esc(r.cap.statement),
         r.pick ? esc(r.pick.link.statement) : (lower.length ? '图谱未记录前置，可先查低学段：' + esc(lower[0][0]) : '图谱里还没有记录前置'),
         r.rb ? '第 2 级「' + esc(L[2]) + '」' : '量规建设中，先用「学会了的样子」',
@@ -157,14 +157,16 @@
   $('#collapse').addEventListener('click', function () { $$('#out details.mt-cap').forEach(function (d) { d.open = false; }); });
   $('#out').addEventListener('click', function (e) { if (e.target.closest('#more button')) more(); });
 
-  Promise.all([OK.data('monitoring'), OK.data('rubrics')]).then(function (r) {
-    mon = r[0]; rubrics = r[1];
+  $('#explore').addEventListener('toggle', function init() {
+    if (!this.open) return;
+    this.removeEventListener('toggle', init);
+    OK.api('monitoring.json').then(function (data) {
+    mon = data;
     if (!mon || !mon.frameworks || !mon.frameworks.length) {
       dimSel.innerHTML = '<option>建设中</option>';
       $('#out').innerHTML = '<div class="oka-empty"><p class="oka-empty__title">监测框架与映射建设中</p><p>稍后再来。</p></div>';
       return;
     }
-    if (mon.source === 'seed') { $('#seednote').textContent = mon.note; $('#seednote').classList.remove('oka-hidden'); }
     var def = null, rank = 9;
     dimSel.innerHTML = mon.frameworks.map(function (fw) {
       return '<optgroup label="' + esc(fw.name) + '">' + fw.items.map(function (it) {
@@ -181,4 +183,5 @@
     gradeSel.addEventListener('change', translate);
     translate();
   }, function () { $('#out').innerHTML = '<div class="oka-empty"><p class="oka-empty__title">读取失败</p><p>请稍后刷新。</p></div>'; });
+  });
 })();
