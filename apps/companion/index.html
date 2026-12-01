@@ -73,7 +73,7 @@ async function select(option) {
       <tr><td>练习路线</td><td><code>type: "route"</code> 返回 reason 和逆序 steps，每步有 id、statement、result、why、probes、ifStuck。result 为 correct（本题答对）、practice（可再练）或 skipped（没有选择题）。</td></tr>
     </tbody></table></div>
     <p>reason 的取值为 correct（本题答对）、noMapping（选项无前置标注）、noQuestion（无题且无前置）、missing（档案缺失）、cycle（前置重复）或 limit（走满六步）。遇到无题节点，先沿可用的「必须先会」继续，教材惯例排在最后。路线包含跳过的节点，方便从头回看。</p>
-    <p>能力点接口的 companion 字段提供已审定的追问和提示，缺少时使用 assess.prompt。前置关系仍在持续复核；建议结合课堂观察选择练习。更多字段见<a href="/api/">接口文档</a>。AI 客户端也可通过<a href="/mcp">只读 MCP</a>取得图谱数据。引用原文时请注明能力点页面及课标页码。</p>
+    <p>能力点接口的 companion 字段提供已审定的追问和提示，缺少时使用 assess.prompt。前置关系仍在持续复核；建议结合课堂观察选择练习。更多字段见<a href="/api/">接口文档</a>。AI 客户端也可通过<a href="/api/#mcp">只读 MCP 的接入说明</a>取得图谱数据。引用原文时请注明能力点页面及课标页码。</p>
   </details>
 </div></main>
 <!--#oka-footer-->
