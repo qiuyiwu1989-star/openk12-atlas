@@ -11,6 +11,20 @@
   let book;
   let generation = 0;
 
+  // Only the same-origin teacher workbench receives the selected lesson.
+  let embedded = false;
+  if (new URLSearchParams(location.search).get('workbench') === '1' && window.parent !== window) {
+    try { embedded = window.parent.location.origin === location.origin; }
+    catch { /* Third-party frames retain the standalone experience. */ }
+  }
+  document.documentElement.classList.toggle('lesson-embedded', embedded);
+  function notifyWorkbench(title, caps) {
+    if (!embedded) return;
+    const main = caps.filter(cap => cap.fit === 'main');
+    const selectedCaps = main.length ? main : caps.filter(cap => cap.fit === 'part');
+    window.parent.postMessage({type: 'openk12:lesson-selected', title, ids: selectedCaps.map(cap => cap.id)}, location.origin);
+  }
+
   $('selectors').innerHTML = labels.map((label, i) => `
     <label class="oka-field"><span class="oka-field__label">${label}</span>
       <span class="oka-select-wrap"><select id="${keys[i]}" class="oka-select" disabled></select></span>
@@ -51,6 +65,7 @@
 
   async function update(changed) {
     const version = ++generation;
+    notifyWorkbench('', []);
     $('result').replaceChildren();
     $('sheets').replaceChildren();
     try {
@@ -89,6 +104,7 @@
         <p class="lesson-meta" id="count"></p></div><div class="lesson-print" id="print-tools"></div>
         </header><div id="materials"></div>`;
       if (!lesson.caps.length) {
+        notifyWorkbench(lesson.title, []);
         $('materials').innerHTML = '<p class="oka-empty">这一课还没对上能力点</p>';
         setStatus('');
         return;
@@ -99,6 +115,7 @@
         catch { return { id, fit, cap: null }; }
       }));
       if (version !== generation) return;
+      notifyWorkbench(lesson.title, lesson.caps);
       const core = cards.filter(row => row.fit === 'main');
       const part = cards.filter(row => row.fit === 'part');
       $('count').textContent = `核心 ${core.length} 项 · 部分涉及 ${part.length} 项`;

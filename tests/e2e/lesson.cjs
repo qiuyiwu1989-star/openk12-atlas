@@ -41,6 +41,47 @@ async function choose(page, lesson) {
     document.querySelector('#status').textContent === '', {title:lesson.title, id:lesson.id}, {timeout:10000});
 }
 
+async function verifyVolumes(page) {
+  const books = new Map(lessons.map(lesson => [lesson.ebook_id, lesson]));
+  for (const lesson of books.values()) {
+    for (const [field, value] of [
+      ['stage', lesson.stage], ['subject', lesson.subject], ['publisher', lesson.publisher],
+      ['volume', lesson.ebook_id]
+    ]) {
+      const select = page.locator('#' + field);
+      if (await select.inputValue() !== value) await select.selectOption({value});
+    }
+    await page.waitForFunction(id => document.querySelector('#volume').value === id &&
+      document.querySelector('#lesson').options.length > 0, lesson.ebook_id);
+  }
+  console.log(books.size + ' 册均可在页面选到课时');
+}
+
+async function verifyWorkbench(page) {
+  const sample = [
+    lessons.find(l => mappings.get(l.id)?.some(c => c.fit === 'main')),
+    lessons.find(l => mappings.get(l.id)?.length && mappings.get(l.id).every(c => c.fit === 'part')),
+    lessons.find(l => !mappings.get(l.id)?.length)
+  ];
+  await page.route('**/lesson-frame-test', route => route.fulfill({contentType:'text/html', body:
+    '<script>window.events = []; window.addEventListener("message", e => window.events.push(e.data));</script>' +
+    '<iframe src="/apps/lesson/?workbench=1"></iframe>'}));
+  await page.goto(new URL('/lesson-frame-test', base).href);
+  const frame = page.frames().find(f => f.parentFrame());
+  assert(await frame.locator('.oka-header').isHidden());
+  for (const lesson of sample) {
+    await choose(frame, lesson);
+    const caps = mappings.get(lesson.id) || [];
+    const core = caps.filter(c => c.fit === 'main');
+    const ids = (core.length ? core : caps).map(c => c.id);
+    await page.waitForFunction(({title,ids}) => {
+      const last = window.events.at(-1);
+      return last?.type === 'openk12:lesson-selected' && last.title === title && JSON.stringify(last.ids) === JSON.stringify(ids);
+    }, {title:lesson.title, ids});
+  }
+  assert(await page.evaluate(() => window.events.some(event => event.title === '' && event.ids.length === 0)));
+}
+
 async function inspectSheet(page, caps) {
   const student = page.locator('#sheets .sheet').nth(0);
   const teacher = page.locator('#sheets .sheet').nth(1);
@@ -92,6 +133,7 @@ async function main() {
     const errors = [];
     page.on('pageerror', err => errors.push(err.message));
     await page.goto(new URL('/apps/lesson/', base).href);
+    await verifyVolumes(page);
     const picks = sample(lessons, 20);
     const empty = lessons.find(l => !mappings.get(l.id)?.length);
     const totals = {printable:0, choices:0, prereqs:0, missing:0};
@@ -131,6 +173,7 @@ async function main() {
       console.log(lesson.id, lesson.title, expected.length + ' 项');
     }
     assert(totals.choices && totals.prereqs && totals.missing, '应覆盖选项、前置链接和缺前置提示');
+    await verifyWorkbench(page);
     assert.deepEqual(errors, []);
     console.log('20 课随机核对和空状态通过', totals);
   } finally {

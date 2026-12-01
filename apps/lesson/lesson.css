@@ -1,3 +1,4 @@
+.lesson-embedded .oka-header, .lesson-embedded .oka-footer, .lesson-embedded .oka-breadcrumb { display: none; }
 .lesson-picker { border-top: 3px solid var(--oka-primary); }
 #selectors { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px 20px; margin-top: 16px; }
 #selectors select { width: 100%; min-height: 44px; text-overflow: ellipsis; }
