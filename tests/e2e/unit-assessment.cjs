@@ -18,7 +18,13 @@ async function run() {
     page.on('pageerror',e => errors.push(e.message));
     page.on('request',r => { if (!['GET','HEAD'].includes(r.method())) writes.push(r.method()); });
     await page.goto(base+'/apps/teacher/');
-    await page.getByRole('link',{name:/进入单元前测与后测/}).click();
+    const link = page.getByRole('link',{name:/进入单元前测与后测/});
+    if (await link.isVisible()) await link.click();
+    else {
+      await page.getByRole('button',{name:'单元前后测',exact:true}).click();
+      await page.frameLocator('iframe[title="单元前后测"]').locator('#assessment-title').waitFor({state:'attached'});
+      await page.goto(base+'/apps/teacher/unit-tests/');
+    }
     return page;
   }
   const state = page => page.evaluate(k => JSON.parse(localStorage.getItem(k)),key);
