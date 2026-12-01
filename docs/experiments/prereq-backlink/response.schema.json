@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "properties": {
+    "judgments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "case": {"type":"string"},
+          "causes": {
+            "type":"array",
+            "items":{
+              "type":"object",
+              "properties":{"prior":{"type":["string","null"]},"why":{"type":"string"}},
+              "required":["prior","why"],
+              "additionalProperties":false
+            }
+          }
+        },
+        "required":["case","causes"],
+        "additionalProperties":false
+      }
+    }
+  },
+  "required":["judgments"],
+  "additionalProperties":false
+}
