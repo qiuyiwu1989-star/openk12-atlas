@@ -38,6 +38,8 @@ def put(rel, obj):
 
 
 def main():
+    from learning_paths import learning_path
+
     manifest = json.load(open(os.path.join(A, 'manifest.json'), encoding='utf-8'))
     slug_files = manifest['files']['capabilities']
     caps, slug_of = [], {}
@@ -102,6 +104,7 @@ def main():
         shutil.rmtree(OUT)
 
     for c in caps:
+        put('paths/%s.json' % c['id'], learning_path(c['id'], by_id, pre))
         put('capabilities/%s.json' % c['id'], dict(c, prerequisites=pre[c['id']], next=nxt[c['id']],
                                                     related=[brief(by_id[x]) for x in rel_of[c['id']] if x in by_id],
                                                     companion=probes.get(c['id']), diagnostics=diag.get(c['id']), diagnostics2=diag2.get(c['id']), searchTerms=terms.get(c['id'], []), samples=samples.get(c['id']), lessons=lessons.get(c['id'], []), en=en.get(c['id']),
@@ -163,6 +166,7 @@ def main():
             'grade': BASE + '/grades/{1-12}.json',
             'search': BASE + '/search.json',
             'download': BASE + '/download/',
+            'path': BASE + '/paths/{id}.json',
         },
         'license': '数据 CC BY 4.0（2.0 正式发布时生效；此前沿用 ODbL 1.0 + CC BY-SA 4.0）',
     })
