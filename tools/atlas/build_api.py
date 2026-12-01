@@ -18,8 +18,6 @@ import os
 import shutil
 import sys
 
-from learning_paths import learning_path
-
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 A = os.path.join(ROOT, 'atlas')
 OUT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(ROOT, 'build', 'atlas-api')
@@ -40,6 +38,8 @@ def put(rel, obj):
 
 
 def main():
+    from learning_paths import learning_path
+
     manifest = json.load(open(os.path.join(A, 'manifest.json'), encoding='utf-8'))
     slug_files = manifest['files']['capabilities']
     caps, slug_of = [], {}
@@ -161,12 +161,12 @@ def main():
         'capabilities': manifest['capabilities'], 'relations': manifest['relations'],
         'subjects': subjects,
         'endpoints': {
-            'path': BASE + '/paths/{id}.json',
             'capability': BASE + '/capabilities/{id}.json',
             'subject': BASE + '/subjects/{slug}.json',
             'grade': BASE + '/grades/{1-12}.json',
             'search': BASE + '/search.json',
             'download': BASE + '/download/',
+            'path': BASE + '/paths/{id}.json',
         },
         'license': '数据 CC BY 4.0（2.0 正式发布时生效；此前沿用 ODbL 1.0 + CC BY-SA 4.0）',
     })
