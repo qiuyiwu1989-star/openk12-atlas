@@ -80,15 +80,18 @@ for f in glob.glob(os.path.join(A, 'frameworks', '*.json')):
                 walk(x)
     walk(d)
 dev = {}
+# 只并入审定过的标注：能力档案是公开发布的源头，草稿和待审留在 mappings/ 原文件里供审稿（12-01 Codex 报告：
+# 关键词规则的 569 条「AI 草稿·待审」曾经被并进来，出现在网页、接口和下载里）
+DEV_READY = ('AI 共创版·已交叉审定', 'AI 共创版·已按审定修订')
 for r in rows(os.path.join(A, 'mappings', 'development-pilot.jsonl')):
-    if r.get('demands'):
+    if r.get('demands') and r.get('status') in DEV_READY:
         dev[r['id']] = [{'demand': names.get(x['demand'], x['demand']), 'dimension': names.get(x.get('dimension'), x.get('dimension')),
                          'reason': x.get('reason'), 'refs': x.get('refs', []), 'status': r.get('status', 'AI 草稿·待审')}
                         for x in r['demands']]
 
 # MiMo 起草、Claude 审定过的发展标注：覆盖关键词规则的结果（审定为「不标」的也覆盖）
 for r in rows(os.path.join(A, 'mappings', 'development-mimo.jsonl')) if os.path.exists(os.path.join(A, 'mappings', 'development-mimo.jsonl')) else []:
-    if r.get('status') in ('AI 共创版·已交叉审定', 'AI 共创版·已按审定修订'):
+    if r.get('status') in DEV_READY:
         dev[r['id']] = [{'demand': names.get(x['demand'], x['demand']), 'dimension': names.get(x.get('dimension'), x.get('dimension')),
                          'reason': x.get('reason'), 'refs': x.get('refs', []), 'status': r['status']} for x in r.get('demands') or []]
 

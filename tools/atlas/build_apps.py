@@ -41,6 +41,9 @@ SIBLINGS = [os.path.join(ROOT, '..'), os.path.join(ROOT, '..', 'wt')]
 DESIGN = os.path.join(ROOT, 'web', 'design')
 
 
+# 只打包审定过的内容（和接口、网页同一口径）
+PUBLIC = ('AI 共创版', 'AI 共创版·已交叉审定', 'AI 共创版·已按审定修订')
+
 def rows(path, warn=None):
     out, bad = [], 0
     with open(path, encoding='utf-8') as fh:
@@ -85,7 +88,7 @@ def build_rubrics(arg, caps, warn):
         for f in sorted(glob.glob(os.path.join(d, '*.jsonl'))):
             for r in rows(f, warn):
                 lv = r.get('levels') or []
-                if r.get('id') not in caps or len(lv) != 3:
+                if r.get('id') not in caps or len(lv) != 3 or r.get('status') not in PUBLIC:  # 草稿、待审不打包
                     skipped += 1
                     continue
                 items[r['id']] = {'levels': [{'level': int(x.get('level', i + 1)), 'label': x.get('label', ''),
@@ -343,7 +346,7 @@ def build_probes(arg, caps, warn):
         for r in rows(f, warn):
             pr = [x.strip() for x in (r.get('probes') or []) if isinstance(x, str) and x.strip()]
             cid = r.get('id')
-            if cid not in caps or caps[cid]['status']['deprecated'] or not pr:
+            if cid not in caps or caps[cid]['status']['deprecated'] or not pr or r.get('status') not in PUBLIC:
                 continue
             st = r.get('ifStuck') or ''
             if isinstance(st, dict):  # 草稿里偶尔写成 {"tip": "…"}

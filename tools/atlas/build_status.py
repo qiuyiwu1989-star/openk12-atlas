@@ -92,7 +92,8 @@ goal('G3', '接上教材', '人教版数学 1–9 年级、初中物理：每章
 fw = [f for f in glob.glob(os.path.join(A, 'frameworks', '*.json'))]
 dev = rows(os.path.join(A, 'mappings', 'development-pilot.jsonl'))
 pilot = [c for c in live if c['subject'] in ('数学', '语文') and (c['grades']['from'] or 99) <= 6]
-dev_ids = {r.get('id') for r in dev if r.get('demands')}
+# 只数审定过的（草稿、待审不算，和 G5 同一口径）：以并入能力档案的 development 为准
+dev_ids = {c['id'] for c in live if any(x.get('status') in ('AI 共创版·已交叉审定', 'AI 共创版·已按审定修订') for x in c.get('development') or [])}
 goal('G4', '接上发展维度', '7 个框架入库；小学数学、语文完成发展标注',
      '框架 %d / 7；小学数学和语文标注 %d / %d' % (len(fw), len(dev_ids & {c['id'] for c in pilot}), len(pilot)),
      (min(len(fw), 7) / 7 * 50) + pct(len(dev_ids & {c['id'] for c in pilot}), len(pilot)) / 2)

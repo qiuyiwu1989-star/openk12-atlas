@@ -138,16 +138,16 @@ const ask = cap.assess.prompt.replaceAll('{{name}}', '你');
           <p style="margin:0">在能力点接口的 <code>assess.prompt</code> 和 <code>assess.evidence</code> 里。先问 prompt，用 evidence 判断回答。</p>
         </div>
         <div class="oka-panel">
-          <h3 class="oka-panel__title">追问库 <span class="oka-tag oka-tag--ai">草稿·待审</span> <small id="probe-count"></small></h3>
-          <p style="margin:0 0 12px">每条三句追问，从具体到抽象，再加一句孩子卡住时退回哪一步的提示。由 MiMo 起草、还在持续生成，没有经过审定；没有追问的能力点，退回用 <code>assess.prompt</code>。</p>
-<div class="oka-codebox"><button class="oka-codebox__copy" type="button" data-copy-pre>复制</button><pre><code>// 索引：哪些能力点已有追问草稿
+          <h3 class="oka-panel__title">追问库 <span class="oka-tag oka-tag--ai">AI 共创版·已审定</span> <small id="probe-count"></small></h3>
+          <p style="margin:0 0 12px">每条三句追问，从具体到抽象，再加一句孩子卡住时退回哪一步的提示。由一家 AI 模型起草、另一家逐条审定，只发布审定过的；没有追问的能力点（目前高中还没有），退回用 <code>assess.prompt</code>。</p>
+<div class="oka-codebox"><button class="oka-codebox__copy" type="button" data-copy-pre>复制</button><pre><code>// 索引：哪些能力点已有追问
 GET https://k12.chaoneng.net/apps/data/probes.json
-{ "status": "MiMo 草稿·待审", "count": 300, "ids": ["ca_04EZiCNZ", …] }
+{ "status": "AI 共创版·已按审定修订", "count": 3764, "ids": ["ca_04EZiCNZ", …] }
 
 // 单条：不在索引里的不要取
 GET https://k12.chaoneng.net/apps/data/probes/ca_5ZxWWVJ8.json
 { "id": "ca_5ZxWWVJ8", "probes": ["…", "…", "…"],
-  "ifStuck": "先退回到……", "status": "MiMo 草稿·待审" }</code></pre></div>
+  "ifStuck": "先退回到……", "status": "AI 共创版·已按审定修订" }</code></pre></div>
         </div>
       </section>
 
@@ -179,7 +179,7 @@ GET https://k12.chaoneng.net/apps/data/probes/ca_5ZxWWVJ8.json
           <ul class="oka-pick cp-results oka-hidden" id="hits" aria-label="搜索结果"></ul>
           <div class="oka-chips" style="margin-top:12px" id="examples">
             <button class="oka-chip" type="button" data-id="ca_juXGkySv">平行四边形的面积</button>
-            <button class="oka-chip" type="button" data-id="ca_5ZxWWVJ8">三角形三边关系 · 有追问草稿</button>
+            <button class="oka-chip" type="button" data-id="ca_5ZxWWVJ8">三角形三边关系 · 有追问</button>
             <button class="oka-chip" type="button" data-id="ca_yZQfkeWm">评价文中人物</button>
           </div>
         </div>

@@ -17,6 +17,7 @@ cd "$ROOT"
 echo "── 1. 检查并生成"
 python3 tools/atlas/check_atlas.py | tail -1
 python3 tools/atlas/build_api.py
+python3 tools/atlas/check_public.py build/atlas-api   # 公开产物里不许有草稿、待审内容
 N=$(find build/atlas-api -type f | wc -l | tr -d ' ')
 
 echo "── 2. 上传（$N 个文件）"

@@ -24,6 +24,7 @@ cd "$ROOT"
 
 echo "── 1. 打包"
 python3 tools/atlas/build_apps.py "$@"
+python3 tools/atlas/check_public.py build/atlas-apps   # 公开产物里不许有草稿、待审内容
 OUT=build/atlas-apps/apps
 N=$(find "$OUT" -type f | wc -l | tr -d ' ')
 INFRA=build/atlas-apps/infra

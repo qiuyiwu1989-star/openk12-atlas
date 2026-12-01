@@ -1,5 +1,5 @@
 /* 学伴接入说明 · 演示：你扮演孩子，学伴沿「必须先会」往回找，每一步用能力点自带的提问；
- * 有追问草稿（/apps/data/probes/）的能力点可以再追问一句，标「草稿·待审」；没有就退回 assess.prompt。
+ * 有追问（/apps/data/probes/，只含审定过的）的能力点可以再追问一句；没有就退回 assess.prompt。
  * 只读公开数据，不保存任何输入。 */
 (function () {
   'use strict';
@@ -42,7 +42,7 @@
     $('#probe-count').textContent = ix && ix.count ? '现有 ' + ix.count + ' 条，持续增加中' : '还在生成中';
     if (ix && ix.ids && ix.ids.indexOf('ca_5ZxWWVJ8') < 0) {
       var c = $('#examples [data-id="ca_5ZxWWVJ8"]');
-      if (c && ix.ids.length) { c.dataset.id = ix.ids[0]; c.textContent = '有追问草稿的例子'; } else if (c) c.remove();
+      if (c && ix.ids.length) { c.dataset.id = ix.ids[0]; c.textContent = '有追问的例子'; } else if (c) c.remove();
     }
     if (!ix) { var c2 = $('#examples [data-id="ca_5ZxWWVJ8"]'); if (c2) c2.remove(); }
   });
@@ -77,10 +77,10 @@
       '<h4 class="oka-sub">正在问的这一条</h4><p style="margin:0 0 4px"><a href="' + OK.atlasUrl(c.id) + '" target="_blank" rel="noopener">' + esc(c.statement) + '</a></p>' +
       '<p class="oka-small oka-muted" style="margin:0;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center">' + OK.capMeta(c) + (cur.link ? OK.strengthTag(cur.link) : '') + '</p>' +
       '<h4 class="oka-sub">答成这样就算会 <small>assess.evidence</small></h4>' + OK.renderList(ev, 'ok', '还在建设中，可以请老师判断。') +
-      '<h4 class="oka-sub">追问库 ' + (pr ? '<span class="oka-tag oka-tag--ai">' + esc(pr.status || '草稿·待审') + '</span>' : '') + '</h4>' +
+      '<h4 class="oka-sub">追问库 ' + (pr ? '<span class="oka-tag oka-tag--ai">' + esc(pr.status || 'AI 共创版') + '</span>' : '') + '</h4>' +
       (pr ? '<ol class="cp-probe">' + pr.probes.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>' +
         (pr.ifStuck ? '<div class="cp-stuck"><b>卡住时：</b>' + esc(pr.ifStuck) + '</div>' : '')
-        : '<p class="oka-small oka-muted" style="margin:0">这一条还没有追问草稿（还在持续生成）。学伴先用 <code>assess.prompt</code> 和上面「答成这样就算会」来问。</p>');
+        : '<p class="oka-small oka-muted" style="margin:0">这一条还没有追问。学伴先用 <code>assess.prompt</code> 和上面「答成这样就算会」来问。</p>');
   }
   function push(id, link) {
     var my = run;
@@ -106,7 +106,7 @@
     if (!cur || done) return;
     if (act === 'probe') {
       var p = cur.probes.probes[cur.pi++];
-      msg('bot', esc(p) + '<span class="oka-chat__sub"><span class="oka-tag oka-tag--ai">追问 · 草稿待审</span></span>', '学伴');
+      msg('bot', esc(p) + '<span class="oka-chat__sub"><span class="oka-tag oka-tag--ai">追问 · AI 共创版</span></span>', '学伴');
       buttons(); return;
     }
     if (act === 'yes') {
