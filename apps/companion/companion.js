@@ -1,172 +1,121 @@
-/* 学伴接入说明 · 演示：你扮演孩子，学伴沿「必须先会」往回找，每一步用能力点自带的提问；
- * 有追问草稿（/apps/data/probes/）的能力点可以再追问一句，标「草稿·待审」；没有就退回 assess.prompt。
- * 只读公开数据，不保存任何输入。 */
 (function () {
   'use strict';
-  var $ = OK.$, $$ = OK.$$, esc = OK.esc;
-  var MAX_DEPTH = 3;
-  var rootId = 'ca_juXGkySv', path = [], visited = {}, done = false, busy = false, run = 0;
-  var chat = $('#chat'), reply = $('#reply'), side = $('#side');
+  const { $, $$, esc } = OK;
+  const practice = $('#practice'), trail = $('#trail'), query = $('#q'), hits = $('#hits');
+  const results = { correct: '这道题答对了', practice: '可以再练', skipped: '已跳过无题的一步' };
+  const reasons = {
+    correct: '这道题答对了。你可以从这里开始，往回试一试刚才的步骤。',
+    noMapping: '这个选项还没有标出对应的前置能力点。可以用下面的追问再练一次。',
+    noQuestion: '这一步暂时没有选择题，也没有更早的前置标注。可以从下面的追问开始。',
+    missing: '这一步的能力档案暂时找不到。可以换个起点，或回顾已走过的步骤。',
+    cycle: '接下来的步骤和前面重复了。可以按走过的顺序回顾一次。',
+    limit: '这次已经看了六个能力点。先练习下面这几步吧。'
+  };
+  let rootId, walk, view, retry, searchRun = 0, timer;
 
-  function name() { return $('#name').value.trim() || '你'; }
-
-  // ---------- 文档部分：标签页、复制代码、目录高亮 ----------
-  var tabs = $$('[role="tab"]');
-  function selectTab(t) {
-    tabs.forEach(function (x) {
-      var on = x === t;
-      x.setAttribute('aria-selected', String(on)); x.tabIndex = on ? 0 : -1;
-      document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
-    });
+  function capLink(step) {
+    return '<a href="' + OK.atlasUrl(step.id) + '">' + esc(step.statement) + '</a>';
   }
-  tabs.forEach(function (t, i) {
-    t.addEventListener('click', function () { selectTab(t); });
-    t.addEventListener('keydown', function (e) {
-      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-      var n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]; selectTab(n); n.focus();
-    });
-  });
-  document.addEventListener('click', function (e) {
-    var b = e.target.closest('[data-copy-pre]'); if (!b) return;
-    var code = b.parentNode.querySelector('pre').innerText;
-    OK.toast && window.OKA && OKA.copy(code).then(function () { b.textContent = '已复制'; OK.toast('已复制代码'); setTimeout(function () { b.textContent = '复制'; }, 1500); });
-  });
-  if ('IntersectionObserver' in window) {
-    var links = $$('#toc a'), secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (en) { if (en.isIntersecting) links.forEach(function (a, i) { a.classList.toggle('is-on', secs[i] === en.target); }); });
-    }, { rootMargin: '-20% 0px -70% 0px' });
-    secs.forEach(function (s) { if (s) io.observe(s); });
+  function showTrail(steps) {
+    trail.innerHTML = steps.length ? '<ol class="cp-list">' + steps.map(step =>
+      '<li>' + capLink(step) + '<div class="oka-small oka-muted">' + esc(results[step.result] || '正在作答') + '</div></li>'
+    ).join('') + '</ol>' : '<p class="oka-muted">选择一个能力点开始练习。</p>';
   }
-  OK.data('probes').then(function (ix) {
-    $('#probe-count').textContent = ix && ix.count ? '现有 ' + ix.count + ' 条，持续增加中' : '还在生成中';
-    if (ix && ix.ids && ix.ids.indexOf('ca_5ZxWWVJ8') < 0) {
-      var c = $('#examples [data-id="ca_5ZxWWVJ8"]');
-      if (c && ix.ids.length) { c.dataset.id = ix.ids[0]; c.textContent = '有追问草稿的例子'; } else if (c) c.remove();
-    }
-    if (!ix) { var c2 = $('#examples [data-id="ca_5ZxWWVJ8"]'); if (c2) c2.remove(); }
-  });
-
-  // ---------- 演示 ----------
-  function msg(kind, html, who) {
-    chat.insertAdjacentHTML('beforeend', '<div class="oka-chat__msg oka-chat__msg--' + kind + '">' + (who ? '<span class="oka-chat__who">' + esc(who) + '</span>' : '') + html + '</div>');
-    chat.scrollTop = chat.scrollHeight;
-  }
-  function askText(c) {
-    var p = OK.prompt(c, name());
-    return p || ('（这一条还没有现成的提问，学伴改用课标的话来问）' + name() + '能做到这件事吗：' + c.statement + '？');
-  }
-  function buttons() {
-    if (done) {
-      reply.innerHTML = '<button class="oka-btn" type="button" data-act="restart">再来一次</button>';
+  function render(next) {
+    view = next;
+    if (next.type === 'question') {
+      const last = next.trail.slice(-1)[0];
+      practice.innerHTML = '<span class="oka-tag">第 ' + next.step + ' 步</span>' +
+        (last ? '<p class="cp-hint">' + (last.result === 'skipped' ? '前面有暂时缺题的一步，我们来试试这道。' :
+          '我们先来试试前面的一步。' + esc(last.why)) + '</p>' : '') +
+        '<h2 class="cp-stem" tabindex="-1">' + esc(next.stem) + '</h2><div class="cp-options">' +
+        Object.entries(next.options).sort(([a], [b]) => a.localeCompare(b)).map(([letter, text]) =>
+          '<button type="button" class="cp-option" data-option="' + esc(letter) + '"><b>' +
+          esc(letter) + '</b><span>' + esc(text) + '</span></button>').join('') + '</div>';
+      showTrail(next.trail.concat(next));
       return;
     }
-    var cur = path[path.length - 1], hasProbe = cur && cur.probes && cur.pi < cur.probes.probes.length;
-    reply.innerHTML = (hasProbe ? '<button class="oka-btn oka-btn--ghost" type="button" data-act="probe">再追问一句</button>' : '') +
-      '<button class="oka-btn" type="button" data-act="no">答不上</button><button class="oka-btn oka-btn--primary" type="button" data-act="yes">答得上</button>';
+    practice.innerHTML = '<h2 class="oka-panel__title" tabindex="-1">你的练习路线</h2><p>' + esc(reasons[next.reason]) + '</p>' +
+      '<ol class="cp-list cp-steps">' + next.steps.map(step =>
+        '<li><b>' + capLink(step) + '</b><p class="oka-small oka-muted">' + esc(results[step.result]) + '</p>' +
+        (step.why ? '<p>' + esc(step.why) + '</p>' : '') +
+        (step.probes.length ? '<h3 class="oka-sub">想一想</h3>' + OK.renderList(step.probes) : '<p>这一步的追问还在准备中。</p>') +
+        '<p class="cp-hint"><b>卡住时</b>　' + esc(step.ifStuck) + '</p></li>').join('') +
+      '</ol><button class="oka-btn" type="button" data-restart>从头再练</button>';
+    showTrail(next.steps.slice().reverse());
   }
-  function renderSide() {
-    var cur = path[path.length - 1];
-    if (!cur) { side.innerHTML = OK.loading(); return; }
-    var c = cur.cap, ev = OK.evidence(c), pr = cur.probes;
-    var labels = path.map(function (n, i) { return i === 0 ? '卡住的' : '往回 ' + i + ' 层'; });
-    side.innerHTML = '<h3 class="oka-panel__title">往回找的路径</h3><ol class="cp-path">' + path.map(function (n, i) {
-      var st = n.state === 'ok' ? 'is-ok' : n.state === 'no' ? 'is-no' : 'is-now';
-      return '<li class="' + st + '"><b>' + labels[i] + '</b><span>' + esc(n.cap.statement) + '</span><em>' + (n.state === 'ok' ? '答得上' : n.state === 'no' ? '答不上' : '正在问') + '</em></li>';
-    }).join('') + '</ol>' +
-      '<h4 class="oka-sub">正在问的这一条</h4><p style="margin:0 0 4px"><a href="' + OK.atlasUrl(c.id) + '" target="_blank" rel="noopener">' + esc(c.statement) + '</a></p>' +
-      '<p class="oka-small oka-muted" style="margin:0;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center">' + OK.capMeta(c) + (cur.link ? OK.strengthTag(cur.link) : '') + '</p>' +
-      '<h4 class="oka-sub">答成这样就算会 <small>assess.evidence</small></h4>' + OK.renderList(ev, 'ok', '还在建设中，可以请老师判断。') +
-      '<h4 class="oka-sub">追问库 ' + (pr ? '<span class="oka-tag oka-tag--ai">' + esc(pr.status || '草稿·待审') + '</span>' : '') + '</h4>' +
-      (pr ? '<ol class="cp-probe">' + pr.probes.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>' +
-        (pr.ifStuck ? '<div class="cp-stuck"><b>卡住时：</b>' + esc(pr.ifStuck) + '</div>' : '')
-        : '<p class="oka-small oka-muted" style="margin:0">这一条还没有追问草稿（还在持续生成）。学伴先用 <code>assess.prompt</code> 和上面「答成这样就算会」来问。</p>');
+  async function update(instance, action, focus) {
+    practice.setAttribute('aria-busy', 'true');
+    practice.innerHTML = OK.loading('正在读题…');
+    try {
+      const next = await action();
+      if (walk !== instance) return;
+      render(next);
+      if (focus) practice.querySelector('h2').focus({ preventScroll: false });
+    } catch (error) {
+      if (walk !== instance) return;
+      retry = () => update(instance, action, true);
+      practice.innerHTML = '<p>这一步没有读取成功。请检查网络后再试。</p>' +
+        '<button class="oka-btn" type="button" data-retry>重新读取</button>';
+    } finally {
+      if (walk === instance) practice.setAttribute('aria-busy', 'false');
+    }
   }
-  function push(id, link) {
-    var my = run;
-    busy = true; reply.innerHTML = '<span class="oka-loading" style="padding:4px"><span class="oka-spinner"></span>学伴在查图谱…</span>';
-    return Promise.all([OK.cap(id), OK.probes(id)]).then(function (r) {
-      if (my !== run) return;
-      var c = r[0], node = { cap: c, link: link, state: 'now', probes: r[1], pi: 0 };
-      visited[id] = 1; path.push(node);
-      var lead = '';
-      if (link) lead = '<span class="oka-small" style="display:block;margin-bottom:6px;color:var(--oka-text-2)">没关系，我们先看看前面一步。' + (link.reason ? esc(link.reason.replace(/[。；;，,.\s]+$/, '')) + '。' : '') + '</span>';
-      msg('bot', lead + esc(askText(c)) + '<span class="oka-chat__sub">对应：' + esc(c.statement) + '</span>', '学伴');
-      busy = false; renderSide(); buttons();
-    }, function () {
-      if (my !== run) return;
-      busy = false; msg('sys', '读取失败，请稍后再试'); done = true; buttons();
+  function start(id, focus) {
+    rootId = id;
+    const instance = AtlasCompanion.createWalk(async key => {
+      const res = await fetch('/api/v1/capabilities/' + encodeURIComponent(key) + '.json', { credentials: 'omit' });
+      if (res.status === 404) return null;
+      if (!res.ok) throw new Error('无法读题');
+      return res.json();
     });
+    walk = instance;
+    showTrail([]);
+    $$('#examples [data-id]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.id === id)));
+    return update(instance, () => instance.start({ id }), focus);
   }
-  function finish(html) { done = true; msg('bot', html, '学伴 → 老师'); renderSide(); buttons(); }
-  function onAct(act) {
-    if (busy) return;
-    var cur = path[path.length - 1];
-    if (act === 'restart') { start(rootId); return; }
-    if (!cur || done) return;
-    if (act === 'probe') {
-      var p = cur.probes.probes[cur.pi++];
-      msg('bot', esc(p) + '<span class="oka-chat__sub"><span class="oka-tag oka-tag--ai">追问 · 草稿待审</span></span>', '学伴');
-      buttons(); return;
+  practice.addEventListener('click', function (event) {
+    const button = event.target.closest('button');
+    if (!button || practice.getAttribute('aria-busy') === 'true') return;
+    if (button.hasAttribute('data-restart')) return start(rootId, true);
+    if (button.hasAttribute('data-retry')) return retry();
+    if (button.dataset.option) {
+      const input = { id: view.id, option: button.dataset.option };
+      const instance = walk;
+      update(instance, () => instance.answer(input), true);
     }
-    if (act === 'yes') {
-      msg('kid', '答得上', name());
-      cur.state = 'ok';
-      if (path.length === 1) {
-        finish('答得不错，回到原来的题继续做。<span class="oka-chat__sub">记录：在「' + esc(cur.cap.statement) + '」上没有卡住，不需要往回补。</span>');
-      } else {
-        var up = path[path.length - 2];
-        finish('找到分界了：会「' + esc(cur.cap.statement) + '」，还没做到「' + esc(up.cap.statement) + '」。我们就从这一步开始练，练会了再回到原来的题。' +
-          '<span class="oka-chat__sub">交给老师的记录：卡在往回第 ' + (path.length - 2) + ' 层，建议从「' + esc(up.cap.statement) + '」练起。是否补、怎么补，由老师决定。</span>');
+  });
+  query.addEventListener('input', () => {
+    const key = ++searchRun, value = query.value.trim();
+    clearTimeout(timer);
+    hits.hidden = true;
+    if (!value) return;
+    timer = setTimeout(async () => {
+      try {
+        const data = await OK.search(value, null, 30);
+        if (key !== searchRun) return;
+        hits.innerHTML = data.hits.map(cap => '<li><button type="button" class="oka-pick__item" data-id="' +
+          esc(cap.id) + '">' + esc(cap.statement) + '<span class="oka-pick__meta">' + OK.capMeta(cap) + '</span></button></li>'
+        ).join('') || '<li>没有找到，可以换个关键词。</li>';
+      } catch (error) {
+        if (key !== searchRun) return;
+        hits.innerHTML = '<li>搜索暂时不可用，可以用下方的例题开始。</li>';
       }
-      return;
-    }
-    if (act === 'no') {
-      msg('kid', '答不上', name());
-      cur.state = 'no';
-      var pre = OK.sortPre(cur.cap.prerequisites).filter(function (x) { return !visited[x.id]; });
-      if (path.length > MAX_DEPTH || !pre.length) {
-        finish((pre.length ? '已经往回找了 ' + MAX_DEPTH + ' 层，' : '图谱里没有再往回的前置了，') + '学伴先停在这里，请老师来判断从哪里补。' +
-          '<span class="oka-chat__sub">交给老师的记录：从「' + esc(path[0].cap.statement) + '」往回 ' + (path.length - 1) + ' 层都还答不上。</span>');
-        return;
-      }
-      renderSide();
-      push(pre[0].id, pre[0]);
-    }
-  }
-  reply.addEventListener('click', function (e) { var b = e.target.closest('[data-act]'); if (b) onAct(b.dataset.act); });
-
-  function start(id) {
-    rootId = id; run++; path = []; visited = {}; done = false; busy = false;
-    chat.innerHTML = ''; renderSide();
-    msg('sys', '演示开始 · 你扮演孩子');
-    push(id, null);
-  }
-
-  // 选能力点
-  var timer = null, hits = $('#hits');
-  function search() {
-    var text = $('#q').value.trim();
-    if (!text) { hits.classList.add('oka-hidden'); hits.innerHTML = ''; return; }
-    OK.search(text, null, 30).then(function (r) {
-      hits.classList.remove('oka-hidden');
-      hits.innerHTML = r.hits.map(function (x) {
-        return '<li><button class="oka-pick__item" type="button" data-id="' + esc(x.id) + '">' + esc(x.statement) + '<span class="oka-pick__meta">' + OK.capMeta(x) + '</span></button></li>';
-      }).join('') || '<li><p class="oka-muted" style="padding:14px 16px;margin:0">没有找到，换个关键词。</p></li>';
-    });
-  }
-  $('#q').addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(search, 150); });
-  function pick(id) {
-    hits.classList.add('oka-hidden'); $('#q').value = '';
-    $$('#examples [data-id]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.id === id)); });
-    start(id);
-    if (window.innerWidth < 900) $('.cp-demo').scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }
-  hits.addEventListener('click', function (e) { var b = e.target.closest('[data-id]'); if (b) pick(b.dataset.id); });
-  $('#examples').addEventListener('click', function (e) { var b = e.target.closest('[data-id]'); if (b) pick(b.dataset.id); });
-  $('#name').addEventListener('change', function () { start(rootId); });
-
-  var h = decodeURIComponent(location.hash.slice(1)), qs = new URLSearchParams(location.search).get('id');
-  start(OK.isId(qs) ? qs : OK.isId(h) ? h : rootId);
-  $$('#examples [data-id]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.id === rootId)); });
-})();
+      hits.hidden = false;
+    }, 160);
+  });
+  $('.cp-pick').addEventListener('click', event => {
+    const choice = event.target.closest('button[data-id]');
+    if (!choice) return;
+    ++searchRun;
+    hits.hidden = true;
+    query.value = '';
+    start(choice.dataset.id, true);
+  });
+  $('[data-copy-pre]').addEventListener('click', e => {
+    const btn = e.currentTarget;
+    OKA.copy(btn.parentElement.querySelector('pre').textContent).then(() => OK.toast('已复制代码'));
+  });
+  const id = new URLSearchParams(location.search).get('id') || location.hash.slice(1);
+  start(OK.isId(id) ? id : $('#examples button').dataset.id, false);
+}());

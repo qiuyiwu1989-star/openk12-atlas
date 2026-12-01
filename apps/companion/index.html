@@ -4,201 +4,81 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>学伴接入说明 · 中国 K12 素养图谱</title>
-<meta name="description" content="给 AI 学伴的接入文档：接口、提问库、往回找。孩子卡住时，沿着「必须先会」往回找，用能力点自带的提问和孩子对话。附可交互演示。">
+<title>学伴 · 往回找｜中国 K12 素养图谱</title>
+<meta name="description" content="从一道课堂小题开始，沿着所选选项找到可以先练的一步。">
 <!--#oka-icon-->
 <link rel="stylesheet" href="/assets/oka/oka.css?v=__OKA_V__">
 <link rel="stylesheet" href="/apps/assets/apps.css?v=__V__">
 <style>
-.cp { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 48px; align-items: start; }
-.cp-toc { position: sticky; top: calc(var(--oka-header-h) + 24px); font-size: var(--oka-fs-sm); }
-.cp-toc a { display: block; padding: 6px 12px; color: var(--oka-text-2); border-radius: var(--oka-r-sm); border-left: 2px solid transparent; }
-.cp-toc a:hover { background: var(--oka-surface-2); text-decoration: none; }
-.cp-toc a.is-on { color: var(--oka-primary); border-left-color: var(--oka-primary); background: var(--oka-primary-soft); font-weight: 600; }
-@media (max-width: 960px) { .cp { grid-template-columns: minmax(0, 1fr); gap: 0; } .cp-toc { display: none; } }
-.cp-sec { padding: 0 0 var(--oka-sp-12); }
-.cp-sec + .cp-sec { padding-top: var(--oka-sp-10); border-top: 1px solid var(--oka-border); }
-.cp-sec > h2 { margin: 0 0 6px; font-size: var(--oka-fs-2xl); }
-.cp-sec > .cp-lead { margin: 0 0 var(--oka-sp-5); color: var(--oka-text-2); max-width: 44em; }
-.cp-three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; list-style: none; margin: 0; padding: 0; counter-reset: t; }
-.cp-three li { padding: 16px; background: var(--oka-surface); border: 1px solid var(--oka-border); border-radius: var(--oka-r-md); font-size: var(--oka-fs-md); color: var(--oka-text-2); line-height: 1.7; }
-.cp-three b { display: block; color: var(--oka-text); font-size: var(--oka-fs-base); margin-bottom: 4px; }
-.cp-three b::before { counter-increment: t; content: counter(t); display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; margin-right: 8px; border-radius: 50%; background: var(--oka-primary-soft); color: var(--oka-primary); font-size: var(--oka-fs-sm); }
-@media (max-width: 700px) { .cp-three { grid-template-columns: 1fr; } }
-.cp-rules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: var(--oka-sp-5); }
-.cp-rules div { padding: 14px 16px; border-radius: var(--oka-r-md); background: var(--oka-surface-2); font-size: var(--oka-fs-md); color: var(--oka-text-2); line-height: 1.7; }
-.cp-rules b { display: block; color: var(--oka-text); }
-@media (max-width: 700px) { .cp-rules { grid-template-columns: 1fr; } }
-.cp-chain { display: flex; align-items: stretch; gap: 0; margin: var(--oka-sp-5) 0; overflow-x: auto; padding-bottom: 4px; }
-.cp-chain div { flex: 1 0 150px; padding: 12px 14px; background: var(--oka-surface); border: 1px solid var(--oka-border); border-radius: var(--oka-r-md); font-size: var(--oka-fs-sm); line-height: 1.6; color: var(--oka-text-2); }
-.cp-chain div b { display: block; color: var(--oka-text); font-size: var(--oka-fs-md); }
-.cp-chain div.is-key { border-color: var(--oka-primary); box-shadow: inset 0 0 0 1px var(--oka-primary); }
-.cp-chain i { flex: none; align-self: center; padding: 0 8px; color: var(--oka-text-3); font-style: normal; }
-.cp-demo { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 16px; align-items: start; margin-top: var(--oka-sp-4); }
-@media (max-width: 900px) { .cp-demo { grid-template-columns: 1fr; } }
-.cp-chatbox { background: var(--oka-surface-2); border: 1px solid var(--oka-border); border-radius: var(--oka-r-lg); padding: 18px; min-height: 360px; display: flex; flex-direction: column; gap: 14px; }
-.cp-chatbox .oka-chat { flex: 1; max-height: 560px; overflow: auto; padding-right: 2px; scroll-behavior: smooth; }
-.cp-reply { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; padding-top: 12px; border-top: 1px solid var(--oka-border); }
-@media (max-width: 480px) { .cp-reply .oka-btn { flex: 1 1 40%; } .cp-chatbox { padding: 12px; } }
-.cp-path { list-style: none; margin: 0 0 14px; padding: 0; display: flex; flex-direction: column-reverse; gap: 6px; }
-.cp-path li { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border-radius: var(--oka-r-sm); font-size: var(--oka-fs-sm); line-height: 1.55; background: var(--oka-surface-2); }
-.cp-path li b { flex: none; font-size: var(--oka-fs-xs); color: var(--oka-text-3); width: 52px; padding-top: 1px; }
-.cp-path li.is-now { background: var(--oka-primary-soft); }
-.cp-path li.is-ok { background: var(--oka-ok-soft); }
-.cp-path li em { font-style: normal; margin-left: auto; flex: none; font-size: var(--oka-fs-xs); font-weight: 600; }
-.cp-path li.is-ok em { color: var(--oka-ok); } .cp-path li.is-no em { color: var(--oka-warn); } .cp-path li.is-now em { color: var(--oka-primary); }
-.cp-probe { margin: 0; padding-left: 1.3em; }
-.cp-probe li { margin: 6px 0; line-height: 1.7; font-size: var(--oka-fs-md); }
-.cp-stuck { margin-top: 10px; padding: 10px 12px; border-radius: var(--oka-r-sm); background: var(--oka-warn-soft); font-size: var(--oka-fs-sm); line-height: 1.7; }
-.cp-results { max-height: 260px; margin-top: 10px; }
+.cp-main { max-width: 1060px; }
+.cp-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(250px,.38fr); align-items: start; gap: var(--oka-sp-5); }
+.cp-grid .oka-panel { margin: 0; }
+.cp-stem { font-size: var(--oka-fs-xl); line-height: 1.55; margin: 12px 0 18px; white-space: pre-line; }
+.cp-options { display: grid; gap: 8px; }
+.cp-option { display:flex; cursor:pointer; font:inherit; line-height:1.65; text-align:left; padding:10px 14px; border:1px solid var(--oka-border); border-radius:var(--oka-r-md); background:var(--oka-surface); color:var(--oka-text); gap:12px; align-items:baseline; }
+.cp-option:hover,.cp-option:focus-visible { border-color:var(--oka-primary); background:var(--oka-primary-soft); }
+.cp-option b { color:var(--oka-primary); }
+.oka-panel.cp-pick { margin-bottom:var(--oka-sp-5); }
+.cp-pick .oka-chips { margin-top:12px; }
+.cp-pick ul { max-height:240px; }
+.cp-list { margin:0; padding-left:1.6em; }
+.cp-list li { padding:5px 0; }
+.cp-steps > li + li { border-top:1px solid var(--oka-border); margin-top:16px; padding-top:16px; }
+.cp-hint { padding:10px 12px; background:var(--oka-surface-2); border-radius:var(--oka-r-sm); }
+.cp-doc { margin-top:var(--oka-sp-8); }
+.cp-doc summary { cursor:pointer; font-size:var(--oka-fs-lg); font-weight:600; }
+.cp-doc pre { overflow-x:auto; white-space:pre; }
+.cp-grid,.cp-doc,.cp-option,.cp-list { overflow-wrap:anywhere; }
+@media (max-width:760px) { .cp-grid { grid-template-columns: minmax(0,1fr); } }
 </style>
 </head>
 <body>
 <a class="oka-skip" href="#main">跳到正文</a>
 <!--#oka-header-->
-
-<main id="main" class="oka-main">
-<div class="oka-container">
-  <ol class="oka-breadcrumb"><li><a href="/">首页</a></li><li><a href="/apps/">应用</a></li><li aria-current="page">学伴接入说明</li></ol>
-  <div class="oka-pagehead">
-    <div class="oka-pagehead__tags"><span class="oka-tag oka-tag--ai">AI 共创版</span><span class="oka-tag">只读接口 · 免密钥</span></div>
-    <h1 class="oka-h1">学伴接入说明</h1>
-    <p class="oka-lede">写给「超能同学」这类 AI 学伴的开发者。孩子卡住时，学伴不急着给答案：沿图谱往回找到「会」和「不会」的分界，再从那里一步步往前练。</p>
+<main id="main" class="oka-main"><div class="oka-container cp-main">
+  <ol class="oka-breadcrumb"><li><a href="/">首页</a></li><li><a href="/apps/">应用</a></li><li aria-current="page">学伴</li></ol>
+  <header class="oka-pagehead">
+    <h1 class="oka-h1">学伴 · 往回找</h1>
+    <p class="oka-lede">先试一道小题。遇到卡住的地方，我们就回到前面试一试，再沿着练习路线走回来。</p>
+  </header>
+  <section class="oka-panel cp-pick" aria-label="选择练习起点">
+    <label class="oka-field"><span class="oka-field__label">你想练哪一步？</span><input id="q" class="oka-input" type="search" placeholder="搜一个知识点，如「三角形」" autocomplete="off"></label>
+    <ul id="hits" class="oka-pick" aria-label="搜索结果" hidden></ul>
+    <div class="oka-chips" id="examples"><button class="oka-chip" type="button" data-id="ca_cXxQKniy">数学 · 比例尺</button> <button class="oka-chip" type="button" data-id="ca_TSILelvD">语文 · 理解文学作品</button> <button class="oka-chip" type="button" data-id="ca_Cyr2GPAb">科学 · 月球表面</button></div>
+  </section>
+  <div class="cp-grid" id="demo">
+    <section class="oka-panel" id="practice" aria-label="课堂诊断" aria-live="polite" aria-busy="true"></section>
+    <aside class="oka-panel"><h2 class="oka-panel__title">这次走过的路</h2><div id="trail"></div><p class="oka-small oka-muted">最多往回看六个能力点。你的选项只在当前页面使用，刷新后重新开始。</p></aside>
   </div>
-
-  <div class="cp">
-    <nav class="cp-toc" aria-label="本页目录" id="toc">
-      <a href="#start">三步接入</a><a href="#api">接口</a><a href="#probes">提问库</a><a href="#walk">往回找</a><a href="#demo">试一试</a>
-    </nav>
-    <div>
-      <section class="cp-sec" id="start">
-        <h2>三步接入</h2>
-        <p class="cp-lead">不需要密钥，也不需要上传学生数据。</p>
-        <ol class="cp-three">
-          <li><b>定位</b>用孩子卡住的那道题的关键词搜，拿到能力点编号，形如 <code>ca_juXGkySv</code>。</li>
-          <li><b>往回找</b>读这一条的 <code>prerequisites</code>，先问「必须先会」，答不上再往回一层。</li>
-          <li><b>提问</b>每一层都用能力点自带的提问问孩子，找到第一条答得上的，从它的下一层开始练。</li>
-        </ol>
-        <div class="cp-rules">
-          <div><b>只做建议和记录，判断留给老师</b>把「卡在哪一层、练了什么」交给老师；补不补、怎么补，由老师决定。参照 2025 年《中小学生成式人工智能使用指南》。</div>
-          <div><b>不给孩子贴标签</b>说「这一步还没做到」，不说「你基础差」。不排名，不和别的孩子比。</div>
-          <div><b>学生数据不回传图谱</b>接口是只读的公开数据。调用时不要带学生姓名、学号或作答内容。</div>
-          <div><b>标明来源</b>图谱是 AI 共创版，尚未经过教研审定。引用课标时用 <code>standard.text</code> 原文和页码。</div>
-        </div>
-      </section>
-
-      <section class="cp-sec" id="api">
-        <h2>接口</h2>
-        <p class="cp-lead">两种方式拿到同一份数据：静态 JSON 最简单，MCP 适合直接接进大模型。</p>
-        <div class="oka-tabs" role="tablist" aria-label="接口方式">
-          <button class="oka-tabs__btn" role="tab" aria-selected="true" aria-controls="tab-json" id="t-json" type="button">静态接口</button>
-          <button class="oka-tabs__btn" role="tab" aria-selected="false" aria-controls="tab-mcp" id="t-mcp" type="button" tabindex="-1">MCP 工具</button>
-        </div>
-        <div role="tabpanel" id="tab-json" aria-labelledby="t-json">
-          <p>地址 <code>https://k12.chaoneng.net/api/v1/</code>，允许跨域。全部能力点的编号和说法在 <code>search.json</code>，单个能力点在 <code>capabilities/&lt;编号&gt;.json</code>。</p>
-<div class="oka-codebox"><button class="oka-codebox__copy" type="button" data-copy-pre>复制</button><pre><code>const base = 'https://k12.chaoneng.net/api/v1';
-const cap = await (await fetch(`${base}/capabilities/ca_juXGkySv.json`)).json();
-
-// 先问「必须先会」，教材惯例（kind: convention）不是真依赖，放最后
-const w = p =&gt; (p.strength === 'hard' ? 0 : 2) + (p.kind === 'convention' ? 4 : 0);
-const pre = [...cap.prerequisites].sort((a, b) =&gt; w(a) - w(b));
-
-const ask = cap.assess.prompt.replaceAll('{{name}}', '你');
-// 答不上：对 pre[0].id 再取一次，就是往回第二层</code></pre></div>
-        </div>
-        <div role="tabpanel" id="tab-mcp" aria-labelledby="t-mcp" hidden>
-          <p>地址 <code>https://k12.chaoneng.net/mcp</code>，6 个只读工具：<code>list_subjects</code>、<code>search_capabilities</code>、<code>list_capabilities</code>、<code>get_capability</code>、<code>get_prerequisites</code>、<code>get_standard_source</code>。<code>get_prerequisites</code> 一次最多取 3 层，分成必须先会、最好先会，每条附理由。</p>
-<div class="oka-codebox"><button class="oka-codebox__copy" type="button" data-copy-pre>复制</button><pre><code>curl -s https://k12.chaoneng.net/mcp \
-  -H 'content-type: application/json' \
-  -H 'accept: application/json, text/event-stream' \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call",
-       "params":{"name":"get_prerequisites",
-                 "arguments":{"id":"ca_juXGkySv","depth":2}}}'</code></pre></div>
-        </div>
-        <h3 class="oka-sub" style="margin-top:var(--oka-sp-6)">学伴要用的字段</h3>
-        <div class="oka-table-wrap"><table class="oka-table">
-          <thead><tr><th>字段</th><th>用来做什么</th></tr></thead>
-          <tbody>
-          <tr><td><code>statement</code></td><td>这一步要会什么（课标语言），可以说给孩子听</td></tr>
-          <tr><td><code>assess.prompt</code></td><td>直接问孩子的一句话，<code>{{name}}</code> 换成称呼</td></tr>
-          <tr><td><code>assess.evidence</code></td><td>答成什么样就算会，用来判断回答</td></tr>
-          <tr><td><code>prerequisites[].strength</code></td><td><code>hard</code> 必须先会，先问；<code>soft</code> 最好先会，后问</td></tr>
-          <tr><td><code>prerequisites[].reason</code></td><td>为什么要先会它，可以转述：「我们先看看……」</td></tr>
-          <tr><td><code>next</code></td><td>孩子会了以后往前走的方向</td></tr>
-          <tr><td><code>standard.text</code> / <code>page</code></td><td>课标原文和页码，给老师看的出处</td></tr>
-          </tbody>
-        </table></div>
-      </section>
-
-      <section class="cp-sec" id="probes">
-        <h2>提问库</h2>
-        <p class="cp-lead">两层：每个能力点都有一句现成的提问；一部分能力点还有三句追问和一句「卡住时」的提示。</p>
-        <div class="oka-panel">
-          <h3 class="oka-panel__title">能力点自带的提问 <span class="oka-tag oka-tag--ok">全部能力点</span></h3>
-          <p style="margin:0">在能力点接口的 <code>assess.prompt</code> 和 <code>assess.evidence</code> 里。先问 prompt，用 evidence 判断回答。</p>
-        </div>
-        <div class="oka-panel">
-          <h3 class="oka-panel__title">追问库 <span class="oka-tag oka-tag--ai">草稿·待审</span> <small id="probe-count"></small></h3>
-          <p style="margin:0 0 12px">每条三句追问，从具体到抽象，再加一句孩子卡住时退回哪一步的提示。由 MiMo 起草、还在持续生成，没有经过审定；没有追问的能力点，退回用 <code>assess.prompt</code>。</p>
-<div class="oka-codebox"><button class="oka-codebox__copy" type="button" data-copy-pre>复制</button><pre><code>// 索引：哪些能力点已有追问草稿
-GET https://k12.chaoneng.net/apps/data/probes.json
-{ "status": "MiMo 草稿·待审", "count": 300, "ids": ["ca_04EZiCNZ", …] }
-
-// 单条：不在索引里的不要取
-GET https://k12.chaoneng.net/apps/data/probes/ca_5ZxWWVJ8.json
-{ "id": "ca_5ZxWWVJ8", "probes": ["…", "…", "…"],
-  "ifStuck": "先退回到……", "status": "MiMo 草稿·待审" }</code></pre></div>
-        </div>
-      </section>
-
-      <section class="cp-sec" id="walk">
-        <h2>往回找</h2>
-        <p class="cp-lead">从卡住的那一条往回问，找到第一条答得上的。分界的下一层，就是该练的地方。</p>
-        <div class="cp-chain" aria-label="往回找的顺序示意">
-          <div><b>往回第 2 层</b>答得上 ✓</div><i>→</i>
-          <div class="is-key"><b>往回第 1 层</b>答不上，从这里练</div><i>→</i>
-          <div><b>卡住的这一条</b>答不上</div>
-        </div>
-        <ol class="oka-numbered">
-          <li>先问卡住的这一条。答得上，就继续原来的题。</li>
-          <li>答不上，按顺序问往回第 1 层，先问「必须先会」，教材惯例放最后。</li>
-          <li>还答不上，再往回一层。一般两三层就能找到分界。</li>
-          <li>从分界的下一层开始练，练会一层，回到上一层再问一次，直到回到卡住的那一条。</li>
-          <li>把「卡在哪一层、练了什么」记下来交给老师，不对孩子下结论。</li>
-        </ol>
-      </section>
-
-      <section class="cp-sec" id="demo">
-        <h2>试一试</h2>
-        <p class="cp-lead">你来扮演孩子：每一步点「答得上」或「答不上」，看学伴怎样往回找。演示只读公开数据，不保存任何输入。</p>
-        <div class="oka-panel">
-          <div class="oka-form-row">
-            <label class="oka-field oka-field--wide"><span class="oka-field__label">孩子卡在哪一条</span><input class="oka-input" id="q" type="search" placeholder="搜能力点，如：平行四边形、评价人物、分数" autocomplete="off"></label>
-            <label class="oka-field" style="flex:0 1 160px"><span class="oka-field__label">孩子的称呼</span><input class="oka-input" id="name" type="text" value="你" maxlength="10"></label>
-          </div>
-          <ul class="oka-pick cp-results oka-hidden" id="hits" aria-label="搜索结果"></ul>
-          <div class="oka-chips" style="margin-top:12px" id="examples">
-            <button class="oka-chip" type="button" data-id="ca_juXGkySv">平行四边形的面积</button>
-            <button class="oka-chip" type="button" data-id="ca_5ZxWWVJ8">三角形三边关系 · 有追问草稿</button>
-            <button class="oka-chip" type="button" data-id="ca_yZQfkeWm">评价文中人物</button>
-          </div>
-        </div>
-        <div class="cp-demo">
-          <div class="cp-chatbox">
-            <div class="oka-chat" id="chat" aria-live="polite"></div>
-            <div class="cp-reply" id="reply"></div>
-          </div>
-          <div class="oka-panel" id="side" style="margin:0"></div>
-        </div>
-      </section>
-    </div>
-  </div>
-</div>
-</main>
-
+  <details class="oka-panel cp-doc" id="api">
+    <summary>开发者接入说明</summary>
+    <p>下载<a href="./route.js" download>共用路线模块</a>。浏览器加载脚本后可用 <code>AtlasCompanion</code>，小程序可用 <code>require('./route.js')</code>。每次练习创建一个实例，由调用方按编号读取公开能力点。缺少文件返回 null，网络失败抛出错误。</p>
+    <div class="oka-codebox"><button type="button" class="oka-codebox__copy" data-copy-pre>复制</button><pre><code>const walk = AtlasCompanion.createWalk(async id =&gt; {
+  const r = await fetch('/api/v1/capabilities/' + encodeURIComponent(id) + '.json');
+  if (r.status === 404) return null;
+  if (!r.ok) throw Error('读取失败');
+  return r.json();
+});
+let view = await walk.start({id: 'ca_cXxQKniy'});
+// 显示 view.stem 和 view.options，并在用户选择后调用
+async function select(option) {
+  view = await walk.answer({id: view.id, option});
+  render(view); // question 展示下一题，route 展示练习路线
+}</code></pre></div>
+    <h3 class="oka-sub">本地 JSON 协议</h3>
+    <div class="oka-table-wrap"><table class="oka-table"><thead><tr><th>消息</th><th>字段与行为</th></tr></thead><tbody>
+      <tr><td>开始</td><td><code>{"id":"ca_cXxQKniy"}</code> 传入 start。每次从第一套已审定选择题开始，缺题时可用第二套。</td></tr>
+      <tr><td>选择</td><td><code>{"id":"ca_cXxQKniy","option":"B"}</code> 传入 answer。编号需与当前题相同，选项须在 options 中。网络错误可以原样重试。</td></tr>
+      <tr><td>下一题</td><td><code>type: "question"</code> 返回 id、statement、step、stem、options（选项字母到文字）、trail（已走过的能力点）。按错误选项的 distractors[option].prereq 找下一个能力点。</td></tr>
+      <tr><td>练习路线</td><td><code>type: "route"</code> 返回 reason 和逆序 steps，每步有 id、statement、result、why、probes、ifStuck。result 为 correct（本题答对）、practice（可再练）或 skipped（没有选择题）。</td></tr>
+    </tbody></table></div>
+    <p>reason 的取值为 correct（本题答对）、noMapping（选项无前置标注）、noQuestion（无题且无前置）、missing（档案缺失）、cycle（前置重复）或 limit（走满六步）。遇到无题节点，先沿可用的「必须先会」继续，教材惯例排在最后。路线包含跳过的节点，方便从头回看。</p>
+    <p>能力点接口的 companion 字段提供已审定的追问和提示，缺少时使用 assess.prompt。前置关系仍在持续复核；建议结合课堂观察选择练习。更多字段见<a href="/api/">接口文档</a>。AI 客户端也可通过<a href="/mcp">只读 MCP</a>取得图谱数据。引用原文时请注明能力点页面及课标页码。</p>
+  </details>
+</div></main>
 <!--#oka-footer-->
 <script src="/assets/oka/oka.js?v=__OKA_V__" defer></script>
 <script src="/apps/assets/atlas.js?v=__V__" defer></script>
+<script src="/apps/companion/route.js?v=__V__" defer></script>
 <script src="/apps/companion/companion.js?v=__V__" defer></script>
-</body>
-</html>
+</body></html>

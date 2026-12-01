@@ -8,7 +8,7 @@
   2. 打包三级量规 → apps/data/rubrics.json
      打包监测框架与映射 → apps/data/monitoring.json
      生成成长档案示例 → apps/data/portfolio.json
-     学伴追问库草稿 → apps/data/probes.json（索引）+ apps/data/probes/<编号>.json（每条一个文件）
+     已审定学伴追问 → apps/data/probes.json（索引）+ apps/data/probes/<编号>.json（每条一个文件）
   3. 写 apps/data/build.json，记下每份数据从哪来、有几条。
 
 量规、监测框架还在别的分支上生成。找数据的顺序：
@@ -318,7 +318,7 @@ def build_portfolio(caps, rels, warn):
     return P
 
 
-# ---------------------------------------------------------------- 学伴追问库（草稿）
+# ---------------------------------------------------------------- 学伴追问库（仅发布已审定内容）
 def main_checkout():
     """在 git worktree 里时，找到主仓库目录（未提交的草稿文件通常在那里）。"""
     try:
@@ -332,7 +332,7 @@ def main_checkout():
 def build_probes(arg, caps, warn):
     mc = main_checkout()
     cands = [arg, os.path.join(A, 'companion', 'probes.jsonl')] + ([os.path.join(mc, 'atlas', 'companion', 'probes.jsonl')] if mc else [])
-    # 草稿还在持续生成：指定了就用指定的，否则取行数最多（最新）的那份
+    # 指定了就用指定的，否则取行数最多的来源；只发布已审定的行。
     found = [c for c in cands if c and os.path.isfile(c)]
     if arg and arg in found:
         f = arg
@@ -341,6 +341,8 @@ def build_probes(arg, caps, warn):
     items = {}
     if f:
         for r in rows(f, warn):
+            if r.get('status') not in ('AI 共创版·已交叉审定', 'AI 共创版·已按审定修订'):
+                continue
             pr = [x.strip() for x in (r.get('probes') or []) if isinstance(x, str) and x.strip()]
             cid = r.get('id')
             if cid not in caps or caps[cid]['status']['deprecated'] or not pr:
@@ -349,7 +351,7 @@ def build_probes(arg, caps, warn):
             if isinstance(st, dict):  # 草稿里偶尔写成 {"tip": "…"}
                 st = next((v for v in st.values() if isinstance(v, str)), '')
             items[cid] = {'id': cid, 'probes': pr[:3], 'ifStuck': st.strip() if isinstance(st, str) else '',
-                          'status': r.get('status') or '草稿·待审'}
+                          'status': r['status']}
     else:
         warn.append('追问库：没有找到 probes.jsonl，学伴演示只用能力点自带的提问')
     status = collections.Counter(v['status'] for v in items.values()).most_common(1)
@@ -423,7 +425,7 @@ def main():
         with open(os.path.join(pd, cid + '.json'), 'w', encoding='utf-8') as fh:
             json.dump(v, fh, ensure_ascii=False, separators=(',', ':'))
     data['probes'] = {'status': pro['status'], 'count': pro['count'], 'ids': sorted(pro['items']),
-                      'note': 'MiMo 起草的学伴追问库草稿，还在持续生成，未经审定。单条在 probes/<编号>.json。'}
+                      'note': '已审定的学伴追问。单条在 probes/<编号>.json。'}
     for k, v in data.items():
         with open(os.path.join(dd, k + '.json'), 'w', encoding='utf-8') as fh:
             json.dump(v, fh, ensure_ascii=False, separators=(',', ':'))
@@ -440,7 +442,7 @@ def main():
     print('  量规 %d 条（来源 %s）' % (rub['count'], rub['source'] or '无，页面显示建设中'))
     print('  监测 %s：%d 个框架、%d 个维度、%d 个能力点' % (mon['source'], info['monitoring']['frameworks'],
                                                    info['monitoring']['items'], info['monitoring']['capabilities']))
-    print('  追问库草稿 %d 条（来源 %s）· 设计系统 oka v=%s' % (pro['count'], pro['source'] or '无，页面降级', oka_v))
+    print('  已审定追问 %d 条（来源 %s）· 设计系统 oka v=%s' % (pro['count'], pro['source'] or '无，页面降级', oka_v))
     for w in warn:
         print('  ! ' + w)
 
