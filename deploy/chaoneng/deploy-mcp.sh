@@ -61,7 +61,7 @@ NG_SNIP=/etc/nginx/snippets/k12-chaoneng-mcp.conf
 API_INDEX=/var/www/k12-atlas/api/index.html
 BK=/tmp/k12-atlas-mcp-backup-$(date +%Y%m%d-%H%M%S)
 sudo -n true 2>/dev/null || { echo "✗ sudo 需要密码 —— 停"; exit 1; }
-warns() { sudo nginx -t 2>&1 | grep -E '\[(warn|emerg)\]' | sed -E 's/^[0-9\/: ]+\[/[/; s/[0-9]+#[0-9]+: //' | sort; }
+warns() { sudo nginx -t 2>&1 | awk '/\[(warn|emerg)\]/' | sed -E 's/^[0-9\/: ]+\[/[/; s/[0-9]+#[0-9]+: //' | sort; }
 health() { curl -s --noproxy '*' --max-time 2 http://127.0.0.1:18700/healthz | grep -q '"ok": true'; }
 
 sudo nginx -t >/dev/null 2>&1 || { echo "✗ 动手前 nginx -t 就不通过 —— 不碰"; exit 1; }
