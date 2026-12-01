@@ -1,0 +1,995 @@
+{
+  "schema_version": 1,
+  "status": "review_fixture",
+  "title": "数学旧课标补丁首批对账",
+  "subject": "数学",
+  "atlas_ref": "origin/main",
+  "atlas_commit": "5e81b0048992c500bf2b5e7081f61daf5bbf3294",
+  "sources": {
+    "legacy_patch_directory": "research/textbook-kb/data/k12/patches",
+    "legacy_high_school_pdf": "research/textbook-kb/data/src/课标/普通高中数学课程标准2020.pdf",
+    "atlas_capabilities": "atlas/capabilities/math.jsonl",
+    "atlas_rubrics": "atlas/rubrics/math.jsonl",
+    "atlas_lessons": "atlas/textbooks/lessons.jsonl",
+    "atlas_mappings": "atlas/mappings/lesson-capabilities.jsonl",
+    "atlas_id_ledger": "ledger/ids.jsonl"
+  },
+  "selection": {
+    "rule": "沿用上一轮学科、课标文档、原句、能力表述的键。文本先做 NFKC，去非字词字符和下划线，能力点排除停用。优先选原句与能力表述均未命中的条目。",
+    "prior_match_values": {
+      "unmatched": "同学科内课标文档和原句未同时命中，能力表述也未命中",
+      "source": "同学科内课标文档和原句命中，联合精确键未命中",
+      "statement": "同学科能力表述命中，课标原句键未命中",
+      "exact": "同学科的课标文档、原句与能力表述联合命中"
+    },
+    "prior_match_counts_all_math_patches": {
+      "unmatched": 493,
+      "statement": 16,
+      "exact": 8,
+      "source": 39
+    },
+    "selected_by_prior_match": {
+      "unmatched": 14,
+      "source": 1
+    },
+    "selected_count": 15,
+    "selected_by_school_stage": {
+      "小学": 6,
+      "初中": 5,
+      "高中": 4
+    }
+  },
+  "review_scope": {
+    "pages": "旧页码按补丁 provenance 记录，同时给 PDF 页序与印刷页。高中四条回查本地原 PDF。义教数学页码沿用旧补丁和研究转录。Atlas standard.page 保留基线原值。",
+    "matching": "复查范围为数学能力点、量规、编号台账和列出的课时映射。未命中与局部覆盖用作复查线索。标为 deprecated_reference 的 ID 仅供追溯。",
+    "unavailable_local_blob": "基线另有 atlas/process/math.jsonl，其 Git 对象当前在本地不可读。",
+    "confidence": {
+      "high": "出处和目标动作有明确对照，支持所列归并或证据修订建议",
+      "medium": "候选存在且已核验，动作覆盖或独立评价边界仍需教研复核"
+    }
+  },
+  "summary": {
+    "unique_atlas_candidate_ids": 25,
+    "active_atlas_candidate_ids": 23,
+    "deprecated_atlas_reference_ids": 2,
+    "outcomes": {
+      "reuse": 3,
+      "reuse_add_source": 1,
+      "map_to_split": 3,
+      "reuse_add_evidence": 4,
+      "review_assessment": 3,
+      "reuse_fix_source_page": 1
+    },
+    "confidence": {
+      "high": 12,
+      "medium": 3
+    },
+    "confirmed_missing": 0
+  },
+  "entries": [
+    {
+      "legacy_patch_id": "pc_J5a2Jm2Z",
+      "legacy_statement": "知道用算盘可以表示多位数",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/math-content-requirements-primary.jsonl",
+        "line": 1,
+        "document": "义务教育数学课程标准（2022年版）",
+        "item": "第一学段/数与代数/数与运算/(1)",
+        "pdf_page": 25,
+        "printed_page": 18,
+        "text": "在实际情境中感悟并理解万以内数的意义，理解数位的含义，知道用算盘可以表示多位数（例1）。"
+      },
+      "prior_match": "unmatched",
+      "atlas_candidates": [
+        {
+          "id": "ca_RFMSAf7k",
+          "relation": "covers_in_rubric",
+          "deprecated": false,
+          "statement": "能用算盘表示多位数",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 25,
+            "stage": "第一学段",
+            "course": null,
+            "text": "知道用算盘可以表示多位数"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能在算盘上拨出多位数，并读出算盘上表示的数，如拨出3052，读出拨好的1408"
+          }
+        }
+      ],
+      "atlas_lesson_mappings": [
+        {
+          "lesson_id": "5e1643a3f5-022",
+          "title": "认识算盘",
+          "volume": "（根据2022年版课程标准修订）义务教育教科书·数学二年级下册",
+          "publisher": "人教版",
+          "capabilities": [
+            {
+              "id": "ca_RFMSAf7k",
+              "fit": "main"
+            }
+          ]
+        }
+      ],
+      "outcome": "reuse",
+      "rationale": "同一课标页。Atlas 把“知道”写成可观察的拨数，基本达到档同时验拨数和读数，覆盖旧补丁的两项举证行为。",
+      "recommendation": "复用 ca_RFMSAf7k。保留旧出处供追溯，以拨出和读出多位算盘数为验收样例。",
+      "confidence": "high"
+    },
+    {
+      "legacy_patch_id": "pc_1Ncz84gF",
+      "legacy_statement": "知道中国在秦朝统一了度量衡，并能说明统一度量衡的意义",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/math-content-requirements-primary.jsonl",
+        "line": 47,
+        "document": "义务教育数学课程标准（2022年版）",
+        "item": "第二学段/综合与实践/主题活动4：度量衡的故事",
+        "pdf_page": 54,
+        "printed_page": 47,
+        "text": "知道中国在秦朝统一了度量衡，指导学生查阅资料，理解度量衡的意义，知道最初的度量方法都是借助日常用品，加深对量和计量单位的理解，丰富并发展量感（例57）。"
+      },
+      "prior_match": "unmatched",
+      "atlas_candidates": [
+        {
+          "id": "ca_RghzdeUU",
+          "relation": "covers_in_rubric",
+          "deprecated": false,
+          "statement": "能说出中国在秦朝统一了度量衡",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 54,
+            "stage": "第二学段",
+            "course": null,
+            "text": "知道中国在秦朝统一了度量衡"
+          },
+          "rubric_evidence": {
+            "level": 3,
+            "text": "能举一个具体情况说明统一的好处，如两地的「一斤」不一样重时，买卖东西会算不清"
+          }
+        }
+      ],
+      "atlas_lesson_mappings": [
+        {
+          "lesson_id": "1837814d7b-020",
+          "title": "小讲堂",
+          "volume": "（根据2022年版课程标准修订）义务教育教科书 · 数学三年级上册",
+          "publisher": "人教版",
+          "capabilities": [
+            {
+              "id": "ca_RghzdeUU",
+              "fit": "part"
+            }
+          ]
+        }
+      ],
+      "outcome": "reuse_add_source",
+      "rationale": "旧条目包含秦朝统一度量衡的史实与统一的意义。Atlas 标题和短引文突出史实，基本达到档已经要求说明统一后买卖更方便，熟练档要求举例说明。",
+      "recommendation": "复用 ca_RghzdeUU。补同一主题活动中关于理解度量衡意义的引文定位，并保留解释计量标准不一致如何影响交易的证据。",
+      "confidence": "high"
+    },
+    {
+      "legacy_patch_id": "pc_KndODc9G",
+      "legacy_statement": "能用排水法等方法测量不规则物体的体积",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/math-content-requirements-primary.jsonl",
+        "line": 66,
+        "document": "义务教育数学课程标准（2022年版）",
+        "item": "第三学段/图形与几何/图形的认识与测量/(4)",
+        "pdf_page": 39,
+        "printed_page": 32,
+        "text": "通过实例了解体积（或容积）的意义，知道体积（或容积）的度量单位，能进行单位之间的换算；体验不规则物体体积的测量方法。"
+      },
+      "prior_match": "unmatched",
+      "atlas_candidates": [
+        {
+          "id": "ca_WJpz6Cqz",
+          "relation": "covers_in_rubric",
+          "deprecated": false,
+          "statement": "能体验不规则物体体积的测量方法，如用排水法测量",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 39,
+            "stage": "第三学段",
+            "course": null,
+            "text": "体验不规则物体体积的测量方法"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能用排水法测不规则物体的体积，如土豆放入后水面从400毫升升到650毫升，体积是250立方厘米"
+          }
+        }
+      ],
+      "atlas_lesson_mappings": [
+        {
+          "lesson_id": "3c442b73cd-012",
+          "title": "解决问题（不规则物体的体积）",
+          "volume": "义务教育教科书·数学五年级下册",
+          "publisher": "人教版",
+          "capabilities": [
+            {
+              "id": "ca_WJpz6Cqz",
+              "fit": "main"
+            }
+          ]
+        }
+      ],
+      "outcome": "reuse",
+      "rationale": "两边引用同页测量内容。Atlas 沿用课标的“体验”，基本达到档直接要求从水位变化求物体体积，熟练档还给出适用条件。",
+      "recommendation": "复用 ca_WJpz6Cqz，把“排水法测不规则物体体积”作为同义检索表述。验收可用完全浸没且不吸水的物体核对测量与单位换算。",
+      "confidence": "high"
+    },
+    {
+      "legacy_patch_id": "pc_IEfXMNOR",
+      "legacy_statement": "能综合应用比例尺、方向、位置、测量等知识绘制简单的平面图",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/math-content-requirements-primary.jsonl",
+        "line": 77,
+        "document": "义务教育数学课程标准（2022年版）",
+        "item": "第三学段/综合与实践/主题活动2：校园平面图",
+        "pdf_page": 57,
+        "printed_page": 50,
+        "text": "在实际情境中，综合应用比例尺、方向、位置、测量等知识，绘制校园平面简图，标明重要场所；交流绘制成果，反思绘制过程，形成初步的应用意识和创新意识（例60）。"
+      },
+      "prior_match": "unmatched",
+      "atlas_candidates": [
+        {
+          "id": "ca_4W4YYjKG",
+          "relation": "component",
+          "deprecated": false,
+          "statement": "能为绘制校园平面图制订测量方案并确定绘图比例",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 58,
+            "stage": "第三学段",
+            "course": null,
+            "text": "能制订比较合理的测量方案和绘图比例"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能为绘制校园平面图制订测量方案并确定绘图比例，如按纸张大小把实际200米画成10厘米"
+          }
+        },
+        {
+          "id": "ca_euHBPae6",
+          "relation": "component",
+          "deprecated": false,
+          "statement": "能按校园的方位和场所的位置，依据绘图比例绘制简单的校园平面图",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 58,
+            "stage": "第三学段",
+            "course": null,
+            "text": "能按校园的方位和场所的位置，依据绘图比例绘制简单的校园平面图；"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能定好比例尺和方向标，按比例换算图上距离（如1∶1000时50米画5厘米），画出位置正确的校园平面图"
+          }
+        }
+      ],
+      "atlas_lesson_mappings": [
+        {
+          "lesson_id": "1a0dabf3f4-038",
+          "title": "图形与位置",
+          "volume": "义务教育教科书·数学六年级下册",
+          "publisher": "人教版",
+          "capabilities": [
+            {
+              "id": "ca_4W4YYjKG",
+              "fit": "part"
+            },
+            {
+              "id": "ca_euHBPae6",
+              "fit": "part"
+            }
+          ]
+        }
+      ],
+      "outcome": "map_to_split",
+      "rationale": "旧补丁把比例尺、实测、方位和绘图写成一个项目任务。Atlas 拆成制订测量方案与确定比例、按方位和比例成图，六下“图形与位置”同时部分映射两条。旧补丁记 PDF 57，Atlas 两条引文记 58，须对照原件分别定位活动说明和分项要求。",
+      "recommendation": "旧 ID 关联 ca_4W4YYjKG 和 ca_euHBPae6，用同一份实测记录与标有主要场所的校园平面图联合验收。",
+      "confidence": "high"
+    },
+    {
+      "legacy_patch_id": "pc_aonj6YVN",
+      "legacy_statement": "能从体育赛事素材中提出数学问题并设计解决方案",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/math-content-requirements-primary.jsonl",
+        "line": 78,
+        "document": "义务教育数学课程标准（2022年版）",
+        "item": "第三学段/综合与实践/主题活动3：体育中的数学",
+        "pdf_page": 57,
+        "printed_page": 50,
+        "text": "收集重大体育赛事的信息、某项体育比赛的规则、某运动员的技术数据等素材，提出数学问题，设计问题解决方案；在问题解决的过程中，形成发现、提出、分析、解决问题的能力（例61）。"
+      },
+      "prior_match": "unmatched",
+      "atlas_candidates": [
+        {
+          "id": "ca_a786dhk2",
+          "relation": "covers_in_rubric",
+          "deprecated": false,
+          "statement": "能从体育赛事、比赛规则或运动员数据中提出有价值的数学问题",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 58,
+            "stage": "第三学段",
+            "course": null,
+            "text": "提出有价值的数学问题"
+          },
+          "rubric_evidence": {
+            "level": 3,
+            "text": "能说清自己的问题为什么值得研究、要用哪些数据和方法解决，并能自己算出结果"
+          }
+        }
+      ],
+      "atlas_lesson_mappings": [
+        {
+          "lesson_id": "8eb1698656-027",
+          "title": "体育中的数学",
+          "volume": "（根据2022年版课程标准修订）义务教育教科书 · 数学六年级上册",
+          "publisher": "人教版",
+          "capabilities": [
+            {
+              "id": "ca_a786dhk2",
+              "fit": "main"
+            }
+          ]
+        }
+      ],
+      "outcome": "reuse_add_evidence",
+      "rationale": "Atlas 主能力标题为提出数学问题，熟练档已要求说明数据、方法并算出结果。旧课标还明确要求设计问题解决方案，可以进一步让方案本身显式可验。",
+      "recommendation": "复用 ca_a786dhk2。增加先交方案的观察项，记录所需数据、计算方法和步骤，让学生在算出答案前也能展示方案设计。",
+      "confidence": "high"
+    },
+    {
+      "legacy_patch_id": "pc_KaoeCcRg",
+      "legacy_statement": "能调查用水情况，制订校园或家庭节水方案",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/math-content-requirements-primary.jsonl",
+        "line": 80,
+        "document": "义务教育数学课程标准（2022年版）",
+        "item": "第三学段/综合与实践/项目学习2：水是生命之源",
+        "pdf_page": 57,
+        "printed_page": 50,
+        "text": "调查了解生活中人们使用淡水的习惯及用量，结合淡水资源分布、中国人均淡水占有量、城市生活用水的处理等信息，发现、提出并解决问题；制订校园或家庭节水方案，尝试设计节水工具或方法，提高环保意识，形成初步的应用意识和创新意识（例63）。"
+      },
+      "prior_match": "unmatched",
+      "atlas_candidates": [
+        {
+          "id": "ca_it2qbiDs",
+          "relation": "component",
+          "deprecated": false,
+          "statement": "能与同伴合作设计生活中用水情况的调查方案",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 58,
+            "stage": "第三学段",
+            "course": null,
+            "text": "能合作设计生活中用水情况的调查方案"
+          },
+          "rubric_evidence": {
+            "level": 3,
+            "text": "能按调查中发现的问题修改方案并说清理由，如估计不准就改看水表读数，并说明这样数据为什么更可信"
+          }
+        },
+        {
+          "id": "ca_sffNyTz9",
+          "relation": "component",
+          "deprecated": false,
+          "statement": "能制订节水方案，并尝试设计节水工具或方法",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 59,
+            "stage": "第三学段",
+            "course": null,
+            "text": "制订节水方案，尝试设计节水工具或方法"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能根据调查结果制订节水方案，尝试设计一种节水方法，如发现冲厕用水最多，提出用洗衣水冲厕并算出每月约省多少升"
+          }
+        },
+        {
+          "id": "ca_e5GrqySx",
+          "relation": "deprecated_reference",
+          "deprecated": true,
+          "statement": "能合作设计生活中用水情况的调查方案，并展开调查，在调查中进一步优化方案",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 58,
+            "stage": null,
+            "course": null,
+            "text": "能合作设计生活中用水情况的调查方案，并展开调查，在调查中进一步优化方案；"
+          },
+          "replaced_by": null
+        }
+      ],
+      "atlas_lesson_mappings": [
+        {
+          "lesson_id": "8eb1698656-038",
+          "title": "水是生命之源",
+          "volume": "（根据2022年版课程标准修订）义务教育教科书 · 数学六年级上册",
+          "publisher": "人教版",
+          "capabilities": [
+            {
+              "id": "ca_it2qbiDs",
+              "fit": "main"
+            },
+            {
+              "id": "ca_sffNyTz9",
+              "fit": "main"
+            }
+          ]
+        }
+      ],
+      "outcome": "map_to_split",
+      "rationale": "课时已有两个主映射，分别验设计调查方案和据调查结果制订节水方案。调查条目的熟练档依据调查中遇到的问题修订方案，旧补丁直接要求交实际用水记录和统计结果。",
+      "recommendation": "关联 ca_it2qbiDs 和 ca_sffNyTz9，以实测或水表记录、统计结果和节水方案作为同一项目的连续证据。含展开调查的旧 Atlas 条目 ca_e5GrqySx 已停用，保留其编号供追溯。",
+      "confidence": "high"
+    },
+    {
+      "legacy_patch_id": "pc_15ee81d8",
+      "legacy_statement": "能说出二次根式的乘、除运算法则",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/math-content-requirements.jsonl",
+        "line": 4,
+        "document": "义务教育数学课程标准（2022年版）",
+        "item": "第四学段/数与代数/数与式/(2)实数/⑧",
+        "pdf_page": 62,
+        "printed_page": 55,
+        "text": "了解二次根式、最简二次根式的概念，了解二次根式（根号下仅限于数）加、减、乘、除运算法则，会用它们进行简单的四则运算。"
+      },
+      "prior_match": "unmatched",
+      "atlas_candidates": [
+        {
+          "id": "ca_PK2Y4RU8",
+          "relation": "covers_in_rubric",
+          "deprecated": false,
+          "statement": "能进行二次根式（根号下仅限于数）的乘法和除法运算",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 62,
+            "stage": "第四学段",
+            "course": null,
+            "text": "了解二次根式（根号下仅限于数）加、减、乘、除运算法则，会用它们进行简单的四则运算"
+          },
+          "rubric_evidence": {
+            "level": 3,
+            "text": "能说出每一步用的法则，并比较先化简再乘和先乘再化简哪种更简便，如√12×√27＝18"
+          }
+        }
+      ],
+      "atlas_lesson_mappings": [
+        {
+          "lesson_id": "cd142aa239-002",
+          "title": "19.2　二次根式的乘法与除法",
+          "volume": "（根据2022年版课程标准修订）义务教育教科书·数学八年级下册",
+          "publisher": "人教版",
+          "capabilities": [
+            {
+              "id": "ca_PK2Y4RU8",
+              "fit": "main"
+            }
+          ]
+        }
+      ],
+      "outcome": "reuse_add_evidence",
+      "rationale": "同页同一复合课标条目。旧补丁强调说出法则，Atlas 强调运算，熟练档已要求逐步说出法则。旧补丁列出乘法公式和除法算例，适合检验规则说明与运算能否同时达标。",
+      "recommendation": "复用 ca_PK2Y4RU8。量规同时抽查数值乘法与除法，并让学生说明被开方数与除数的适用条件，保留课标的数值范围。",
+      "confidence": "high"
+    },
+    {
+      "legacy_patch_id": "pc_iM3lwYtN",
+      "legacy_statement": "能用尺规作图：作三角形的外接圆、内切圆",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/math-content-requirements-g9.jsonl",
+        "line": 101,
+        "document": "义务教育数学课程标准（2022年版）",
+        "item": "第四学段/图形与几何/图形的性质/(5)圆/⑥",
+        "pdf_page": 74,
+        "printed_page": 67,
+        "text": "能用尺规作图：过不在同一直线上的三点作圆；作三角形的外接圆、内切圆；作圆的内接正方形和内接正六边形。"
+      },
+      "prior_match": "unmatched",
+      "atlas_candidates": [
+        {
+          "id": "ca_ET7LrN85",
+          "relation": "component",
+          "deprecated": false,
+          "statement": "能用尺规作三角形的外接圆",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 74,
+            "stage": "第四学段",
+            "course": null,
+            "text": "过不在同一直线上的三点作圆；作三角形的外接圆"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能作两边的垂直平分线找到外心，以外心到顶点的距离为半径，作出三角形的外接圆"
+          }
+        },
+        {
+          "id": "ca_B9tuqF5r",
+          "relation": "component",
+          "deprecated": false,
+          "statement": "能用尺规作三角形的内切圆",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 74,
+            "stage": "第四学段",
+            "course": null,
+            "text": "作三角形的外接圆、内切圆"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能用尺规作两个角的平分线找到内心，再作内心到一边的垂线段为半径，作出三角形的内切圆"
+          }
+        }
+      ],
+      "atlas_lesson_mappings": [
+        {
+          "lesson_id": "fa56b7b17c-022",
+          "title": "30.2 三角形的内切圆",
+          "volume": "（根据2022年版课程标准修订）义务教育教科书·数学九年级上册",
+          "publisher": "人教版",
+          "capabilities": [
+            {
+              "id": "ca_B9tuqF5r",
+              "fit": "main"
+            }
+          ]
+        },
+        {
+          "lesson_id": "fe143adc22-067",
+          "title": "尺规作图",
+          "volume": "义务教育教科书·数学九年级下册",
+          "publisher": "人教版",
+          "capabilities": [
+            {
+              "id": "ca_ET7LrN85",
+              "fit": "part"
+            },
+            {
+              "id": "ca_B9tuqF5r",
+              "fit": "part"
+            }
+          ]
+        }
+      ],
+      "outcome": "map_to_split",
+      "rationale": "旧条目同列外接圆、内切圆。Atlas 分列两条能力，量规分别以边的垂直平分线和角平分线确定圆心，两条都可回到同一课标条目。",
+      "recommendation": "旧 ID 关联 ca_ET7LrN85 和 ca_B9tuqF5r。分别用一道尺规题核对外心、内心及对应半径。",
+      "confidence": "high"
+    },
+    {
+      "legacy_patch_id": "pc_g38TF2Iw",
+      "legacy_statement": "能判断简单物体的视图",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/math-content-requirements-g9.jsonl",
+        "line": 152,
+        "document": "义务教育数学课程标准（2022年版）",
+        "item": "第四学段/图形与几何/图形的变化/(5)图形的投影/②",
+        "pdf_page": 76,
+        "printed_page": 69,
+        "text": "会画直棱柱、圆柱、圆锥、球的主视图、左视图、俯视图，能判断简单物体的视图，并会根据视图描述简单的几何体。"
+      },
+      "prior_match": "unmatched",
+      "atlas_candidates": [
+        {
+          "id": "ca_YfGpKNkx",
+          "relation": "same_source_partial",
+          "deprecated": false,
+          "statement": "能根据三视图描述简单的几何体",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 76,
+            "stage": "第四学段",
+            "course": null,
+            "text": "能判断简单物体的视图，并会根据视图描述简单的几何体"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能根据三视图描述简单的几何体（如主视图、左视图是矩形，俯视图是圆，说出是圆柱）"
+          }
+        },
+        {
+          "id": "ca_JKJfh3QZ",
+          "relation": "related",
+          "deprecated": false,
+          "statement": "能画出直棱柱、圆柱、圆锥、球的三视图",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 76,
+            "stage": "第四学段",
+            "course": null,
+            "text": "会画直棱柱、圆柱、圆锥、球的主视图、左视图、俯视图"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能画出直棱柱、圆柱、圆锥、球的主视图、左视图、俯视图（如圆锥的俯视图是带圆心的圆）"
+          }
+        }
+      ],
+      "atlas_lesson_mappings": [
+        {
+          "lesson_id": "fe143adc22-033",
+          "title": "三视图及其画法",
+          "volume": "义务教育教科书·数学九年级下册",
+          "publisher": "人教版",
+          "capabilities": [
+            {
+              "id": "ca_JKJfh3QZ",
+              "fit": "main"
+            },
+            {
+              "id": "ca_YfGpKNkx",
+              "fit": "part"
+            }
+          ]
+        }
+      ],
+      "outcome": "review_assessment",
+      "rationale": "ca_YfGpKNkx 的引文含“判断视图”和“根据视图描述几何体”，基本达到档考从图到体。ca_JKJfh3QZ 考从体到图的绘制。旧条目单独考根据给定物体选择正确视图，相关课时已关联两项。",
+      "recommendation": "保留旧 ID 待核。在三视图课补一道给物体选俯视图的短题，先验证能否作为现有能力的表现证据，再决定是否独立评价。",
+      "confidence": "medium"
+    },
+    {
+      "legacy_patch_id": "pc_FxRVKCqp",
+      "legacy_statement": "能通过实例了解视图与展开图在现实生活中的应用",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/math-content-requirements-g9.jsonl",
+        "line": 154,
+        "document": "义务教育数学课程标准（2022年版）",
+        "item": "第四学段/图形与几何/图形的变化/(5)图形的投影/④",
+        "pdf_page": 76,
+        "printed_page": 69,
+        "text": "通过实例，了解上述视图与展开图在现实生活中的应用。"
+      },
+      "prior_match": "unmatched",
+      "atlas_candidates": [
+        {
+          "id": "ca_JKJfh3QZ",
+          "relation": "related",
+          "deprecated": false,
+          "statement": "能画出直棱柱、圆柱、圆锥、球的三视图",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 76,
+            "stage": "第四学段",
+            "course": null,
+            "text": "会画直棱柱、圆柱、圆锥、球的主视图、左视图、俯视图"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能画出直棱柱、圆柱、圆锥、球的主视图、左视图、俯视图（如圆锥的俯视图是带圆心的圆）"
+          }
+        },
+        {
+          "id": "ca_CNvzriub",
+          "relation": "related",
+          "deprecated": false,
+          "statement": "能根据直棱柱的侧面展开图想象和制作模型",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 76,
+            "stage": null,
+            "course": null,
+            "text": "了解直棱柱、圆锥的侧面展开图，能根据展开图想象和制作模型。"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能根据直棱柱的侧面展开图想象出围成后的形状，说出它是几棱柱、有几个侧面，并做出纸质模型"
+          }
+        },
+        {
+          "id": "ca_Hsx3xeDg",
+          "relation": "related",
+          "deprecated": false,
+          "statement": "能根据圆锥的侧面展开图想象和制作模型",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 76,
+            "stage": null,
+            "course": null,
+            "text": "了解直棱柱、圆锥的侧面展开图，能根据展开图想象和制作模型。"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能根据圆锥的侧面展开图（扇形）配上圆形底面，想象出立体形状并做出纸质模型"
+          }
+        }
+      ],
+      "atlas_lesson_mappings": [
+        {
+          "lesson_id": "fe143adc22-035",
+          "title": "例5立体图形、展开图、三视图",
+          "volume": "义务教育教科书·数学九年级下册",
+          "publisher": "人教版",
+          "capabilities": [
+            {
+              "id": "ca_JKJfh3QZ",
+              "fit": "main"
+            },
+            {
+              "id": "ca_CNvzriub",
+              "fit": "part"
+            },
+            {
+              "id": "ca_Hsx3xeDg",
+              "fit": "part"
+            }
+          ]
+        }
+      ],
+      "outcome": "review_assessment",
+      "rationale": "旧条目考说明视图、展开图在现实场景中的用途。Atlas 已有画三视图和按侧面展开图制作模型的能力，例 5 挂了相关候选，当前可核对的量规主要评价图形操作。",
+      "recommendation": "保留旧 ID 待核。用包装盒设计和零件图纸各设一问，要求解释使用展开图或三视图的理由。先核实能否放进现有课时的应用证据，再决定是否单列。",
+      "confidence": "medium"
+    },
+    {
+      "legacy_patch_id": "pc_FzusDCJc",
+      "legacy_statement": "能说出通过大量重复试验可以用频率估计概率",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/math-content-requirements-g9.jsonl",
+        "line": 176,
+        "document": "义务教育数学课程标准（2022年版）",
+        "item": "第四学段/统计与概率/随机事件的概率/(2)",
+        "pdf_page": 82,
+        "printed_page": 75,
+        "text": "知道通过大量重复试验，可以用频率估计概率。"
+      },
+      "prior_match": "source",
+      "atlas_candidates": [
+        {
+          "id": "ca_HjdmuZDj",
+          "relation": "covers_in_rubric",
+          "deprecated": false,
+          "statement": "能通过大量重复试验用频率估计随机事件的概率",
+          "standard": {
+            "doc": "义务教育数学课程标准（2022年版）",
+            "page": 82,
+            "stage": "第四学段",
+            "course": null,
+            "text": "知道通过大量重复试验，可以用频率估计概率"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能通过大量重复试验用频率估计概率（如抛图钉500次针尖朝上230次，估计针尖朝上的概率约为0.46）"
+          }
+        }
+      ],
+      "atlas_lesson_mappings": [
+        {
+          "lesson_id": "fe143adc22-061",
+          "title": "概率复习",
+          "volume": "义务教育教科书·数学九年级下册",
+          "publisher": "人教版",
+          "capabilities": [
+            {
+              "id": "ca_HjdmuZDj",
+              "fit": "part"
+            }
+          ]
+        }
+      ],
+      "outcome": "reuse",
+      "rationale": "课标页一致，原句归一化后相同。Atlas 将旧补丁的“说出”操作化为从大量重复试验的数据做估计，基本达到档直接覆盖旧举证任务。",
+      "recommendation": "复用 ca_HjdmuZDj。用两组试验次数不同的数据，核对学生能否说明估计依据及其局限。",
+      "confidence": "high"
+    },
+    {
+      "legacy_patch_id": "pc_6SbvZsFB",
+      "legacy_statement": "了解复数乘、除运算的三角表示及其几何意义",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/hs-math-content.jsonl",
+        "line": 93,
+        "document": "普通高中数学课程标准（2017年版2020年修订）",
+        "item": "必修/主题三 几何与代数/2．复数/(3)*复数的三角表示",
+        "pdf_page": 35,
+        "printed_page": 27,
+        "text": "通过复数的几何意义，了解复数的三角表示，了解复数的代数表示与三角表示之间的关系，了解复数乘、除运算的三角表示及其几何意义。"
+      },
+      "prior_match": "unmatched",
+      "atlas_candidates": [
+        {
+          "id": "ca_b7xRG5nS",
+          "relation": "covers_in_rubric",
+          "deprecated": false,
+          "statement": "能了解复数的三角表示",
+          "standard": {
+            "doc": "普通高中数学课程标准（2017年版2020年修订）",
+            "page": 35,
+            "stage": "必修",
+            "course": "必修"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能在代数表示与三角表示间互化，并用三角表示做复数乘除，说出模与辐角的变化，如把1+i化为√2(cos45°+isin45°)。"
+          }
+        },
+        {
+          "id": "ca_6zDt3ii2",
+          "relation": "related",
+          "deprecated": false,
+          "statement": "能掌握复数的表示 、运算及其几何意义",
+          "standard": {
+            "doc": "普通高中数学课程标准（2017年版2020年修订）",
+            "page": 34,
+            "stage": "必修",
+            "course": "必修"
+          },
+          "rubric_evidence": {
+            "level": 3,
+            "text": "能讲出运算的几何意义（如 z₁+z₂ 对应向量相加、乘 i 相当于逆时针旋转 90°），并迁移到求 |z−1|=|z+i| 的点集。"
+          }
+        }
+      ],
+      "atlas_lesson_mappings": [],
+      "outcome": "reuse_add_evidence",
+      "rationale": "高中原 PDF 第 35 页在带星号的复数三角表示小节列出乘除及其几何意义。ca_b7xRG5nS 的基本达到档已有三角形式乘除和模、辐角变化，熟练档专举乘法。ca_6zDt3ii2 提供更宽的运算与几何解释。",
+      "recommendation": "复用 ca_b7xRG5nS，明确选学属性。补一个除法例，要求说明除数非零，以及模相除和辐角相减对应的伸缩与旋转。",
+      "confidence": "high"
+    },
+    {
+      "legacy_patch_id": "pc_B0YePSLN",
+      "legacy_statement": "能用样本估计百分位数",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/hs-math-content.jsonl",
+        "line": 138,
+        "document": "普通高中数学课程标准（2017年版2020年修订）",
+        "item": "必修/主题四 概率与统计/2．统计/(4)用样本估计总体/④",
+        "pdf_page": 41,
+        "printed_page": 33,
+        "text": "结合实例，能用样本估计百分位数，理解百分位数的统计含义（参见案例14）。"
+      },
+      "prior_match": "unmatched",
+      "atlas_candidates": [
+        {
+          "id": "ca_7rUsRBpH",
+          "relation": "covers_in_rubric",
+          "deprecated": false,
+          "statement": "能理解百分位数的统计含义 （参见案例1 4）",
+          "standard": {
+            "doc": "普通高中数学课程标准（2017年版2020年修订）",
+            "page": 40,
+            "stage": "必修",
+            "course": "必修"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能用样本估计百分位数并解释其含义，如某班数学成绩的第75百分位数为88分，表示约75%的学生成绩不高于88分。"
+          }
+        },
+        {
+          "id": "ca_CQzBam4X",
+          "relation": "overlap",
+          "deprecated": false,
+          "statement": "能举例说明百分位数在样本数据中的含义并指出其对应的数据位置",
+          "standard": {
+            "doc": "普通高中数学课程标准（2017年版2020年修订）",
+            "page": 40,
+            "stage": "必修",
+            "course": "必修"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能结合具体样本说明百分位数含义并指出数据位置，如10个成绩中第75百分位数表示约75%的成绩不超过它，并指出其在排序后数据中的位置。"
+          }
+        }
+      ],
+      "atlas_lesson_mappings": [],
+      "outcome": "reuse_fix_source_page",
+      "rationale": "高中原 PDF 第 40 页开始“用样本估计总体”，④“能用样本估计百分位数”在第 41 页。两个候选都记 40 并引用含④的长段。ca_7rUsRBpH 的基本达到档已要求估计并解释，ca_CQzBam4X 偏重含义和排序位置，证据有重叠。",
+      "recommendation": "优先复用 ca_7rUsRBpH。把④定位到 PDF 41（印刷 33），整段引用可记 PDF 40–41。再用计算百分位数与解释结果两问核对两候选的评价边界。",
+      "confidence": "high"
+    },
+    {
+      "legacy_patch_id": "pc_T3aCcvtg",
+      "legacy_statement": "以课题研究的形式完成一个数学建模或数学探究课题（选题、开题、做题、结题）",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/hs-math-content.jsonl",
+        "line": 140,
+        "document": "普通高中数学课程标准（2017年版2020年修订）",
+        "item": "必修/主题五 数学建模活动与数学探究活动",
+        "pdf_page": 43,
+        "printed_page": 35,
+        "text": "数学建模活动与数学探究活动以课题研究的形式开展。在必修课程中，要求学生完成其中的一个课题研究。"
+      },
+      "prior_match": "unmatched",
+      "atlas_candidates": [
+        {
+          "id": "ca_KVJz4eVA",
+          "relation": "deprecated_reference",
+          "deprecated": true,
+          "statement": "能在必修课程中，要求学生完成其中的一个课题研究",
+          "standard": {
+            "doc": "普通高中数学课程标准（2017年版2020年修订）",
+            "page": 43,
+            "stage": "必修",
+            "course": "必修",
+            "text": "数学建模活动与数学探究活动以课题研究的形式开展 。在必修课程中，要求学生完成其中的一个课题研究 。"
+          },
+          "replaced_by": null
+        },
+        {
+          "id": "ca_mD79MTbe",
+          "relation": "related",
+          "deprecated": false,
+          "statement": "能够用概率或统计模型表达随机现象的统计规律",
+          "standard": {
+            "doc": "普通高中数学课程标准（2017年版2020年修订）",
+            "page": 85,
+            "stage": null,
+            "course": null
+          },
+          "assessment_evidence": [
+            "能对给定的一组随机数据，选一个概率或统计模型来刻画其规律并说明理由",
+            "能在关联情境中写出建模过程与结果，形成研究报告并展示"
+          ]
+        }
+      ],
+      "atlas_lesson_mappings": [],
+      "outcome": "review_assessment",
+      "rationale": "高中原 PDF 43 明确要求必修完成一个数学建模或数学探究课题，同页教学提示给出四环节。同句的 ca_KVJz4eVA 已停用且替代编号为空。在用条目 ca_mD79MTbe 有建模报告及展示证据，主能力限定在随机现象建模。",
+      "recommendation": "保留旧 ID 待核。用必修课程一次完整的课题档案核查选题、开题、做题和结题四环节。对照现有项目记录判断是补课题级关联，还是提报独立能力审阅。",
+      "confidence": "medium"
+    },
+    {
+      "legacy_patch_id": "pc_atFUlsKH",
+      "legacy_statement": "结合古典概型，了解条件概率与独立性的关系",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/hs-math-content.jsonl",
+        "line": 204,
+        "document": "普通高中数学课程标准（2017年版2020年修订）",
+        "item": "选择性必修/主题三 概率与统计/2．概率/(1)随机事件的条件概率/②",
+        "pdf_page": 55,
+        "printed_page": 47,
+        "text": "结合古典概型，了解条件概率与独立性的关系。"
+      },
+      "prior_match": "unmatched",
+      "atlas_candidates": [
+        {
+          "id": "ca_S4rMstq4",
+          "relation": "covers_in_rubric",
+          "deprecated": false,
+          "statement": "能计算简单随机事件的条件概率",
+          "standard": {
+            "doc": "普通高中数学课程标准（2017年版2020年修订）",
+            "page": 55,
+            "stage": "选择性必修",
+            "course": "选择性必修",
+            "text": "随机事件的条件概率①结合古典概型 ，了解条件概率 ，能计算简单随机事件的条件概率。②结合古典概型，了解条件概率与独立性的关系 。③结合古典概型，会利用乘法公式计算概率 。④结合古典概型 ，会利用全概率公式计算概率 。了解贝叶斯公式。"
+          },
+          "rubric_evidence": {
+            "level": 3,
+            "text": "能讲清P(A|B)中样本空间缩小的理由，并迁移到新情境，如用条件概率与独立性的关系判断两事件是否独立。"
+          }
+        },
+        {
+          "id": "ca_tnFpq2f2",
+          "relation": "prerequisite",
+          "deprecated": false,
+          "statement": "能了解两个随机事件独立性的含义",
+          "standard": {
+            "doc": "普通高中数学课程标准（2017年版2020年修订）",
+            "page": 39,
+            "stage": "必修",
+            "course": "必修"
+          },
+          "rubric_evidence": {
+            "level": 2,
+            "text": "能结合有限样本空间或古典概型，用 P(AB)=P(A)P(B) 判断独立并计算概率，如两次独立抽球都取到红球的概率。"
+          }
+        }
+      ],
+      "atlas_lesson_mappings": [],
+      "outcome": "reuse_add_evidence",
+      "rationale": "高中原 PDF 55 的②明确讲条件概率与独立性的关系。ca_S4rMstq4 标题与基本达到档强调计算，熟练档已用这层关系判断独立。必修的 ca_tnFpq2f2 以乘积判据为主，可作前置参照。",
+      "recommendation": "优先复用 ca_S4rMstq4，给②单独的引文定位，并验学生能否在 P(A)>0 时用 P(B|A)=P(B) 判断 A、B 独立并说明理由。",
+      "confidence": "high"
+    }
+  ]
+}

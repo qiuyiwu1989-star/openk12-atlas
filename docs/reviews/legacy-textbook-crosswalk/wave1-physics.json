@@ -1,0 +1,1271 @@
+{
+  "schema_version": 1,
+  "wave": "W1.1",
+  "subject": "物理",
+  "status": "review_draft",
+  "atlas_ref": "origin/main",
+  "atlas_commit": "5e81b0048992c500bf2b5e7081f61daf5bbf3294",
+  "legacy_patch_file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+  "legacy_patch_sha256": "ef9890ccd70960d0cc2a2d293651375edf22d5e1fd5ac244b9dc720d04e97272",
+  "method": {
+    "selection": "首轮材料可验证两章课时样本。完整精确匹配清单未在指定工作区找到，因此以本次复跑为选样依据。排除首轮物理样本的两条旧补丁，从断言无精确及规范化命中的条目中选取可影响来源索引、编号复用或教学评价的差异。",
+    "exact_match_rule": "比较旧补丁 statement 与 Atlas 199 条现行义教物理能力的 statement。另做 Unicode NFKC 规范化并仅保留字母和数字后复测。候选依断言、课标出处、量规与相关课时映射人工判断。",
+    "pages": "旧补丁 PDF 页序为 1 起算，印刷页为 PDF 页序减 7，逐条核对旧补丁 provenance。Atlas standard.page 按原字段记录。",
+    "scope": "以本地 origin/main 的物理能力、物理量规、课时和课时映射为主，辅以相邻科学能力作交叉对照。疑点表示所查证据仍有范围差异，待教研复核。旧课标出处及页码取旧补丁存档。",
+    "confidence": {
+      "high": "候选的断言、来源或量规提供直接证据，拆分、重叠或映射状态可复核。",
+      "medium": "候选提供部分覆盖或相邻学科证据，旧要求的完整覆盖仍需教研核实。"
+    },
+    "assessment_codes": {
+      "reuse": "建议复用主要候选的编号。",
+      "split": "旧条目由两个物理能力分别覆盖。",
+      "mapping_review": "存在相关能力，建议复核课时映射。",
+      "duplicate_review": "候选评分证据重叠，建议审查编号使用。",
+      "partial": "当前证据仅能确认部分覆盖，保留旧编号待复核。"
+    },
+    "lesson_fit_null": "该课时存在映射记录，所列候选未在其中登记。"
+  },
+  "verification": {
+    "legacy_rows": 137,
+    "active_atlas_compulsory_physics_capabilities": 199,
+    "legacy_exact_hit_count": 1,
+    "legacy_normalized_hit_count": 1,
+    "selected_exact_hits": 0,
+    "selected_normalized_hits": 0,
+    "reviewed_legacy_patches": 15,
+    "atlas_files_verified": {
+      "atlas/capabilities/physics.jsonl": "6197c5a3a309b8f8cfb7083332d547f1a477cce0",
+      "atlas/capabilities/science.jsonl": "bf18cc0a59af40f289ad2524ccc0ac4d5d68cfd9",
+      "atlas/rubrics/physics.jsonl": "93b520201745989d807bac38104839c8d972e749",
+      "atlas/textbooks/lessons.jsonl": "5ba65a380853608429e42dbde53007fd6a6aedca",
+      "atlas/mappings/lesson-capabilities.jsonl": "8b509f37b886649ec67a1382d1afd6afc5bb3f94"
+    },
+    "unavailable_atlas_files": [
+      {
+        "file": "atlas/process/physics.jsonl",
+        "blob": "c7dd0d238db49adc8bfbaac197b199627bc1a5cc",
+        "reason": "本地 origin/main 树记录该对象，部分克隆缺少内容。"
+      }
+    ]
+  },
+  "entries": [
+    {
+      "legacy_id": "pc_A75OODF4",
+      "legacy_statement": "举例说明机械运动的相对性",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 2,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/运动和相互作用/2.1 多种多样的运动形式/2.1.1",
+        "text": "知道机械运动，举例说明机械运动的相对性。",
+        "pdf_page": 21,
+        "printed_page": 14,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_J2ntWvsk",
+          "role": "primary",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 161,
+          "statement": "能选择不同参照物判断物体是运动还是静止",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 21,
+            "text": "知道机械运动，举例说明机械运动的相对性。"
+          },
+          "deprecated": false,
+          "evidence_summary": "同一课标条目。能对同一物体选用不同参照物，并在公交车、诗句等例子中解释运动与静止。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 70
+          }
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "b912db97ed-003",
+          "lesson_line": 441,
+          "grade": 8,
+          "unit": "第一章 机械运动",
+          "title": "第二节 运动的描述",
+          "mapping_line": 445,
+          "capability_id": "ca_J2ntWvsk",
+          "fit": "main"
+        }
+      ],
+      "assessment": "reuse",
+      "reason": "旧条目要求举例说明，Atlas 把核心表现落实为选参照物后判断，量规已有解释情境的证据。",
+      "recommended_action": "复用此候选。在旧条目检索入口保留举例说明措辞，验收可加一道让学生自行举例的题。",
+      "confidence": "high"
+    },
+    {
+      "legacy_id": "pc_8jAp6pQ2",
+      "legacy_statement": "会测量物体运动的速度",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 11,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/运动和相互作用/2.2 机械运动和力/2.2.2",
+        "text": "能用速度描述物体运动的快慢，并能进行简单计算。会测量物体运动的速度。",
+        "pdf_page": 22,
+        "printed_page": 15,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_QS1cF8jM",
+          "role": "primary",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 229,
+          "statement": "能测量小球通过某段距离的速度",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 36,
+            "text": "4.1.5 测量物体运动的速度。例5 用秒表和刻度尺，测量小球通过某段距离的速度。"
+          },
+          "deprecated": false,
+          "evidence_summary": "必做实验 4.1.5 的例 5 用秒表和刻度尺测量小球的路程和时间，再计算速度。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 96
+          }
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "b912db97ed-005",
+          "lesson_line": 443,
+          "grade": 8,
+          "unit": "第一章 机械运动",
+          "title": "第四节 速度的测量",
+          "mapping_line": 452,
+          "capability_id": "ca_QS1cF8jM",
+          "fit": "main"
+        }
+      ],
+      "assessment": "reuse",
+      "reason": "旧条目来自 2.2.2，措辞适用于不同运动物体。Atlas 以小球测量落实同一能力，且是《速度的测量》的主映射。",
+      "recommended_action": "复用此候选，通过旧 ID 保留 2.2.2 内容要求的来源索引，并关联 4.1.5 必做实验。验收可用另一个可测运动物体验证迁移。",
+      "confidence": "high"
+    },
+    {
+      "legacy_id": "pc_vLOV3Jn7",
+      "legacy_statement": "通过实验和科学推理，认识牛顿第一定律",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 19,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/运动和相互作用/2.2 机械运动和力/2.2.5",
+        "text": "通过实验和科学推理，认识牛顿第一定律。能运用物体的惯性解释自然界和生活中的有关现象。",
+        "pdf_page": 22,
+        "printed_page": 15,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_RD8CrGEL",
+          "role": "primary",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 236,
+          "statement": "能指出牛顿第一定律描述了物体在不受外力时的运动状态",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 27,
+            "text": "在探究力的作用效果、牛顿第一定律、压强大小的影响因素、声音的产生和传播条件、光的传播规律、电和磁的相互作用等学习活动中"
+          },
+          "deprecated": false,
+          "evidence_summary": "课时主映射覆盖定律内容，最高档通过冰壶情境推断理想运动。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 99
+          }
+        },
+        {
+          "id": "ca_M8FFDoSf",
+          "role": "supporting",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 194,
+          "statement": "能说出物理研究是建立在观察和实验基础上的创造性工作",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 38,
+            "text": "能初步体会物理研究是建立在观察和实验基础上的创造性工作"
+          },
+          "deprecated": false,
+          "evidence_summary": "跨课时的科学探究量规最高档已明确要求区分小车滑行的实验事实和趋于无阻力时的推理。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 80
+          }
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "1dd7e67b2a-004",
+          "lesson_line": 471,
+          "grade": 8,
+          "unit": "第八章 运动和力",
+          "title": "第1节 牛顿第一定律",
+          "mapping_line": 479,
+          "capability_id": "ca_RD8CrGEL",
+          "fit": "main"
+        },
+        {
+          "lesson_id": "b912db97ed-001",
+          "lesson_line": 439,
+          "grade": 8,
+          "unit": "绪言",
+          "title": "开启科学探索之旅",
+          "mapping_line": 441,
+          "capability_id": "ca_M8FFDoSf",
+          "fit": "main"
+        }
+      ],
+      "assessment": "partial",
+      "reason": "旧 2.2.5 将实验和科学推理作为认识定律的路径。Atlas 对定律的主映射引自学业要求，实验事实与理想推理的明确证据位于导入课的通用量规。",
+      "recommended_action": "保留旧 ID 待审。先在《牛顿第一定律》核查学生能否从不同表面的小车滑行证据推断理想条件下的运动，再评估将该量规证据挂回本课。",
+      "confidence": "medium"
+    },
+    {
+      "legacy_id": "pc_KHqkEGis",
+      "legacy_statement": "会探究液体压强与哪些因素有关",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 128,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/实验探究/4.2 探究类学生必做实验/4.2.3",
+        "text": "探究液体压强与哪些因素有关。",
+        "pdf_page": 36,
+        "printed_page": 29,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_NiHbUvTd",
+          "role": "primary",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 213,
+          "statement": "能说出探究液体压强与哪些因素有关需要的器材是水、盐水、压强计",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 36,
+            "text": "4.2.3 探究液体压强与哪些因素有关。例3 用水、盐水、压强计等，探究液体压强与哪些因素有关。"
+          },
+          "deprecated": false,
+          "evidence_summary": "引用 4.2.3 及例 3，基本达到档只要求说出所用器材。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 90
+          }
+        },
+        {
+          "id": "ca_PxAAWv6L",
+          "role": "supporting",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 224,
+          "statement": "能说出液体压强随深度增加而增大，并且与液体密度有关",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 23,
+            "text": "探究并了解液体压强与哪些因素有关。"
+          },
+          "deprecated": false,
+          "evidence_summary": "引用 2.2.8，基本达到档根据实验说出深度和液体密度的影响。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 95
+          }
+        },
+        {
+          "id": "ca_AAZznGS9",
+          "role": "supporting",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 80,
+          "statement": "能针对实验问题，运用控制变量法等制订方案，并排除简单的实验故障",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 47,
+            "text": "能针对提出的问题，运用控制变量法等制订比较合理的科学探究方案，会正确使用学生必做实验所涉及的实验器材，并根据实验方案进行规范、安全的实验操作，会正确读取和记录实验数据，能排除简单的实验故障；"
+          },
+          "deprecated": false,
+          "evidence_summary": "通用探究能力的最高档以液体压强为例，要求制订控制变量方案。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 38
+          }
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "1dd7e67b2a-009",
+          "lesson_line": 476,
+          "grade": 8,
+          "unit": "第九章 压强",
+          "title": "第2节 液体的压强",
+          "mapping_line": 483,
+          "capability_id": "ca_NiHbUvTd",
+          "fit": "part"
+        },
+        {
+          "lesson_id": "1dd7e67b2a-009",
+          "lesson_line": 476,
+          "grade": 8,
+          "unit": "第九章 压强",
+          "title": "第2节 液体的压强",
+          "mapping_line": 483,
+          "capability_id": "ca_PxAAWv6L",
+          "fit": "main"
+        },
+        {
+          "lesson_id": "1dd7e67b2a-009",
+          "lesson_line": 476,
+          "grade": 8,
+          "unit": "第九章 压强",
+          "title": "第2节 液体的压强",
+          "mapping_line": 483,
+          "capability_id": "ca_AAZznGS9",
+          "fit": "part"
+        }
+      ],
+      "assessment": "partial",
+      "reason": "已有候选分别覆盖器材、结论及方案。旧补丁对应必做实验，实验操作、比较记录及归纳在同一次任务中能否完整评定仍待查。",
+      "recommended_action": "保留旧 ID 待审。在液体压强课里核对学生能否用压强计分别比较同种液体不同深度、不同液体同深度的数据，再评估补一条实验过程量规。",
+      "confidence": "medium"
+    },
+    {
+      "legacy_id": "pc_Jq5CPe3F",
+      "legacy_statement": "能运用物体的浮沉条件说明生产生活中的有关现象",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 34,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/运动和相互作用/2.2 机械运动和力/2.2.9",
+        "text": "通过实验，认识浮力。探究并了解浮力大小与哪些因素有关。知道阿基米德原理，能运用物体的浮沉条件说明生产生活中的有关现象。",
+        "pdf_page": 23,
+        "printed_page": 16,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_L4NUEn97",
+          "role": "primary",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 184,
+          "statement": "能用浮沉条件判断物体在液体中上浮、下沉、悬浮或漂浮",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 23,
+            "text": "能运用物体的浮沉条件说明生产生活中的有关现象。"
+          },
+          "deprecated": false,
+          "evidence_summary": "同一内容要求分句。量规已有解释鸡蛋在清水与浓盐水中浮沉差异、轮船为何漂浮等证据。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 77
+          }
+        },
+        {
+          "id": "ca_GufFJZg4",
+          "role": "supporting",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 145,
+          "statement": "能说明潜水艇靠改变自身重力实现上浮和下潜",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 23,
+            "text": "了解潜水艇的浮沉原理。"
+          },
+          "deprecated": false,
+          "evidence_summary": "以潜水艇充水、排水解释浮沉，是生产应用的独立例证。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 63
+          }
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "1dd7e67b2a-015",
+          "lesson_line": 482,
+          "grade": 8,
+          "unit": "第十章 浮力",
+          "title": "第3节 物体的浮沉条件及应用",
+          "mapping_line": 487,
+          "capability_id": "ca_L4NUEn97",
+          "fit": "main"
+        },
+        {
+          "lesson_id": "1dd7e67b2a-015",
+          "lesson_line": 482,
+          "grade": 8,
+          "unit": "第十章 浮力",
+          "title": "第3节 物体的浮沉条件及应用",
+          "mapping_line": 487,
+          "capability_id": "ca_GufFJZg4",
+          "fit": "part"
+        }
+      ],
+      "assessment": "reuse",
+      "reason": "Atlas 主断言突出判断浮沉状态，量规已要求说明生活现象。潜水艇候选可支持检索特定应用。",
+      "recommended_action": "复用主能力 ID，将潜水艇候选保留为例证入口。验收用一个真实情境，要求说明浮力和重力如何决定浮沉。",
+      "confidence": "high"
+    },
+    {
+      "legacy_id": "pc_9IMWVBqt",
+      "legacy_statement": "通过实验，了解不同色光混合的现象",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 49,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/运动和相互作用/2.3 声和光/2.3.6",
+        "text": "通过实验，了解白光的组成和不同色光混合的现象。",
+        "pdf_page": 24,
+        "printed_page": 17,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_8A8FjzVm",
+          "role": "primary",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 56,
+          "statement": "能说出白光由多种色光组成，色光的三原色是红、绿、蓝",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 24,
+            "text": "通过实验，了解白光的组成和不同色光混合的现象。"
+          },
+          "deprecated": false,
+          "evidence_summary": "课标出处相同。基本达到档评色散与三原色，证据和最高档含色光合成的口头解释。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 26
+          }
+        },
+        {
+          "id": "ca_XWiwfL3q",
+          "role": "cross_subject",
+          "subject": "科学",
+          "file": "atlas/capabilities/science.jsonl",
+          "line": 439,
+          "statement": "能说出白光由多种色光组成，以及红、绿、蓝三原色光混合的现象",
+          "standard": {
+            "doc": "义务教育科学课程标准（2022年版）",
+            "page": 45,
+            "text": "通过实验了解白光的组成和不同色光混合的现象。"
+          },
+          "deprecated": false,
+          "evidence_summary": "科学能力点明确陈述三原色光混合现象，可供措辞对照。"
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "b912db97ed-020",
+          "lesson_line": 458,
+          "grade": 8,
+          "unit": "第四章 光现象",
+          "title": "第五节 光的色散",
+          "mapping_line": 462,
+          "capability_id": "ca_8A8FjzVm",
+          "fit": "main"
+        }
+      ],
+      "assessment": "partial",
+      "reason": "旧补丁独立评价不同色光混合，Atlas 物理能力点把它和白光组成合在一起。现有量规对色光混合侧重说出和解释结果。",
+      "recommended_action": "保留旧 ID 待审。先在《光的色散》量规里补核学生能否观察或操作两种色光叠加并记录结果，再判断是否需要单列能力。",
+      "confidence": "medium"
+    },
+    {
+      "legacy_id": "pc_3sIbiSup",
+      "legacy_statement": "知道平面镜成像的应用",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 43,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/运动和相互作用/2.3 声和光/2.3.4",
+        "text": "探究并了解平面镜成像时像与物的关系。知道平面镜成像的特点及应用。",
+        "pdf_page": 24,
+        "printed_page": 17,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_E9MjHgAY",
+          "role": "primary",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 125,
+          "statement": "能利用平面镜成像特点作出物体在平面镜中的像",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 24,
+            "text": "知道平面镜成像的特点及应用。"
+          },
+          "deprecated": false,
+          "evidence_summary": "引用 2.3.4 后半句。正式断言和量规用像与物的对称关系评定作图。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 55
+          }
+        },
+        {
+          "id": "ca_ugzpBEM7",
+          "role": "supporting",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 457,
+          "statement": "能说出平面镜成像时像与物大小相等、到镜面距离相等，像是虚像",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 24,
+            "text": "探究并了解平面镜成像时像与物的关系。"
+          },
+          "deprecated": false,
+          "evidence_summary": "同一条目的前半句，评价像与物的关系，提供应用所需概念。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 184
+          }
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "b912db97ed-018",
+          "lesson_line": 456,
+          "grade": 8,
+          "unit": "第四章 光现象",
+          "title": "第三节 平面镜成像",
+          "mapping_line": 459,
+          "capability_id": "ca_E9MjHgAY",
+          "fit": "main"
+        },
+        {
+          "lesson_id": "b912db97ed-018",
+          "lesson_line": 456,
+          "grade": 8,
+          "unit": "第四章 光现象",
+          "title": "第三节 平面镜成像",
+          "mapping_line": 459,
+          "capability_id": "ca_ugzpBEM7",
+          "fit": "main"
+        }
+      ],
+      "assessment": "partial",
+      "reason": "旧条目的应用可以落到实际装置，当前主映射显示的应用证据是成像作图。源文本相近，评价任务仍有范围差异。",
+      "recommended_action": "保留旧 ID 待审。用舞蹈教室镜面观察动作等案例检验能否说出成像用途，再评估以应用证据补充现有能力。",
+      "confidence": "medium"
+    },
+    {
+      "legacy_id": "pc_UCOb7b2F",
+      "legacy_statement": "探究并了解通电螺线管外部磁场的方向",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 55,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/运动和相互作用/2.4 电和磁/2.4.3",
+        "text": "通过实验，了解电流周围存在磁场。探究并了解通电螺线管外部磁场的方向。了解电磁铁在生产生活中的应用。",
+        "pdf_page": 25,
+        "printed_page": 18,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_D9EyUddr",
+          "role": "primary",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 109,
+          "statement": "能用安培定则判断通电螺线管的 N、S 极",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 25,
+            "text": "探究并了解通电螺线管外部磁场的方向。"
+          },
+          "deprecated": false,
+          "evidence_summary": "内容要求同款措辞，量规用安培定则判断磁极，承担结论与规则应用。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 49
+          }
+        },
+        {
+          "id": "ca_iHYihn8E",
+          "role": "complementary",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 377,
+          "statement": "能用小磁针探究通电螺线管外部磁场的方向",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 37,
+            "text": "用小磁针、通电螺线管等，探究通电螺线管外部磁场的方向。"
+          },
+          "deprecated": false,
+          "evidence_summary": "必做实验 4.2.9 例 9，用小磁针逐点记录，承担实验探究。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 158
+          }
+        },
+        {
+          "id": "ca_szswjzhs",
+          "role": "cross_subject",
+          "subject": "科学",
+          "file": "atlas/capabilities/science.jsonl",
+          "line": 723,
+          "statement": "能描述和建构通电直导线、通电螺线管周围的磁场模型",
+          "standard": {
+            "doc": "义务教育科学课程标准（2022年版）",
+            "page": 47,
+            "text": "能描述和建构通电直导线、通电螺线管周围的磁场模型；"
+          },
+          "deprecated": false,
+          "evidence_summary": "旧补丁 supersedes 所指 ID 在 Atlas 中是科学学科的磁场建模能力。"
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "c577d0f0e9-030",
+          "lesson_line": 521,
+          "grade": 9,
+          "unit": "第二十章 电与磁",
+          "title": "第2节 电生磁",
+          "mapping_line": 526,
+          "capability_id": "ca_D9EyUddr",
+          "fit": "main"
+        },
+        {
+          "lesson_id": "c577d0f0e9-030",
+          "lesson_line": 521,
+          "grade": 9,
+          "unit": "第二十章 电与磁",
+          "title": "第2节 电生磁",
+          "mapping_line": 526,
+          "capability_id": "ca_iHYihn8E",
+          "fit": null
+        }
+      ],
+      "assessment": "mapping_review",
+      "reason": "内容要求和必做实验分别落实为判极和实测能力。人教版《电生磁》当前挂了判极候选，实验候选已有第 20 章的章级关联。",
+      "recommended_action": "保留两个物理能力 ID，分别关联旧条目的规则和探究证据。教研复核《电生磁》的实验候选课时映射，并保留科学节点跨学科关联。",
+      "confidence": "high"
+    },
+    {
+      "legacy_id": "pc_w99AHcmh",
+      "legacy_statement": "知道电磁波在真空中的传播速度",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 62,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/运动和相互作用/2.4 电和磁/2.4.6",
+        "text": "知道电磁波。知道电磁波在真空中的传播速度。知道波长、频率和波速。了解电磁波的应用及其对人类生活和社会发展的影响。",
+        "pdf_page": 25,
+        "printed_page": 18,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_953qFGvN",
+          "role": "primary",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 70,
+          "statement": "能说出电磁波在真空中的传播速度约为3×10^8 m/s",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 25,
+            "text": "知道电磁波在真空中的传播速度。"
+          },
+          "deprecated": false,
+          "evidence_summary": "量规要求准确说出真空中的传播速度数值及单位，课时标为 main。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 31
+          }
+        },
+        {
+          "id": "ca_4beZFVHx",
+          "role": "overlap",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 22,
+          "statement": "能写出电磁波在真空中的传播速度，并正确指出其数值的单位",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 25,
+            "text": "知道电磁波在真空中的传播速度。"
+          },
+          "deprecated": false,
+          "evidence_summary": "同一课标分句，基本达到档同样要求写对数值及单位，来源课时标为 part。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 11
+          }
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "c577d0f0e9-035",
+          "lesson_line": 526,
+          "grade": 9,
+          "unit": "第二十一章 电磁波及其应用",
+          "title": "第1节 电磁波的海洋",
+          "mapping_line": 529,
+          "capability_id": "ca_953qFGvN",
+          "fit": "main"
+        },
+        {
+          "lesson_id": "c577d0f0e9-035",
+          "lesson_line": 526,
+          "grade": 9,
+          "unit": "第二十一章 电磁波及其应用",
+          "title": "第1节 电磁波的海洋",
+          "mapping_line": 529,
+          "capability_id": "ca_4beZFVHx",
+          "fit": "part"
+        }
+      ],
+      "assessment": "duplicate_review",
+      "reason": "两个候选的基本达标行为重合，熟练档也都以简单传播时间估算作为应用。",
+      "recommended_action": "旧 ID 暂首选主映射作为检索候选。提请编号治理复核两个候选的独立评分价值与现有引用，再决定是否合并或保留关联。",
+      "confidence": "high"
+    },
+    {
+      "legacy_id": "pc_wnwKGPcO",
+      "legacy_statement": "知道内能的利用在人类社会发展史中的重要意义",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 87,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/能量/3.3 内能/3.3.3",
+        "text": "了解热机的工作原理。知道内能的利用在人类社会发展史中的重要意义。",
+        "pdf_page": 30,
+        "printed_page": 23,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_g7Tq3cfD",
+          "role": "primary",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 350,
+          "statement": "能说出热机对社会发展的作用和对环境的影响",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 30,
+            "text": "了解热机对社会发展所起的作用和对环境的影响。"
+          },
+          "deprecated": false,
+          "evidence_summary": "物理候选引自热机对社会及环境的课标表述，量规聚焦交通用途与环境影响。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 146
+          }
+        },
+        {
+          "id": "ca_dydhQ2QD",
+          "role": "cross_subject",
+          "subject": "科学",
+          "file": "atlas/capabilities/science.jsonl",
+          "line": 522,
+          "statement": "能以汽油机为例说出热机的工作原理，并说出内能的利用对人类社会发展的意义",
+          "standard": {
+            "doc": "义务教育科学课程标准（2022年版）",
+            "page": 51,
+            "text": "以汽油机为例，了解热机的工作原理，知道内能的利用在人类社会发展史上的重要意义。"
+          },
+          "deprecated": false,
+          "evidence_summary": "科学候选直接保留内能利用的社会发展意义，最高档已有蒸汽机与内燃机的历史比较。"
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "c577d0f0e9-005",
+          "lesson_line": 496,
+          "grade": 9,
+          "unit": "第十四章 内能的利用",
+          "title": "第2节 热机",
+          "mapping_line": 498,
+          "capability_id": "ca_g7Tq3cfD",
+          "fit": "main"
+        }
+      ],
+      "assessment": "partial",
+      "reason": "物理候选能覆盖热机促进交通等实例，旧 3.3.3 的历史作用在科学能力点里表达得更直接。",
+      "recommended_action": "保留旧 ID 待审。复核物理量规能否用蒸汽机或内燃机带来的交通和生产方式变化评价历史意义，科学候选可作量规参照。",
+      "confidence": "medium"
+    },
+    {
+      "legacy_id": "pc_WU8DGULS",
+      "legacy_statement": "会使用电流表和电压表",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 93,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/能量/3.4 电磁能/3.4.3",
+        "text": "会使用电流表和电压表。",
+        "pdf_page": 31,
+        "printed_page": 24,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_rttaRHmh",
+          "role": "split_component",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 433,
+          "statement": "能正确使用电流表测量电路中的电流",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 31,
+            "text": "会使用电流表和电压表。"
+          },
+          "deprecated": false,
+          "evidence_summary": "同源分句，独立评定电流表串联、选量程、接线和读数。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 179
+          }
+        },
+        {
+          "id": "ca_NVqHGnAa",
+          "role": "split_component",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 210,
+          "statement": "能正确使用电压表测量用电器两端的电压",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 31,
+            "text": "会使用电流表和电压表。"
+          },
+          "deprecated": false,
+          "evidence_summary": "同源分句，独立评定电压表并联、选量程、接线和读数。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 88
+          }
+        },
+        {
+          "id": "ca_2Ti6m4km",
+          "role": "cross_subject",
+          "subject": "科学",
+          "file": "atlas/capabilities/science.jsonl",
+          "line": 13,
+          "statement": "能正确测量电路中的电流和电压",
+          "standard": {
+            "doc": "义务教育科学课程标准（2022年版）",
+            "page": 47,
+            "text": "能正确测量电路中的电流和电压；"
+          },
+          "deprecated": false,
+          "evidence_summary": "旧补丁 supersedes 所指 ID 在 Atlas 仍是科学学科合并评价两种电表的能力。"
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "c577d0f0e9-011",
+          "lesson_line": 502,
+          "grade": 9,
+          "unit": "第十五章 电流和电路",
+          "title": "第4节 电流的测量",
+          "mapping_line": 506,
+          "capability_id": "ca_rttaRHmh",
+          "fit": "main"
+        },
+        {
+          "lesson_id": "c577d0f0e9-013",
+          "lesson_line": 504,
+          "grade": 9,
+          "unit": "第十六章 电压 电阻",
+          "title": "第1节 电压",
+          "mapping_line": 508,
+          "capability_id": "ca_NVqHGnAa",
+          "fit": "main"
+        }
+      ],
+      "assessment": "split",
+      "reason": "旧 3.4.3 是一条合并要求。Atlas 两个物理候选分别对应第十五章电流测量和第十六章电压。",
+      "recommended_action": "把旧 ID 一对二关联到两个物理候选，分别验收接法、量程和读数。科学候选按跨学科关联保留。",
+      "confidence": "high"
+    },
+    {
+      "legacy_id": "pc_o2AXHwuq",
+      "legacy_statement": "探究并了解串联电路和并联电路中电流、电压的特点",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 98,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/能量/3.4 电磁能/3.4.4",
+        "text": "会看、会画简单的电路图。会连接简单的串联电路和并联电路。能说出生产生活中采用简单串联电路或并联电路的实例。探究并了解串联电路和并联电路中电流、电压的特点。",
+        "pdf_page": 31,
+        "printed_page": 24,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_LS2fUq9k",
+          "role": "split_component",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 191,
+          "statement": "能通过实验得出串联电路和并联电路中电流的规律",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 37,
+            "text": "探究串联电路和并联电路中电流、电压的特点。"
+          },
+          "deprecated": false,
+          "evidence_summary": "引用 4.2.11，实测串联各处及并联干路、支路的电流并得出规律。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 78
+          }
+        },
+        {
+          "id": "ca_Mffis2aU",
+          "role": "split_component",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 202,
+          "statement": "能通过实验得出串联电路和并联电路中电压的规律",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 37,
+            "text": "探究串联电路和并联电路中电流、电压的特点。"
+          },
+          "deprecated": false,
+          "evidence_summary": "同引 4.2.11，实测串联各部分及并联支路的电压并得出规律。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 84
+          }
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "c577d0f0e9-012",
+          "lesson_line": 503,
+          "grade": 9,
+          "unit": "第十五章 电流和电路",
+          "title": "第5节 串、并联电路中电流的规律",
+          "mapping_line": 507,
+          "capability_id": "ca_LS2fUq9k",
+          "fit": "main"
+        },
+        {
+          "lesson_id": "c577d0f0e9-014",
+          "lesson_line": 505,
+          "grade": 9,
+          "unit": "第十六章 电压 电阻",
+          "title": "第2节 串、并联电路中电压的规律",
+          "mapping_line": 509,
+          "capability_id": "ca_Mffis2aU",
+          "fit": "main"
+        }
+      ],
+      "assessment": "split",
+      "reason": "旧 3.4.4 合并两种电路和两种物理量。Atlas 引必做实验，按电流和电压拆分，每项都覆盖串联、并联两类电路。",
+      "recommended_action": "一对二保留两课主映射和双出处。用四格检查串联电流、并联电流、串联电压、并联电压是否都有测量与归纳证据。",
+      "confidence": "high"
+    },
+    {
+      "legacy_id": "pc_nzNJGf4u",
+      "legacy_statement": "有安全用电和节约用电的意识",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 105,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/能量/3.4 电磁能/3.4.7",
+        "text": "了解家庭电路的组成。有安全用电和节约用电的意识。",
+        "pdf_page": 31,
+        "printed_page": 24,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_6T4ydATL",
+          "role": "primary",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 43,
+          "statement": "能说出安全用电原则并识别常见的不安全用电行为",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 31,
+            "text": "有安全用电和节约用电的意识。"
+          },
+          "deprecated": false,
+          "evidence_summary": "出处包含安全与节约，能力断言和量规明确评定安全用电。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 19
+          }
+        },
+        {
+          "id": "ca_KRMwJ7Q3",
+          "role": "supporting",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 180,
+          "statement": "能调查常见用电器的铭牌，读出并比较它们的电功率",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 31,
+            "text": "调查常见用电器的铭牌，比较它们的电功率。"
+          },
+          "deprecated": false,
+          "evidence_summary": "节约用电实践课主映射，评价查读和比较电功率，为节电决策提供数据。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 76
+          }
+        },
+        {
+          "id": "ca_H6jTEWa7",
+          "role": "cross_subject",
+          "subject": "科学",
+          "file": "atlas/capabilities/science.jsonl",
+          "line": 216,
+          "statement": "关注个人、社区的能源使用问题",
+          "standard": {
+            "doc": "义务教育科学课程标准（2022年版）",
+            "page": 53,
+            "text": "关注个人、社区的能源使用问题；"
+          },
+          "deprecated": false,
+          "evidence_summary": "科学量规包含通过调查提出节能建议，可作行为证据参照。"
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "c577d0f0e9-026",
+          "lesson_line": 517,
+          "grade": 9,
+          "unit": "第十九章 生活用电",
+          "title": "第1节 安全用电",
+          "mapping_line": 519,
+          "capability_id": "ca_6T4ydATL",
+          "fit": "main"
+        },
+        {
+          "lesson_id": "c577d0f0e9-024",
+          "lesson_line": 515,
+          "grade": 9,
+          "unit": "第十八章 电功率",
+          "title": "第3节 跨学科实践：为家庭节约用电提建议",
+          "mapping_line": 521,
+          "capability_id": "ca_KRMwJ7Q3",
+          "fit": "main"
+        }
+      ],
+      "assessment": "partial",
+      "reason": "Atlas 在安全用电与家庭节电实践均有课时入口。现有候选分别支持安全判断与功率调查，基于用电信息给出节电建议仍需核实评价证据。",
+      "recommended_action": "保留旧 ID 待审，先指向安全能力。查看家庭节电实践课能否用功率与使用时长支持一条节电建议，再决定为节电单独补证据或能力。",
+      "confidence": "medium"
+    },
+    {
+      "legacy_id": "pc_YA3Z8YWf",
+      "legacy_statement": "从能量转化和转移的角度认识效率",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 109,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/能量/3.5 能量守恒/3.5.2",
+        "text": "从能量转化和转移的角度认识效率。",
+        "pdf_page": 32,
+        "printed_page": 25,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_gAPtyVLw",
+          "role": "primary",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 351,
+          "statement": "能结合生活实例，解释为什么能量的利用效率无法达到100%",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 33,
+            "text": "知道能量的利用存在效率问题，100%的能量利用率只是一种理想情况"
+          },
+          "deprecated": false,
+          "evidence_summary": "引自相邻学业要求。量规解释能量去向，覆盖效率偏低的原因。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 147
+          }
+        },
+        {
+          "id": "ca_7EUki13p",
+          "role": "supporting",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 50,
+          "statement": "能说出能量的利用存在效率问题,100%的能量利用率只是一种理想情况",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 33,
+            "text": "知道能量的利用存在效率问题，100%的能量利用率只是一种理想情况"
+          },
+          "deprecated": false,
+          "evidence_summary": "热机效率课主映射，覆盖能量利用率的理想上限。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 22
+          }
+        },
+        {
+          "id": "ca_DQ9f9Suq",
+          "role": "supporting",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 115,
+          "statement": "能用 η=W有/W总 计算简单机械的机械效率",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 30,
+            "text": "知道机械效率。"
+          },
+          "deprecated": false,
+          "evidence_summary": "机械效率课主映射，量规评价有用功与总功的比值，提供机械情境的定量例证。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 51
+          }
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "c577d0f0e9-006",
+          "lesson_line": 497,
+          "grade": 9,
+          "unit": "第十四章 内能的利用",
+          "title": "第3节 热机的效率",
+          "mapping_line": 503,
+          "capability_id": "ca_7EUki13p",
+          "fit": "main"
+        },
+        {
+          "lesson_id": "c577d0f0e9-006",
+          "lesson_line": 497,
+          "grade": 9,
+          "unit": "第十四章 内能的利用",
+          "title": "第3节 热机的效率",
+          "mapping_line": 503,
+          "capability_id": "ca_gAPtyVLw",
+          "fit": "part"
+        },
+        {
+          "lesson_id": "1dd7e67b2a-024",
+          "lesson_line": 491,
+          "grade": 8,
+          "unit": "第十二章 简单机械",
+          "title": "第4节 机械效率",
+          "mapping_line": 5522,
+          "capability_id": "ca_DQ9f9Suq",
+          "fit": "main"
+        }
+      ],
+      "assessment": "partial",
+      "reason": "相邻候选覆盖效率上限、实际能量去向与机械效率，旧 3.5.2 以能量转化与转移统摄这些情境。",
+      "recommended_action": "保留旧 ID 待审。用热机等情境核对学生能否分辨总输入、有用输出及其他去向，并据此说明效率，再决定补 3.5.2 来源或表现证据。",
+      "confidence": "medium"
+    },
+    {
+      "legacy_id": "pc_CBDwUQfA",
+      "legacy_statement": "知道核能利用可能带来的问题",
+      "legacy_source": {
+        "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+        "line": 114,
+        "document": "义务教育物理课程标准（2022年版）",
+        "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+        "section": "课程内容 · 内容要求",
+        "item": "初中/能量/3.6 能源与可持续发展/3.6.2",
+        "text": "知道核能的特点和核能利用可能带来的问题。",
+        "pdf_page": 32,
+        "printed_page": 25,
+        "review_status": "llm-proposed"
+      },
+      "atlas_candidates": [
+        {
+          "id": "ca_6LQmFtZ8",
+          "role": "primary",
+          "subject": "物理",
+          "file": "atlas/capabilities/physics.jsonl",
+          "line": 42,
+          "statement": "能说出核能的特点及核能利用可能带来的问题",
+          "standard": {
+            "doc": "义务教育物理课程标准（2022年版）",
+            "page": 32,
+            "text": "知道核能的特点和核能利用可能带来的问题。"
+          },
+          "deprecated": false,
+          "evidence_summary": "同源整条仍合并核能特点及利用问题，基本达到档可分别观察两类回答。",
+          "rubric_ref": {
+            "file": "atlas/rubrics/physics.jsonl",
+            "line": 18
+          }
+        }
+      ],
+      "lesson_evidence": [
+        {
+          "lesson_id": "c577d0f0e9-039",
+          "lesson_line": 530,
+          "grade": 9,
+          "unit": "第二十二章 能源与可持续发展",
+          "title": "第2节 新能源的发展",
+          "mapping_line": 534,
+          "capability_id": "ca_6LQmFtZ8",
+          "fit": "part"
+        }
+      ],
+      "assessment": "reuse",
+      "reason": "旧 3.6.2 将特点与利用问题分成两条。Atlas 合并断言已能通过污染或废料问题等回答识别这一分句。",
+      "recommended_action": "复用合并能力 ID，并在旧 ID 的来源索引中将覆盖范围标为利用问题分句。单独复查时选量规中对应问题的证据。",
+      "confidence": "high"
+    }
+  ]
+}

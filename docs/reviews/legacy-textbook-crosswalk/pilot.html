@@ -1,0 +1,57 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>两章课堂核查单</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f5ef;--paper:#fff;--ink:#172725;--muted:#50635e;--line:#c8d6cf;--accent:#17614f}
+@media(prefers-color-scheme:dark){:root{--bg:#141d1b;--paper:#1d2a26;--ink:#e6f0eb;--muted:#b7cbc1;--line:#496257;--accent:#8bd8bc}}
+*{box-sizing:border-box}body{margin:auto;max-width:850px;padding:clamp(14px,4vw,40px);background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}h1,h2{line-height:1.25}article{border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;padding:1rem;margin:1.1rem 0;background:var(--paper)}small{color:var(--muted);overflow-wrap:anywhere}summary{cursor:pointer;font-weight:700;color:var(--accent)}.teacher{border-top:1px solid var(--line);padding-top:.7em;margin-top:.7em}nav{display:flex;flex-wrap:wrap;gap:.6rem}a{color:var(--accent)}button{font:inherit;padding:.45em .8em;margin:.4em 0}@media print{body{max-width:none;background:white;color:black;padding:0}article{background:white;break-inside:avoid;border:1px solid #aaa}small{color:#333}nav,button,.teacher,.protocol{display:none}}
+</style><header><small>OpenK12 Atlas · 教师试用稿</small><h1>两章课堂核查单</h1><p>勾股定理与欧姆定律 · 6 组起始题和追问</p><button onclick="window.print()">打印学生题面</button></header><main>
+<details class="protocol"><summary>试用记录方式</summary><ol><li>先单独出示起始题，请学生口述或写下依据并保留原答。按判据选用追问，在完成这组判断前先不公布答案。</li><li>记录追问编号、原话或算式，以及学生是在独立作答、复述题意后，还是在得到具体提示后完成的。已给出关键条件或步骤时，只记录提示后能完成的部分。</li><li>作答模式支持的是当前任务中的可能原因。只有针对候选原因的追问出现可区分的反应时，才可暂时优先某种解释。只报结果、没有可判过程、表现矛盾或追问未完成时，保留仍有依据的解释，证据不足时等待补答。</li></ol></details>
+<nav aria-label="题组"><a href="#w1-math-01">w1-math-01</a><a href="#w1-math-02">w1-math-02</a><a href="#w1-math-03">w1-math-03</a><a href="#w1-physics-01">w1-physics-01</a><a href="#w1-physics-02">w1-physics-02</a><a href="#w1-physics-03">w1-physics-03</a></nav>
+<article id="w1-math-01"><small>勾股定理 · w1-math-01 · ca_fsuGF9WS</small><h2>会背定理，能否用面积解释</h2>
+<p><strong>起始题</strong> 四个完全相同的直角三角形拼成一个大正方形，中间只留一个小正方形。每个三角形的直角边是 a、b，斜边是 c。大正方形每条边由一段 a 和一段 b 接成，小正方形每条边都是一条斜边。请用面积说明为什么 a²+b²=c²。写出等式并解释式子里的面积。</p>
+<ol><li>先不化简。大正方形的边长是多少？一个三角形的面积是多少？中间小正方形的面积是多少？用哪几块拼出了整个大正方形？请用边长和分块各写一次大正方形的面积。</li><li>先离开拼图。展开 (x+y)²，把它写成几个单项式的和。</li></ol>
+<details class="teacher"><summary>答案与观察判据</summary><ol><li><strong>area-proof</strong> 大正方形的面积是 (a+b)²，也等于四个三角形的面积加小正方形的面积，即 4×ab/2+c²。所以 (a+b)²=2ab+c²。展开左边并在等式两边各减去 2ab，得 a²+b²=c²。能准确说明同一面积关系的等价推导也可。</li><li><strong>area-parts</strong> 边长 a+b，单个三角形面积 ab/2，中间小正方形面积 c²。四个三角形加中间小正方形恰好拼出大正方形，所以它的面积既可写成 (a+b)²，也可写成 4×ab/2+c²。</li><li><strong>expand-square</strong> x²+2xy+y²。可以用 (x+y)(x+y) 相乘，或用正方形分块得到。</li></ol><ul>
+<li>起始题只写 a²+b²=c²，能分别给出各块面积且会展开平方，但在分块追问中仍无法写出大正方形面积的两种表示。<br><strong>支持的解释</strong> 会复述结论，拼图与同一面积的两种表示之间的联系尚未体现。</li>
+<li>能说出用四个三角形加中间正方形表示整体，追问中仍把一个三角形的面积算成 ab。<br><strong>支持的解释</strong> 面积分解有证据，优先核对三角形面积公式。</li>
+<li>原题能正确列面积等式，却把 (a+b)² 展成 a²+b²；换成 x、y 后仍漏掉 2xy。<br><strong>支持的解释</strong> 面积建模已有证据，优先核对和的平方展开。</li>
+</ul><p><strong>保留多种解释</strong> 只给出结论或未能形成等式，且各块面积与独立展开都没有清楚作答；也包括只在教师逐项提示后拼出等式。</p><p>还没建立整体与分块的等面积关系；基本面积公式或平方展开不熟；有推导思路但未完整表达</p><p><strong>下一步</strong> 先让学生指认或画出每块、分别口述面积，再独立作答展开题；依据作答缩小候选范围。</p></details></article>
+<article id="w1-math-02"><small>勾股定理 · w1-math-02 · ca_7Ki7bP4v、ca_K7TvzuuT</small><h2>已知直角求边长，区分边的角色与运算</h2>
+<p><strong>起始题</strong> 直角三角形的两条直角边长为 6 和 8。斜边多长？写出等式和求边长的步骤。</p>
+<ol><li>墙面与地面垂直。一把长 13 m 的直梯斜靠在墙上，梯脚离墙脚 5 m。梯顶离地多高？先画或口述直角在哪里、哪条是斜边，再列式计算。</li><li>另一个直角三角形的斜边是 17，一条直角边是 8。用 x 表示另一条直角边，先写三边关系，再求 x。</li><li>如果某条边的长度 t 满足 t²=81，这条边多长？为什么？</li></ol>
+<details class="teacher"><summary>答案与观察判据</summary><ol><li><strong>given-legs</strong> 设斜边长为 c，c²=6²+8²=100，取正值得 c=10。</li><li><strong>ladder</strong> 直角在墙脚，梯子是斜边，梯脚到墙脚是已知直角边。设梯顶离地 h m，h²+5²=13²，h²=144，h=12，所以离地 12 m。</li><li><strong>given-hypotenuse</strong> x²+8²=17²，所以 x²=289−64=225，x=15。</li><li><strong>positive-root</strong> t=9，因为 9²=81 且边长取正值。</li></ol><ul>
+<li>梯子题把梯子当直角边或找错直角，但在已明确斜边的追问中独立写对等式并求出 15。<br><strong>支持的解释</strong> 优先核对从情境辨认直角三角形及其斜边的过程。</li>
+<li>已知两直角边时会求斜边；在梯子题和已明确斜边的追问中都能口头指出斜边，却仍把斜边的平方当成加数。<br><strong>支持的解释</strong> 优先核对由边的角色写出等式和变形求直角边，证据比单看情境题更清楚。</li>
+<li>平方差和边的角色都写对，却把 144 或 225 当作边长，独立求正平方根时也给出 81。<br><strong>支持的解释</strong> 优先核对边长与边长平方的区分及开平方。若独立开方答对而只漏了一次步骤，记录为可能的执行遗漏。</li>
+</ul><p><strong>保留多种解释</strong> 只报 8、12 等数值，没标边或没写等式；或在情境题和抽象题中均出现错误，同时缺少独立开平方的证据。</p><p>情境中的直角或斜边识别困难；三边关系的列式或变形困难；平方、减法或开平方执行有误</p><p><strong>下一步</strong> 先记录情境中标出的三条边，再让学生给出抽象题的等式和每一步数值。若只剩开方不明，再出示正平方根题。</p></details></article>
+<article id="w1-math-03"><small>勾股定理 · w1-math-03 · ca_ZpUcmKsg</small><h2>用三边判断放样直角</h2>
+<p><strong>起始题</strong> 一个三角形的三边长分别是 6、8、10。它有直角吗？请写出你比较的两个量，并指出直角是哪条边所对的角。</p>
+<ol><li>施工人员想检验两条放样线在 O 点是否垂直。在两条线上分别取点 A、B，OA=24 m，AB=26 m，OB=10 m。把长度视为精确值。∠AOB 是直角吗？如果只有 AB 改为 25 m，结论是什么？分别写依据。</li><li>一句话用直角来推三边的平方关系；另一句话用三边的平方关系来推直角。分别说出每句话的已知条件和结论。放样题用的是哪一句来确认直角？</li><li>先单独算 10²、24²、25²、26² 和 10²+24²。</li></ol>
+<details class="teacher"><summary>答案与观察判据</summary><ol><li><strong>three-sides</strong> 有。最长边是 10；6²+8²=36+64=100=10²。由勾股定理的逆定理，长为 10 的边所对的角是直角。</li><li><strong>setting-out</strong> AB=26 m 时，OA²+OB²=576+100=676=AB²，AB 最长且与 ∠AOB 相对，由逆定理得 ∠AOB 是直角。AB=25 m 时，AB 仍最长，OA²+OB²=676≠625=AB²；若该三角形有直角就必须满足勾股关系，所以 ∠AOB 不是直角。</li><li><strong>condition-conclusion</strong> 已知三角形有直角，可用勾股定理推出两直角边平方和等于斜边平方。已知三角形两条较短边的平方和等于最长边的平方，可用逆定理推出最长边所对角是直角。放样题确认直角用后一句。</li><li><strong>squares</strong> 依次为 100、576、625、676、676。</li></ol><ul>
+<li>基本题有正确等式和直角位置，能说明逆定理的方向；放样题仍把 AB 当作构成 ∠AOB 的一条边，或将直角标到 A 或 B。<br><strong>支持的解释</strong> 优先核对情境中点、线段和对角的对应。</li>
+<li>最长边和平方都认对，却先假定墙角直再套式，或把平方和不相等的 25 m 情形仍判为直角，并且追问中说不清哪个条件可推出哪个结论。<br><strong>支持的解释</strong> 优先核对定理和逆定理的使用方向与适用条件。仅把定理名称说错、推理正确时，记录名称混淆。</li>
+<li>明确比较两短边平方和与最长边平方，但错误结论来自算错平方或平方和，且在独立运算追问中重现。<br><strong>支持的解释</strong> 优先核对乘方及加法运算。</li>
+</ul><p><strong>保留多种解释</strong> 只答是或否，或只说是常见勾股数，且没有对照 25 m 的算式、直角位置或已知与结论的说明。</p><p>靠熟悉数值或放样目的猜测；定理和逆定理的方向混淆；边角对应或乘方有误</p><p><strong>下一步</strong> 先保留原答，问 AB 对着哪个角，再让学生写出 25 m 情形所比较的两个数并说出判断依据。</p></details></article>
+<article id="w1-physics-01"><small>欧姆定律 · w1-physics-01 · ca_xrKziNnV</small><h2>用实验对照区分控制量和操作错误</h2>
+<p><strong>起始题</strong> 实验记录（定值电阻 R、它两端的电压 U、通过它的电流 I）为 A（5 Ω，2 V，0.40 A）、B（10 Ω，3 V，0.30 A）、C（10 Ω，2 V，0.20 A）。要看改变电阻后电流怎样变，比较哪两组？能只比较 A、B 就把电流变化归因于电阻吗？说出依据。</p>
+<ol><li>在另一次同类实验中，原先待测电阻两端的电压为 1.5 V。换一个定值电阻后，接在它两端的电压表示数变为 2.4 V，电源电压没有改变。为了继续探究电流与电阻的关系，接下来怎样用滑动变阻器和电表？</li><li>改成探究电流与电压的关系。A、B、C 中该比哪两组？如果动手再测一组，要保持什么不变，用滑动变阻器改变什么？</li></ol>
+<details class="teacher"><summary>答案与观察判据</summary><ol><li><strong>compare-data</strong> 比 A、C。两组的电阻两端电压都为 2 V，电阻从 5 Ω 加倍到 10 Ω，电流从 0.40 A 减为 0.20 A。A、B 同时改变了电阻和电压，只比较它们不能区分两个量各自的影响。</li><li><strong>adjust-voltage</strong> 一边观察待测电阻两端的电压表，一边调滑动变阻器，使示数恢复到 1.5 V，稳定后读出并记录流过待测电阻的电流。</li><li><strong>switch-goal</strong> 比 B、C，定值电阻都是 10 Ω，电压从 2 V 到 3 V 时电流从 0.20 A 到 0.30 A。保持同一个定值电阻，用滑动变阻器改变其两端电压，记录对应电流。</li></ol><ul>
+<li>初题认可 A、B 能单独说明电阻的影响，换任务也不能说出应固定哪一列，或把电流保持不变。<br><strong>支持的解释</strong> 优先核对比较哪两个量、控制哪一个量的实验设计。</li>
+<li>能用 A、C 解释为何应保持待测电阻两端电压相同，但实操追问中只说电源电压没变，或等电流表回到原读数再记。<br><strong>支持的解释</strong> 控制变量的思路已有证据，优先追查目标电压与电源电压、电表读数或调节操作的对应。</li>
+<li>电阻探究的选组和解释都正确，改问电压时仍选 A、C，并坚持保持电压不变。<br><strong>支持的解释</strong> 优先核对能否随探究目标切换控制量，原题答对也可能依赖记住的实验步骤。</li>
+</ul><p><strong>保留多种解释</strong> 只写 A、B 或 A、C 而没有解释，且没有指出同一列的数值；或调节追问只答调一下，未说明看哪只表及目标读数。</p><p>控制量选择有误；表格列或电表读数对应有误；理解比较原则但说不清操作</p><p><strong>下一步</strong> 请学生先圈出要保持相同的一列并指出其数值，再口述要看哪只表、调到什么读数、最后记录什么。</p></details></article>
+<article id="w1-physics-02"><small>欧姆定律 · w1-physics-02 · ca_47gaCvYg</small><h2>单电阻计算与电流单位换算</h2>
+<p><strong>起始题</strong> 一个 10 Ω 定值电阻两端电压为 6 V。通过它的电流是多少安？请写公式、指出各量、代入并带单位。</p>
+<ol><li>独立换算两个读数：0.35 A 等于多少 mA？250 mA 等于多少 A？说明换算关系。</li><li>暂不考虑物理量，单算 6÷10。再说说原题中哪个量放在分子，哪个量放在分母。</li><li>电阻保持不变，两端电压加倍，电流怎样变？如果换成阻值加倍的定值电阻并保持两端电压不变，电流怎样变？说出依据。</li></ol>
+<details class="teacher"><summary>答案与观察判据</summary><ol><li><strong>single-resistor</strong> I=U/R，其中 U 是这个电阻两端的电压，R 是它的电阻。代入得 I=6 V÷10 Ω=0.6 A。</li><li><strong>convert</strong> 1 A=1000 mA，0.35 A=350 mA，250 mA=0.25 A。</li><li><strong>divide</strong> 6÷10=0.6。在 I=U/R 中，6 V 是分子的电压，10 Ω 是分母的电阻。</li><li><strong>state-law</strong> 电阻一定时，I 与 U 成正比，电压加倍则电流加倍。两端电压一定时，I 与 R 成反比，电阻加倍则电流减半。两种判断都来自 I=U/R。</li></ol><ul>
+<li>公式、代入和 0.6 A 都正确，独立换算却把 0.35 A 写成 0.00035 mA，或反向换算也颠倒倍率。<br><strong>支持的解释</strong> 优先核对 A 与 mA 的倍率和换算方向。若两次独立换算都对而原题只错写单位，也保留书写疏漏的解释。</li>
+<li>纯算术能算出 6÷10，但原题写成 I=R/U，或坚持电阻加倍电流也加倍；若写对公式却将 R 代到分子，且追问仍说错各量位置。<br><strong>支持的解释</strong> 前一种反应支持进一步核对公式或反比关系，后一种反应支持核对物理量与符号的位置对应。</li>
+<li>原题正确列出 6÷10，但把商算成 6 或 0.06；独立算术题重现同一错误。<br><strong>支持的解释</strong> 优先核对十进制除法。</li>
+</ul><p><strong>保留多种解释</strong> 只出现 0.6 mA 或其他错误末值，缺少代入过程，且独立单位与除法追问未完成或表现矛盾。</p><p>公式或代入的量弄错；除法与小数位错误；单位换算或书写单位错误</p><p><strong>下一步</strong> 分别记录带量名的算式、单独的商和独立换算结果，再决定优先核对哪一步。</p></details></article>
+<article id="w1-physics-03"><small>欧姆定律 · w1-physics-03 · ca_5uADSB3c、ca_47gaCvYg</small><h2>串联电路中配对同一段的电压、电流和电阻</h2>
+<p><strong>起始题</strong> R₁=10 Ω 和 R₂=20 Ω 串联，电源为 9 V，忽略导线和电源内阻。通过 R₂ 的电流是多少？R₂ 两端的电压是多少？每一步注明所用的量对应整段还是 R₂。</p>
+<ol><li>单看一个 20 Ω 的定值电阻，已知它自己两端是 6 V。求通过它的电流，并说明为什么这两个已知量可以放进同一个式子。</li><li>回到原来的 10 Ω 和 20 Ω 串联电路。先不算电流数值，两个电阻中的电流一样大吗？这两个电阻串联的总电阻是多少？说出依据。</li><li>现已给出整段电压 9 V、整段电阻 30 Ω、R₂ 两端电压 6 V、R₂ 电阻 20 Ω。只写求通过 R₂ 电流的两种合法代入式。9 V÷20 Ω 可用吗？为什么？</li><li>另一个 12 Ω 的定值电阻中通过 0.25 A 电流。它两端的电压是多少？写出由 I=U/R 得到的式子。</li></ol>
+<details class="teacher"><summary>答案与观察判据</summary><ol><li><strong>series</strong> 整段总电阻 R总=10+20=30 Ω，整段电压 U总=9 V，所以整段电流 I=9÷30=0.3 A。串联各处电流相同，因此 I₂=0.3 A；R₂ 两端电压 U₂=I₂R₂=0.3×20=6 V。先按串联电阻比分压再用 R₂ 的对应量求电流也可。</li><li><strong>local-only</strong> I=6÷20=0.3 A。6 V 和 20 Ω 分别是同一个电阻两端的电压与它的电阻。</li><li><strong>series-structure</strong> 电流一样大，因为是同一条串联路径；串联总电阻等于两电阻之和，为 30 Ω。</li><li><strong>same-segment</strong> 9 V÷30 Ω 求得整段电流，串联时等于 I₂；6 V÷20 Ω 直接求得 I₂。9 V÷20 Ω 不可用，因为电压取自整段而电阻只取自 R₂。</li><li><strong>solve-voltage</strong> U=IR=0.25×12=3 V。</li></ol><ul>
+<li>原题用 9 V÷20 Ω；单电阻追问能正确解释配对，串联同流和总阻都答对，却在给齐标注数据后仍混用整段与局部的量。<br><strong>支持的解释</strong> 优先核对简单电路中的同段对应。单电阻计算与串联规则均已有证据。</li>
+<li>单电阻会算，在串联结构追问中认为两电阻的电流不同或总电阻不为 30 Ω。给齐数据后能把电压和电阻分别配成整段和 R₂ 两对。<br><strong>支持的解释</strong> 优先核对串联电流或等效电阻规则。若给齐数据后也继续跨段配对，保留两种解释。</li>
+<li>I₂ 正确且能说明来源，但求 U₂ 写成 I₂/R₂；换成独立的 12 Ω 电阻后仍写成 I/R。<br><strong>支持的解释</strong> 优先核对从 I=U/R 变形求 U。独立求电压答对时，回看原题是否取错电阻或只是算错。</li>
+</ul><p><strong>保留多种解释</strong> 只报 0.45 A 或只报 6 V，没有对应量依据；或单电阻和串联规则追问都错；或仅在给齐标注数据之后配对正确，先前步骤无法复原。</p><p>单电阻公式或代入尚不稳；串联同流或总电阻规则不清楚；整段与局部的量混用；求电压所需的公式变形困难</p><p><strong>下一步</strong> 用单电阻、串联结构、已标注数据配对三道追问依次取证。若只涉及 U₂，再单独追问公式变形；有两处错误时按观察保留多项。</p></details></article>
+</main></html>
