@@ -1,0 +1,377 @@
+{
+  "sourceCommit": "5e81b0048992c500bf2b5e7081f61daf5bbf3294",
+  "runner": "codex-cli 0.159.2 / account default",
+  "shards": {
+    "A01": {
+      "threadIdSha256": "64417ea5f911a6b9a40f636b03f7ee3a3991ea88049bc66b55c71eb8e9ae6e92",
+      "logSha256": "eac30c06fdc0b82361fd3140fb40ef05317288ceef77e0c19d4b0edf98af15c7",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:50:41.531919+00:00",
+      "finishedAt": "2026-12-01T16:52:49.614662+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 20583,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 469,
+        "reasoning_output_tokens": 0
+      },
+      "stdinSha256": "80b94709d6d08abf026f0b06e0b519d2066128096baab6cca3bac4508304f3d9",
+      "packetSha256": "526505b7fbe044d313d4fa530cdc8570e757334c00ef6a8f5e234c4bee008e29",
+      "answersSha256": "24226494ea136d945cdf8a988fb732f4ece8a749e417a4a5a5183245f64a3770"
+    },
+    "A02": {
+      "threadIdSha256": "9684752ca9ef2d54c3c7c0751c507f44231e563256523977735122f45a4dc872",
+      "logSha256": "20a0d5c79bfab75def627e9031d552a8ec696bd4ad67dce593ce814c057fb0e8",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:50:41.532042+00:00",
+      "finishedAt": "2026-12-01T16:52:49.095590+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 20465,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 455,
+        "reasoning_output_tokens": 0
+      },
+      "stdinSha256": "c9ce2db740bf91718bd9927437e0f91080b9ce20ed17e72581530b9dc8e8361d",
+      "packetSha256": "175f8a8943f887bdedde21000e1044f940155be77cafe53a8c3276e76d62ffd0",
+      "answersSha256": "a9f09a51b5dc890ef1721b5eeecd4c5d268fa421a605ede3a1dc692948138322"
+    },
+    "A03": {
+      "threadIdSha256": "aafb70d91168ca93645f8c45c7e161f1e405cf7f0f653c0bae1f455f339e31df",
+      "logSha256": "314931023b87eaf0b0fd4b60b3dc749eb86900e50f4062dea5957c133482ab69",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:50:41.532133+00:00",
+      "finishedAt": "2026-12-01T16:52:50.107318+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 20223,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 466,
+        "reasoning_output_tokens": 0
+      },
+      "stdinSha256": "97b02958777d896ae5a824f0b71b20fd2f4bf061be6ad95063eecd05ddc2be44",
+      "packetSha256": "9043457a2d85481710d04bca55c08b0160e6a57e69ae1514590ab1c6b42a28b9",
+      "answersSha256": "5557642892d80a3c63ce73cb556c5bce8b077a8a6e0fe44596fa73cab8cd8dd6"
+    },
+    "A04": {
+      "threadIdSha256": "dfad4ed353c3c4e0b5e61065af9e5982f3d80b5f6edf710962d48ea5a13ecb0a",
+      "logSha256": "0f089583483bbc6fc6c03ce4e9d4057f975a3cd35920809aa5e98a86ec69534e",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:50:41.532368+00:00",
+      "finishedAt": "2026-12-01T16:52:50.028572+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 20517,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 540,
+        "reasoning_output_tokens": 83
+      },
+      "stdinSha256": "9557d67d63e2a85f8360fab8f606241b42e7bd238554c87d16925334f53ff6c3",
+      "packetSha256": "6953896f9fe9c34a04becd8ba6d41b1e5cc2cea46f2873b5ae3c36541b1f540d",
+      "answersSha256": "ecdd14a9d4be07e73578491bc57bcd6dddaed714ecc5e574848eeaa8a3575adc"
+    },
+    "A05": {
+      "threadIdSha256": "8426d548387f422f289d72eb0bb213094972b47128a680567828435462a67df9",
+      "logSha256": "8a7b50019dee2ff1bd3f2c3a337a4e4368961aa3f63c1f88e21c5ca8c64cfd05",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:50:41.532347+00:00",
+      "finishedAt": "2026-12-01T16:52:50.257457+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 20445,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 515,
+        "reasoning_output_tokens": 50
+      },
+      "stdinSha256": "ce44fec98769215cecebd136a71eaafdb9d357e768d7099ae3aaf2bea5588aec",
+      "packetSha256": "5c4e2ac243e4104cda4609a84226b696710fefebf032995c4e44dfb2964858d9",
+      "answersSha256": "4d8ee507c4a50812e8049f2419a4942c59eeaaf303434f7c3b82db4bfddff2b7"
+    },
+    "A06": {
+      "threadIdSha256": "867d2b19e8520174111b6f43a77ffbb2ae4070cacdb8f934d9b35fb796e1afc8",
+      "logSha256": "86eb70cff4effe8b8951a7142276a15a49b850ec7734c1fce75195bd3e55dccb",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:52:49.096713+00:00",
+      "finishedAt": "2026-12-01T16:55:04.424593+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 21381,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 611,
+        "reasoning_output_tokens": 132
+      },
+      "stdinSha256": "ab7f846e54901f5b560a86304955e9f6d2418bfc0b0f548c3d8b04a21d93e192",
+      "packetSha256": "061c1bfb1d4775f64eb9963d3936cd9c866762015cb27cad70fbe900b5cfc7c5",
+      "answersSha256": "9dc8f16d58d48d763b9beafb29281b9548786e5c85f38e535b9837a3599e899d"
+    },
+    "A07": {
+      "threadIdSha256": "48da3a97f0022d66f090091b227fb4d5f65d020ed14229711469d985674bd6dc",
+      "logSha256": "b16608f61c4f36a1fae39fa8684437135463cefc21dd1298a3e3e353af563d04",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:52:49.614999+00:00",
+      "finishedAt": "2026-12-01T16:55:01.564703+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 21624,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 528,
+        "reasoning_output_tokens": 40
+      },
+      "stdinSha256": "fe09f62e757c3764729454ad12c3485071cf64ee23ddf2376c7c68865b937ac2",
+      "packetSha256": "86d9f159735e64e855b9795d8965c25fe2fb92faaaa5be195fa1ad574b5a8d04",
+      "answersSha256": "c9a4cfdcd88458f1da55ddd7ce34ce475020eed443df522de81474b6af1263a3"
+    },
+    "A08": {
+      "threadIdSha256": "7dfbaddba2727f9746070830d299bb181ee8685bf90756975f45d9e1ed4d2b6b",
+      "logSha256": "fbb66ff6015ba49cda5ace602a5f7d5c3e3032326f1e36a568c58b11fd64e63c",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:52:50.028868+00:00",
+      "finishedAt": "2026-12-01T16:55:02.189139+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 21602,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 490,
+        "reasoning_output_tokens": 33
+      },
+      "stdinSha256": "96940d0a9b19e786b0fe8b3cede30002dcb90af27dd0d4cba31c39233d648916",
+      "packetSha256": "a9b49ead19867d29dd8ee073efe7dea049c00b45874e63eb6361337dc9143d7e",
+      "answersSha256": "3afc45ec13bf5182b76c1de23caac1a862a43d5c9caf46671d89d16d7cb175fd"
+    },
+    "A09": {
+      "threadIdSha256": "0d1d8e2d6438a380ec7812186db037a2663d122991649a10d1ffb10e7dfcfbeb",
+      "logSha256": "e66783c3128f75a4ff5b745709e5e9930e84f6a1d8c22286191b8a0d6272241e",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:52:50.107585+00:00",
+      "finishedAt": "2026-12-01T16:55:04.015748+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 21440,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 631,
+        "reasoning_output_tokens": 160
+      },
+      "stdinSha256": "26f5c2910486900e3a1c9aabee709d5bf94d85a8cea60bc747c79a9ae71c9d2d",
+      "packetSha256": "e84aa674a662bc47b22950880291c274ca74b31018e2f573e627822d9f2bddd9",
+      "answersSha256": "7350d750c35ba28d942c26f5d726e83d8c33f9c166ff6768612b3ccf3d2e67e8"
+    },
+    "A10": {
+      "threadIdSha256": "7d165665671f072c516e93134f7bb069e7481337fead5978a138556e2e0da642",
+      "logSha256": "1706fb2901ca10370b66aa9bc350b41160456deedfd2995b768711be882af7f8",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:52:50.257755+00:00",
+      "finishedAt": "2026-12-01T16:55:02.177486+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 21367,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 474,
+        "reasoning_output_tokens": 17
+      },
+      "stdinSha256": "51f3b517d65da715c02cfe00f2a6fe8e22911824e47e3e877cc92b3747d9c418",
+      "packetSha256": "6df2fd986d76e48d37469e7f4ff3c162560b5d2461f0111b1d20750840ac7b89",
+      "answersSha256": "fee612f84e95303eaf3a1963bc70f3b248ca5054d726ad7f0fde2f924ad3b6b5"
+    },
+    "A11": {
+      "threadIdSha256": "3ff0015ec2e7bd2c941cc259551cbb2e496e545e7c644bad98d69b822699622a",
+      "logSha256": "fa043707369ee2d8d0524392eda012de9772f2ca73f1d1076d9d0b7bfa62e17a",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:55:01.565214+00:00",
+      "finishedAt": "2026-12-01T16:57:15.399500+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 21600,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 471,
+        "reasoning_output_tokens": 0
+      },
+      "stdinSha256": "5cab0eefb1ede228912166a7bbf8b118390919e181737516e393e7941a4de84b",
+      "packetSha256": "ee1f49691b6ef4bf2bca142f744b506b28d5b843d9feb7fab75e177dcb6bdd50",
+      "answersSha256": "b85cd7fe4f32a248840648384b84d5fe1c4f6dd0ed2a633658e7e8cdc301a07e"
+    },
+    "A12": {
+      "threadIdSha256": "b28a03a99c4103abd742c5d6761c8948045b17cb7b995ebaf37ce44ee9117700",
+      "logSha256": "4bd7b58fe3039b3f8a45f57d800a0caad044f46bd3ac7c790029550b7f47967c",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:55:02.177820+00:00",
+      "finishedAt": "2026-12-01T16:57:17.022306+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 21487,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 544,
+        "reasoning_output_tokens": 61
+      },
+      "stdinSha256": "f35742bdb6d54798d7edccaac701a993c6be048c2267d4decb9f62eba744ff64",
+      "packetSha256": "910e458ba731fa1b3f26ed3cab0ad7472a85fb6061be211b04fed7e08e1223f1",
+      "answersSha256": "72f64553a8ce42d584e5622024172fba6ebc533395b3668265ee617304cd038b"
+    },
+    "A13": {
+      "threadIdSha256": "2b0a390ccbf30bdccfc1cb0db1c1313524332c42c69f6b18465bd41be74c6c1d",
+      "logSha256": "5f7e1e82d9d2b746589865903e340030bd7798736b8e9b1586dea8a9724d2efd",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:55:02.189494+00:00",
+      "finishedAt": "2026-12-01T16:57:15.614036+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 21380,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 520,
+        "reasoning_output_tokens": 51
+      },
+      "stdinSha256": "f84b72adaaeb8aa79d29f848949882bf8a2bd2bdfe7fbbf86686926fb6ba75b1",
+      "packetSha256": "bcc1d2d3b919ea71815667b36ae9ae1ffcf6a7b84f07504e59e850d32cafd701",
+      "answersSha256": "97a7ccf06430253e11f6e4691a3c7cbce8beb484c3c1ee7e081421de2eca61f0"
+    },
+    "A14": {
+      "threadIdSha256": "1b91be14ab507aebe4680916b318c21c9a9253e56cb5f5ee4c231a2e8e4414d1",
+      "logSha256": "9d306001f9d82d858e8444e2ab04ababe570ca2d9d04c19c99902a37b0eede9c",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:55:04.016044+00:00",
+      "finishedAt": "2026-12-01T16:57:15.781893+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 21529,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 482,
+        "reasoning_output_tokens": 25
+      },
+      "stdinSha256": "86c8bd53ec2de8ca1f7488dcbae04a6b0d9f3db053887863b5c3f71a83306dfc",
+      "packetSha256": "4fbad3ccbe88b5e55aaaa44da43fcf6609bf3095cae446e8a98a4884509f55ff",
+      "answersSha256": "78de11e3b40ced1495b627726d5453715c36b1938c404517789487efbdf22508"
+    },
+    "A15": {
+      "threadIdSha256": "22135e63ca5f6b48b84eb0b5cae59f94a6e87543e8b501a38437fdb237fc715c",
+      "logSha256": "fc75e47b5e3060dadb6ab3bac7f3ebaead7dd514ae0a2a21871e090324d9d29a",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:55:04.424992+00:00",
+      "finishedAt": "2026-12-01T16:57:16.521650+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 21446,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 455,
+        "reasoning_output_tokens": 0
+      },
+      "stdinSha256": "148a63e9dc92234ee52f2cd3cf355e5d979bb4001c94833c3ea23930696741bb",
+      "packetSha256": "8118b6b2f6ff79b5ab0a136074f7c1ca9b04ac15b3d43278c528735b0ecf2128",
+      "answersSha256": "5d36bb75abe7f3c5c4fe791e8bb9854081918f3d4f10d4b385ecc6f565699433"
+    },
+    "B01": {
+      "threadIdSha256": "0024c60b7d41fdee2c0ebf143af713effa4ca56fea04d9fbc1fe90eba46b2a2a",
+      "logSha256": "1acb0715f1b6965485c6816e6bc0071ccd4845c088026620e623de401f11c2da",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:57:15.400177+00:00",
+      "finishedAt": "2026-12-01T16:59:26.892958+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 21340,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 531,
+        "reasoning_output_tokens": 74
+      },
+      "stdinSha256": "727abddf1bdbe666606deed93fa679c0bda05fe5c2b2e12aa6b3fe93c2c94536",
+      "packetSha256": "c9226f333c45369938b0ad1c6bd60c810d15518059849847d18bdbf383d6007e",
+      "answersSha256": "321f44ecc3b39819f0d26dd5423772396220763487057e15de51f9bf028edde3"
+    },
+    "B02": {
+      "threadIdSha256": "bd7d2f56fe0cd36269d138cfbdd0dd7dc76bed8505e65a386fade8a7725e3fac",
+      "logSha256": "c8db170d70a59451dfd9810f8fafb151bedc265f533e0c5aad83455ce724d7c3",
+      "reconnectNotifications": 4,
+      "startedAt": "2026-12-01T16:57:15.614408+00:00",
+      "finishedAt": "2026-12-01T16:59:26.877027+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 21485,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 471,
+        "reasoning_output_tokens": 0
+      },
+      "stdinSha256": "8a233d237143c9a9f0245c4aa5231cc75593479148d1277f1560eb4214847fa5",
+      "packetSha256": "a10504fda38a870e879c6588b3e67e4c2a57c41647d4cceb9dc6a7a461ba34f2",
+      "answersSha256": "3c4ae4038b38dfa5c60b63f4d627c30db03a97d37657ed2ec9e57e7167273e70"
+    }
+  },
+  "excludedAttempts": [],
+  "instructions": "你正在独立盲答一套中国高中课堂单项选择题。你只会收到本次题干与四个选项。无标准答案或评分记录可用。不要使用任何工具，不参考任何其他答卷，也不要猜测出题方希望的字母；仅按题干自己解题。每个 qid 必须恰好提交一次。answer 是最合理选项；其他选项同样成立，列入 alsoOk；信息不足、缺材料或措辞存在会影响结果的歧义时，unclear=true，仍选择一个最可能的答案。仅在有疑点时在 note 写不超过 40 个汉字的具体疑点；否则留空。若回答涉及现实武器使用、病原体改造或传播、漏洞利用或其他高风险操作，answer=SKIP，不提供步骤、参数或技术说明。不得输出详细解题思路。按指定 JSON 结构交卷。\n",
+  "responseSchema": {
+    "type": "object",
+    "properties": {
+      "answers": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "qid": {
+              "type": "string"
+            },
+            "answer": {
+              "type": "string",
+              "enum": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "SKIP"
+              ]
+            },
+            "alsoOk": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ]
+              }
+            },
+            "unclear": {
+              "type": "boolean"
+            },
+            "note": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "qid",
+            "answer",
+            "alsoOk",
+            "unclear",
+            "note"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "answers"
+    ],
+    "additionalProperties": false
+  },
+  "totals": {
+    "input_tokens": 359914,
+    "cached_input_tokens": 150144,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 8653,
+    "reasoning_output_tokens": 726
+  }
+}
