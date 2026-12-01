@@ -12,15 +12,17 @@ const index = {
 test('所有目录、单项与下载均从配置的 API 根路径读', async t => {
   t.mock.method(globalThis, 'fetch', async url => {
     const route = new URL(url).pathname;
-    return route.endsWith('.zip') ? new Response(Uint8Array.of(0, 255)) : Response.json({route});
+    return /\.(zip|csv|xlsx)$/.test(route) ? new Response(Uint8Array.of(0, 255)) : Response.json({route});
   });
   const atlas = new Atlas(base);
   for (const [call, path] of [
     [atlas.index(), 'index'], [atlas.capability('ca_now'), 'capabilities/ca_now'],
     [atlas.subject('info-tech'), 'subjects/info-tech'], [atlas.grade(12), 'grades/12'],
     [atlas.volume('book-1'), 'lessons/book-1'], [atlas.manifest(), 'download/manifest'],
-    [atlas.path('ca_now'), 'paths/ca_now'], [atlas.monitoring(), 'monitoring'], [atlas.lessons(), 'lessons/index']
+    [atlas.tables(), 'download/tables/index'], [atlas.path('ca_now'), 'paths/ca_now'], [atlas.monitoring(), 'monitoring'], [atlas.lessons(), 'lessons/index']
   ]) assert.equal((await call).route, '/base/v1/' + path + '.json');
+  assert.deepEqual(await atlas.table('math', 'xlsx'), Uint8Array.of(0, 255));
+  assert.throws(() => atlas.table('math', 'html'), TypeError);
   assert.deepEqual(await atlas.download('lessons.zip'), Uint8Array.of(0, 255));
 });
 

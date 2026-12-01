@@ -52,6 +52,14 @@ class Atlas:
     def volume(self, book_id):
         return self._read("lessons/" + _segment(book_id) + ".json")
 
+    def tables(self):
+        return self._read("download/tables/index.json")
+
+    def table(self, slug, format):
+        if format not in ("csv", "xlsx"):
+            raise ValueError("表格格式可选 csv 或 xlsx。")
+        return self._read("download/tables/" + _segment(slug) + "." + format, binary=True)
+
     def manifest(self):
         return self._read("download/manifest.json")
 

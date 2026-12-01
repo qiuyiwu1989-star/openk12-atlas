@@ -22,13 +22,18 @@ class AtlasTest(unittest.TestCase):
             (self.atlas.index, "index"), (lambda: self.atlas.capability("ca_one"), "capabilities/ca_one"),
             (lambda: self.atlas.subject("info-tech"), "subjects/info-tech"), (lambda: self.atlas.grade(12), "grades/12"),
             (self.atlas.lessons, "lessons/index"), (lambda: self.atlas.volume("book-1"), "lessons/book-1"),
-            (lambda: self.atlas.path("ca_now"), "paths/ca_now"), (self.atlas.monitoring, "monitoring"), (self.atlas.manifest, "download/manifest")
+            (self.atlas.tables, "download/tables/index"), (lambda: self.atlas.path("ca_now"), "paths/ca_now"), (self.atlas.monitoring, "monitoring"), (self.atlas.manifest, "download/manifest")
         ]:
             self.assertEqual(get()["url"], self.base + "/" + path + ".json")
         opener.side_effect = None
         opener.return_value = io.BytesIO(bytes([0, 255]))
         self.assertEqual(self.atlas.download("lessons.zip"), bytes([0, 255]))
         opener.assert_called_with(self.base + "/download/lessons.zip", timeout=7)
+        opener.return_value = io.BytesIO(b"sheet")
+        self.assertEqual(self.atlas.table("math", "xlsx"), b"sheet")
+        opener.assert_called_with(self.base + "/download/tables/math.xlsx", timeout=7)
+        with self.assertRaises(ValueError):
+            self.atlas.table("math", "html")
 
     @patch("openk12_atlas.urlopen")
     def test_search_retry_cache_and_terms(self, opener):

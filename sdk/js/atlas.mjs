@@ -46,6 +46,11 @@ export class Atlas {
   monitoring() { return this.#get('monitoring.json'); }
   lessons() { return this.#get('lessons/index.json'); }
   volume(bookId) { return this.#get('lessons/' + segment(bookId) + '.json'); }
+  tables() { return this.#get('download/tables/index.json'); }
+  table(slug, format) {
+    if (!['csv','xlsx'].includes(format)) throw new TypeError('表格格式可选 csv 或 xlsx。');
+    return this.#get('download/tables/' + segment(slug) + '.' + format, 'bytes');
+  }
   manifest() { return this.#get('download/manifest.json'); }
 
   download(filename) {

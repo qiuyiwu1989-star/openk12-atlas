@@ -31,6 +31,7 @@ for hit in atlas.search("带余除法", 3):
 | `lessons()`、`volume(book_id)` | A1 教材目录和一册各课的核心、部分涉及能力点 |
 | `path(id)` | B3 前置路线、节点和边 |
 | `monitoring()` | B1 监测目录 |
+| `tables()`、`table(slug, format)` | B5 分学科数据字典和二进制下载，格式可选 csv 或 xlsx |
 | `manifest()` | 数据清单 |
 | `download(filename)` | 原始下载文件的 `bytes`，例如 `relations.jsonl`、`capabilities/math.jsonl` 或 A1 的 `lessons.zip` |
 

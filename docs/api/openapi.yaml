@@ -275,6 +275,41 @@ paths:
           content:
             application/zip:
               schema: {type: string, format: binary}
+  /download/tables/index.json:
+    get:
+      operationId: listSubjectTables
+      summary: 获取分学科下载地址和数据字典
+      responses:
+        '200':
+          description: 各科的全部、在用能力点数以及两种导出格式。
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/TableIndex'}
+  /download/tables/{slug}.csv:
+    get:
+      operationId: getSubjectCSV
+      summary: 下载带 UTF-8 BOM 的学科表格
+      parameters:
+      - {$ref: '#/components/parameters/slug'}
+      responses:
+        '200':
+          description: 中文列名和列序见分学科下载索引的 columns。
+          content:
+            text/csv:
+              schema: {type: string}
+        '404': {$ref: '#/components/responses/NotFound'}
+  /download/tables/{slug}.xlsx:
+    get:
+      operationId: getSubjectWorkbook
+      summary: 下载含数据字典的学科工作簿
+      parameters:
+      - {$ref: '#/components/parameters/slug'}
+      responses:
+        '200':
+          description: Excel 工作簿文件。
+          content:
+            application/vnd.openxmlformats-officedocument.spreadsheetml.sheet: {}
+        '404': {$ref: '#/components/responses/NotFound'}
 components:
   parameters:
     id:
@@ -329,6 +364,33 @@ components:
         name: {type: string}
         live: {type: integer, minimum: 0}
         url: {type: string}
+    TableIndex:
+      type: object
+      required: [version, includeDeprecated, columns, subjects]
+      properties:
+        version: {type: string}
+        includeDeprecated: {const: true}
+        columns:
+          type: array
+          items:
+            type: object
+            required: [key, label, description]
+            properties:
+              key: {type: string}
+              label: {type: string}
+              description: {type: string}
+        subjects:
+          type: array
+          items:
+            type: object
+            required: [slug, name, count, live, csv, xlsx]
+            properties:
+              slug: {type: string}
+              name: {type: string}
+              count: {type: integer, minimum: 0}
+              live: {type: integer, minimum: 0}
+              csv: {type: string}
+              xlsx: {type: string}
     ApiIndex:
       type: object
       required: [name, version, status, note, capabilities, relations, subjects, endpoints, license]
