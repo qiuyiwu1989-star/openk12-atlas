@@ -47,7 +47,7 @@
   --oka-surface-2: var(--oka-gray-50);  /* 次级面板、代码、骨架 */
   --oka-text: #1a1d23;            /* 正文 */
   --oka-text-2: var(--oka-gray-600);    /* 说明 */
-  --oka-text-3: var(--oka-gray-500);    /* 注释、元信息（白底对比度 4.8:1） */
+  --oka-text-3: #616977;                /* 注释、元信息，在浅灰与浅蓝底上保留对比度 */
   --oka-border: var(--oka-gray-200);
   --oka-border-strong: var(--oka-gray-300);
   --oka-primary: var(--oka-blue-600);

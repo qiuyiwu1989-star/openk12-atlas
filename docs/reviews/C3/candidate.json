@@ -1,0 +1,2066 @@
+{
+  "time": "2026-12-01T16:32:48.787Z",
+  "origin": "http://127.0.0.1:49528",
+  "production": false,
+  "pages": [
+    {
+      "app": "lesson",
+      "device": "mobile",
+      "status": 200,
+      "finalPath": "/apps/lesson/",
+      "requests": 15,
+      "bodyBytes": 480181,
+      "resources": [
+        {
+          "path": "/apps/lesson/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2347
+        },
+        {
+          "path": "/apps/lesson/lesson.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1214
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/lesson/lesson.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4592
+        },
+        {
+          "path": "/api/v1/lessons/index.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 122703
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        },
+        {
+          "path": "/api/v1/lessons/ba9d9c0b-2c1c-4bba-84d7-369fb405bb13.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1598
+        },
+        {
+          "path": "/api/v1/capabilities/ca_NaLTXsht.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2255
+        },
+        {
+          "path": "/api/v1/capabilities/ca_RkWG5Weg.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2891
+        },
+        {
+          "path": "/api/v1/capabilities/ca_YK9SqQvF.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4585
+        },
+        {
+          "path": "/api/v1/capabilities/ca_maAjVk2r.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2480
+        },
+        {
+          "path": "/api/v1/capabilities/ca_QYNai8DJ.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2814
+        }
+      ],
+      "errors": [],
+      "accessibility": []
+    },
+    {
+      "app": "lesson",
+      "device": "tablet",
+      "status": 200,
+      "finalPath": "/apps/lesson/",
+      "requests": 15,
+      "bodyBytes": 480181,
+      "resources": [
+        {
+          "path": "/apps/lesson/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2347
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/lesson/lesson.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1214
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/apps/lesson/lesson.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4592
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        },
+        {
+          "path": "/api/v1/lessons/index.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 122703
+        },
+        {
+          "path": "/api/v1/lessons/ba9d9c0b-2c1c-4bba-84d7-369fb405bb13.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1598
+        },
+        {
+          "path": "/api/v1/capabilities/ca_QYNai8DJ.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2814
+        },
+        {
+          "path": "/api/v1/capabilities/ca_RkWG5Weg.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2891
+        },
+        {
+          "path": "/api/v1/capabilities/ca_NaLTXsht.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2255
+        },
+        {
+          "path": "/api/v1/capabilities/ca_YK9SqQvF.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4585
+        },
+        {
+          "path": "/api/v1/capabilities/ca_maAjVk2r.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2480
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "lesson",
+      "device": "desktop",
+      "status": 200,
+      "finalPath": "/apps/lesson/",
+      "requests": 15,
+      "bodyBytes": 480181,
+      "resources": [
+        {
+          "path": "/apps/lesson/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2347
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/lesson/lesson.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1214
+        },
+        {
+          "path": "/apps/lesson/lesson.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4592
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        },
+        {
+          "path": "/api/v1/lessons/index.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 122703
+        },
+        {
+          "path": "/api/v1/lessons/ba9d9c0b-2c1c-4bba-84d7-369fb405bb13.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1598
+        },
+        {
+          "path": "/api/v1/capabilities/ca_RkWG5Weg.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2891
+        },
+        {
+          "path": "/api/v1/capabilities/ca_QYNai8DJ.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2814
+        },
+        {
+          "path": "/api/v1/capabilities/ca_maAjVk2r.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2480
+        },
+        {
+          "path": "/api/v1/capabilities/ca_NaLTXsht.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2255
+        },
+        {
+          "path": "/api/v1/capabilities/ca_YK9SqQvF.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4585
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "teacher",
+      "device": "mobile",
+      "status": 200,
+      "finalPath": "/apps/teacher/",
+      "requests": 24,
+      "bodyBytes": 525408,
+      "resources": [
+        {
+          "path": "/apps/teacher/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 6460
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/teacher/workbench.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1758
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/teacher/teacher.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9581
+        },
+        {
+          "path": "/apps/lesson/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2347
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        },
+        {
+          "path": "/apps/lesson/lesson.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1214
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/apps/lesson/lesson.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4592
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": -189
+        },
+        {
+          "path": "/api/v1/lessons/index.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 122703
+        },
+        {
+          "path": "/api/v1/lessons/ba9d9c0b-2c1c-4bba-84d7-369fb405bb13.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1598
+        },
+        {
+          "path": "/api/v1/capabilities/ca_RkWG5Weg.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2891
+        },
+        {
+          "path": "/api/v1/capabilities/ca_QYNai8DJ.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2814
+        },
+        {
+          "path": "/api/v1/capabilities/ca_YK9SqQvF.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4585
+        },
+        {
+          "path": "/api/v1/capabilities/ca_NaLTXsht.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2255
+        },
+        {
+          "path": "/api/v1/capabilities/ca_maAjVk2r.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2480
+        },
+        {
+          "path": "/api/v1/capabilities/ca_RkWG5Weg.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2891
+        }
+      ],
+      "errors": [],
+      "accessibility": []
+    },
+    {
+      "app": "teacher",
+      "device": "tablet",
+      "status": 200,
+      "finalPath": "/apps/teacher/",
+      "requests": 24,
+      "bodyBytes": 525408,
+      "resources": [
+        {
+          "path": "/apps/teacher/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 6460
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/teacher/workbench.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1758
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/teacher/teacher.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9581
+        },
+        {
+          "path": "/apps/lesson/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2347
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        },
+        {
+          "path": "/apps/lesson/lesson.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1214
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/lesson/lesson.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4592
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": -189
+        },
+        {
+          "path": "/api/v1/lessons/index.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 122703
+        },
+        {
+          "path": "/api/v1/lessons/ba9d9c0b-2c1c-4bba-84d7-369fb405bb13.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1598
+        },
+        {
+          "path": "/api/v1/capabilities/ca_QYNai8DJ.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2814
+        },
+        {
+          "path": "/api/v1/capabilities/ca_RkWG5Weg.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2891
+        },
+        {
+          "path": "/api/v1/capabilities/ca_maAjVk2r.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2480
+        },
+        {
+          "path": "/api/v1/capabilities/ca_NaLTXsht.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2255
+        },
+        {
+          "path": "/api/v1/capabilities/ca_YK9SqQvF.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4585
+        },
+        {
+          "path": "/api/v1/capabilities/ca_RkWG5Weg.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2891
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "teacher",
+      "device": "desktop",
+      "status": 200,
+      "finalPath": "/apps/teacher/",
+      "requests": 24,
+      "bodyBytes": 525408,
+      "resources": [
+        {
+          "path": "/apps/teacher/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 6460
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/teacher/workbench.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1758
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/apps/teacher/teacher.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9581
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        },
+        {
+          "path": "/apps/lesson/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2347
+        },
+        {
+          "path": "/apps/lesson/lesson.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1214
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/lesson/lesson.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4592
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": -189
+        },
+        {
+          "path": "/api/v1/lessons/index.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 122703
+        },
+        {
+          "path": "/api/v1/lessons/ba9d9c0b-2c1c-4bba-84d7-369fb405bb13.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1598
+        },
+        {
+          "path": "/api/v1/capabilities/ca_maAjVk2r.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2480
+        },
+        {
+          "path": "/api/v1/capabilities/ca_QYNai8DJ.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2814
+        },
+        {
+          "path": "/api/v1/capabilities/ca_NaLTXsht.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2255
+        },
+        {
+          "path": "/api/v1/capabilities/ca_RkWG5Weg.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2891
+        },
+        {
+          "path": "/api/v1/capabilities/ca_YK9SqQvF.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4585
+        },
+        {
+          "path": "/api/v1/capabilities/ca_RkWG5Weg.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2891
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "companion",
+      "device": "mobile",
+      "status": 200,
+      "finalPath": "/apps/companion/",
+      "requests": 9,
+      "bodyBytes": 344789,
+      "resources": [
+        {
+          "path": "/apps/companion/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4692
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/apps/companion/route.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1892
+        },
+        {
+          "path": "/apps/companion/companion.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2667
+        },
+        {
+          "path": "/api/v1/capabilities/ca_cXxQKniy.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2836
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        }
+      ],
+      "errors": [],
+      "accessibility": []
+    },
+    {
+      "app": "companion",
+      "device": "tablet",
+      "status": 200,
+      "finalPath": "/apps/companion/",
+      "requests": 9,
+      "bodyBytes": 344789,
+      "resources": [
+        {
+          "path": "/apps/companion/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4692
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/companion/route.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1892
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/companion/companion.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2667
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/api/v1/capabilities/ca_cXxQKniy.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2836
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "companion",
+      "device": "desktop",
+      "status": 200,
+      "finalPath": "/apps/companion/",
+      "requests": 9,
+      "bodyBytes": 344789,
+      "resources": [
+        {
+          "path": "/apps/companion/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4692
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/companion/companion.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2667
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/companion/route.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1892
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/api/v1/capabilities/ca_cXxQKniy.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2836
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "monitoring",
+      "device": "mobile",
+      "status": 200,
+      "finalPath": "/apps/monitoring/",
+      "requests": 11,
+      "bodyBytes": 530901,
+      "resources": [
+        {
+          "path": "/apps/monitoring/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4154
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/apps/monitoring/report.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 789
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/apps/monitoring/report.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3885
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/monitoring/monitoring.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5112
+        },
+        {
+          "path": "/apps/monitoring/report-model.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1995
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        },
+        {
+          "path": "/api/v1/monitoring.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 182264
+        }
+      ],
+      "errors": [],
+      "accessibility": []
+    },
+    {
+      "app": "monitoring",
+      "device": "tablet",
+      "status": 200,
+      "finalPath": "/apps/monitoring/",
+      "requests": 11,
+      "bodyBytes": 530901,
+      "resources": [
+        {
+          "path": "/apps/monitoring/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4154
+        },
+        {
+          "path": "/apps/monitoring/report.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 789
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/apps/monitoring/report.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3885
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/monitoring/report-model.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1995
+        },
+        {
+          "path": "/apps/monitoring/monitoring.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5112
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        },
+        {
+          "path": "/api/v1/monitoring.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 182264
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "monitoring",
+      "device": "desktop",
+      "status": 200,
+      "finalPath": "/apps/monitoring/",
+      "requests": 11,
+      "bodyBytes": 530901,
+      "resources": [
+        {
+          "path": "/apps/monitoring/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4154
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/apps/monitoring/report.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3885
+        },
+        {
+          "path": "/apps/monitoring/report.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 789
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/monitoring/monitoring.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5112
+        },
+        {
+          "path": "/apps/monitoring/report-model.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1995
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        },
+        {
+          "path": "/api/v1/monitoring.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 182264
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "parent",
+      "device": "mobile",
+      "status": 200,
+      "finalPath": "/apps/parent/",
+      "requests": 19,
+      "bodyBytes": 488697,
+      "resources": [
+        {
+          "path": "/apps/parent/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2354
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/apps/parent/parent.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 681
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/parent/parent.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3113
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/parent/content.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1479
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        },
+        {
+          "path": "/api/v1/lessons/index.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 122703
+        },
+        {
+          "path": "/api/v1/lessons/ba9d9c0b-2c1c-4bba-84d7-369fb405bb13.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1598
+        },
+        {
+          "path": "/api/v1/capabilities/ca_NaLTXsht.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2255
+        },
+        {
+          "path": "/api/v1/capabilities/ca_YK9SqQvF.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4585
+        },
+        {
+          "path": "/api/v1/capabilities/ca_RkWG5Weg.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2891
+        },
+        {
+          "path": "/api/v1/capabilities/ca_maAjVk2r.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2480
+        },
+        {
+          "path": "/api/v1/capabilities/ca_QYNai8DJ.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2814
+        },
+        {
+          "path": "/api/v1/capabilities/ca_DSkasCAW.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2186
+        },
+        {
+          "path": "/api/v1/capabilities/ca_6bSdNiKJ.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3507
+        },
+        {
+          "path": "/api/v1/capabilities/ca_qgb8gyYh.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3349
+        }
+      ],
+      "errors": [],
+      "accessibility": []
+    },
+    {
+      "app": "parent",
+      "device": "tablet",
+      "status": 200,
+      "finalPath": "/apps/parent/",
+      "requests": 19,
+      "bodyBytes": 488697,
+      "resources": [
+        {
+          "path": "/apps/parent/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2354
+        },
+        {
+          "path": "/apps/parent/parent.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 681
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/apps/parent/parent.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3113
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/parent/content.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1479
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        },
+        {
+          "path": "/api/v1/lessons/index.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 122703
+        },
+        {
+          "path": "/api/v1/lessons/ba9d9c0b-2c1c-4bba-84d7-369fb405bb13.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1598
+        },
+        {
+          "path": "/api/v1/capabilities/ca_NaLTXsht.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2255
+        },
+        {
+          "path": "/api/v1/capabilities/ca_QYNai8DJ.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2814
+        },
+        {
+          "path": "/api/v1/capabilities/ca_DSkasCAW.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2186
+        },
+        {
+          "path": "/api/v1/capabilities/ca_maAjVk2r.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2480
+        },
+        {
+          "path": "/api/v1/capabilities/ca_RkWG5Weg.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2891
+        },
+        {
+          "path": "/api/v1/capabilities/ca_YK9SqQvF.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4585
+        },
+        {
+          "path": "/api/v1/capabilities/ca_6bSdNiKJ.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3507
+        },
+        {
+          "path": "/api/v1/capabilities/ca_qgb8gyYh.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3349
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "parent",
+      "device": "desktop",
+      "status": 200,
+      "finalPath": "/apps/parent/",
+      "requests": 19,
+      "bodyBytes": 488697,
+      "resources": [
+        {
+          "path": "/apps/parent/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2354
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/apps/parent/parent.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 681
+        },
+        {
+          "path": "/apps/parent/parent.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3113
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/apps/parent/content.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1479
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        },
+        {
+          "path": "/api/v1/lessons/index.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 122703
+        },
+        {
+          "path": "/api/v1/lessons/ba9d9c0b-2c1c-4bba-84d7-369fb405bb13.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1598
+        },
+        {
+          "path": "/api/v1/capabilities/ca_YK9SqQvF.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4585
+        },
+        {
+          "path": "/api/v1/capabilities/ca_RkWG5Weg.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2891
+        },
+        {
+          "path": "/api/v1/capabilities/ca_DSkasCAW.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2186
+        },
+        {
+          "path": "/api/v1/capabilities/ca_NaLTXsht.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2255
+        },
+        {
+          "path": "/api/v1/capabilities/ca_QYNai8DJ.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2814
+        },
+        {
+          "path": "/api/v1/capabilities/ca_maAjVk2r.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2480
+        },
+        {
+          "path": "/api/v1/capabilities/ca_qgb8gyYh.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3349
+        },
+        {
+          "path": "/api/v1/capabilities/ca_6bSdNiKJ.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3507
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "path",
+      "device": "mobile",
+      "status": 200,
+      "finalPath": "/apps/path/",
+      "requests": 10,
+      "bodyBytes": 343056,
+      "resources": [
+        {
+          "path": "/apps/path/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2689
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/path/path.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1189
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/apps/path/path.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2801
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/api/v1/paths/ca_3uHyEjN5.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 651
+        },
+        {
+          "path": "/api/v1/capabilities/ca_3uHyEjN5.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3024
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        }
+      ],
+      "errors": [],
+      "accessibility": []
+    },
+    {
+      "app": "path",
+      "device": "tablet",
+      "status": 200,
+      "finalPath": "/apps/path/",
+      "requests": 10,
+      "bodyBytes": 343056,
+      "resources": [
+        {
+          "path": "/apps/path/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2689
+        },
+        {
+          "path": "/apps/path/path.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1189
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/path/path.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2801
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/api/v1/paths/ca_3uHyEjN5.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 651
+        },
+        {
+          "path": "/api/v1/capabilities/ca_3uHyEjN5.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3024
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "path",
+      "device": "desktop",
+      "status": 200,
+      "finalPath": "/apps/path/",
+      "requests": 10,
+      "bodyBytes": 343056,
+      "resources": [
+        {
+          "path": "/apps/path/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2689
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/apps/path/path.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1189
+        },
+        {
+          "path": "/apps/path/path.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2801
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        },
+        {
+          "path": "/api/v1/paths/ca_3uHyEjN5.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 651
+        },
+        {
+          "path": "/api/v1/capabilities/ca_3uHyEjN5.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3024
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "portfolio",
+      "device": "mobile",
+      "status": 200,
+      "finalPath": "/apps/portfolio/",
+      "requests": 11,
+      "bodyBytes": 351808,
+      "resources": [
+        {
+          "path": "/apps/portfolio/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4297
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/portfolio/portfolio.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3842
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/data/portfolio.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 873
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        },
+        {
+          "path": "/api/v1/capabilities/ca_juXGkySv.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2650
+        },
+        {
+          "path": "/api/v1/capabilities/ca_7VhGafE2.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3571
+        },
+        {
+          "path": "/api/v1/capabilities/ca_yZQfkeWm.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3873
+        }
+      ],
+      "errors": [],
+      "accessibility": []
+    },
+    {
+      "app": "portfolio",
+      "device": "tablet",
+      "status": 200,
+      "finalPath": "/apps/portfolio/",
+      "requests": 11,
+      "bodyBytes": 351808,
+      "resources": [
+        {
+          "path": "/apps/portfolio/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4297
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/apps/portfolio/portfolio.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3842
+        },
+        {
+          "path": "/apps/data/portfolio.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 873
+        },
+        {
+          "path": "/api/v1/capabilities/ca_yZQfkeWm.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3873
+        },
+        {
+          "path": "/api/v1/capabilities/ca_juXGkySv.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2650
+        },
+        {
+          "path": "/api/v1/capabilities/ca_7VhGafE2.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3571
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "portfolio",
+      "device": "desktop",
+      "status": 200,
+      "finalPath": "/apps/portfolio/",
+      "requests": 11,
+      "bodyBytes": 351808,
+      "resources": [
+        {
+          "path": "/apps/portfolio/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4297
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5441
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9354
+        },
+        {
+          "path": "/apps/portfolio/portfolio.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3842
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4753
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5178
+        },
+        {
+          "path": "/apps/data/portfolio.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 873
+        },
+        {
+          "path": "/api/v1/capabilities/ca_yZQfkeWm.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3873
+        },
+        {
+          "path": "/api/v1/capabilities/ca_juXGkySv.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2650
+        },
+        {
+          "path": "/api/v1/capabilities/ca_7VhGafE2.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3571
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 307976
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "workflows": [
+    {
+      "name": "lesson",
+      "success": true
+    },
+    {
+      "name": "assessment",
+      "success": true
+    },
+    {
+      "name": "teacher",
+      "success": true
+    },
+    {
+      "name": "monitoring",
+      "success": true
+    },
+    {
+      "name": "parent",
+      "success": true
+    },
+    {
+      "name": "path",
+      "success": true
+    },
+    {
+      "name": "companion",
+      "success": true
+    },
+    {
+      "name": "portfolio",
+      "success": true
+    }
+  ],
+  "issues": [],
+  "links": {
+    "success": true,
+    "summary": "7748 个 HTML，7787 个站内路径，0 个无法验证"
+  }
+}
