@@ -5,6 +5,8 @@
   /api/v1/capabilities/<编号>.json       单个能力点：档案 + 直接前置 + 直接后继
   /api/v1/subjects/<学科>.json           某学科全部能力点（精简）
   /api/v1/grades/<1-12>.json             某年级适用的全部能力点（精简）
+  /api/v1/lessons/index.json             教材目录：学段、学科、出版社、册、单元、课
+  /api/v1/lessons/<ebook_id>.json        分册课时及已审定的核心和部分涉及的能力点
   /api/v1/search.json                    检索索引：[编号, 说法, 学科, 起始年级, 结束年级, 是否弃用]
   /api/v1/download/...                   原始数据：能力档案、关系、清单
 
@@ -17,6 +19,7 @@ import json
 import os
 import shutil
 import sys
+import zipfile
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 A = os.path.join(ROOT, 'atlas')
@@ -35,6 +38,56 @@ def put(rel, obj):
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, 'w', encoding='utf-8') as fh:
         json.dump(obj, fh, ensure_ascii=False, separators=(',', ':'))
+
+
+def write_lesson_catalog(textbook_lessons, approved):
+    books = collections.defaultdict(list)
+    for lesson in textbook_lessons:
+        books[lesson['ebook_id']].append(lesson)
+
+    # 保留源目录中的单元及课时顺序；同一出版社的册按年级、学期、书名排序。
+    groups = {}
+    stage_order = {'小学': 0, '初中': 1, '高中': 2}
+
+    def book_order(book):
+        first = book[0]
+        return (stage_order.get(first['stage'], 3), first['stage'], first['subject'], first['publisher'],
+                first['grade'] or 0, first['term'] or '', first['volume'])
+
+    for book in sorted(books.values(), key=book_order):
+        first = book[0]
+        book_id = first['ebook_id']
+        meta = {'id': book_id, 'name': first['volume'], 'grade': first['grade'], 'term': first['term']}
+        units, indexed = {}, {}
+        for lesson in book:
+            unit = lesson['unit']
+            brief = {'id': lesson['id'], 'title': lesson['title']}
+            mapping = approved.get(lesson['id'])
+            if mapping is not None:
+                indexed.setdefault(unit, []).append(brief)
+            units.setdefault(unit, []).append(dict(brief, page=lesson['page'],
+                                                   kind=mapping['kind'] if mapping else None,
+                                                   caps=mapping['caps'] if mapping else []))
+        path = 'lessons/%s.json' % book_id
+        put(path, dict(meta, units=[{'name': u, 'lessons': ls} for u, ls in units.items()]))
+        publishers = groups.setdefault(first['stage'], {}).setdefault(first['subject'], {})
+        publishers.setdefault(first['publisher'], []).append(dict(
+            meta, url='%s/%s' % (BASE, path),
+            units=[{'name': u, 'lessons': ls} for u, ls in indexed.items()]))
+
+    stages = []
+    for stage, subjects in groups.items():
+        stages.append({'name': stage, 'subjects': [
+            {'name': subject, 'publishers': [{'name': p, 'volumes': books} for p, books in publishers.items()]}
+            for subject, publishers in subjects.items()]})
+    put('lessons/index.json', {'stages': stages})
+
+    # 压缩包保留公开接口路径；解压后可以直接在本地提供相同的接口。
+    os.makedirs(os.path.join(V1, 'download'), exist_ok=True)
+    with zipfile.ZipFile(os.path.join(V1, 'download', 'lessons.zip'), 'w', zipfile.ZIP_DEFLATED) as archive:
+        directory = os.path.join(V1, 'lessons')
+        for name in sorted(os.listdir(directory)):
+            archive.write(os.path.join(directory, name), 'api/v1/lessons/' + name)
 
 
 def main():
@@ -77,15 +130,16 @@ def main():
     # 教材课时：审过的标注里「这一课的核心内容」（fit = main）
     lessons = collections.defaultdict(list)
     lp, lcp = os.path.join(A, 'textbooks', 'lessons.jsonl'), os.path.join(A, 'mappings', 'lesson-capabilities.jsonl')
-    if os.path.exists(lp) and os.path.exists(lcp):
-        L = {x['id']: x for x in rows(lp)}
-        for r in rows(lcp):
-            x = L.get(r['lesson'])
-            if x and r.get('status') in READY and r.get('kind') in ('teach', 'review'):
-                for cp in r['caps']:
-                    if cp.get('fit') == 'main':
-                        lessons[cp['id']].append({'lesson': x['id'], 'volume': x['volume'], 'publisher': x['publisher'],
-                                                  'unit': x['unit'], 'title': x['title'], 'kind': r['kind'], 'page': x['page']})
+    textbook_lessons = rows(lp) if os.path.exists(lp) else []
+    approved = {r['lesson']: r for r in (rows(lcp) if os.path.exists(lcp) else []) if r.get('status') in READY}
+    lesson_by_id = {x['id']: x for x in textbook_lessons}
+    for lesson_id, r in approved.items():
+        x = lesson_by_id.get(lesson_id)
+        if x and r.get('kind') in ('teach', 'review'):
+            for cp in r['caps']:
+                if cp.get('fit') == 'main':
+                    lessons[cp['id']].append({'lesson': x['id'], 'volume': x['volume'], 'publisher': x['publisher'],
+                                              'unit': x['unit'], 'title': x['title'], 'kind': r['kind'], 'page': x['page']})
 
     def brief(c):
         return {'id': c['id'], 'statement': c['statement'], 'subject': c['subject'], 'grades': c['grades']}
@@ -100,6 +154,8 @@ def main():
 
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
+
+    write_lesson_catalog(textbook_lessons, approved)
 
     for c in caps:
         put('capabilities/%s.json' % c['id'], dict(c, prerequisites=pre[c['id']], next=nxt[c['id']],
@@ -161,6 +217,9 @@ def main():
             'capability': BASE + '/capabilities/{id}.json',
             'subject': BASE + '/subjects/{slug}.json',
             'grade': BASE + '/grades/{1-12}.json',
+            'lessons': BASE + '/lessons/index.json',
+            'lessonVolume': BASE + '/lessons/{ebook_id}.json',
+            'lessonDownload': BASE + '/download/lessons.zip',
             'search': BASE + '/search.json',
             'download': BASE + '/download/',
         },
