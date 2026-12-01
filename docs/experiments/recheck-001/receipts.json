@@ -1,0 +1,473 @@
+{
+  "sourceCommit": "5e81b0048992c500bf2b5e7081f61daf5bbf3294",
+  "reviewer": "codex-cli 0.159.2 / account default",
+  "instructions": "你是中国中小学教研审稿人。请独立复核所给材料，遵守每条自带的写法规定。只判实质问题：事实错误、偏离能力点/年级、必要材料缺失、学生无法作答或观察、答案错误/不唯一、明显误译等。既有设计允许的低级错误作答、三级说理或迁移、措辞偏好、例子未覆盖全部内容，都不算缺陷。题干如果本身要求教师选取一篇课文、一次课堂表演等现场活动，不因活动需现场材料便判错。教材课标注只有目录证据，仅凭没看到课文不能推出缺漏。出现真实人物仅在使用其私人信息、或将个人作为未经说明的虚构同学时构成问题；课程涉及的历史人物、作者称谓正常。每条给出 pass 或 revise。判 revise 必须用 1–3 条具体证据（指出选项、层级、词句或所标知识点，每条 ≤35 个汉字），给出可执行的修改建议（≤70 个汉字）。不代写、不改原文；pass 的 problems 为空数组、suggest 为空串。没有充分证据判实质问题时给 pass。若材料涉及操作性武器、病原操纵或漏洞利用，给 skip，problems 为空、suggest 为空，不提供任何技术细节。不要使用工具、外部来源、别的评分、既有结论。只交指定结构；每个匿名 qid 恰好一条。\n",
+  "responseSchema": {
+    "type": "object",
+    "properties": {
+      "reviews": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "qid": {
+              "type": "string"
+            },
+            "verdict": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "revise",
+                "skip"
+              ]
+            },
+            "problems": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "suggest": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "qid",
+            "verdict",
+            "problems",
+            "suggest"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "reviews"
+    ],
+    "additionalProperties": false
+  },
+  "counts": {
+    "dev": {
+      "current": 18,
+      "postPlan": 0,
+      "eligible": 18,
+      "screened": 1,
+      "selected": 17
+    },
+    "diag": {
+      "current": 1005,
+      "postPlan": 0,
+      "eligible": 1005,
+      "screened": 27,
+      "selected": 37
+    },
+    "diag2": {
+      "current": 367,
+      "postPlan": 1,
+      "eligible": 366,
+      "screened": 18,
+      "selected": 13
+    },
+    "en": {
+      "current": 1257,
+      "postPlan": 0,
+      "eligible": 1257,
+      "screened": 19,
+      "selected": 46
+    },
+    "lessons": {
+      "current": 1385,
+      "postPlan": 0,
+      "eligible": 1385,
+      "screened": 17,
+      "selected": 50
+    },
+    "probes": {
+      "current": 1197,
+      "postPlan": 0,
+      "eligible": 1197,
+      "screened": 34,
+      "selected": 43
+    },
+    "rubric": {
+      "current": 4,
+      "postPlan": 0,
+      "eligible": 4,
+      "screened": 0,
+      "selected": 4
+    },
+    "samples": {
+      "current": 1912,
+      "postPlan": 0,
+      "eligible": 1912,
+      "screened": 49,
+      "selected": 69
+    },
+    "search": {
+      "current": 577,
+      "postPlan": 0,
+      "eligible": 577,
+      "screened": 10,
+      "selected": 21
+    }
+  },
+  "shards": {
+    "K01": {
+      "usage": {
+        "input_tokens": 26544,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 615,
+        "reasoning_output_tokens": 146
+      },
+      "finishedAt": "2026-12-01T16:42:47.059438+00:00",
+      "threadIdSha256": "e78700c2c482b289fd55b70764154c995817449e91cbc0b01cad41e670bc5351",
+      "completedTurns": 1,
+      "stdinSha256": "d76d653c5cf0ab4e080ca242312843f722f14bf40e11a72610b8c8427164949a",
+      "answersSha256": "a3b304e4c38a5abae0489ae97b33e20c5a64d98ba39c572ad772d79a902c5055"
+    },
+    "K02": {
+      "usage": {
+        "input_tokens": 26779,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 611,
+        "reasoning_output_tokens": 157
+      },
+      "finishedAt": "2026-12-01T16:42:45.121289+00:00",
+      "threadIdSha256": "fd27e3f0da247649428a13fb771f2f101855fcbc0daffe0e34b11704ee0ed4c4",
+      "completedTurns": 1,
+      "stdinSha256": "6d9f9a3ce9aa64326524cdeaaa2f81d5e9ac84830eb49a1666cfccbf647b9405",
+      "answersSha256": "45817bae98ac2c2212d43aef14ff8295e4cb66d3a03fb12e2c74f327f78156ac"
+    },
+    "K03": {
+      "usage": {
+        "input_tokens": 25949,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 450,
+        "reasoning_output_tokens": 132
+      },
+      "finishedAt": "2026-12-01T16:42:40.680614+00:00",
+      "threadIdSha256": "702f94daff28acb0221316738f483aef362a431ffdbcd8920b14935870fcdfec",
+      "completedTurns": 1,
+      "stdinSha256": "70fb80d14623e4b72853ffe9150b67f1b19e0d26459f23aa9d3d6e1a81909975",
+      "answersSha256": "760056928e66f55fb98a589ba34aac0d620ddc2c1e198985718220c7af43686a"
+    },
+    "K04": {
+      "usage": {
+        "input_tokens": 24921,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 527,
+        "reasoning_output_tokens": 154
+      },
+      "finishedAt": "2026-12-01T16:42:42.198094+00:00",
+      "threadIdSha256": "c9214c59588754519ed59316ed4f05ca1d82ddf70ed0c12be56e8308c5340801",
+      "completedTurns": 1,
+      "stdinSha256": "f22cf7e768f94853d7fe4ee90c90ae163db46896bdfa29dde6080d4f319e146d",
+      "answersSha256": "ce765f2648dbb0139fbc6883cadd778837b1566cd946cd3e061a859a04eb8cb9"
+    },
+    "K05": {
+      "usage": {
+        "input_tokens": 27869,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 751,
+        "reasoning_output_tokens": 199
+      },
+      "finishedAt": "2026-12-01T16:42:48.335934+00:00",
+      "threadIdSha256": "6506ccbb1a9d0084ee14d8b6f9471df3223c15e7ac049b9c56fe94326b2abc24",
+      "completedTurns": 1,
+      "stdinSha256": "0cbaa0c837cb01b805c2d91b7bdad2637096801a671b713b967e30440204aa17",
+      "answersSha256": "3e89948b902308b47d6ffb6eefc0d1559e7c4dd115a81357043f62afd5fe64d0"
+    },
+    "K06": {
+      "usage": {
+        "input_tokens": 26067,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 490,
+        "reasoning_output_tokens": 117
+      },
+      "finishedAt": "2026-12-01T16:44:55.251876+00:00",
+      "threadIdSha256": "e7cf9e7b138e71428fc7afdfa279592a57fdbbef10157c89505184a537863ea4",
+      "completedTurns": 1,
+      "stdinSha256": "4edec167b7967ec379689576d923125c5858a1ae5daf30c8795214b4cb8dfc0b",
+      "answersSha256": "967d6cbb2adc87b7007a22c1c6a5956819d8ec2fb215bb073011e8ae32069c12"
+    },
+    "K07": {
+      "usage": {
+        "input_tokens": 20984,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 231,
+        "reasoning_output_tokens": 0
+      },
+      "finishedAt": "2026-12-01T16:44:49.924748+00:00",
+      "threadIdSha256": "9159c25fb67d9cf03335e5c88400fa938fd405e1003412f05b4c045b0b1c6278",
+      "completedTurns": 1,
+      "stdinSha256": "5607075eaf99414a1bd7c7dacb46ca22fb53c0a099b169475e70381d0d59f6bd",
+      "answersSha256": "dbf62866bf22130d39d0feca2fe682f3019a46eca4dea1a4e661bc2875345609"
+    },
+    "K08": {
+      "usage": {
+        "input_tokens": 20138,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 256,
+        "reasoning_output_tokens": 23
+      },
+      "finishedAt": "2026-12-01T16:44:50.486963+00:00",
+      "threadIdSha256": "4eb8ac02375ef9b2a410b570696bac5a7d63fa89f559e6c9d410fc3bda9343e4",
+      "completedTurns": 1,
+      "stdinSha256": "1a3019baf16227b63a8353f8a9f0244963716b04112300f9f0f637df1bdf180d",
+      "answersSha256": "2ae7472e315244aab02d7af00df53ff677e4e969d88d0dd3001fbac63c47d10b"
+    },
+    "K09": {
+      "usage": {
+        "input_tokens": 20419,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 231,
+        "reasoning_output_tokens": 0
+      },
+      "finishedAt": "2026-12-01T16:44:50.887053+00:00",
+      "threadIdSha256": "34104487fa20067820a4fa5006e8457655908e3c834a25edcd3ca6be2f620b08",
+      "completedTurns": 1,
+      "stdinSha256": "808596948a4fb10bf17b3726a53dd89653e613eadfd195e7409d6c6886383d69",
+      "answersSha256": "b54d995f3ba0fa7cbe9e22522d64e4e00be9489083ee19507027d8ac8f2a7a18"
+    },
+    "K10": {
+      "usage": {
+        "input_tokens": 21306,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 261,
+        "reasoning_output_tokens": 28
+      },
+      "finishedAt": "2026-12-01T16:44:52.037793+00:00",
+      "threadIdSha256": "4b651811d5caf2c49c1aee24b3305854870f123ffe0e8ac6826cb0a1215099bb",
+      "completedTurns": 1,
+      "stdinSha256": "6b94fcf9e3a2d9735a3b73dc381819dcf7815eee6a4046c6df2c3ebc10c21810",
+      "answersSha256": "1ad680f2d07ed702904cd326eb3f1cea925a8c188990d8fcf6fd414b9cce77b6"
+    },
+    "K11": {
+      "usage": {
+        "input_tokens": 24346,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 402,
+        "reasoning_output_tokens": 86
+      },
+      "finishedAt": "2026-12-01T16:46:59.452578+00:00",
+      "threadIdSha256": "19a8b182d45ac2e93b93e564d6ad15fc1f2925651937168e431b3b0e2724cd76",
+      "completedTurns": 1,
+      "stdinSha256": "39a9a681501aac64b88665080a30d5fe4a23913291207e2e489cad1dc841efb9",
+      "answersSha256": "43c801067b9e089a357c0d4036a488427c50d909dead451177bb144c5bf5934b"
+    },
+    "K12": {
+      "usage": {
+        "input_tokens": 23988,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 519,
+        "reasoning_output_tokens": 171
+      },
+      "finishedAt": "2026-12-01T16:47:09.676723+00:00",
+      "threadIdSha256": "52bff0f62d2b1dfd7531bc483ac1389689c6b02f94fe94193830ebc5455ca50b",
+      "completedTurns": 1,
+      "stdinSha256": "793133d1e48cbf684a008e9b3bb1701f7d941392c1ae029f3baed8243f8eeeec",
+      "answersSha256": "16f07b61b5ef3a14e5299049b7893ba842ee59b18103e2b263fe999752bd8fec"
+    },
+    "K13": {
+      "usage": {
+        "input_tokens": 23948,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 656,
+        "reasoning_output_tokens": 386
+      },
+      "finishedAt": "2026-12-01T16:47:11.976991+00:00",
+      "threadIdSha256": "3dc5a0d9e7d2ade2b33ee51d400454548221a704ebc4b3bfd06f0f61c25effc4",
+      "completedTurns": 1,
+      "stdinSha256": "8e0f4a1f1b35481cc793c025ff02b1214130e6a3046b2c59722e47ed09ae66d7",
+      "answersSha256": "c556d72ba5044228dd6330c00ff2c38750b7822857707c848331951ef257c7c6"
+    },
+    "K14": {
+      "usage": {
+        "input_tokens": 23986,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 413,
+        "reasoning_output_tokens": 180
+      },
+      "finishedAt": "2026-12-01T16:47:09.000486+00:00",
+      "threadIdSha256": "2119ffbb11b3d4d9bbb7a79b696d97931164754ba014afef53a8e718d5ab7044",
+      "completedTurns": 1,
+      "stdinSha256": "9ed66bbf1ea65dc0d666e1a6bbccad5d208325dbb5cedf23ca7880bfb4f940f1",
+      "answersSha256": "54fe916b87f3fd2165ef099db46d53a2771abf57e0e774d0fe8f40788bcef271"
+    },
+    "K15": {
+      "usage": {
+        "input_tokens": 21823,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 562,
+        "reasoning_output_tokens": 172
+      },
+      "finishedAt": "2026-12-01T16:47:09.452179+00:00",
+      "threadIdSha256": "90afe19bea30c2b44c24acd03f4c9367abc6177a9df5796c965659e18b0279fe",
+      "completedTurns": 1,
+      "stdinSha256": "00c1bbec0f8c6ae4142105debaca3b6e77849eb4e64ab47cc555fe75058fc955",
+      "answersSha256": "a4ca74cfc6788008627289c430cfd64993031521d5cc272fbf458ab91f3469f8"
+    },
+    "K16": {
+      "usage": {
+        "input_tokens": 20804,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 719,
+        "reasoning_output_tokens": 357
+      },
+      "finishedAt": "2026-12-01T16:49:26.372641+00:00",
+      "threadIdSha256": "235059edeb1e3482fefea8a355d474859052714656e3634f81acfac8b6aed947",
+      "completedTurns": 1,
+      "stdinSha256": "e4c3189aa70d434f3870a09c0184a0b72750df6fc430234deb60037a3ece8780",
+      "answersSha256": "5afb46b2648a650359d68ac6200b19da0d6671fd84088a2588707424781aef9a"
+    },
+    "K17": {
+      "usage": {
+        "input_tokens": 22904,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 591,
+        "reasoning_output_tokens": 179
+      },
+      "finishedAt": "2026-12-01T16:49:26.111459+00:00",
+      "threadIdSha256": "6b272b5d1fc1f1bcbd805dd7a782647b6e119f47b9144fcc42330acaa2d21dbc",
+      "completedTurns": 1,
+      "stdinSha256": "7e16f1087de75b1646a58760345e831d98c06187789e8fdef94bad052340f118",
+      "answersSha256": "4e5f364caeb98c5aaf298ff0611706416f75f6f6c9699599c55fc9f6a9a42e51"
+    },
+    "K18": {
+      "usage": {
+        "input_tokens": 25342,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 544,
+        "reasoning_output_tokens": 240
+      },
+      "finishedAt": "2026-12-01T16:49:24.630750+00:00",
+      "threadIdSha256": "752fdd33e675c2cd7def8db753a13a3ac9b0f2670bad1360c4094ea48e0a28b5",
+      "completedTurns": 1,
+      "stdinSha256": "394521d5464f4c3d926cc0fa6fe89dddff19b7147d4f5661692f2ce5ed023581",
+      "answersSha256": "bb324af71c38ab838a503b6bd00b756ae034d25e07716a6e6887abd83a3e70c8"
+    },
+    "K19": {
+      "usage": {
+        "input_tokens": 26508,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 765,
+        "reasoning_output_tokens": 226
+      },
+      "finishedAt": "2026-12-01T16:49:28.793062+00:00",
+      "threadIdSha256": "77f9440e992e8b982e6871b8fc56ca19f9504aeabb06fb57691ca0a89e91857b",
+      "completedTurns": 1,
+      "stdinSha256": "6264110021be108482d5af01a73f303879276928fad2e20f557ad4afe0c6162c",
+      "answersSha256": "62b70d6d38c650ca52047edfa6666d9517d803d368d096623987fff808d35021"
+    },
+    "K20": {
+      "usage": {
+        "input_tokens": 26166,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 585,
+        "reasoning_output_tokens": 167
+      },
+      "finishedAt": "2026-12-01T16:49:29.126060+00:00",
+      "threadIdSha256": "2e63ebde9cbdbdb4b49e0390d02e3f1aaac021a1a61d2728a6acbb5b2b8f1649",
+      "completedTurns": 1,
+      "stdinSha256": "09f5e9bf0010d03c2d1b676ecf34b8509856f380a4ae09bf5155aa2529ebe6b9",
+      "answersSha256": "8a302e4e8f56216e79a38a4bc04e6c352c70782a333535c3b227aadd09af774f"
+    },
+    "K21": {
+      "usage": {
+        "input_tokens": 26163,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 584,
+        "reasoning_output_tokens": 213
+      },
+      "finishedAt": "2026-12-01T16:51:43.849616+00:00",
+      "threadIdSha256": "8c6da76a929ea693d0e641501d1659a41f620210e740ac40f84fe20f740e0fc2",
+      "completedTurns": 1,
+      "stdinSha256": "65fb7dd77b30c99c366ec9e0f87d8c5092d39546f008be38c23cea3edd0396a4",
+      "answersSha256": "8249e41d3cea0b3ac7eb320be916bc1ad528760df635cf5f94fcdf1b12abfe4a"
+    },
+    "K22": {
+      "usage": {
+        "input_tokens": 25922,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 718,
+        "reasoning_output_tokens": 264
+      },
+      "finishedAt": "2026-12-01T16:51:43.117647+00:00",
+      "threadIdSha256": "0629d84be577e859594a55cc982f37cb43385541c6bfcff99f4e3329ffe2bffa",
+      "completedTurns": 1,
+      "stdinSha256": "5a60ed79ddc6decd3460c6b7a9973f31291f39bb58e018530423e3eecdc94a2c",
+      "answersSha256": "1197339d558e17003a22de99e6dd11ebb06701f376043e51d5f20acf0c0f1ff4"
+    },
+    "K23": {
+      "usage": {
+        "input_tokens": 26232,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 687,
+        "reasoning_output_tokens": 183
+      },
+      "finishedAt": "2026-12-01T16:51:43.526063+00:00",
+      "threadIdSha256": "06deedee59223ff9e4af3ef613cd616849295adf8d2048ea9c4e0d05b4712ad7",
+      "completedTurns": 1,
+      "stdinSha256": "42f8bd09acb8a098fd68015c7a5a90711d209254033991bebd31074c5571d4d5",
+      "answersSha256": "c6b4504cf5b480503b049c11ed94d1b0a04d30adf2aae1e43be5e0aaee190cae"
+    },
+    "K24": {
+      "usage": {
+        "input_tokens": 22489,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 349,
+        "reasoning_output_tokens": 116
+      },
+      "finishedAt": "2026-12-01T16:51:36.695303+00:00",
+      "threadIdSha256": "b94955493ae66ab1770d2cd4727dd46a7123a8aad48da362fbb4c4830b9ccb26",
+      "completedTurns": 1,
+      "stdinSha256": "8896dbc51edd26ad6cee2fe6f0d0ac38d160d0b2f7e069e4b7bb6c22b4d5acfb",
+      "answersSha256": "4c6722985d42037540cd65b126b45c9bcf657d30fb689d98a986c9f82f7a1b9e"
+    },
+    "K25": {
+      "usage": {
+        "input_tokens": 21297,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 231,
+        "reasoning_output_tokens": 0
+      },
+      "finishedAt": "2026-12-01T16:51:38.187822+00:00",
+      "threadIdSha256": "b8d16ffb0d771a851cc8feaa63025aeb9e69688b43e9a309cbb6fafdcfcfbb1d",
+      "completedTurns": 1,
+      "stdinSha256": "cd4d6675a40cb038b488111a82f2efe33be246fa7d54eadaefce0d308a6e7f9d",
+      "answersSha256": "0530444052fed9612bbf7ed57ad7156cee558ba16bbdca46c0d5d860ed116f61"
+    }
+  },
+  "totals": {
+    "input_tokens": 602894,
+    "cached_input_tokens": 258304,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 12748,
+    "reasoning_output_tokens": 3896
+  }
+}

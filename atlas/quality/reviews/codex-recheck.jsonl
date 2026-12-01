@@ -1,0 +1,300 @@
+{"kind": "dev", "id": "ca_0nSa2sri", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_2AYykeNZ", "verdict": "revise", "problems": ["理由要求定位太阳，偏离说出恒星性质及演化过程"], "suggest": "围绕太阳的恒星性质和演化过程选择词项；若仅需回忆，可留空。", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_2JZVuDA7", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_25H7YqdY", "verdict": "revise", "problems": ["说出计划中的价值内容不等于作出价值判断"], "suggest": "对准说出价值内容的要求选择词项；若仅需回忆，可留空。", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_2NrLExJs", "verdict": "revise", "problems": ["能力点只要求说出结论，未要求说明理由", "体会民众情感并非所述任务要求"], "suggest": "依据说出历史结论的任务选择词项；若仅需回忆，可留空。", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_2EAmQTtU", "verdict": "revise", "problems": ["字母与读音对应不符合所选词表示数量和关系的定义"], "suggest": "删除该词项，或按词表定义重新选择并说明对应步骤。", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_2TdAsKDY", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_27Asw8mL", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_2UwMjnnU", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_22ePEXgb", "verdict": "revise", "problems": ["说出策略名称不要求检查或反思自己的学习过程"], "suggest": "对准识别并说出策略名称的任务选词；若仅需回忆，可留空。", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_2ZyWxrPJ", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_0ejYUAL6", "verdict": "revise", "problems": ["能力点只要求说出结论，未要求推理或动手验证"], "suggest": "依据说出力与运动状态关系的任务选词；若仅需回忆，可留空。", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_25wVqpmy", "verdict": "revise", "problems": ["举例联系原理未必要求解决生活中的真实问题", "能力点未要求说明对应关系并给出理由"], "suggest": "按实际举例要求重新选择词条和理由，删除未经要求的说理步骤。", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_2HrTZrym", "verdict": "revise", "problems": ["提出一个改进办法不等于要求生成多种方案"], "suggest": "删除发散生成词条，或在任务明确要求多种方案时再选用。", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_04EZiCNZ", "verdict": "revise", "problems": ["说出编码目的未要求用符号表示数量或关系", "从生活实例体会作用不等于运用所学解决真实问题"], "suggest": "依据实际学习任务重新选择词条；若仅要求回忆，可留空。", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_152UB3Gh", "verdict": "revise", "problems": ["说出作品反映革命传统不必推断未明说的信息"], "suggest": "删除文本推断词条，或仅在任务明确要求依据线索推断时选用。", "reviewedBy": "codex-cli"}
+{"kind": "dev", "id": "ca_2A3ebCA2", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_THjLFBCM", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_2QJ7nypX", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_SidDazAC", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_ftTSBa3H", "verdict": "revise", "problems": ["观察要点排除现成结论，但已有观点也可独立论证", "仅凭成品难以判断观点是否源自自己的阅读感受"], "suggest": "将观察要点改为判断观点是否明确、是否有文本依据及合理解释。", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_LcCfi3Gv", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_YNpN6Vxy", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_WHLVt2Na", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_6MLwrMA3", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_BSgdF8hx", "verdict": "revise", "problems": ["第二题B中sitting修饰monitor，而monitor即the girl", "B句语法成立，也可描述该女孩"], "suggest": "调整第二题B，使其明确不符合题干要求，并同步修改错因。", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_ba48NNy4", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_4iK9KVTb", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_dBcVRyZK", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_8Hd2HQgf", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_FVc6PNTE", "verdict": "revise", "problems": ["D项错因称「てほしい」不是请求", "「てほしい」可用于表达请求"], "suggest": "修改D项错因，说明其对老师表达请求时不够得体。", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_YuUJz9v6", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_85TxmGGL", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_WuUYBdEM", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_J7gykzqV", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_69BcKGPz", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_3x6RC6Sa", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_Wp5w46rt", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_gXtjUwpH", "verdict": "revise", "problems": ["题干只说乡村节庆更多，未说明是传统节庆", "C项加入了题干未提供的传统节庆信息"], "suggest": "补充节庆性质信息，或调整选项使比较仅依据题干。", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_6E7WGgmq", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_9qKembgt", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_J7r4W2tw", "verdict": "revise", "problems": ["两题共用三句短文，无法考查中等篇幅阅读", "首题答案中的“匆忙”缺少文本依据"], "suggest": "提供中等篇幅记叙文，并使情绪变化的答案有文中依据。", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_5tJBQTeA", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_Ku8iP6Zh", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_7mQv5SaS", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_AvcnCXCJ", "verdict": "revise", "problems": ["两题均未提供历史地图", "仅凭图名、图例描述或已有知识即可作答"], "suggest": "提供相应历史地图，并设置需要识别图中信息的问题。", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_6nySsnqw", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_Py3L8gjE", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_XZp2n4Dy", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_K2LJFTY7", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_J8FUJ3hd", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_QSxjcHMy", "verdict": "revise", "problems": ["任务只给图幅文字说明，没有提供疆域图", "学生无法观察疆界线，也无法表现混淆长城线的卡住信号"], "suggest": "提供两幅带疆界、长城和地名的图，要求学生据图比较。", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_c6eAHmXQ", "verdict": "revise", "problems": ["观察要点把过去时作为叙述句的必需条件", "说明句被限定为现在时，排除了其他有效时态"], "suggest": "按事件推进和信息说明的功能判断，允许符合语境的不同人称和时态。", "reviewedBy": "codex-cli"}
+{"kind": "diag", "id": "ca_5a72HM9m", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag2", "id": "ca_7xRaRndK", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag2", "id": "ca_6p4Msmx2", "verdict": "revise", "problems": ["A项称数据要覆盖各种天气，否则会认错", "题目只能支持训练数据缺少阴天样本可能影响识别"], "suggest": "将A项改为训练数据应适当覆盖使用场景，避免断言未覆盖就必然认错。", "reviewedBy": "codex-cli"}
+{"kind": "diag2", "id": "ca_3A2rQiez", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag2", "id": "ca_97QpJiUQ", "verdict": "revise", "problems": ["两套均在购物情境中将两因数看成整十数估算", "第一套任务已要求说明估算过程，第二套考法相同"], "suggest": "更换为需要选择不同估算策略的实际问题，或改用明显不同的考法。", "reviewedBy": "codex-cli"}
+{"kind": "diag2", "id": "ca_BVHBX7Rk", "verdict": "revise", "problems": ["题目未提供地图或指定具体地图供学生获取信息", "D项陈述本身不能证明信息来自地图"], "suggest": "提供或明确指定地图，要求学生依据图中可观察的信息作答。", "reviewedBy": "codex-cli"}
+{"kind": "diag2", "id": "ca_5zkD6tUR", "verdict": "revise", "problems": ["题干直接给出四季不用调节的结论", "实际考查搬到不同纬度是否调节，不能检验目标能力"], "suggest": "改为考查同一地点不同季节是否调整晷面，并更换考法。", "reviewedBy": "codex-cli"}
+{"kind": "diag2", "id": "ca_A6TKjuxf", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag2", "id": "ca_3v83tY7T", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag2", "id": "ca_BqWnjQmY", "verdict": "revise", "problems": ["第二套仍以辨认生物圈表述为考法", "正确项均为生物圈包含多种生态系统"], "suggest": "更换考法或设置有实质差异的情境，考查生物圈与各类生态系统的关系。", "reviewedBy": "codex-cli"}
+{"kind": "diag2", "id": "ca_9427s3YS", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag2", "id": "ca_26TqD3kA", "verdict": "revise", "problems": ["D项卡点称余数比除数大，但5小于24"], "suggest": "修正D项卡点，说明试商偏大后仍保留商4及倒减的错误。", "reviewedBy": "codex-cli"}
+{"kind": "diag2", "id": "ca_23BPTSBA", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "diag2", "id": "ca_48zKQUbA", "verdict": "revise", "problems": ["D项卡点将“后果”直接判为贬义词"], "suggest": "修正D项卡点，结合词语的常见用法说明该组并非都是褒义词。", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_jmp85G7q", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_cnbDeSrp", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_mPeNYzFW", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_hAPWPEXV", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_kRPh3WWN", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_GmzuJbzk", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_UDSpHg4d", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_wEr4atYg", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_wWa7eKAw", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_8AsDYe7j", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_BAmCPCwY", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_6R8Nt8an", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_Ea2NvcqZ", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_8kM8yTux", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_FvtpgFry", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_nun2iUyd", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_3RPTQTea", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_kMJGYbpW", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_4ZGDmYaQ", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_EBmEKRJh", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_vbBagnsz", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_hCCCWasn", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_hc93QKEp", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_m73NYnmz", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_w86gY2XS", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_nyYYxHHV", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_D4quYUbi", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_pSx3FFnW", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_FWJ7BU5E", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_MGricJDF", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_cEVHxdSg", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_UNbvxHKe", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_DN2Q6tP6", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_UUdbyQzs", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_TbfL76Pw", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_iWDJB8Vn", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_3sx8mstk", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_cwHArGgF", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_WGMxYLvS", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_qcHGFmNJ", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_9tJJ829A", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_CxKwcrfN", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_pM3R5Xfs", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_pJ5V2Jsc", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_rnPKDTMh", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "en", "id": "ca_ViVXq49e", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "76ddaa717f-008", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "4403ec3373-019", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "da6ce23f4c-042", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "6a5b2e76c8-030", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "ca89a064af-014", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "852ae70e84-018", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "675a2d88d4-021", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "875ec35aa5-037", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "e4af7733eb-084", "verdict": "revise", "problems": ["“能通过探究有关人文地理问题”缺少探究后的能力表现"], "suggest": "补全该能力点的可观察表现，并核对其与复习内容的对应关系。", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "c1384b1d77-002", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "515db8bba0-008", "verdict": "revise", "problems": ["首条 main 以“能通过了解……人口迁徙”结尾，缺少能力表现"], "suggest": "补全首条 main 的能力表现，并与本课的现代移民内容对应。", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "64c2621788-021", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "98ea892d79-027", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "cf6cc7dec3-019", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "6bd9c2882f-036", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "65cc829978-010", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "a9bb43cd0e-022", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "0325b0e87e-003", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "c1384b1d77-012", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "6a5b2e76c8-001", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "a98b7a73f6-033", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "a395a2f7d7-004", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "a395a2f7d7-028", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "bcef744602-011", "verdict": "revise", "problems": ["首条main以“能通过了解”开头，却缺少具体能力结果"], "suggest": "补全该能力点的可观察表现，并与元朝建立和统一的内容对应。", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "64fecc8551-028", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "2a720ad4d3-016", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "8ab3482490-005", "verdict": "revise", "problems": ["main包含二氧化碳性质，与本课氧气主题不符"], "suggest": "将main调整为聚焦氧气性质的能力点；涉及二氧化碳的综合要求另作安排。", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "e857f00ff4-022", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "1dd7e67b2a-016", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "9f139b5578-016", "verdict": "revise", "problems": ["唱歌课的能力点均为part，缺少核心演唱能力"], "suggest": "补充与《数鸭子》演唱相对应的main能力点。", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "5bd63d119d-012", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "62c1625706-015", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "a98b7a73f6-020", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "6bd9c2882f-011", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "e2c7a8e70f-033", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "76df643a26-005", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "c0f1ac3fb2-030", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "6bd9c2882f-003", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "e6bbf3806f-029", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "10b3423d12-018", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "887a2ae397-042", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "c0f1ac3fb2-045", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "a4cfae1904-010", "verdict": "revise", "problems": ["《音乐与舞蹈》标为“必修5”有误"], "suggest": "将教材册别改为“选择性必修5 音乐与舞蹈”。", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "dc4c67f25c-019", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "da6ce23f4c-039", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "8c19eb79ed-040", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "c5c58c01af-014", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "1346359b26-018", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "de03b697f0-015", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "lessons", "id": "a4cfae1904-014", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_etck7zMg", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_sAxZgqVD", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_wn9NTXNR", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_yxDBua9f", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_k2qTyMJt", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_ydqijQaz", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_nvwZXagd", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_kKfvGtUH", "verdict": "revise", "problems": ["第三问未限定光照等条件，氧气变化无法确定"], "suggest": "补充光照等必要条件，或允许学生分情况解释氧气变化。", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_zRM5M3Y6", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_jS8sCVRV", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_zL7DJz9w", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_ubYhrpPL", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_uhkRPdSF", "verdict": "revise", "problems": ["题目指向具体戏剧片段，但未提供或要求选取片段", "提示默认片段有配乐"], "suggest": "提供或明确选取戏剧片段，并让提示适用于无配乐的片段。", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_xcTl8fJ8", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_fkCGhTpV", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_n5A8c8eS", "verdict": "revise", "problems": ["第一问要求观察图上的小朋友，但未提供图片"], "suggest": "补充小朋友的图片，或明确由教师现场选取图片。", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_j8dSEnmi", "verdict": "revise", "problems": ["题目要求读取人口分布图和变化图，但未提供图表", "人口分布图未必包含全国人口总数"], "suggest": "补充含全国人口总数的人口分布资料和人口变化图表。", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_kyxR3a8k", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_whjNht8G", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_g8uDKxm7", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_x2UHx9VU", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_yyMBrshz", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_hAPPc8bN", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_meun2ms8", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_zWTWJPum", "verdict": "revise", "problems": ["三问均依赖“材料”，但未提供材料或明确选材要求。"], "suggest": "补充可供梳理、分析的具体材料，或明确要求教师先选取并提供材料。", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_xvXUZtrs", "verdict": "revise", "problems": ["第2问要求观察水色和含沙量，中国地形图无法提供这些信息。"], "suggest": "为第2问补充黄河各河段水色图片及含沙量资料，并明确观察依据。", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_rByYpHPn", "verdict": "revise", "problems": ["第1问要求据“这张图或视频”辨认，但未提供或要求选取。"], "suggest": "提供对应图片或视频，或明确要求教师先选取并展示相关资料。", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_jH28dJV9", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_wfwq5QCr", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_vqVkwkn3", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_xrKziNnV", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_igUsFP8Z", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_sumLCC7d", "verdict": "revise", "problems": ["追问依赖“刚才这段录音”，但未提供录音或内容"], "suggest": "提供录音或明确要求教师选取适合的口语语篇。", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_u7LQkLvE", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_iqUxxCWV", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_tbcFZzVC", "verdict": "revise", "problems": ["第一问依赖“这张图”，但未提供图片"], "suggest": "提供能体现日常活动的图片，或明确要求教师选取图片。", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_gscUD1zB", "verdict": "revise", "problems": ["能力点要求制作简易装置，追问未涉及制作"], "suggest": "增加利用橡皮筋等材料制作简易装置的操作追问。", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_ipAFj2JC", "verdict": "revise", "problems": ["追问依赖先前判断和文章材料，但均未提供"], "suggest": "提供判断及对应材料，或明确要求教师选取材料并组织学生作出判断。", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_fHvqjXec", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_f6Z8kJrp", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_rRMwLLnU", "verdict": "revise", "problems": ["第二问未说明每次摸球后是否放回", "第三问未要求解释理由"], "suggest": "明确摸球后放回并混匀；在第三问中要求说明选择及判断的理由。", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_mFz3Zx8c", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "probes", "id": "ca_n3wKn2tJ", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "rubric", "id": "ca_M9VZiFuk", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "rubric", "id": "ca_VNr6AafV", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "rubric", "id": "ca_S4rMstq4", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "rubric", "id": "ca_kk6aeqgJ", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_FrKPJihU", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_MMRSP5yP", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_NZrRZvAs", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_9xFEqve7", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_zxcsMSJb", "verdict": "revise", "problems": ["题目要求提出网络安全建议，二级作答缺少建议。"], "suggest": "在二级作答中补充一条具体的网络安全建议。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_x2rytrz6", "verdict": "revise", "problems": ["二级只列例句，未解释两组词的区别。"], "suggest": "在二级作答中简要说明两组词各自的语义或用法区别。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_CyTPCmmQ", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_EwVVr4H6", "verdict": "revise", "problems": ["方位描述未给出实际行走路线", "第2级将描述顺序当作行走路线"], "suggest": "将任务改为辨认空间描述顺序，或补充实际路线信息。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_TtTiEn6S", "verdict": "revise", "problems": ["能力点要求全文背诵", "任务仅要求背诵指定片段"], "suggest": "增加覆盖全文的背诵任务，以检验全文是否不错漏。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_s72AkZFZ", "verdict": "revise", "problems": ["第3级未列各组频数及集中组", "第3级用10人估计全年级，未说明抽样代表性"], "suggest": "第3级补充频数分布与集中组；估计全年级前交代有代表性的抽样条件。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_VunaDnS5", "verdict": "revise", "problems": ["第2级只比较三种分法，不能证明全局最小"], "suggest": "补充排除其余分法的依据，或完整比较可能的分法。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_3qWZSSfb", "verdict": "revise", "problems": ["第2级未交代省量和侧缝收量", "第2级未说明放松量及前后片具体结构"], "suggest": "补充必要的结构尺寸、放松量和腰臀差分配，使制图可据以裁剪。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_ERmaSMrM", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_HYCfph2J", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_NVA7hVZx", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_ZFyBu9rE", "verdict": "revise", "problems": ["题干称某年级，却包含高一至高三"], "suggest": "将总体表述改为包含三个年级的学校或学段。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_As7cq5vK", "verdict": "revise", "problems": ["第3级称可降解塑料主链均含酯基", "第3级称水解需要微生物"], "suggest": "限定所讨论的塑料种类，区分水解条件与后续生物降解条件。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_F4S4mg7X", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_jJZsdwud", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_nEXjFuXz", "verdict": "revise", "problems": ["题目要求听短文，但未提供录音或听力文本"], "suggest": "补充与答案一致的听力文本或录音。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_2BwMyRLp", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_rRzpfJqD", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_2awChLfF", "verdict": "revise", "problems": ["第3级只说明写作方法，未写出完整故事"], "suggest": "让第3级先完成故事，再说明写作方法或迁移。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_qGbQzHzX", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_EkzyA6fM", "verdict": "revise", "problems": ["题目要求看粒子结构示意图，但未提供", "第2级未比较镁原子与镁离子的电子数"], "suggest": "补充钠原子和钠离子结构示意图，并让第2级完成镁的电子数比较。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_S916gOui", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_iQsqVnmG", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_Zf9HSyv2", "verdict": "revise", "problems": ["第3级只解释方法和项数，未算出两题结果"], "suggest": "让第3级完成两题计算，再说明分配律和自查方法。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_c4tHhfvm", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_rGS8FEN4", "verdict": "revise", "problems": ["题目要求看地图和资料，但未提供"], "suggest": "补充可供读取日本位置、领土构成和首都的地图及资料。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_tUpsUu5v", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_ihMZe3Sn", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_BPQj6LYn", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_WXAqiRmy", "verdict": "revise", "problems": ["第2级称谱下用X表示拍手，谱中却没有X"], "suggest": "在谱中标出拍手的位置和节奏，使同桌能照谱演奏。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_p4DMayBW", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_xjUzWZwM", "verdict": "revise", "problems": ["题目只有地点列表，缺少所要求的图表资料", "少数地点不足以呈现世界地震分布格局"], "suggest": "补充世界地震分布图或覆盖全球的统计图表，再让学生归纳分布格局。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_r8GWZYbE", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_Q4xGAthA", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_bt57QKdS", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_Jxr4C7Q9", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_KK5Ge8r3", "verdict": "revise", "problems": ["题目未提供《Ben's Morning》的音频或听力文本", "故事情节及预测依据无法核对"], "suggest": "补充用于播放的故事材料，并在预测后提供结局供学生对照。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_iF7tKGUZ", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_ZVvjFCFc", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_upBxhX6X", "verdict": "revise", "problems": ["第3级译文增添原文没有的“学校”"], "suggest": "删除无原文依据的主语，保留对译法的说明。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_PUYuvPbm", "verdict": "revise", "problems": ["第3级只说明概述方法，未实际概述报道", "第3级加入材料未提及的“准备”"], "suggest": "让第3级先依据要点连贯概述，再说明取舍或迁移方法。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_e4WSLhMX", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_4qKExG9f", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_RzSTXDfr", "verdict": "revise", "problems": ["题干要求辨认箭头，但未提供细胞图"], "suggest": "补充带箭头的口腔上皮细胞图，或改为无需看图的提问。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_MFussHrR", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_PNhJMgf9", "verdict": "revise", "problems": ["第1级解析认定书信中使用「でも」是错的"], "suggest": "将解析改为依据书信的正式程度判断用词，避免绝对化。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_fL2i6LDb", "verdict": "revise", "problems": ["第2级未解释leyendo的意思", "第2级把estar加副动词一概说成过去动作", "第3级将副动词构成概括为无例外的规则"], "suggest": "补出词义，区分estar的时态，并限定构词规则的适用范围。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_43JQQ5wK", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_WQcNsgzH", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_eqGZSd3m", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_pQJamnM7", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_FU8PXNfP", "verdict": "revise", "problems": ["第2、3级均未呈现规定符号画出的电路图"], "suggest": "补充两级作答中的电路图，体现两灯并联及各自的开关。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_YP7G86fR", "verdict": "revise", "problems": ["第2级未标出或说明各节奏组的重音"], "suggest": "在第2级作答中标明各节奏组的重音位置。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_QVQ2jrQy", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_LR5Ww98q", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_eN25zcF8", "verdict": "revise", "problems": ["第3级只接背末句，未从头完整背诵"], "suggest": "补充第3级从头完整背诵全诗的作答。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_m7YjngdB", "verdict": "revise", "problems": ["第3级未写主题", "第3级仅说“分工同上次”，未给出分工"], "suggest": "补充第3级方案的主题和具体分工。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_qbMZ4f54", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_7rUsRBpH", "verdict": "revise", "problems": ["超过第90百分位数不能推出约90%的人不超过他"], "suggest": "修改第3级迁移例中的百分位数解释，使结论与条件相符。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_N74NkPym", "verdict": "revise", "problems": ["第3级未完成“别迟到”指令"], "suggest": "补充第3级针对同伴不要迟到的否定命令。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_44T9C27d", "verdict": "revise", "problems": ["题干要求看图指认，但未提供图形"], "suggest": "补充包含所列图形的图片，并与各级作答对应。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_i64pNV6Q", "verdict": "revise", "problems": ["第3级未说明不同意周五展示的理由"], "suggest": "补充第3级向同学表达不同意见时的理由。", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_DWEOOdsN", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_0ejYUAL6", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "samples", "id": "ca_9tJJ829A", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_BH3WyNN5", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_Z614y40F", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_iAaPtPBU", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_ftTSBa3H", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_VNSEaNew", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_gAAiHzKL", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_f4yX4K4z", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_gCpP9CZ3", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_dyVSmcTf", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_hStRdXqF", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_G2GW7hPi", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_dQgAvzw6", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_5FxoiynX", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_6R8Nt8an", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_FDq7svUQ", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_GvvB6FNk", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_G5JidvuZ", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_Rg2mNCdA", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_FGjryj2t", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_RZrkpyYB", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind": "search", "id": "ca_dih6GU38", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
