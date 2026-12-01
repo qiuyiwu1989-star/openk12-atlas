@@ -3,8 +3,7 @@ title: 中国 K12 素养图谱 · OpenK12 Atlas
 message: 引用开发候选数据时，请同时注明使用的 Git 提交和能力点稳定编号。
 type: dataset
 authors:
-  - name: 浙江大学人工智能学院团队
-  - name: 超能教育
+  - name: 永乐教育 (Yongle Education)
 repository-code: https://github.com/qiuyiwu1989-star/openk12-atlas
 url: https://k12.chaoneng.net
 version: 2.0.0-dev

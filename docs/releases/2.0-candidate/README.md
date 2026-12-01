@@ -40,7 +40,7 @@
 
 ## 引用与复算
 
-引用示例：浙江大学人工智能学院团队、超能教育，《中国 K12 素养图谱 · OpenK12 Atlas》，2.0.0-dev，Git 提交 `<完整 SHA>`，能力点 `<ca_…>`，访问日期 `<YYYY-MM-DD>`。论文或产品使用多个能力点时可附编号清单。GitHub 的「Cite this repository」读取根目录的 [CITATION.cff](../../../CITATION.cff)。获取[公开接口与下载包](https://k12.chaoneng.net/api/)。
+引用示例：永乐教育（Yongle Education），《中国 K12 素养图谱 · OpenK12 Atlas》，2.0.0-dev，Git 提交 `<完整 SHA>`，能力点 `<ca_…>`，访问日期 `<YYYY-MM-DD>`。论文或产品使用多个能力点时可附编号清单。GitHub 的「Cite this repository」读取根目录的 [CITATION.cff](../../../CITATION.cff)。获取[公开接口与下载包](https://k12.chaoneng.net/api/)。
 
 在完整仓库根目录运行以下命令。第一条重算并核对已提交的 JSON 和本页汇总；第二条测试含等量换边的迁移样例。
 
