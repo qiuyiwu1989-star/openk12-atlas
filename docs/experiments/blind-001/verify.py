@@ -146,6 +146,8 @@ def verify(root):
                 packet, answers = [], []
         assert not packet
     assert len(receipts['shards']) == 17 and dict(counts) == receipts['totals']
+    sessions = {r['threadIdSha256'] for r in receipts['shards'].values()}
+    assert len(sessions) == 17 and all(re.fullmatch('[0-9a-f]{64}', s) for s in sessions)
     for r in results:
         b = r.get('shuffle', {})
         issue = r['flag'] or bool(b and (b['flipped'] or b['unclear'] or b['alsoOk'] or b['remapped'] != r['key']))
