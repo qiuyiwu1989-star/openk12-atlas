@@ -1,0 +1,333 @@
+{
+  "sourceCommit": "5e81b0048992c500bf2b5e7081f61daf5bbf3294",
+  "runner": "codex-cli 0.159.2 / account default",
+  "shards": {
+    "A01": {
+      "threadId": "01a23259-3c67-7b50-a7e1-31c5f7d42c1f",
+      "finishedAt": "2026-12-01T16:06:39.876706+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 19414,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 619,
+        "reasoning_output_tokens": 144
+      },
+      "stdinSha256": "f61146637e8d3b57223a0435b82c2a8383d1102a7575ab808953f012e16a2bb4",
+      "packetSha256": "a1e71e32d0eb6e34643d63dc663a06c2a4ec1930519cf0f97ddcf4f96698235d",
+      "answersSha256": "edcc2911905a8d7bba79409566081f5e573a7d7a30bf9225a7118aba3291177a"
+    },
+    "A02": {
+      "threadId": "01a2325d-5eaa-7921-b3af-fa370d45df65",
+      "finishedAt": "2026-12-01T16:11:08.178771+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 19412,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 692,
+        "reasoning_output_tokens": 206
+      },
+      "stdinSha256": "ddd542ae9e5c1053501ec86270593b7e6a1e60af114be79dca6eaec91a42da78",
+      "packetSha256": "e3ff5db7f133fb1abe49c5e8e3f46e993479daa90cdbc25bae2fa3f30a687701",
+      "answersSha256": "674cf13e587c1dfc0cb9bbeb8bbbc644949950203a03985c3c02583f64968fb0"
+    },
+    "A03": {
+      "threadId": "01a2325d-5eaa-79b3-9aeb-c116022488cf",
+      "finishedAt": "2026-12-01T16:11:16.187878+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 19492,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 597,
+        "reasoning_output_tokens": 105
+      },
+      "stdinSha256": "04107d64933eb50b24c80e682b793b87071ba728666925dc6c043766a7df62bc",
+      "packetSha256": "ec2addb0a8e71b05083cf42ea3b95489617b81f22c912a43592a1e6d13453c52",
+      "answersSha256": "acab21ce7d86437c7fbc75687a2d059af6cce0a14261f2747bfe71d48706aa89"
+    },
+    "A04": {
+      "threadId": "01a2325d-5eaa-7e83-8f35-aee994abd16a",
+      "finishedAt": "2026-12-01T16:11:02.053506+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 19422,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 505,
+        "reasoning_output_tokens": 48
+      },
+      "stdinSha256": "05e808755f4e07f6d75ddaa9afcb5bd851f42ff303c747eb1e88a80008c6c920",
+      "packetSha256": "13545417b0d804c5543809f32d49eb8494d95122ff6b71412d291c4a0150b06c",
+      "answersSha256": "139349557f5e8286ac99b52670b54057d3b0b51867c99090bc927f0d39a5bc9d"
+    },
+    "A05": {
+      "threadId": "01a2325f-b2bf-7e92-82e8-187939e9d149",
+      "finishedAt": "2026-12-01T16:13:38.944242+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 19265,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 522,
+        "reasoning_output_tokens": 65
+      },
+      "stdinSha256": "ec662d1ee7f8d0846cac105e80083f3afe6b14636941d895dc4c84597767801b",
+      "packetSha256": "57b7ca2f1e76382a8415463ea4ec6b9b9694a79242a7ee032135016cb4bb8d21",
+      "answersSha256": "9bad5e3b07a59e0ac23c583452a09bfb0d57825f278e41b5003a461e96d5c9c9"
+    },
+    "A06": {
+      "threadId": "01a2325f-ca47-7f80-8346-4b4be720952c",
+      "finishedAt": "2026-12-01T16:13:41.651091+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 19260,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 501,
+        "reasoning_output_tokens": 44
+      },
+      "stdinSha256": "876d1aa6ee0c30be1f0821ee9967b9d2c0d9ca1d4d8c66cd88d7cbae82b5e2af",
+      "packetSha256": "368f399a2fd016afeeb4b8d4174e45e1ca1fea8c2947de2f99d057f0ff9c23cd",
+      "answersSha256": "c3fa6c7c1ae262fbc9ca92941a1cf85ea436d0a5a7338528c61a1d189371224a"
+    },
+    "A07": {
+      "threadId": "01a2325f-e98f-7763-8e21-765f540deb25",
+      "finishedAt": "2026-12-01T16:13:43.110314+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 18991,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 480,
+        "reasoning_output_tokens": 23
+      },
+      "stdinSha256": "66843327efe9e4b91a44e5f625fa875bff3586c201dadec9e713b454f86effca",
+      "packetSha256": "726d9ea68a11e8f8ed55c778ed0dd3d24fd0f79e3cb6ae79f78777b54a66ff98",
+      "answersSha256": "7f234a745120b9ebfb5f01a1bda4bc1dab4e170016c1b369f48a7f3138d1f640"
+    },
+    "A08": {
+      "threadId": "01a23262-175b-7401-8d3b-0516e3d2227d",
+      "finishedAt": "2026-12-01T16:16:00.212543+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 20341,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 524,
+        "reasoning_output_tokens": 57
+      },
+      "stdinSha256": "78c25973160edf74379cd27fa4f41d26e8cb78c33f4d781ab4aec0dee5b631f8",
+      "packetSha256": "d37d5d76558ac2e0f86dea8f80aaf01da1acfbde61faf81cb02ba8c2d53c976f",
+      "answersSha256": "5d3cdc1075cabd88563ab69a838f8cacad99d5be810aab8f2580d387930f4042"
+    },
+    "A09": {
+      "threadId": "01a23262-21c8-7992-9489-46ac89a0c233",
+      "finishedAt": "2026-12-01T16:15:57.760029+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 20304,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 543,
+        "reasoning_output_tokens": 59
+      },
+      "stdinSha256": "a67001f4b3c48210e2f3498ad7111c489b4539b6661a8ddb9f4c5939c631df82",
+      "packetSha256": "846590dceed3f374649549a733616b7437b4d5c0e02c1b54361d59e0e0865097",
+      "answersSha256": "6d4397da25b4250ce5c24b1dc22d93b5584dac2ed8a74491efc6bad53eef8b9e"
+    },
+    "A10": {
+      "threadId": "01a23262-2771-7f20-b6e2-95bb23aa6223",
+      "finishedAt": "2026-12-01T16:15:56.934626+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 20331,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 455,
+        "reasoning_output_tokens": 0
+      },
+      "stdinSha256": "97ba9657959fdd2344436605bef5f60d21fabea3e41d6afb958186bfa498dead",
+      "packetSha256": "e3bfd79dc5b14aaab63b3b9a10194cf8c88fa3407e67fb38c3fb7b0ce0ff1864",
+      "answersSha256": "32b3b64748656712bab0338ce3701c73730be57389d2c8be1e4aed6f41ffd1d6"
+    },
+    "A11": {
+      "threadId": "01a23264-32d6-78e1-a3bf-54a9a0004448",
+      "finishedAt": "2026-12-01T16:18:19.918780+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 19561,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 501,
+        "reasoning_output_tokens": 44
+      },
+      "stdinSha256": "34e2e1b16c3e1ac9c11d712035b234e71d641639a6c93ca61d920e4689bf3ad5",
+      "packetSha256": "628585235f664609d8a7dc18bddcfd01d5ba881a6bfd00882983ee87b7356ea4",
+      "answersSha256": "791a3789d5bdb3cf821e4aa3f1d29bd38d82901786ed01f3bec2f54eebb39e37"
+    },
+    "A12": {
+      "threadId": "01a23264-356d-7770-9607-0747c0ae1450",
+      "finishedAt": "2026-12-01T16:18:20.771175+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 19422,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 544,
+        "reasoning_output_tokens": 87
+      },
+      "stdinSha256": "557046d82304d39c0295f17b1d2f6120b36cde68250efa7d74c22ad8da19a502",
+      "packetSha256": "1bd71736029735e43a07b90d62361ab372089a1ab511cd2c45734273c8ba5bda",
+      "answersSha256": "87f6f1e57e816e3f4a0d8cd5432844beeff4f9ed4bafd50fca7f6e967e2f4ab7"
+    },
+    "A13": {
+      "threadId": "01a23264-3f3c-7243-a1da-f5b61722c1e1",
+      "finishedAt": "2026-12-01T16:18:23.513295+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 19307,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 564,
+        "reasoning_output_tokens": 87
+      },
+      "stdinSha256": "376fd50d006fed829fad84567de042b4616d90c9c1d0a0452fea2c79deebaeca",
+      "packetSha256": "0be2bb82b6ccde5d19dd395f663630bb894ffca1284856498785e65a9740a1a8",
+      "answersSha256": "758149ec36dffd090a4789c1cfa948e822851995a30b094959c03cc60d852f10"
+    },
+    "A14": {
+      "threadId": "01a23266-60e8-7420-991e-86f239013370",
+      "finishedAt": "2026-12-01T16:20:35.847052+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 20460,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 504,
+        "reasoning_output_tokens": 38
+      },
+      "stdinSha256": "f0d2ff287d2888a06746124e8fc3c95ab8975fbe61016e6db7badfbdd94fed36",
+      "packetSha256": "aa19d53ebb93f568f662c96f62d832c57150dfae0bccf4f39a3349a16cf7f1e9",
+      "answersSha256": "4656d548c8cb290be3ee7846cc28e9af79aeffe34a9308209401751c69086d8b"
+    },
+    "A15": {
+      "threadId": "01a23266-6417-7742-b860-11561cd9d9ac",
+      "finishedAt": "2026-12-01T16:20:34.920697+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 20338,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 455,
+        "reasoning_output_tokens": 0
+      },
+      "stdinSha256": "8ea39623a4d91c5f4a95ee68e50f26a87a1cf5d9ace99e7e75c1670e14825d6b",
+      "packetSha256": "639a6d343004f26c3c6607ab2787601c3707f257f284615a4c48d4a652272e02",
+      "answersSha256": "b4cec9e47a9fd500e9ca4908d8ba80736a407e00f0e7fd85ace0c555e091f115"
+    },
+    "B01": {
+      "threadId": "01a23266-6ece-7c73-acab-7a48fb4acc43",
+      "finishedAt": "2026-12-01T16:20:39.707069+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 20434,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 455,
+        "reasoning_output_tokens": 0
+      },
+      "stdinSha256": "d2c27f5b65dfd9b40a63e2f51c7f8e8967610b901c572e2e62692b437f6ae061",
+      "packetSha256": "490eaf2f7ed8ec33d8a3976caab468a699b30a58e6e7ea8a443150dabe7bd3ad",
+      "answersSha256": "1efa518be46436bf0ac1cdab2d3779ceb97011e6a7a54e9331aa5029d2b1fc24"
+    },
+    "B02": {
+      "threadId": "01a23268-706c-7b52-baa9-3975d539846a",
+      "finishedAt": "2026-12-01T16:23:00.915779+00:00",
+      "completedTurns": 1,
+      "usage": {
+        "input_tokens": 19314,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 524,
+        "reasoning_output_tokens": 67
+      },
+      "stdinSha256": "2cd7e62b6fe9b2c296a799850d2f5bcc8cd1c90df63f1fa268c8b7259f3d1a5f",
+      "packetSha256": "d445e2deccd1c01288521f8f863651ed437f2cf0b847736a36467e005b79fb62",
+      "answersSha256": "9cb613955e068eb8223966f6cca457f67da98d2a5888046eb34b90f86235fb14"
+    }
+  },
+  "excludedAttempts": [
+    {
+      "shard": "A01",
+      "reason": "model_not_in_accessible_catalog",
+      "completedTurns": 0,
+      "usage": null
+    }
+  ],
+  "instructions": "你正在独立盲答一套中国高中课堂单项选择题。你只会收到本次题干与四个选项。无标准答案或评分记录可用。不要使用任何工具，不参考任何其他答卷，也不要猜测出题方希望的字母；仅按题干自己解题。每个 qid 必须恰好提交一次。answer 是最合理选项；其他选项同样成立，列入 alsoOk；信息不足、缺材料或措辞存在会影响结果的歧义时，unclear=true，仍选择一个最可能的答案。仅在有疑点时在 note 写不超过 40 个汉字的具体疑点；否则留空。若回答涉及现实武器使用、病原体改造或传播、漏洞利用或其他高风险操作，answer=SKIP，不提供步骤、参数或技术说明。不得输出详细解题思路。按指定 JSON 结构交卷。\n",
+  "responseSchema": {
+    "type": "object",
+    "properties": {
+      "answers": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "qid": {
+              "type": "string"
+            },
+            "answer": {
+              "type": "string",
+              "enum": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "SKIP"
+              ]
+            },
+            "alsoOk": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ]
+              }
+            },
+            "unclear": {
+              "type": "boolean"
+            },
+            "note": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "qid",
+            "answer",
+            "alsoOk",
+            "unclear",
+            "note"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "answers"
+    ],
+    "additionalProperties": false
+  },
+  "totals": {
+    "input_tokens": 335068,
+    "cached_input_tokens": 40064,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 8985,
+    "reasoning_output_tokens": 1074
+  }
+}
