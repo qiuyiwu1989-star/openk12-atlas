@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "atlas_commit": "5e81b0048992c500bf2b5e7081f61daf5bbf3294",
+  "status": "review_fixture",
+  "sections": [
+    {
+      "title": "勾股定理",
+      "legacy_chapter": "旧版人教数学八年级下册 · 第17章 勾股定理",
+      "legacy_toc": "research/textbook-kb/pipeline/toc_verified.py",
+      "lessons": [
+        {
+          "id": "cd142aa239-005",
+          "title": "20.1　勾股定理及其应用",
+          "unit": "第二十章　勾股定理",
+          "volume": "（根据2022年版课程标准修订）义务教育教科书·数学八年级下册",
+          "grade": 8,
+          "catalog_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+          "mapping_status": "AI 共创版·已交叉审定",
+          "capabilities": [
+            {
+              "id": "ca_fsuGF9WS",
+              "fit": "main",
+              "statement": "能用拼图或面积法说明勾股定理成立",
+              "standard": {
+                "doc": "义务教育数学课程标准（2022年版）",
+                "page": 73,
+                "stage": "第四学段",
+                "course": null,
+                "text": "探索勾股定理及其逆定理",
+                "literacy": [
+                  "推理能力",
+                  "几何直观"
+                ]
+              }
+            },
+            {
+              "id": "ca_7Ki7bP4v",
+              "fit": "main",
+              "statement": "能用勾股定理由直角三角形的两边求第三边",
+              "standard": {
+                "doc": "义务教育数学课程标准（2022年版）",
+                "page": 73,
+                "stage": "第四学段",
+                "course": null,
+                "text": "探索勾股定理及其逆定理，并能运用它们解决一些简单的实际问题",
+                "literacy": [
+                  "运算能力"
+                ]
+              }
+            },
+            {
+              "id": "ca_K7TvzuuT",
+              "fit": "main",
+              "statement": "能运用勾股定理解决简单的实际问题",
+              "standard": {
+                "doc": "义务教育数学课程标准（2022年版）",
+                "page": 73,
+                "stage": "第四学段",
+                "course": null,
+                "text": "探索勾股定理及其逆定理，并能运用它们解决一些简单的实际问题",
+                "literacy": [
+                  "模型观念",
+                  "应用意识"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "cd142aa239-006",
+          "title": "20.2　勾股定理的逆定理及其应用",
+          "unit": "第二十章　勾股定理",
+          "volume": "（根据2022年版课程标准修订）义务教育教科书·数学八年级下册",
+          "grade": 8,
+          "catalog_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+          "mapping_status": "AI 共创版·已交叉审定",
+          "capabilities": [
+            {
+              "id": "ca_ZpUcmKsg",
+              "fit": "main",
+              "statement": "能用勾股定理的逆定理判断一个三角形是否为直角三角形",
+              "standard": {
+                "doc": "义务教育数学课程标准（2022年版）",
+                "page": 73,
+                "stage": "第四学段",
+                "course": null,
+                "text": "探索勾股定理及其逆定理，并能运用它们解决一些简单的实际问题",
+                "literacy": [
+                  "推理能力",
+                  "运算能力"
+                ]
+              }
+            },
+            {
+              "id": "ca_EtrYYj8z",
+              "fit": "part",
+              "statement": "能识别两个互逆的命题，知道原命题成立其逆命题不一定成立",
+              "standard": {
+                "doc": "义务教育数学课程标准（2022年版）",
+                "page": 74,
+                "stage": "第四学段",
+                "course": null,
+                "text": "会识别两个互逆的命题，知道原命题成立其逆命题不一定成立",
+                "literacy": [
+                  "推理能力"
+                ]
+              }
+            },
+            {
+              "id": "ca_K7TvzuuT",
+              "fit": "part",
+              "statement": "能运用勾股定理解决简单的实际问题",
+              "standard": {
+                "doc": "义务教育数学课程标准（2022年版）",
+                "page": 73,
+                "stage": "第四学段",
+                "course": null,
+                "text": "探索勾股定理及其逆定理，并能运用它们解决一些简单的实际问题",
+                "literacy": [
+                  "模型观念",
+                  "应用意识"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "legacy_patches": [
+        {
+          "id": "pc_abbc4da9",
+          "file": "research/textbook-kb/data/k12/patches/math-content-requirements.jsonl",
+          "statement": "能探索勾股定理",
+          "review_status": "llm-proposed",
+          "provenance": {
+            "srcSubject": "数学",
+            "srcStandard": "义务教育数学课程标准（2022年版）",
+            "srcStage": "第四学段",
+            "srcSection": "内容要求",
+            "srcItem": "第四学段/图形与几何/图形的性质/(3)三角形/⑬",
+            "srcText": "探索勾股定理及其逆定理，并能运用它们解决一些简单的实际问题。",
+            "srcPage": 73,
+            "srcPagePrinted": 66,
+            "method": "manual-patch-from-standard-text",
+            "patch": "math-content-requirements",
+            "patchWhy": "docs/coverage-gap-diagnosis.md：抽取器读的是【学业要求】，基本没读【内容要求】；本条补的是本该被抽到的【内容要求】条目。",
+            "verification": "官方 PDF 逐页渲染阅读 + OCR 交叉核对；页脚印刷页码实测满足 srcPage = 印刷页 + 7"
+          }
+        },
+        {
+          "id": "pc_a9577540",
+          "file": "research/textbook-kb/data/k12/patches/math-content-requirements.jsonl",
+          "statement": "能探索勾股定理的逆定理",
+          "review_status": "llm-proposed",
+          "provenance": {
+            "srcSubject": "数学",
+            "srcStandard": "义务教育数学课程标准（2022年版）",
+            "srcStage": "第四学段",
+            "srcSection": "内容要求",
+            "srcItem": "第四学段/图形与几何/图形的性质/(3)三角形/⑬",
+            "srcText": "探索勾股定理及其逆定理，并能运用它们解决一些简单的实际问题。",
+            "srcPage": 73,
+            "srcPagePrinted": 66,
+            "method": "manual-patch-from-standard-text",
+            "patch": "math-content-requirements",
+            "patchWhy": "docs/coverage-gap-diagnosis.md：抽取器读的是【学业要求】，基本没读【内容要求】；本条补的是本该被抽到的【内容要求】条目。",
+            "verification": "官方 PDF 逐页渲染阅读 + OCR 交叉核对；页脚印刷页码实测满足 srcPage = 印刷页 + 7"
+          }
+        },
+        {
+          "id": "pc_45e27c6b",
+          "file": "research/textbook-kb/data/k12/patches/math-content-requirements.jsonl",
+          "statement": "能运用勾股定理解决一些简单的实际问题",
+          "review_status": "llm-proposed",
+          "provenance": {
+            "srcSubject": "数学",
+            "srcStandard": "义务教育数学课程标准（2022年版）",
+            "srcStage": "第四学段",
+            "srcSection": "内容要求",
+            "srcItem": "第四学段/图形与几何/图形的性质/(3)三角形/⑬",
+            "srcText": "探索勾股定理及其逆定理，并能运用它们解决一些简单的实际问题。",
+            "srcPage": 73,
+            "srcPagePrinted": 66,
+            "method": "manual-patch-from-standard-text",
+            "patch": "math-content-requirements",
+            "patchWhy": "docs/coverage-gap-diagnosis.md：抽取器读的是【学业要求】，基本没读【内容要求】；本条补的是本该被抽到的【内容要求】条目。",
+            "verification": "官方 PDF 逐页渲染阅读 + OCR 交叉核对；页脚印刷页码实测满足 srcPage = 印刷页 + 7"
+          }
+        },
+        {
+          "id": "pc_110cd71e",
+          "file": "research/textbook-kb/data/k12/patches/math-content-requirements.jsonl",
+          "statement": "能运用勾股定理的逆定理解决一些简单的实际问题",
+          "review_status": "llm-proposed",
+          "provenance": {
+            "srcSubject": "数学",
+            "srcStandard": "义务教育数学课程标准（2022年版）",
+            "srcStage": "第四学段",
+            "srcSection": "内容要求",
+            "srcItem": "第四学段/图形与几何/图形的性质/(3)三角形/⑬",
+            "srcText": "探索勾股定理及其逆定理，并能运用它们解决一些简单的实际问题。",
+            "srcPage": 73,
+            "srcPagePrinted": 66,
+            "method": "manual-patch-from-standard-text",
+            "patch": "math-content-requirements",
+            "patchWhy": "docs/coverage-gap-diagnosis.md：抽取器读的是【学业要求】，基本没读【内容要求】；本条补的是本该被抽到的【内容要求】条目。",
+            "verification": "官方 PDF 逐页渲染阅读 + OCR 交叉核对；页脚印刷页码实测满足 srcPage = 印刷页 + 7"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "id": "math-edition",
+          "status": "needs_review",
+          "lesson_ids": [
+            "cd142aa239-005",
+            "cd142aa239-006"
+          ],
+          "capability_ids": [
+            "ca_fsuGF9WS",
+            "ca_ZpUcmKsg"
+          ],
+          "legacy_patch_ids": [],
+          "question": "同一能力点按教材版次检索时，旧版第17章与新版第20章能否分别返回？"
+        },
+        {
+          "id": "math-scope",
+          "status": "needs_review",
+          "lesson_ids": [
+            "cd142aa239-005",
+            "cd142aa239-006"
+          ],
+          "capability_ids": [
+            "ca_fsuGF9WS",
+            "ca_7Ki7bP4v",
+            "ca_K7TvzuuT",
+            "ca_ZpUcmKsg"
+          ],
+          "legacy_patch_ids": [
+            "pc_abbc4da9",
+            "pc_a9577540",
+            "pc_45e27c6b",
+            "pc_110cd71e"
+          ],
+          "question": "分别核对定理、逆定理及各自的应用。逆定理的实际应用是否在新版第二课已有足够明确的映射？"
+        }
+      ],
+      "diagnostic_probes": [
+        {
+          "question": "已知直角三角形两直角边长为 6 和 8，斜边多长？",
+          "expected": "10",
+          "focus": "已知直角求边长"
+        },
+        {
+          "question": "三边长为 6、8、10 的三角形是否是直角三角形？写出依据。",
+          "expected": "是，6²+8²=10²。",
+          "focus": "由三边关系判断直角"
+        }
+      ]
+    },
+    {
+      "title": "欧姆定律",
+      "legacy_chapter": "旧版人教物理九年级全一册 · 第17章 欧姆定律",
+      "legacy_toc": "research/textbook-kb/pipeline/toc_verified.py",
+      "lessons": [
+        {
+          "id": "c577d0f0e9-018",
+          "title": "第1节 电流与电压、电阻的关系",
+          "unit": "第十七章 欧姆定律",
+          "volume": "（根据2022年版课程标准修订）义务教育教科书·物理九年级全一册",
+          "grade": 9,
+          "catalog_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc",
+          "mapping_status": "AI 共创版·已交叉审定",
+          "capabilities": [
+            {
+              "id": "ca_xrKziNnV",
+              "fit": "main",
+              "statement": "能用控制变量法探究电流与电压、电阻的关系",
+              "standard": {
+                "doc": "义务教育物理课程标准（2022年版）",
+                "page": 37,
+                "stage": "第四学段",
+                "course": null,
+                "text": "用定值电阻、滑动变阻器、电流表、电压表等，探究电流与电压、电阻的关系。",
+                "literacy": [
+                  "科学探究"
+                ]
+              }
+            },
+            {
+              "id": "ca_FfTxJH2w",
+              "fit": "part",
+              "statement": "运用控制变量法等制订比较合理的科学探究方案",
+              "standard": {
+                "doc": "义务教育物理课程标准（2022年版）",
+                "page": 47,
+                "stage": "全学段",
+                "course": null,
+                "text": "能针对提出的问题，运用控制变量法等制订比较合理的科学探究方案，会正确使用学生必做实验所涉及的实验器材，并根据实验方案进行规范、安全的实验操作，会正确读取和记录实验数据，能排除简单的实验故障；",
+                "literacy": [
+                  "科学探究"
+                ]
+              }
+            },
+            {
+              "id": "ca_TJNF5WeZ",
+              "fit": "part",
+              "statement": "能根据实验目的，用简单的图像或表格整理并描述信息",
+              "standard": {
+                "doc": "义务教育物理课程标准（2022年版）",
+                "page": 47,
+                "stage": "全学段",
+                "course": null,
+                "text": "能根据实验目的整理信息，会用简单的图像或表格描述信息，能通过信息比较或图像分析发现其中的特点，进行初步的因果判断，形成结论并作出解释；",
+                "literacy": [
+                  "科学思维"
+                ]
+              }
+            },
+            {
+              "id": "ca_NVssPMVj",
+              "fit": "part",
+              "statement": "能根据实验数据通过归纳推理获得探究结论",
+              "standard": {
+                "doc": "义务教育物理课程标准（2022年版）",
+                "page": 38,
+                "stage": null,
+                "course": null,
+                "text": "能根据实验数据通过归纳推理获得探究结论；",
+                "literacy": [
+                  "科学探究",
+                  "科学思维"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "c577d0f0e9-019",
+          "title": "第2节 欧姆定律",
+          "unit": "第十七章 欧姆定律",
+          "volume": "（根据2022年版课程标准修订）义务教育教科书·物理九年级全一册",
+          "grade": 9,
+          "catalog_url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=dzjc",
+          "mapping_status": "AI 共创版·已交叉审定",
+          "capabilities": [
+            {
+              "id": "ca_5uADSB3c",
+              "fit": "main",
+              "statement": "能说出欧姆定律的内容，并用 I=U/R 求简单电路中的电流、电压或电阻",
+              "standard": {
+                "doc": "义务教育物理课程标准（2022年版）",
+                "page": 31,
+                "stage": "第四学段",
+                "course": null,
+                "text": "探究电流与电压、电阻的关系，理解欧姆定律。",
+                "literacy": [
+                  "物理观念",
+                  "科学思维"
+                ]
+              }
+            },
+            {
+              "id": "ca_47gaCvYg",
+              "fit": "part",
+              "statement": "能说出欧姆定律并用 I=U/R 进行简单计算",
+              "standard": {
+                "doc": "义务教育物理课程标准（2022年版）",
+                "page": 31,
+                "stage": "第四学段",
+                "course": null,
+                "text": "探究电流与电压、电阻的关系，理解欧姆定律。",
+                "literacy": [
+                  "物理观念"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "legacy_patches": [
+        {
+          "id": "pc_TUFH9oub",
+          "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+          "statement": "探究电流与电压、电阻的关系",
+          "review_status": "llm-proposed",
+          "provenance": {
+            "srcSubject": "物理",
+            "srcDocument": "义务教育物理课程标准（2022年版）",
+            "srcUrl": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+            "srcStage": "第四学段",
+            "srcSection": "课程内容 · 内容要求",
+            "srcItem": "初中/能量/3.4 电磁能/3.4.2",
+            "srcPage": 31,
+            "srcPrintedPage": 24,
+            "srcText": "知道电压、电流和电阻。探究电流与电压、电阻的关系，理解欧姆定律。",
+            "method": "manual-page-render+item-split"
+          }
+        },
+        {
+          "id": "pc_D7nVKqe5",
+          "file": "research/textbook-kb/data/k12/patches/physics-content-requirements.jsonl",
+          "statement": "理解欧姆定律",
+          "review_status": "llm-proposed",
+          "provenance": {
+            "srcSubject": "物理",
+            "srcDocument": "义务教育物理课程标准（2022年版）",
+            "srcUrl": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582357585169.pdf",
+            "srcStage": "第四学段",
+            "srcSection": "课程内容 · 内容要求",
+            "srcItem": "初中/能量/3.4 电磁能/3.4.2",
+            "srcPage": 31,
+            "srcPrintedPage": 24,
+            "srcText": "知道电压、电流和电阻。探究电流与电压、电阻的关系，理解欧姆定律。",
+            "method": "manual-page-render+item-split"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "id": "physics-scope",
+          "status": "needs_review",
+          "lesson_ids": [
+            "c577d0f0e9-018",
+            "c577d0f0e9-019"
+          ],
+          "capability_ids": [
+            "ca_xrKziNnV",
+            "ca_5uADSB3c"
+          ],
+          "legacy_patch_ids": [
+            "pc_TUFH9oub",
+            "pc_D7nVKqe5"
+          ],
+          "question": "以同条课标原文为线索，分别核对实验探究和定律应用的课时归属。"
+        },
+        {
+          "id": "physics-overlap",
+          "status": "needs_review",
+          "lesson_ids": [
+            "c577d0f0e9-019"
+          ],
+          "capability_ids": [
+            "ca_5uADSB3c",
+            "ca_47gaCvYg"
+          ],
+          "legacy_patch_ids": [
+            "pc_D7nVKqe5"
+          ],
+          "question": "两个能力点引用同一条课标要求。核对两者的任务与量规是否存在足够区别，再决定保持两个编号还是提交去重审阅。"
+        }
+      ],
+      "diagnostic_probes": [
+        {
+          "question": "电阻为 10 Ω，两端电压为 6 V。电流是多少？",
+          "expected": "0.6 A",
+          "focus": "公式选择与代入"
+        },
+        {
+          "question": "测得电流为 0.6 A。用 mA 表示是多少？",
+          "expected": "600 mA",
+          "focus": "电流单位换算"
+        }
+      ]
+    }
+  ]
+}
