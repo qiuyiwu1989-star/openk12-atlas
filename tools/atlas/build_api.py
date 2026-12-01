@@ -18,6 +18,8 @@ import os
 import shutil
 import sys
 
+from learning_paths import learning_path
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 A = os.path.join(ROOT, 'atlas')
 OUT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(ROOT, 'build', 'atlas-api')
@@ -102,6 +104,7 @@ def main():
         shutil.rmtree(OUT)
 
     for c in caps:
+        put('paths/%s.json' % c['id'], learning_path(c['id'], by_id, pre))
         put('capabilities/%s.json' % c['id'], dict(c, prerequisites=pre[c['id']], next=nxt[c['id']],
                                                     related=[brief(by_id[x]) for x in rel_of[c['id']] if x in by_id],
                                                     companion=probes.get(c['id']), diagnostics=diag.get(c['id']), diagnostics2=diag2.get(c['id']), searchTerms=terms.get(c['id'], []), samples=samples.get(c['id']), lessons=lessons.get(c['id'], []), en=en.get(c['id']),
@@ -158,6 +161,7 @@ def main():
         'capabilities': manifest['capabilities'], 'relations': manifest['relations'],
         'subjects': subjects,
         'endpoints': {
+            'path': BASE + '/paths/{id}.json',
             'capability': BASE + '/capabilities/{id}.json',
             'subject': BASE + '/subjects/{slug}.json',
             'grade': BASE + '/grades/{1-12}.json',
