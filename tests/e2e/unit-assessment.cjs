@@ -10,13 +10,16 @@ async function run() {
   const dir = await fs.mkdtemp(path.join(os.tmpdir(),'atlas-unit-'));
   const key = 'ok12.teacher.unit.v1';
   const shots = process.env.ATLAS_SCREENSHOTS;
-  const errors = [], writes = [];
+  const errors = [], writes = [], rubricBundles = [];
   let context;
   async function open() {
     context = await chromium.launchPersistentContext(dir, {viewport:{width:1280,height:860}});
     const page = await context.newPage();
     page.on('pageerror',e => errors.push(e.message));
-    page.on('request',r => { if (!['GET','HEAD'].includes(r.method())) writes.push(r.method()); });
+    page.on('request',r => {
+      if (!['GET','HEAD'].includes(r.method())) writes.push(r.method());
+      if (new URL(r.url()).pathname.endsWith('/data/rubrics.json')) rubricBundles.push(r.url());
+    });
     await page.goto(base+'/apps/teacher/');
     const link = page.getByRole('link',{name:/进入单元前测与后测/});
     if (await link.isVisible()) await link.click();
@@ -87,6 +90,17 @@ async function run() {
       await page.evaluate(() => scrollTo(0,0));
       await page.screenshot({path:path.join(shots,'mobile.png')});
     }
+    const snapshot=structuredClone(db);
+    const question=snapshot.questions.find(q=>q.pre?.type==='choice');
+    const wrong=Object.keys(question.pre.options).find(k=>k!==question.pre.answer);
+    question.prerequisites={ca_test0001:'候选一',ca_test0002:'候选二'};
+    question.pre.distractors[wrong]={why:'可能看漏条件',prereq:['ca_test0001','ca_test0002']};
+    snapshot.responses.pre[question.id]={1:wrong};
+    await page.evaluate(([k,data])=>localStorage.setItem(k,JSON.stringify(data)),[key,snapshot]);
+    await page.reload();
+    const causes=page.locator('#summary li').filter({hasText:'可能看漏条件'});
+    assert.equal(await causes.getByRole('link').count(),2);
+    assert.deepEqual(rubricBundles,[]);
     await clear(page);
     await page.locator('#search').fill('百分数');
     await page.locator('#matches button').first().click();
