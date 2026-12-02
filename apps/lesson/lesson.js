@@ -150,7 +150,7 @@
   function back(cap, id) {
     if (!id) return '暂未指定前置';
     const pre = cap.prerequisites?.find(p => p.id === id);
-    return '先回到 ' + capLink(id, pre?.statement);
+    return '也可能是前面没学扎实，可回看 ' + capLink(id, pre?.statement);
   }
 
   function studentQuestion(item) {

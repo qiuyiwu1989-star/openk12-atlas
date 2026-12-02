@@ -332,10 +332,11 @@ def samples_html(sp):
 
 
 def diag_back(pid, by_id):
-    """错误选项对应的前置：给一个回去看的链接。"""
+    """错误选项对应的前置：给一个回去看的链接。只说「可能」：12-01 错项实验显示，一个错项往往有不止一种原因，
+    已标的前置只是其中一种可能（docs/experiments/prereq-backlink/）。"""
     if not pid or pid not in by_id:
         return ''
-    return '<span class="oka-diag__back">先回到：<a href="%s/%s/">%s</a></span>' % (BASE, pid, e(by_id[pid]['statement']))
+    return '<span class="oka-diag__back">也可能是前面没学扎实，可以回看：<a href="%s/%s/">%s</a></span>' % (BASE, pid, e(by_id[pid]['statement']))
 
 
 def diag_html(dg, by_id):
@@ -493,7 +494,7 @@ def profile_page(c, by_id, pre, nxt, slug_of, rel):
         dg = dict(dg, items=dg['items'] + DIAG2[c['id']]['items'])
     if dg:
         parts.append(sec('s-diag', '课堂小诊断', diag_html(dg, by_id), '',
-                         '不是考分数，是看孩子卡在哪一步。选错的选项各自对应一个卡点。'))
+                         '不是考分数，是看孩子可能卡在哪一步。每个错误选项写的是最常见的一种原因，同一个选项也可能有别的原因，最好再问一句「你是怎么想的」。'))
         toc.append(('s-diag', '课堂小诊断'))
 
     prompt = a.get('prompt')
