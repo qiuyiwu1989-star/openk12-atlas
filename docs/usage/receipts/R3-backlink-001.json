@@ -1,0 +1,430 @@
+{
+  "sourceRevision": "37d33e31230cbc6757d49cb31b948809f3e209e9",
+  "model": "Codex CLI account default",
+  "instructions": "复核错项和直接前置标注。判断已有前置能否合理解释这个具体错项，合理就保留原 P 号，即使还有其他解释；若另一个直接前置比原标注明显贴切，选它的 P 号；错误更像审题、计算、单位或证据不足以支持任何候选则写 NONE。不可将推测写成确定缺失。返回 selected（P 编号或 NONE）与 reason（针对该错项的具体一句理由）。 不使用任何工具。若内容涉及操作性高风险，交 skip=true、不要提供技术建议。每个 qid 原样交回一次。",
+  "scope": {
+    "bySubject": {
+      "语文": 119,
+      "科学": 367,
+      "物理": 209,
+      "数学": 674,
+      "化学": 472
+    },
+    "eligible": 1779
+  },
+  "results": {
+    "replace": 25,
+    "keep": 199,
+    "clear": 76
+  },
+  "byGroup": {
+    "化学": {
+      "replace": 8,
+      "keep": 48,
+      "clear": 15
+    },
+    "数学": {
+      "replace": 8,
+      "clear": 31,
+      "keep": 75
+    },
+    "物理": {
+      "keep": 26,
+      "clear": 7,
+      "replace": 1
+    },
+    "科学": {
+      "clear": 16,
+      "keep": 38,
+      "replace": 7
+    },
+    "语文": {
+      "keep": 12,
+      "clear": 7,
+      "replace": 1
+    }
+  },
+  "flaggedFields": {},
+  "confusion": {},
+  "flaggedSafetyPresentations": 3,
+  "usage": {
+    "date": "2026-12-02",
+    "actor": "codex",
+    "line": "R3-L4",
+    "task": "K6",
+    "batch": "backlink-001",
+    "phase": "review",
+    "model": "Codex CLI account default",
+    "input_tokens": 505374,
+    "cached_input_tokens": 230400,
+    "output_tokens": 19328,
+    "total_tokens": 524702,
+    "retries": 6,
+    "items_attempted": 303,
+    "items_valid": 300,
+    "items_passed": null,
+    "source": "log"
+  },
+  "shards": [
+    {
+      "packet": "backlink-001/001",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 21915,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 848,
+        "reasoning_output_tokens": 133
+      },
+      "rows": 15,
+      "promptSha256": "6a7f493176125d076c02002e0195d862e2ef98fce8bf31dd5e4d5f75aa846515",
+      "answerSha256": "6532306e0a6b4784377c2b82b9b444c1e82bfcb27040a48112fa0783c06e5402",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/001",
+      "attempt": 3,
+      "usage": {
+        "input_tokens": 21915,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 877,
+        "reasoning_output_tokens": 123
+      },
+      "rows": 15,
+      "promptSha256": "6a7f493176125d076c02002e0195d862e2ef98fce8bf31dd5e4d5f75aa846515",
+      "answerSha256": "b569a0f6e0a76645045b394f4456da0b67a84bd768d407b23ba46e672a2ca16f",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/002",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 22890,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 798,
+        "reasoning_output_tokens": 138
+      },
+      "rows": 15,
+      "promptSha256": "6585a39a23e31183ffd353adf41cc12f6bc3623afbf47b8bc99ff547935777f5",
+      "answerSha256": "2f09e21b324c495ecf668291556e0f8c34d7a5aff755c27ba1c0accc11799864",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/002",
+      "attempt": 3,
+      "usage": {
+        "input_tokens": 21823,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 876,
+        "reasoning_output_tokens": 117
+      },
+      "rows": 15,
+      "promptSha256": "6585a39a23e31183ffd353adf41cc12f6bc3623afbf47b8bc99ff547935777f5",
+      "answerSha256": "70dfe28abe662e1fc6bea40efa04b9c6717b5240080c3d5fcb89bd4c2cc87fb1",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/003",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 22907,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 929,
+        "reasoning_output_tokens": 208
+      },
+      "rows": 15,
+      "promptSha256": "3d24ee7c18af9ac5f5bee65e3df1bb3a360813abebd4f4238f1b2a412536cc7a",
+      "answerSha256": "6bd11f407f25e260bafeeda8c966eb8eb817a8c80b3c31ce4d46a60ed1e86eed",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/003",
+      "attempt": 3,
+      "usage": {
+        "input_tokens": 21840,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 903,
+        "reasoning_output_tokens": 149
+      },
+      "rows": 15,
+      "promptSha256": "3d24ee7c18af9ac5f5bee65e3df1bb3a360813abebd4f4238f1b2a412536cc7a",
+      "answerSha256": "215d5ad5a55eaba9ec054a8b014fb4fd8b95cf12cc560556d4126b45388f0fd3",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/004",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20310,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 929,
+        "reasoning_output_tokens": 162
+      },
+      "rows": 15,
+      "promptSha256": "c516eb1fdd4bee3e6357a273494fe98c9599ceb53160c8876cb7596ae2ad4bc9",
+      "answerSha256": "0e36175c39fd0886ecee7dc39321ffdafecb5bbc1e70ac07a06d8bf46cdc6426",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/005",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20455,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 942,
+        "reasoning_output_tokens": 204
+      },
+      "rows": 15,
+      "promptSha256": "c40ac510f6fb4d0619e0e4e1f8ee26fb5e5825d4c2b3f986264366efca78ed5e",
+      "answerSha256": "39d2482a0a26c3b5f6d7d52aa15269ee8612a64e80dc0245d41cdb4b8d18ecce",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/006",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 21978,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 771,
+        "reasoning_output_tokens": 105
+      },
+      "rows": 15,
+      "promptSha256": "f683b903f61c53eacff80c8ad4a03a19e2cf0f913935a7c5142ec1ca9f9feb8c",
+      "answerSha256": "3d4c0833f54c8e6a0a8e2b06870c2166297c25572bf864b6abebd115271ebb93",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/007",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20832,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 753,
+        "reasoning_output_tokens": 84
+      },
+      "rows": 15,
+      "promptSha256": "1a03517673efa144ece3c27f9367883e6de69db97823b84f5daf6df9ce9f8f55",
+      "answerSha256": "1cccf5f49a7ca17e5b89d5e9d88d433f544622d67ad2287506e0e9c144c58b4d",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/008",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20374,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 728,
+        "reasoning_output_tokens": 69
+      },
+      "rows": 15,
+      "promptSha256": "db12acc0ccd6427a6340fe242bdfa354d9705866230030e52576cb2dcbaf9d5f",
+      "answerSha256": "879a57646af7a206b346878f7f0d7cb78b42ac7bd3ed8998aef44e656675cfc6",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/009",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20882,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 829,
+        "reasoning_output_tokens": 118
+      },
+      "rows": 15,
+      "promptSha256": "291657cc8b6a8712d17aa8331a00314fd514ddf4476fb43d556d2c9cb39da6f8",
+      "answerSha256": "d5a1a1c668a76d746ba449637e89804f181eea7fa9e1ddd4dc338102242453ed",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/010",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20613,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 859,
+        "reasoning_output_tokens": 122
+      },
+      "rows": 15,
+      "promptSha256": "43ed3b3134150b961292ead2824ccf5dac624b5af27932ba70e19d653006a74e",
+      "answerSha256": "ec8433317ebfedf6d898851c0b81a9958562db1465e79b66caaae0153cd3d7f7",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/011",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20497,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 821,
+        "reasoning_output_tokens": 110
+      },
+      "rows": 15,
+      "promptSha256": "3e78f66603c4db1ef2340f5fcb7364aa13c641bfd52e329377064c105de60bd0",
+      "answerSha256": "899d48b072c0ec0673107021df42e1fff4df7a58e45c12e9a7f88179566e9f4d",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/012",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20754,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 858,
+        "reasoning_output_tokens": 164
+      },
+      "rows": 15,
+      "promptSha256": "104d3ccb6a20a047b67a1415cde3f8b3921268bc629e6a3dd27c76135264e211",
+      "answerSha256": "ca31f9bcc97b464fe5947245473f7927ab1a057ef414d34ce009971a4de2015b",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/013",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20939,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 778,
+        "reasoning_output_tokens": 69
+      },
+      "rows": 15,
+      "promptSha256": "b35e34adb19491042630365ffd797bdb707152ae5a3baf681e4af7b2996b8912",
+      "answerSha256": "b96233cdae5ebd714f6cd4e035602f3dd7343a8900813cf99ef91a13a77e2f24",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/014",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20654,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 858,
+        "reasoning_output_tokens": 122
+      },
+      "rows": 15,
+      "promptSha256": "0cb73657f00b8fd8a7c87d72e4b2772fdfad4e72e42dce78659694dec03e600f",
+      "answerSha256": "9d7c95fbedd6b11366986f8c3634c82d7c82334becb212387ff8ef6d568b0992",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/015",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 21084,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 845,
+        "reasoning_output_tokens": 107
+      },
+      "rows": 15,
+      "promptSha256": "780198454fd6ce9020c8682d6915f42c153609d612f54692e329a57d4f424ceb",
+      "answerSha256": "b055845f6b8172ff0b3664b24910dcb8465e29b67a6f4970a3bfbc38860f493e",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/016",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20717,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 760,
+        "reasoning_output_tokens": 82
+      },
+      "rows": 15,
+      "promptSha256": "056279c4c027291d6e19a265d1ab48f07be6d7c56a7f713b3be1ae71e2f028d8",
+      "answerSha256": "23af07c951a11c5877018c78c28449b7f95d4468f0bca223fa9e5f2ff579f379",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/017",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20941,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 771,
+        "reasoning_output_tokens": 91
+      },
+      "rows": 15,
+      "promptSha256": "e61f6e3d6d625b4031a93c3d57e97665d9038f760ed157d259e66d55da5f0243",
+      "answerSha256": "f317bebb26c0e60b2d4c856d7a230d6f38813f5a5a12ba62c0fd1002af2b4d13",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/018",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20751,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 778,
+        "reasoning_output_tokens": 81
+      },
+      "rows": 15,
+      "promptSha256": "a62c79ac1d237f42ef89ac2887e801c0b9ae13fd416222c0712e7b0b0da184da",
+      "answerSha256": "d9d4d9de5078a95813d1e04b3f65cacd2cb8d95e3b6eeabea7844e4a4cce3ca9",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/019",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20927,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 938,
+        "reasoning_output_tokens": 183
+      },
+      "rows": 15,
+      "promptSha256": "04fe85e42616e865ae9f5a5be86bed1246ecfb7a853c48294b1f52303edf7bd4",
+      "answerSha256": "0617bb37ba01c0871e676faeb2a76364c3ddeb83680b6a3e74e485396f37d243",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001/020",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 20972,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 717,
+        "reasoning_output_tokens": 53
+      },
+      "rows": 15,
+      "promptSha256": "50552035364f172533f5bef62fecdeabf5d0de40bbf297d82cb588db5e22a55c",
+      "answerSha256": "fc15382bc4c318cb41e5863ece69ce3d5317c861e86665c3cb5d76e012ee42d6",
+      "completedTurns": 1
+    },
+    {
+      "packet": "backlink-001-supp1/001",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 18404,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 162,
+        "reasoning_output_tokens": 0
+      },
+      "rows": 3,
+      "promptSha256": "b0026762ef32c63e557aceb2528fb23c6d8faeea937c9b7a3772aa7a5614cf51",
+      "answerSha256": "075a9589b5392bb10a099c4922228cf3267fe18679e576e7f440a4f731001ea5",
+      "completedTurns": 1
+    }
+  ]
+}
