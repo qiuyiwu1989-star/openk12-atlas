@@ -20,6 +20,10 @@ python3 tools/atlas/build_api.py
 python3 tools/atlas/check_public.py build/atlas-api   # 公开产物里不许有草稿、待审内容
 N=$(find build/atlas-api -type f | wc -l | tr -d ' ')
 
+# 核对明文表格，并验证每个工作簿只含同一份公开数据及字段字典。
+python3 tools/atlas/check_public.py build/atlas-api/v1/download/tables
+python3 tools/atlas/check_subject_tables.py build/atlas-api/v1/download/tables
+
 echo "── 2. 上传（$N 个文件）"
 "${SSH[@]}" "$H" "mkdir -p ~/k12-atlas-staging/api"
 rsync -az --delete -e "${SSH[*]}" build/atlas-api/ "$H":k12-atlas-staging/api/

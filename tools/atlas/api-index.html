@@ -75,6 +75,13 @@ html.oka { scroll-padding-top: calc(var(--oka-header-h) + 64px); }
 .dl-subjects a { font-size: var(--oka-fs-sm); border: 1px solid var(--oka-border); border-radius: var(--oka-r-full); padding: 2px 10px; color: var(--oka-text-2); background: var(--oka-surface); }
 .dl-subjects a:hover { border-color: var(--oka-primary-line); color: var(--oka-primary); text-decoration: none; }
 
+#subject-tables { padding: 18px; margin-top: 16px; border: 1px solid var(--oka-border); border-radius: var(--oka-r-lg); background: var(--oka-surface); }
+.table-links { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 12px 0; }
+.table-links select { max-width: 100%; padding: 6px 10px; font: inherit; }
+.table-links__files { display: inline-flex; flex-wrap: wrap; gap: 8px; }
+.table-links a { padding: 6px 10px; }
+#table-count { color: var(--oka-text-2); font-size: var(--oka-fs-sm); }
+
 /* 代码块：标签页 + 复制 */
 .code { border-radius: var(--oka-r-lg); overflow: hidden; background: var(--oka-gray-900); border: 1px solid var(--oka-gray-800); }
 .code__bar { display: flex; align-items: flex-end; gap: 2px; padding: 6px 8px 0 6px; background: var(--oka-gray-800); overflow-x: auto; }
@@ -305,6 +312,21 @@ html.oka { scroll-padding-top: calc(var(--oka-header-h) + 64px); }
       </details>
 
       <h3 class="oka-h3" id="download" style="margin-top:40px">数据下载</h3>
+      <div id="subject-tables">
+        <h4 class="oka-h4">分学科教学数据表</h4>
+        <p class="oka-muted oka-small">每行一个能力点，含已审定的量规、诊断题、样例作答和教材核心课时。可按「是否弃用」筛选在用条目。空白表示暂无可公开的对应材料。</p>
+        <div class="table-links">
+          <label for="table-subject">学科</label>
+          <select id="table-subject"><option value="math">数学</option></select>
+          <span class="table-links__files">
+            <a id="table-csv" href="v1/download/tables/math.csv" download>下载 CSV</a>
+            <a id="table-xlsx" href="v1/download/tables/math.xlsx" download>下载 Excel</a>
+          </span>
+        </div>
+        <p id="table-count" aria-live="polite"></p>
+        <details class="fields"><summary>数据字典</summary><dl id="table-columns"><dt>下载目录</dt><dd><a href="v1/download/tables/index.json">查看版本、学科和全部列定义</a></dd></dl></details>
+      </div>
+      <h4 class="oka-h4" style="margin-top:24px">原始数据文件</h4>
       <p class="oka-muted oka-small" style="margin:6px 0 0">每行一条 JSON（JSONL）。能力档案的字段和单个能力点接口相同，只是不含前置、后继和相关（那些在两个关系文件里）。</p>
       <ul class="oka-list dl">
         <li><a class="oka-list__item" href="v1/download/manifest.json"><span class="oka-list__main"><span class="oka-list__title">manifest.json</span><span class="oka-list__meta">清单：版本、各文件路径、数量统计</span></span><span class="oka-list__end">JSON</span></a></li>
@@ -583,6 +605,35 @@ document.addEventListener('DOMContentLoaded', function () {
       b.classList.add('is-done'); lab.textContent = '已复制'; O.toast('代码已复制');
       setTimeout(function () { b.classList.remove('is-done'); lab.textContent = '复制'; }, 1600);
     }, function () { O.toast('复制失败，请手动选择'); });
+  });
+
+  fetch('v1/download/tables/index.json').then(function (r) {
+    if (!r.ok) throw new Error(r.status);
+    return r.json();
+  }).then(function (tables) {
+    var select = $('#table-subject');
+    var subjects = tables.subjects.slice().sort(function (a, b) { return b.live - a.live; });
+    select.replaceChildren();
+    subjects.forEach(function (s) { select.add(new Option(s.name, s.slug)); });
+    function updateLinks() {
+      var s = subjects[select.selectedIndex];
+      if (!s) return;
+      $('#table-csv').href = s.csv;
+      $('#table-xlsx').href = s.xlsx;
+      $('#table-count').textContent = '版本 ' + tables.version + ' · ' + s.count + ' 个能力点，其中 ' + s.live + ' 个在用';
+    }
+    select.addEventListener('change', updateLinks);
+    updateLinks();
+    var list = $('#table-columns');
+    list.replaceChildren();
+    tables.columns.forEach(function (col) {
+      var term = d.createElement('dt'), meaning = d.createElement('dd');
+      term.textContent = col.label;
+      meaning.textContent = col.description;
+      list.append(term, meaning);
+    });
+  }).catch(function () {
+    $('#table-count').textContent = '学科目录暂未载入，可重试或下载上方的数学表。';
   });
 
   /* —— 总览：实时数字、学科、许可 —— */
