@@ -1,0 +1,297 @@
+{
+  "items": 300,
+  "shards": [
+    {
+      "packet": "P01",
+      "attempt": 1,
+      "started": "2026-12-01T17:08:30.525513+00:00",
+      "finished": "2026-12-01T17:10:52.429327+00:00",
+      "inputSha256": "40aa1a35b8771f81469a8347b1c28ce358c6c1d45b04869089b4cf5fc6556941",
+      "logSha256": "253195c8cdcbd9d745ef0860ed45e23ccf2f9f49523bbe2a54bfb766b8ffe94d",
+      "answerSha256": "29d69cb077b80b8406a7a77c610765b186eff496f5c056b396a7fbf241b3d9dc",
+      "usage": {
+        "input_tokens": 20216,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1150,
+        "reasoning_output_tokens": 0
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    },
+    {
+      "packet": "P02",
+      "attempt": 1,
+      "started": "2026-12-01T17:09:16.921015+00:00",
+      "finished": "2026-12-01T17:11:37.312122+00:00",
+      "inputSha256": "e678fbbc64a9e0569f91643535a7ad990b0d1e018021b220bca09561bd383e98",
+      "logSha256": "f3ace2e68fee5ea10cfb4a19fa25532770fbd52207b85f4941ce38bbfd5cc043",
+      "answerSha256": "5bc4a7a6ba336be38b026ba2669f78dbb4015c508608a16acb3e5970fc4cdfa5",
+      "usage": {
+        "input_tokens": 20261,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1160,
+        "reasoning_output_tokens": 24
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    },
+    {
+      "packet": "P03",
+      "attempt": 1,
+      "started": "2026-12-01T17:09:16.920884+00:00",
+      "finished": "2026-12-01T17:11:36.654979+00:00",
+      "inputSha256": "1eee5154182f0f305926e1cdd6e5e77cf0bcdf9bba5891a7878bedb3d440518c",
+      "logSha256": "ea35f87d4976eddfe3bbd10411d98ae4779af7230ed6b5ed8beb407e36aaad4b",
+      "answerSha256": "750d73c8eebda833a701ee4ed8e3d4e101b8617414e0a8080904b11c4cbf78e1",
+      "usage": {
+        "input_tokens": 20355,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1112,
+        "reasoning_output_tokens": 0
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    },
+    {
+      "packet": "P04",
+      "attempt": 1,
+      "started": "2026-12-01T17:09:16.921721+00:00",
+      "finished": "2026-12-01T17:11:38.080948+00:00",
+      "inputSha256": "06532e2c3c0070cd7589ad2f952bd809fde520e23c184d7a9b1a1d4e1c32817a",
+      "logSha256": "159e3ba9f0993b14029f1950dbefe3db321b5c5ee7ae2dd10c8389338eb6ac60",
+      "answerSha256": "0f78b6f606e9a4cc6c77b2e2e79e00a21741144c3d22cdf0b2a778555975d10d",
+      "usage": {
+        "input_tokens": 20331,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1114,
+        "reasoning_output_tokens": 0
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    },
+    {
+      "packet": "P05",
+      "attempt": 1,
+      "started": "2026-12-01T17:09:16.921738+00:00",
+      "finished": "2026-12-01T17:11:37.829095+00:00",
+      "inputSha256": "d590f8c6d8494e3f4a55281e16533a306dd66faa5ab4ce0141eb481e278479c1",
+      "logSha256": "1afea8f1ddd43fe52c9f7b76a4e02fa66608d5eee51c4544c8d902f8fd124c0d",
+      "answerSha256": "86b1aee6e4c8931e39a727785dbe870f60f210268244b37033b78c8603e894d9",
+      "usage": {
+        "input_tokens": 20279,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1119,
+        "reasoning_output_tokens": 0
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    },
+    {
+      "packet": "P06",
+      "attempt": 1,
+      "started": "2026-12-01T17:11:36.657232+00:00",
+      "finished": "2026-12-01T17:14:03.576295+00:00",
+      "inputSha256": "062d7c7ea07a25538693626f84d703bad3f50b9b62c38d77236644bec59b1c72",
+      "logSha256": "85a5838cfaa0dafe64898167d502c681a3c1b0efa3dab0477a593107e5edd405",
+      "answerSha256": "3c42ab9752f548f2ea55f77efc0e501d1254451076320d63a85bcd549b39ec3e",
+      "usage": {
+        "input_tokens": 21340,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1108,
+        "reasoning_output_tokens": 0
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    },
+    {
+      "packet": "P07",
+      "attempt": 1,
+      "started": "2026-12-01T17:11:37.313214+00:00",
+      "finished": "2026-12-01T17:14:05.475853+00:00",
+      "inputSha256": "989eb1845f89e12e14659dad571471fbe65de4479ba4ff0330735acd4863e9d6",
+      "logSha256": "82ee31739656cf5df3df01437318b453fc927e8758d720edae732e0174d7519c",
+      "answerSha256": "ab7e8cf89f5e00244a583ffb4ac40587ce7ea71c1e3e3ae07facb319d6cb6de3",
+      "usage": {
+        "input_tokens": 21320,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1118,
+        "reasoning_output_tokens": 0
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    },
+    {
+      "packet": "P08",
+      "attempt": 1,
+      "started": "2026-12-01T17:11:37.830057+00:00",
+      "finished": "2026-12-01T17:14:06.017651+00:00",
+      "inputSha256": "60793672520fa1d7f04bb1f4982392819b878d3137e8a00dac7df79e2c6f40c3",
+      "logSha256": "6668f73950168201545d4c883990ac14ace54528500cdda01e204c9f5a150812",
+      "answerSha256": "b354d6b318096a2d1e190b938e3b664a75ab2d3289fffe9ba651573bade75f7e",
+      "usage": {
+        "input_tokens": 21287,
+        "cached_input_tokens": 16896,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1152,
+        "reasoning_output_tokens": 0
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    },
+    {
+      "packet": "P09",
+      "attempt": 1,
+      "started": "2026-12-01T17:11:38.081761+00:00",
+      "finished": "2026-12-01T17:14:06.448259+00:00",
+      "inputSha256": "554fc1bd337b7f5fa196db337c8fca5d3919d009ee0dfb884b6c24c7cc5dfdcf",
+      "logSha256": "89655ac3b7370dc7a86b44fd4e535f646791770d9a0a82d0b0975b6dbf4949b6",
+      "answerSha256": "8a4282879a17fa65fb5897da07f5f8f2b91b1cb5f85e66adce49ab0323a62dba",
+      "usage": {
+        "input_tokens": 21357,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1149,
+        "reasoning_output_tokens": 0
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    },
+    {
+      "packet": "P10",
+      "attempt": 1,
+      "started": "2026-12-01T17:14:03.578503+00:00",
+      "finished": "2026-12-01T17:16:25.920251+00:00",
+      "inputSha256": "8d7f8ca1348b2297238742959a3074345a07c6f2b9ce89c56b33830857ff0025",
+      "logSha256": "fb7d33c5cfecdde21ee8f5af799002942a238d131478a9303d33c201a2af6ada",
+      "answerSha256": "2696f6d44dcc877f5a45b2bb7b78bd72df9e5c424cc2d7b1175296a8442da20e",
+      "usage": {
+        "input_tokens": 19949,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1029,
+        "reasoning_output_tokens": 0
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    },
+    {
+      "packet": "P11",
+      "attempt": 1,
+      "started": "2026-12-01T17:14:05.478215+00:00",
+      "finished": "2026-12-01T17:16:33.421567+00:00",
+      "inputSha256": "7c0099f91ad3d1015d1499cff3f3a54f44d9573247e61222d5581ce9bb52f99e",
+      "logSha256": "0b5e2616d02ce5193d3eab83197bb8cf977c0a3e36bea000749736910b4bbd26",
+      "answerSha256": "c52bf94e6c739d3ef526163af34adcdac735e6d906526bef424660fa0c2a9ec7",
+      "usage": {
+        "input_tokens": 21234,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1050,
+        "reasoning_output_tokens": 0
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    },
+    {
+      "packet": "P12",
+      "attempt": 1,
+      "started": "2026-12-01T17:14:06.018409+00:00",
+      "finished": "2026-12-01T17:16:30.145716+00:00",
+      "inputSha256": "c9956910ffa74c1daebaa42b3ddbf137c9f6417cca5070ddc17420cc57135647",
+      "logSha256": "6cd562d2d84e06c0dcbed2549b714d4d992def1c53aaf9c0c951ad20bb7626fc",
+      "answerSha256": "6ec746012e782b007d84fa18cf3a371962ecaae31e2bff425e18113329b903a9",
+      "usage": {
+        "input_tokens": 20172,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1020,
+        "reasoning_output_tokens": 0
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    },
+    {
+      "packet": "P13",
+      "attempt": 1,
+      "started": "2026-12-01T17:14:06.450539+00:00",
+      "finished": "2026-12-01T17:16:33.401197+00:00",
+      "inputSha256": "9e9974e48157674b54b749dad9f8bcba9324bce83f06153d89a45e0f1cd394c6",
+      "logSha256": "94ef8f37c1871fd29fad65d6248a2686ca1ec13b669b23252502c868dcaf12c1",
+      "answerSha256": "114438c61d83b93c5361fd86d81ffd33c0a9b5059f903ee978a91f3914fbe7b3",
+      "usage": {
+        "input_tokens": 20215,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 980,
+        "reasoning_output_tokens": 0
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    },
+    {
+      "packet": "P14",
+      "attempt": 1,
+      "started": "2026-12-01T17:16:25.921765+00:00",
+      "finished": "2026-12-01T17:18:48.238747+00:00",
+      "inputSha256": "981244bcd98985eb39799e31ce45b249fef84683c131495683d672e90f20594e",
+      "logSha256": "55f77cf01506bc71313c9d3b7c50027e788bab456a89770c395a0bb14ee70bea",
+      "answerSha256": "c7ea3890419e4ee0bb6a8f901cc2752513c5b68bc65e873d9bcd4af564e6344d",
+      "usage": {
+        "input_tokens": 21262,
+        "cached_input_tokens": 16896,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1106,
+        "reasoning_output_tokens": 0
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    },
+    {
+      "packet": "P15",
+      "attempt": 1,
+      "started": "2026-12-01T17:16:30.146644+00:00",
+      "finished": "2026-12-01T17:18:48.849199+00:00",
+      "inputSha256": "aa9237df116ef996cbadb9a6c9dc83cf34adabb06da043ff5dab1a0d62e1ed0c",
+      "logSha256": "1f5e4983f6910dcf2bbaa8d6f9928663b5ea34aeb18e6566325cbd1a73d098c9",
+      "answerSha256": "a0931fa3f05a8fae5dcd5af1c0775995cac675972118684e7a6cf0244da009a2",
+      "usage": {
+        "input_tokens": 20249,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1121,
+        "reasoning_output_tokens": 0
+      },
+      "model": "Codex CLI account default",
+      "completedTurns": 1,
+      "toolsCalled": 0
+    }
+  ],
+  "totals": {
+    "input_tokens": 309827,
+    "cached_input_tokens": 105984,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 16488,
+    "reasoning_output_tokens": 24
+  }
+}

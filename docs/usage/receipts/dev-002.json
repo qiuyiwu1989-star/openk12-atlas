@@ -1,0 +1,167 @@
+{
+  "shards": [
+    {
+      "shard": "chinese-000",
+      "items": 25,
+      "prompt_sha256": "d527b1194fdc72cbdcca03ec8fa6e02247a721a80a4a59637f83c2b739895d0c",
+      "answer_sha256": "78e7164c20d669552aeac72419c5822c8da23f2fb706fd0eb9c70c30cf67a1e5",
+      "usage": {
+        "input_tokens": 23065,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1397,
+        "reasoning_output_tokens": 14
+      }
+    },
+    {
+      "shard": "chinese-025",
+      "items": 25,
+      "prompt_sha256": "baf85be2bbad01896234a583bbe58f275adb6ee199fd129269ebbf315818011e",
+      "answer_sha256": "8627dc2e9c44bd25fa3d5b6f0878a10add97ed6b12a14524c6125b6360b1b0f9",
+      "usage": {
+        "input_tokens": 23214,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 974,
+        "reasoning_output_tokens": 21
+      }
+    },
+    {
+      "shard": "chinese-050",
+      "items": 25,
+      "prompt_sha256": "b82e62db17f844a5ef06a6e507597ec0019f96ab0a9284d71fa121a02a09c283",
+      "answer_sha256": "5f7ef9d2b10b113a7751f8ce48b7cf591b2282f98f7d1171fb259cf94eb15099",
+      "usage": {
+        "input_tokens": 25526,
+        "cached_input_tokens": 20480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1539,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "shard": "chinese-075",
+      "items": 25,
+      "prompt_sha256": "f6e674edcd1c288d11e91c158f39d7eefc548ffd28a455b9a0728527c8b32ee9",
+      "answer_sha256": "ec563b1566dfd1fec45f38ca4a3cbbea047cb06acf8253f7eb687211e34bd082",
+      "usage": {
+        "input_tokens": 24223,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1144,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "shard": "math-000",
+      "items": 25,
+      "prompt_sha256": "52d8de6b2e15d2ae9c954c106bd6bcdf6c0b00203d3753ddd82128d81fdbc282",
+      "answer_sha256": "9f96333f90cd1d33ebad90cc1be2c5e073b936b29ed1785d4d9569a3d3bb315d",
+      "usage": {
+        "input_tokens": 25161,
+        "cached_input_tokens": 11520,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1836,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "shard": "math-025",
+      "items": 25,
+      "prompt_sha256": "618cc3a14abc522654fbf29a429834003838e8fff548df1a956858accb646a38",
+      "answer_sha256": "06cadf28d8114a449add0a3d9bbeee66e199f8bfe4a4d9519dc214a87ac82ab7",
+      "usage": {
+        "input_tokens": 25174,
+        "cached_input_tokens": 20480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1067,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "shard": "math-050",
+      "items": 25,
+      "prompt_sha256": "e1e4fa4860657a6073a62e002bdf623d7c1bd0a1e592c4cf06f3581551a62f22",
+      "answer_sha256": "b2a6712d6886dcec0fa2f0e3fa1397222b26f082d8fee7fd2e867732b0f45de8",
+      "usage": {
+        "input_tokens": 25149,
+        "cached_input_tokens": 20480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1924,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "shard": "math-075",
+      "items": 25,
+      "prompt_sha256": "680c44c65bafb5462870630f961d8e866608393df022712d254f86fa0801d6d0",
+      "answer_sha256": "abfcc8c11162ad312df0da2785c01f51a280542a1cb8e5ac97c62f539714833e",
+      "usage": {
+        "input_tokens": 22844,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1753,
+        "reasoning_output_tokens": 19
+      }
+    },
+    {
+      "shard": "science-000",
+      "items": 25,
+      "prompt_sha256": "266a8572120afd683af06202e4336f2148149439842077902d8f39587b2eae9b",
+      "answer_sha256": "b570fbf113443705a35ae17f8f63f859190e084c9b0e7677a04ccd6b39b809de",
+      "usage": {
+        "input_tokens": 24388,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1482,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "shard": "science-025",
+      "items": 25,
+      "prompt_sha256": "2bfae8dfdc1e2d83039167851478e89606826500a62ecbc950b306d77b39c617",
+      "answer_sha256": "ee4fd75f94d813cd0ea9f1856cdcd0f9d62c1e3c1db7f709c070e876a235ab17",
+      "usage": {
+        "input_tokens": 23165,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 976,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "shard": "science-050",
+      "items": 25,
+      "prompt_sha256": "a9ed250f6c1220028d814389e0da7c90891357fb89a034a3ea72fd44cee96e55",
+      "answer_sha256": "fa10e7ad0143914cb3ae8701eacabdbc4d545541ec056ddf974e047c9e65c290",
+      "usage": {
+        "input_tokens": 23186,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 742,
+        "reasoning_output_tokens": 50
+      }
+    },
+    {
+      "shard": "science-075",
+      "items": 25,
+      "prompt_sha256": "9079eaa2a22b570c592b644b247a718be25f4e32e81b4bcb85bc34417c427e42",
+      "answer_sha256": "5fb5d72095f28f165fb0a3c85c022f42adecaa944757c67f5da5160f7aae22f7",
+      "usage": {
+        "input_tokens": 23092,
+        "cached_input_tokens": 11648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1455,
+        "reasoning_output_tokens": 23
+      }
+    }
+  ],
+  "total": {
+    "input_tokens": 288187,
+    "cached_input_tokens": 84608,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 16289,
+    "reasoning_output_tokens": 127
+  }
+}
