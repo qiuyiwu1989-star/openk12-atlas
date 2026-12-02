@@ -194,7 +194,7 @@
 {"id": "ca_3P38eEX7", "terms": ["工艺制作工具安全操作", "美工刀剪刀安全操作", "做手工怎么注意安全", "劳技课安全须知", "版画刻刀与油墨操作"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_3PUrV2DU", "terms": ["史料实证核心素养", "史料运用与历史论述", "材料题怎么用材料答题", "论从史出，史论结合", "教材'史料阅读'栏目"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_3PxttGMy", "terms": ["舞蹈编创与表演", "民间舞元素编创", "怎么把民间舞动作编成舞蹈", "舞蹈创编", "藏族舞屈伸动律"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_3PVkXPNH", "terms": ["字音字形积累与规范书写", "常用汉字识字量", "识字写字基本功", "教材课后读读写写栏目"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「怎么把字写快又工整」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_3PVkXPNH", "terms": ["字音字形积累与规范书写", "常用汉字识字量", "识字写字基本功", "教材课后读读写写栏目"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「怎么把字写快又工整」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_3MzBGma7", "terms": ["英汉语言对比", "利用汉语释义", "怎么借助中文学英语", "母语正迁移", "借助中文翻译读懂课文"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_3QKQnMGW", "terms": ["甲状腺激素分泌的调节", "激素反馈调节机制", "激素是怎么保持平衡的", "负反馈调节", "血糖平衡的调节"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_3PfF6DNn", "terms": ["法语国家语音语调专题", "其他法语国家发音特点", "非洲法语和法国话一样吗", "Francophonie语音", "魁北克法语元音特征"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -297,7 +297,7 @@
 {"id": "ca_4Bya54t3", "terms": ["中西传统绘画材料技法比较", "材料技法与风格差异", "中国画和油画有啥不同", "中西美术比较", "中国画皴法与西方油画明暗"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_4BsFSN8z", "terms": ["史学入门：历史观与史学研究", "唯物史观基本观点", "怎样用唯物史观分析历史问题", "历史唯物主义", "生产力决定生产关系"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_4DpSxaSj", "terms": ["日常交际用语的正确运用", "俄语日常交际用语", "怎么用俄语和人日常聊天", "日常口语表达", "问候、告别与自我介绍用语"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_4DBpYn9N", "terms": ["智能家居应用设计", "程序设计与硬件配置", "智能产品原型设计"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「家里智能设备怎么做才安全省电」、「智能家居产品功耗测试」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_4DBpYn9N", "terms": ["智能家居应用设计", "程序设计与硬件配置", "智能产品原型设计"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「家里智能设备怎么做才安全省电」、「智能家居产品功耗测试」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_4Dt9XyuU", "terms": ["化学是一门以实验为基础的科学", "探究证据怎么收集", "做实验收集证据该怎么做", "实验证据的收集方法", "对蜡烛及其燃烧的探究"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_4C2vUcnm", "terms": ["生物大分子", "糖类、蛋白质和核酸", "糖类和蛋白质怎么学", "生命中的基础有机化学物质", "人工合成结晶牛胰岛素"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_4Enux8aj", "terms": ["传统工艺与工匠精神", "区域民间工艺调查", "传统手艺有什么用", "非遗技艺", "苗族蜡染技艺"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -441,14 +441,14 @@
 {"id": "ca_5Es2JVQZ", "terms": ["技术的价值：技术与社会", "技术社会影响案例分析", "技术是怎么改变社会的", "技术的两面性", "《技术与设计1》技术的价值"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_5FcB3M2a", "terms": ["长方体和正方体的认识", "立体图形特征", "长方体有几个面几条棱", "立方体", "面、棱、顶点的特征"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_5FUZHRTu", "terms": ["传染病与公共卫生事件案例", "公共卫生事件危害", "传染病会带来哪些危害", "突发公卫事件", "新冠肺炎疫情"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_5FxoiynX", "terms": ["低年级水墨启蒙活动", "毛笔宣纸笔墨体验", "小孩怎么用毛笔在宣纸上玩墨", "国画启蒙"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「中锋侧锋用笔」（超出年级）。"}
+{"id": "ca_5FxoiynX", "terms": ["低年级水墨启蒙活动", "毛笔宣纸笔墨体验", "小孩怎么用毛笔在宣纸上玩墨", "国画启蒙"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「中锋侧锋用笔」（超出年级）。", "recheck": "codex 复核通过"}
 {"id": "ca_5EiVsELX", "terms": ["选必3第一单元源远流长的中华文化", "传统文化的世界意义", "中华传统文化对世界有什么影响", "中华文明的世界影响", "四大发明西传的世界影响"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_5HFZC3Hs", "terms": ["实验故障分析", "实验故障排查", "实验做不出结果怎么办", "实验调试", "小灯泡不亮的排查"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_5HyV3iwt", "terms": ["材料的性能与加工", "材料物理特征", "为什么木头好锯金属难锯", "材料工艺基础", "金属锯割与锉削练习"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_5HR3GjvL", "terms": ["语篇衔接与连贯教学", "cohesion 语法衔接", "句子结构跟文章结构有什么关系", "语篇语法", "非限制性定语从句衔接语篇"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_5KHUhsyu", "terms": ["河流水质调查实践活动", "采样点布设与水质指标", "怎么测河水干不干净", "水环境质量监测", "pH试纸检测水样酸碱度"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_5J8DDFgr", "terms": ["中华传统美德的主要内涵", "修齐治平是什么意思", "古人为什么要先修身再治国", "八条目", "修身齐家治国平天下"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_5KUZWfRS", "terms": ["控制变量法设计实验", "怎么证明燃烧需要三个条件", "变量控制法", "白磷红磷燃烧对比实验"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「第七单元《燃烧和灭火》」（教材章节名不准确）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_5KUZWfRS", "terms": ["控制变量法设计实验", "怎么证明燃烧需要三个条件", "变量控制法", "白磷红磷燃烧对比实验"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「第七单元《燃烧和灭火》」（教材章节名不准确）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_5JHk8JLB", "terms": ["语篇交际意图推断", "推断作者意图", "怎么看出作者想说什么", "言外之意判断", "建议与劝告类对话的意图"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_5KZdFAPw", "terms": ["项目学习过程管理与作品创作", "数字化学习策略与资源管理", "怎么在电脑上完成项目作业", "数字化学习与创新"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去与本能力点无关或指向别的知识点的说法。"}
 {"id": "ca_5KwxfzZk", "terms": ["走进化学实验室", "实验室安全设施使用", "化学实验室里怎么保护自己", "实验室安全守则", "护目镜与灭火器的使用"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -472,7 +472,7 @@
 {"id": "ca_5UYRH4wY", "terms": ["磁场与电磁感应综合题", "磁感线与匀强磁场", "磁场综合题怎么分析", "磁力线", "探究影响感应电流方向"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_5VGumCrL", "terms": ["探索、鉴赏科学美", "科学美与和谐规律", "科学里也有美吗", "艺科融合"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「《物之道》与《生之欲》」（知识错误或编造）。"}
 {"id": "ca_5UtrSCJf", "terms": ["第24课 全民族浴血奋战", "中共中流砥柱作用", "中共在抗战里到底起啥作用", "中流砥柱", "《论持久战》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_5UEh65P6", "terms": ["Unit7同意与反对表达", "评价语篇给出依据", "怎么评价作者的想法", "评述性阅读"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「Unit13拯救地球环保话题」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_5UEh65P6", "terms": ["Unit7同意与反对表达", "评价语篇给出依据", "怎么评价作者的想法", "评述性阅读"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「Unit13拯救地球环保话题」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_5VMPUPS4", "terms": ["三下第八单元复述故事", "讲故事、说大意、提问题", "孩子不会复述课文怎么办", "简要复述", "《枣核》复述民间故事"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_5WYDqint", "terms": ["长度和时间的测量", "步长一拃估测长度", "没有尺子怎么量教室", "身体尺", "用步长测教室的长度"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_5WMXxXvQ", "terms": ["歌表演与集体舞", "基本舞步与动作组合", "跳舞动作能编进节目吗", "律动", "跑跳步、踵趾步、进退步"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -575,7 +575,7 @@
 {"id": "ca_6MLwrMA3", "terms": ["跨文化交际差异与得体应对", "Cultural customs", "和外国人打交道要注意什么", "跨文化交际能力", "英语国家问候与告别礼仪"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_6P692Ejn", "terms": ["语调与句意辨析", "语调辨义", "语调变了意思会变吗", "语调表意", "Entonación"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_6PNZAVap", "terms": ["区域自然资源综合开发利用", "查阅政策法规文献", "怎么给家乡环保提建议", "区域可持续发展", "可持续发展的基本原则"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_6R8Nt8an", "terms": ["被子植物的一生", "植物生命周期", "种子怎么长成植物开花结果", "植物生活史"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「种子萌发的环境条件」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_6R8Nt8an", "terms": ["被子植物的一生", "植物生命周期", "种子怎么长成植物开花结果", "植物生活史"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「种子萌发的环境条件」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_6PTbaC5v", "terms": ["礼貌请求与委婉表达", "礼貌用语与语用得体", "英语里怎么说话更礼貌", "语用得体", "Could you please…句型"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_6Q1EwgXX", "terms": ["从算式到方程", "用方程表示等量关系", "方程是干嘛用的", "方程模型", "一元一次方程的定义"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_6P2YysXm", "terms": ["选必1第二单元世界多极化", "多极化深入发展", "多极化趋势是啥意思", "一超多强"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「联合国安理会五个常任理事国」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -1138,7 +1138,7 @@
 {"id": "ca_AlhgEsD5", "terms": ["我们周围的空气", "空气污染成因分析", "我们这儿空气为啥变好了", "空气质量日报", "PM2.5与空气质量"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_As4VywBb", "terms": ["数据与数据结构单元", "数据结构基本概念", "什么是数据结构", "数据结构基础知识点", "栈与队列的应用"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_Aqcq9mkp", "terms": ["《典论·论文》名句默写", "经国之大业 背诵默写", "典论论文全文背诵要考吗", "曹丕《典论》", "而声名自传于后"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_AmiAFxFQ", "terms": ["创作问题解决策略指导", "遇到创作问题怎么办", "孩子画画遇到困难就放弃", "创作毅力与完稿能力"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「吉祥物设计」（偏题或更属于别的能力点）。"}
+{"id": "ca_AmiAFxFQ", "terms": ["创作问题解决策略指导", "遇到创作问题怎么办", "孩子画画遇到困难就放弃", "创作毅力与完稿能力"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「吉祥物设计」（偏题或更属于别的能力点）。", "recheck": "codex 复核通过"}
 {"id": "ca_Aq2DiHsK", "terms": ["模拟情境口语交际", "情境交流话题", "德语怎么练情景对话", "口语交际能力"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「Sich vorstellen」（偏题或更属于别的能力点）。"}
 {"id": "ca_ApVTuukQ", "terms": ["用样本估计总体", "数据的描述与分析", "统计题不会做怎么办", "统计初步", "频率分布直方图"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_AsFbPWPv", "terms": ["《沉和浮》单元", "控制变量对比实验", "为什么有的东西会浮起来", "控制变量法", "不同材料传热快慢实验"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -1202,7 +1202,7 @@
 {"id": "ca_BEnaDVY6", "terms": ["互联网协议与数据传输", "TCP/IP协议工作原理", "上网时数据是怎么传过去的", "网络协议", "IP地址与域名解析"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_BE4edJpX", "terms": ["听力语境猜词策略", "语境猜词 听懂大意", "听英语碰到生词怎么猜", "context clues", "听力原文上下文线索"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_BGUvw6qK", "terms": ["八上第二章声音的特性", "音调响度音色", "声音为什么有高有低", "乐音的三要素", "音调和频率的关系"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_BH3WyNN5", "terms": ["基于证据的推理与论证", "生物大题怎么有理有据地分析", "理性思维", "孟德尔的假说—演绎法"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「科学思维」（过于空泛）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_BH3WyNN5", "terms": ["基于证据的推理与论证", "生物大题怎么有理有据地分析", "理性思维", "孟德尔的假说—演绎法"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「科学思维」（过于空泛）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_BGXXKf2r", "terms": ["《水》单元认识水的特征", "水的颜色状态气味", "水是什么样的呢", "水的性质", "闻气味辨认水的实验"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_BH9G43DL", "terms": ["蛙泳完整配合动作技术", "蛙泳呼吸与划臂蹬腿配合", "蛙泳怎么边划手边换气", "蛙泳配合游", "蹬夹腿的收翻蹬夹动作"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_BJPuenqe", "terms": ["物理学与新材料专题", "物理学与新材料", "物理对造新材料有什么帮助", "物理与材料科学", "超导材料的零电阻特性"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -1272,7 +1272,7 @@
 {"id": "ca_BjKssewu", "terms": ["机械运动与速度", "速度大小比较", "怎么比较谁跑得快", "速度", "速度公式v=s/t"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_BicuEAmQ", "terms": ["歌唱模块：歌曲的情感表现", "歌曲情感处理", "唱歌怎么唱出感情", "有感情地演唱歌曲", "《我和我的祖国》演唱"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_BkfVckpj", "terms": ["角平分线的性质与判定", "角平分线与距离相等", "角平分线的证明题怎么做", "角平分线定理", "角平分线求点到边的距离"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_BjMESJxC", "terms": ["阅读策略反思", "怎么总结做题时用的方法", "元认知策略"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「语篇衔接与连贯」（与本能力点关联不大或属于别的能力点）、「cohesion」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_BjMESJxC", "terms": ["阅读策略反思", "怎么总结做题时用的方法", "元认知策略"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「语篇衔接与连贯」（与本能力点关联不大或属于别的能力点）、「cohesion」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_Bh9zKT6q", "terms": ["制作隔音房间模型", "隔音效果的影响因素", "物理项目怎么做模型", "物理建模", "探究不同材料的隔声效果"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_BdTlN9l3", "terms": ["维护国家安全人人有责", "怎么识别搞破坏的人", "全民国家安全教育日", "总体国家安全观"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「公民的基本权利和义务」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_Bmwtfs2j", "terms": ["朗诵会故事会展示", "孩子不敢上台表演怎么办", "《小壁虎借尾巴》课本剧"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「口语交际《看图讲故事》」（与本能力点关联不大或属于别的能力点）、「低年级说话训练」（过于空泛）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -1337,7 +1337,7 @@
 {"id": "ca_CGxrihwV", "terms": ["简单机械与机械效率", "杠杆平衡条件滑轮组机械效率", "省力杠杆和滑轮怎么算", "杠杆、滑轮和斜面", "η=W有用/W总×100%"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_CHfY2Jsi", "terms": ["综合性学习：遨游汉字王国", "合作探究记录结论", "研究报告怎么写", "小课题研究报告", "李姓的历史和现状研究报告"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_CJHAqdMm", "terms": ["四年级上册第五单元写事习作", "把一件事的过程写清楚写具体", "作文怎么写出真实感受不空洞", "记叙文写作", "习作例文《我家的杏熟了》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_CKXSsZU4", "terms": ["环境因素与体育锻炼安全", "污染天运动防护", "雾霾天还能跑步吗", "空气质量指数与锻炼时段"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「学校体育卫生与安全」（过于空泛）。"}
+{"id": "ca_CKXSsZU4", "terms": ["环境因素与体育锻炼安全", "污染天运动防护", "雾霾天还能跑步吗", "空气质量指数与锻炼时段"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「学校体育卫生与安全」（过于空泛）。", "recheck": "codex 复核通过"}
 {"id": "ca_CHh2UpQc", "terms": ["化学与生活 环境保护", "垃圾资源化利用", "垃圾为什么要分类", "垃圾分类投放", "白色污染与塑料回收"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_CKMvWy2e", "terms": ["音乐与社会生活", "生活场景配乐", "生日聚会放什么歌合适", "音乐情境运用", "运动会入场曲挑选"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_CL4vGg6q", "terms": ["化学与可持续发展", "化学与材料", "化学和我们的衣食住行有什么关系", "化学与生活", "三大合成材料（塑料、合成纤维、橡胶）"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -1410,7 +1410,7 @@
 {"id": "ca_Cu8pQUsY", "terms": ["必修下册第16课《六国论》背诵", "《六国论》全文默写", "怎么背《六国论》不漏字", "高考必背古文六国论", "苏洵《六国论》全文"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_CvGnRCeE", "terms": ["体育品德之合作精神", "体育合作与团队配合", "孩子不爱和同学一起打球怎么办", "团队协作与合作学习", "篮球传切配合"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_Cvut2mYR", "terms": ["义和团兴起的原因", "义和团是怎么起来的", "义和拳", "列强瓜分中国狂潮"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「八年级上册第7课抗击八国联军」（叫法系编造或不规范）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_CunD6i8k", "terms": ["不定人称句的结构与用法", "俄语不定人称句", "主语没写是谁做的句子", "Говорят, что…句型"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「неопр.-личное」（知识错误或编造）。"}
+{"id": "ca_CunD6i8k", "terms": ["不定人称句的结构与用法", "俄语不定人称句", "主语没写是谁做的句子", "Говорят, что…句型"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「неопр.-личное」（知识错误或编造）。", "recheck": "codex 复核通过"}
 {"id": "ca_CwMkkn3y", "terms": ["计算工具的认识", "计算器怎么用", "计算器算出的答案啥意思", "计算器的使用", "用计算器探索规律"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_CvsLLNdL", "terms": ["绘画工具材料的运用", "素描写生色彩运用", "孩子不会画画怎么练", "造型表现领域", "用铅笔画静物素描"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_CvxtbzT6", "terms": ["尺规作图：作垂线", "垂线作法", "怎么用圆规直尺画垂线", "作垂线", "过一点有且只有一条垂线"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -1435,7 +1435,7 @@
 {"id": "ca_D6vUcgaG", "terms": ["合理营养与食品安全", "一周营养食谱设计", "怎么吃才算营养均衡", "平衡膳食宝塔", "食物中的六大营养物质"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_D75ELQGv", "terms": ["元认知策略：学习计划", "study plan", "孩子英语怎么安排时间", "计划策略", "周末英语学习计划表"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_D5DHbKqE", "terms": ["把握辩证分合", "分析法与综合法", "为什么既要分析又要综合", "辩证分合", "整体性与动态性"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_D827fZUr", "terms": ["质子数决定元素种类", "什么样的原子是同种元素", "元素的定义", "质子数为6的碳元素"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「第三单元课题2元素」（教材章节名不准确）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_D827fZUr", "terms": ["质子数决定元素种类", "什么样的原子是同种元素", "元素的定义", "质子数为6的碳元素"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「第三单元课题2元素」（教材章节名不准确）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_D7EBHqPk", "terms": ["伽利略对自由落体的研究", "一题多解与多角度分析", "物理题还有别的解法吗", "质疑创新", "伽利略斜面实验"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_D83ffy2b", "terms": ["一次函数与坐标轴交点", "一次函数交点坐标", "直线和x轴y轴的交点咋求", "直线的截距", "令x=0与y=0求交点"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_D9EyUddr", "terms": ["电生磁", "通电螺线管磁场方向", "怎么判断螺线管的南北极", "右手螺旋定则", "小磁针静止时N极的指向"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -1461,7 +1461,7 @@
 {"id": "ca_DJBT8C2W", "terms": ["八上课外古诗词《相见欢》", "朱敦儒相见欢背诵默写", "相见欢这首词怎么背", "金陵城上西楼", "万里夕阳垂地大江流"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_DLVmepZ2", "terms": ["工程设计与物化", "用模型预测设计方案", "设计前怎么检验能不能用", "仿真分析", "桥梁模型承重测试"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_DMgBKtjs", "terms": ["能源与可持续发展", "能源利用与环境污染", "物理和环保有什么关系", "STSE协调发展"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「能量转化的方向性」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_DN2KJScd", "terms": ["中国的经济发展", "交通线分布特点", "铁路公路怎么分布的", "八纵八横高铁网"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「五纵三横」（知识错误）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_DN2KJScd", "terms": ["中国的经济发展", "交通线分布特点", "铁路公路怎么分布的", "八纵八横高铁网"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「五纵三横」（知识错误）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_DN2Q6tP6", "terms": ["音乐与戏剧模块音乐功能分析", "戏剧中的音乐功能", "音乐在戏剧里起什么作用", "戏剧配乐与剧情关系", "《白毛女》音乐分析"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_DNxbD95x", "terms": ["圆周运动向心加速度", "向心加速度方向", "圆周运动加速度指向哪", "法向加速度", "a=ω²r"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_DNuXSNHp", "terms": ["心理健康与情绪调控", "情绪调节方法", "心情不好怎么自己调节", "情绪管理", "注意力转移法和合理宣泄法"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -1692,12 +1692,12 @@
 {"id": "ca_FE7WAAKH", "terms": ["图形的运动（二）", "对称轴条数", "对折后能重合吗", "对称图形", "正方形的四条对称轴"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_FFPigrTj", "terms": ["常见运动损伤的预防", "运动损伤预防", "怎么防止运动时受伤", "体育保健常识", "热身活动与整理活动"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_FFdkBcF7", "terms": ["音乐鉴赏：作品评述与交流", "音乐审美偏好与作品评论", "怎么和同学聊一首歌的感受", "音乐鉴赏与评论", "交流对《黄河大合唱》的看法"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_FDq7svUQ", "terms": ["创新设计与创造技法", "头脑风暴", "创新点子想不出来怎么办", "创造性思维训练"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「专利申请与知识产权保护」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_FDq7svUQ", "terms": ["创新设计与创造技法", "头脑风暴", "创新点子想不出来怎么办", "创造性思维训练"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「专利申请与知识产权保护」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_FFhvMAHL", "terms": ["二次根式的加减", "合并同类二次根式", "根号下的数怎么加减", "根式加减法", "先化成最简二次根式"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_FFxayKcR", "terms": ["边疆地区历史考察活动", "固有领土历史依据", "新疆西藏自古属于中国吗", "西域都护府与驻藏大臣"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「西域吐蕃旧称」（叫法系编造或不规范）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_FGy6ua6p", "terms": ["八下数据的分析：中位数和众数", "中位数怎么求", "中间那个数就是中位数吗", "中数", "偶数个数据取中间两数的平均"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_FGVp2bFe", "terms": ["科学探究的一般环节", "探究问题与猜想", "怎么猜实验结果", "提出假说", "对蜡烛及其燃烧的探究"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_FGjryj2t", "terms": ["技术与职业单元", "高校专业与职业关联", "孩子适合学啥专业", "生涯规划与职业启蒙"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「技术素养自我评估」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_FGjryj2t", "terms": ["技术与职业单元", "高校专业与职业关联", "孩子适合学啥专业", "生涯规划与职业启蒙"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「技术素养自我评估」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_FHyndzRV", "terms": ["计量单位的产生与统一", "量感与计量单位", "为什么要统一单位", "度量衡", "用拃量课桌的长度"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_FFFuWShu", "terms": ["实验探究的一般步骤", "提出探究课题", "怎样提出探究问题", "科学探究", "探究浓度对反应速率的影响"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_FBnhRQER", "terms": ["自然灾害多发区的环境特征", "灾害多发区成因分析", "为什么那个地方自然灾害特别多", "选修5《自然灾害与防治》", "西南地区滑坡泥石流多发的条件"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -1788,12 +1788,12 @@
 {"id": "ca_FxdBERit", "terms": ["革命传统教育", "革命先烈故事", "我们学过的英雄有哪些", "红色人物", "《王二小》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_FzctNKqE", "terms": ["探究实验报告的写法", "交流评价探究结论", "实验报告咋写咋点评", "探究结果的表达与交流", "对蜡烛及其燃烧的探究"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_FznkGcG3", "terms": ["用德语讲身边的事", "德语事件叙述表达", "德语怎么讲一件事", "etwas erzählen", "过去时与时间顺序词"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_G2GW7hPi", "terms": ["技术体验活动与技术意识", "技术活动对我的影响是什么"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「技术意识核心素养水平1」、「素养1：技术意识」（过于空泛）；删去「三角警告牌系列试验」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_G2GW7hPi", "terms": ["技术体验活动与技术意识", "技术活动对我的影响是什么"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「技术意识核心素养水平1」、「素养1：技术意识」（过于空泛）；删去「三角警告牌系列试验」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_FxakAyPG", "terms": ["传统工艺制作任务群", "设计想法与手工工具", "孩子能自己做个小手工吗", "传统手工艺入门", "剪窗花编中国结折纸"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_G5Si5JVb", "terms": ["化学式与化合价", "化学式的书写和读法", "化学式怎么写怎么念", "化学用语", "水的化学式H2O"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_G6LatVAG", "terms": ["日语话题表达教学", "自分の意見を述べる", "怎么用日语说自己的想法", "口头作文与话题作文", "日语小作文《我的爱好》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_FvtpgFry", "terms": ["实验数据的记录与处理", "实验数据图表分析", "化学实验的数据题怎么做", "证据推理", "绘制并分析中和滴定曲线"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_G5JidvuZ", "terms": ["物理问题意识培养", "观察现象·提问探究", "怎么发现生活中的物理问题", "科学探究能力"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「探究加速度与力、质量的关系」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_G5JidvuZ", "terms": ["物理问题意识培养", "观察现象·提问探究", "怎么发现生活中的物理问题", "科学探究能力"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「探究加速度与力、质量的关系」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_G5iBSq6f", "terms": ["改革开放以来的巨大成就", "中国特色社会主义理论体系", "新时代的思想主要讲什么", "习近平新时代思想", "中国梦和两个一百年"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_G87OAFLo", "terms": ["武术长拳对练单元", "拆招时机与力道控制", "长拳一段拆招怎么练", "长拳对拆", "弓步冲拳架掌对拆练习"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_G6ppUEiz", "terms": ["直角三角形的判定", "两角互余 直角三角形", "两个角加起来90度是直角三角形吗", "两角互余判定法", "直角三角形两锐角互余"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -1886,7 +1886,7 @@
 {"id": "ca_GrCLrVkN", "terms": ["阅读词义猜测策略：定义法", "术语词义推断", "怎么根据上下文猜生词意思", "语境猜词法", "that is、namely 等释义标志词"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_GujY8NuV", "terms": ["机械设计基础连杆机构", "四杆机构传动分析", "连杆装置怎么设计和做", "平面连杆机构", "曲柄摇杆机构的应用"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_GwsU7RKH", "terms": ["用函数图象与性质解不等式", "函数与不等式", "怎么用函数解不等式", "构造函数解不等式", "解一元二次不等式"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_GvvB6FNk", "terms": ["识别虚假信息", "怎么分辨网上消息是真是假", "媒介素养"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「有目的地阅读」（与本能力点关联不大或属于别的能力点）、「口语交际“我们与环境”」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_GvvB6FNk", "terms": ["识别虚假信息", "怎么分辨网上消息是真是假", "媒介素养"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「有目的地阅读」（与本能力点关联不大或属于别的能力点）、「口语交际“我们与环境”」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_Gv8yfFnK", "terms": ["中国共产党开辟革命新道路", "毛泽东思想的历史影响", "毛泽东对新中国有什么贡献", "马克思主义中国化第一次飞跃", "《论十大关系》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_GwNpQbbU", "terms": ["写观察日记", "读书笔记与活动记录", "参加活动后怎么写感受", "读后感、活动心得", "中华传统节日综合性学习"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_GxuurSIV", "terms": ["第二次鸦片战争", "沙俄侵吞北方领土", "俄国占了我们多少土地", "沙俄割地", "《瑷珲条约》和《北京条约》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -2687,7 +2687,7 @@
 {"id": "ca_P2RyUsMz", "terms": ["俄语正字法基础", "俄语移行规则", "俄语一句话开头要大写吗", "俄语书写规范", "орфография"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_OAnW8SRf", "terms": ["九下 金属和金属材料 科学史", "天工开物 炼锌", "古时候的人怎么炼金属", "升炼倭铅"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「曾青得铁则化为铜」（知识错误）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_P2cP43TA", "terms": ["健身健美操安全防护教学", "健美操安全防护", "练健美操怎么防受伤", "健身操运动损伤预防", "健美操热身拉伸与场地检查"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_P37WJTje", "terms": ["物理实验报告写作", "探究实验数据整理与结论", "物理实验报告怎么写", "实验小结"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「用打点计时器测速度实验」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_P37WJTje", "terms": ["物理实验报告写作", "探究实验数据整理与结论", "物理实验报告怎么写", "实验小结"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「用打点计时器测速度实验」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_P2rPeBLT", "terms": ["对顶角、余角和补角", "对顶角相等 余角补角", "对顶角为什么相等", "对顶角定理", "同角的余角相等"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_P3TGYWEv", "terms": ["歌唱教学中的视唱训练", "五线谱视唱", "怎么自己学会唱新歌", "识谱唱歌能力"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「必修《歌唱》模块」（过于空泛）。"}
 {"id": "ca_P6kaYteJ", "terms": ["常见酸碱的性质和用途", "盐酸硫酸用途", "酸和碱在生活中有什么用", "烧碱火碱熟石灰消石灰", "盐酸除铁锈实验"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -2703,7 +2703,7 @@
 {"id": "ca_P9gPDTGW", "terms": ["八上名著导读：《红星照耀中国》", "红色经典名著列举", "《红岩》是什么类型的书", "红色经典", "陈然《我的自白书》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_P9getApj", "terms": ["人称代词的用法", "西语代词种类", "西班牙语代词怎么用", "Los pronombres", "人称代词、物主代词、指示代词"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_PAEzU2Ns", "terms": ["九上概率初步：用频率估计概率", "频率的稳定性", "抛硬币次数多了结果就准吗", "概率的统计定义", "抛硬币试验画频率折线图"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_P97uwy3H", "terms": ["实用性阅读与交流", "信息提取与应用", "读完材料怎么用到题里", "非连续性文本阅读"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「家乡文化生活调查」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_P97uwy3H", "terms": ["实用性阅读与交流", "信息提取与应用", "读完材料怎么用到题里", "非连续性文本阅读"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「家乡文化生活调查」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_P9kkgVRQ", "terms": ["传统文化与特色景观保护对策", "文化遗产保护措施", "老建筑和传统文化怎么保护", "文化景观保护与非遗传承", "世界文化遗产名录"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_PE229aGa", "terms": ["磁生电", "电磁感应条件", "导线在磁场里动一下就有电吗", "电磁感应现象", "探究什么情况下磁能生电"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_PDPD8KkH", "terms": ["实验数据的记录与分析", "实验数据整理", "物理实验数据分析不会怎么办", "作图法整理数据", "探究水沸腾时温度变化"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -2902,7 +2902,7 @@
 {"id": "ca_QmDe7iVU", "terms": ["默读的方法", "孩子读书总出声怎么办", "视读"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「三年级上册第八单元默读要素」（教材出处无法核实）、「课文《手术台就是阵地》」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_QpsUd5Lu", "terms": ["它们是什么做的", "科技产品结构与用途", "剪刀为什么能剪东西", "常用工具的认识", "拆装文具盒看内部结构"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_QrAQLA7K", "terms": ["物理综合应用题解法", "生活现象 物理原理", "孩子学了物理不会用怎么办", "物理综合应用能力"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「牛顿第二定律的应用」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_QqxQnAKJ", "terms": ["活动方案怎么写", "怎么写活动计划", "写活动策划案", "毕业联欢会策划书"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「综合性学习·遨游汉字王国」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_QqxQnAKJ", "terms": ["活动方案怎么写", "怎么写活动计划", "写活动策划案", "毕业联欢会策划书"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「综合性学习·遨游汉字王国」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_QrdqqXxL", "terms": ["综合性学习：搜集整理资料", "围绕问题搜集资料", "孩子不会查资料怎么办", "探究性学习·小课题研究", "《少年正是读书时》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_Qq6v2Ubj", "terms": ["苯酚的弱酸性", "基团间的相互影响", "为什么苯酚显酸性", "原子团相互影响", "苯酚与碳酸酸性比较"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_QriUVbsz", "terms": ["物质的量与摩尔", "阿伏加德罗常数NA", "化学里的mol是什么意思", "摩尔数", "n=m/M与物质的量浓度"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -2986,8 +2986,8 @@
 {"id": "ca_RfRYFanf", "terms": ["走进化学实验室", "易燃易爆腐蚀图标", "化学里的危险标志怎么认", "危化品标志", "腐蚀品标志图案"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_RbNmHgiA", "terms": ["世界文化的多元传统", "区域文化与文明多元", "为什么要学世界各国文化", "文化多样性", "古代西亚、北非文化"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_Rfm3mvVt", "terms": ["物理模型的建构", "模型建构与理想化", "做物理题怎么选模型", "理想模型法", "质点与点电荷模型"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_RZrkpyYB", "terms": ["科学家事迹英语表达", "怎么用英语介绍科学家", "great scientists", "用英语介绍袁隆平"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「冀教版九年级科学家单元」（教材出处无法核实）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_Rg2mNCdA", "terms": ["美术创作构思与表现方法", "孩子画画怎么想出新点子", "造型·表现学习领域", "拼贴泥塑版画多媒材创作"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「创意实践核心素养」（过于空泛）。"}
+{"id": "ca_RZrkpyYB", "terms": ["科学家事迹英语表达", "怎么用英语介绍科学家", "great scientists", "用英语介绍袁隆平"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「冀教版九年级科学家单元」（教材出处无法核实）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
+{"id": "ca_Rg2mNCdA", "terms": ["美术创作构思与表现方法", "孩子画画怎么想出新点子", "造型·表现学习领域", "拼贴泥塑版画多媒材创作"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「创意实践核心素养」（过于空泛）。", "recheck": "codex 复核通过"}
 {"id": "ca_RgZpbi7t", "terms": ["一元二次方程根的判别式", "判别式Δ与实根情况", "怎么判断方程有没有实根", "Δ判别法", "b²−4ac"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_RghzdeUU", "terms": ["度量衡的由来", "秦始皇统一度量衡", "古代的尺子怎么统一的", "度量衡制度", "商鞅方升"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_RgBNxgrq", "terms": ["地形图的判读", "等高线与分层设色", "怎么看懂等高线地图", "等高线图", "山脊与山谷的判断"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -3193,7 +3193,7 @@
 {"id": "ca_THnkCD6Z", "terms": ["朱熹春日古诗背诵", "春日这首诗怎么背", "胜日寻芳泗水滨"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「三年级下册古诗《春日》」（知识或教材出处有误）、「古诗两首中的春日」（教材出处无法核实）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_TIMBScHh", "terms": ["中国画的主要特点", "中国画特点与分类", "中国画是国粹吗", "国画的别称丹青", "《清明上河图》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_TJNF5WeZ", "terms": ["实验数据的记录与处理", "用图像或表格整理实验数据", "实验数据怎么整理画图", "列表法与图像法", "探究水沸腾时的温度变化曲线"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_TJrTsaHW", "terms": ["进行实验与收集证据", "实验操作 数据记录", "做实验时数据怎么记", "实验操作技能"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「用天平测固体和液体的质量」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_TJrTsaHW", "terms": ["进行实验与收集证据", "实验操作 数据记录", "做实验时数据怎么记", "实验操作技能"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「用天平测固体和液体的质量」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_TJT4DH28", "terms": ["位似图形的坐标变化", "顶点坐标同时扩大缩小", "坐标都乘2图形怎么变", "位似变换", "原点为位似中心的坐标比"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_THjLFBCM", "terms": ["文化的民族性与多样性", "尊重文化多样性", "文化多样性有什么用", "文明互鉴", "各美其美，美美与共"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_TLNghLxc", "terms": ["选择性必修2古代的商业贸易", "坊市界限被打破", "唐宋城市怎么变繁华的", "唐宋变革论", "《东京梦华录》里的东京城"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -3243,7 +3243,7 @@
 {"id": "ca_TdNq33Np", "terms": ["能源主题课外资料搜集", "Energiespeicherung德语资料", "怎么用德语找能源资料", "能源储存资料查找", "德国储能技术资料"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_TdvcnyDb", "terms": ["七上写作单元《发挥联想和想象》", "联想与想象写作", "写作文怎么想得更丰富", "激发想象力", "《天上的街市》联想"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_TedXdAbV", "terms": ["有机合成材料", "合金与合成材料", "化学怎么跟材料有关", "有机高分子材料", "灼烧鉴别棉和羊毛"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_TcknU9qY", "terms": ["科学之旅（绪言）", "物理实验与科学探究", "物理为什么要多做实验", "科学探究七要素"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「探究平面镜成像特点」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_TcknU9qY", "terms": ["科学之旅（绪言）", "物理实验与科学探究", "物理为什么要多做实验", "科学探究七要素"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「探究平面镜成像特点」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_TexT639J", "terms": ["默读每分钟五百字", "读书速度慢怎么办", "速读训练", "七上第三单元学习默读"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「七上第二单元默读」（知识或教材出处有误）、「《秋天的怀念》默读」（知识或教材出处有误），补充「七上第三单元学习默读」。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_TfjVvKkp", "terms": ["化石告诉我们什么", "化石证据怎么研讨", "化石资料怎么和同学讨论", "化石研讨"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去与本能力点无关或指向别的知识点的说法。"}
 {"id": "ca_TcZjTUK4", "terms": ["经历类话题写作", "my experience 写作", "英语作文怎么写亲身经历", "记叙文写作", "必修三Unit 2林巧稚传记"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -3447,7 +3447,7 @@
 {"id": "ca_VN5Cebkp", "terms": ["动物适应环境的身体结构", "皮肤四肢翼鳍鳃感知", "小动物用什么感受周围", "动物的感觉与运动器官", "观察鱼的鳃和鳍"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_VLQh5cRZ", "terms": ["历史解释差异与成因分析", "史料辨析与历史解释评析", "为什么史书说法不一样", "历史解释素养", "洋务运动的不同评价"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_VMbAxbBH", "terms": ["中华传统体育单元基本动作", "传统体育动作游戏化练习", "孩子学武术动作怎么练", "民族民间传统体育活动", "跳皮筋踢毽子抖空竹组合"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_VNSEaNew", "terms": ["物联网初步认识", "传感器与物联网", "物联网是做什么的", "智能家居控制灯光"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去含知识错误的说法。"}
+{"id": "ca_VNSEaNew", "terms": ["物联网初步认识", "传感器与物联网", "物联网是做什么的", "智能家居控制灯光"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去含知识错误的说法。", "recheck": "codex 复核通过"}
 {"id": "ca_VPQ5B2eY", "terms": ["化学反应与能量", "键能与反应热", "化学反应为什么会放热", "化学能与热能", "用键能计算焓变"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_VNYaHquz", "terms": ["应对自然灾害", "人民至上生命至上", "抗灾时为什么先救人", "人民生命高于一切", "火神山雷神山医院"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_VNTXLN8M", "terms": ["艺术品味的培养与提升", "艺术品味养成", "怎么提高艺术品味", "审美品味陶冶"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「艺术与生活」（过于空泛）。"}
@@ -3479,7 +3479,7 @@
 {"id": "ca_Vcu3jXKJ", "terms": ["大气受热过程和大气运动", "热力环流形成原理", "海风陆风是怎么形成的", "大气保温作用", "太阳暖大地大地暖大气还大地"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_Vaze92Th", "terms": ["中俄日常习俗异同", "中俄节日与礼仪差异", "俄罗斯人过节和我们有啥不同", "Русские обычаи", "餐桌礼仪与送花禁忌"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_Vdhx3v9w", "terms": ["中国古代政治体制的形成与发展", "从分封制到郡县制的转变", "秦朝前后当官的制度有啥不同", "专制主义中央集权制度", "三公九卿制与郡县制"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_VcvUMa9y", "terms": ["生物体的结构层次", "细胞组织器官系统个体", "生物分成哪几个层次", "结构层次"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去与本能力点无关或指向别的知识点的说法。"}
+{"id": "ca_VcvUMa9y", "terms": ["生物体的结构层次", "细胞组织器官系统个体", "生物分成哪几个层次", "结构层次"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去与本能力点无关或指向别的知识点的说法。", "recheck": "codex 复核通过"}
 {"id": "ca_Ve5hSNEv", "terms": ["平面解析几何解题基本过程", "几何问题转化为代数问题", "解析几何题怎么用方程算", "解析法、坐标法", "建立椭圆抛物线标准方程"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_Ve6Utyqe", "terms": ["体育与健康动作评价", "动作质量评价与打分", "怎样给同学的动作打分", "运动动作技评", "广播操动作打分表"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_Vdp369WA", "terms": ["设计制作过山车", "实物模型制作与改进", "模型做得不像怎么办", "做模型", "做一个指南针"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -3637,7 +3637,7 @@
 {"id": "ca_Wuhr9Zvt", "terms": ["运动动词定向与不定向", "定向和不定向动词", "俄语去的动词为什么有两个", "运动动词", "идти和ходить的用法"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_WejGHnpN", "terms": ["欢欢喜喜庆国庆", "国名全称", "我们国家叫什么名字", "中国"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「国旗是五星红旗」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_WuHrhSeH", "terms": ["光的波动性", "干涉衍射偏振条件", "光的干涉需要什么条件", "波动光学", "用双缝干涉测量光的波长"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_WxXBUqtq", "terms": ["人体生命活动的调节", "反射与反射弧", "为什么手碰到烫的会缩回来", "膝跳反射实验"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「神经-体液-免疫调节网络」（超出年级）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_WxXBUqtq", "terms": ["人体生命活动的调节", "反射与反射弧", "为什么手碰到烫的会缩回来", "膝跳反射实验"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「神经-体液-免疫调节网络」（超出年级）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_Wvf7YJYb", "terms": ["史学入门·古代称谓", "谦称敬称与避讳", "古人为什么有字和号", "称谓礼俗", "伯仲叔季排行称谓"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_WuUYBdEM", "terms": ["系统及其设计单元", "系统分析与方案优化", "技术课怎么做系统分析", "系统分析法", "系统分析的一般步骤"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_WyNFPZbW", "terms": ["放射性元素的衰变", "α衰变β衰变半衰期", "核电站是怎么发电的", "放射性衰变", "质能方程E=mc²"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -3890,7 +3890,7 @@
 {"id": "ca_YzxvgLtu", "terms": ["六年级上册我们是公民", "权利与义务", "小学生有哪些权利和义务", "基本权利与基本义务", "受教育既是权利也是义务"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_Z5tL2sHQ", "terms": ["球类赛事鉴赏与评价", "赛事观摩分析评价", "看球赛怎么看出门道", "观赛分析", "足球越位判罚分析"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_Z75tfWJE", "terms": ["化学式与化合价", "相对分子质量计算", "化学式里元素含量怎么算", "化学式计算", "元素质量分数公式"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_Z614y40F", "terms": ["六年级Recycle复习单元", "语言知识迁移运用", "学过的词句怎么用到新课文里", "综合语言运用能力"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「Where did you go 单元」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_Z614y40F", "terms": ["六年级Recycle复习单元", "语言知识迁移运用", "学过的词句怎么用到新课文里", "综合语言运用能力"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「Where did you go 单元」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_ZBPi78p7", "terms": ["汉西语言运用比较", "中西语用异同对比", "西班牙语和中文说话有什么不同", "跨语言比较能力", "西语求助与道歉表达"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_ZCeLBbya", "terms": ["送东阳马生序背诵", "宋濂赠序全文背诵", "送东阳马生序怎么背", "东阳马生序", "余幼时即嗜学"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_Z9CYzGkw", "terms": ["影视与数字媒体艺术创作", "微电影拍摄与剪辑", "怎么拍一个校园短片", "校园微视频", "分镜头脚本编写"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -3993,7 +3993,7 @@
 {"id": "ca_ZuuXX6aA", "terms": ["我们怎样学地理", "野外考察方案设计", "野外考察方案怎么写？", "地理研学考察", "用指南针辨别方向"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_ZuwTVkVr", "terms": ["八下第17课外交事业的发展", "改革开放后外交大事年表", "改革开放以来中国外交有哪些大事", "全方位外交", "2001年中国加入世界贸易组织"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_ZvAFsWJc", "terms": ["大跃进和人民公社化运动", "八字方针 调整国民经济", "大跃进为什么会犯错", "三面红旗", "高指标、瞎指挥、浮夸风、共产风"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_ZvWyJgbC", "terms": ["化学反应与能量变化", "能源利用与环境保护", "能源化学", "燃料电池与锂离子电池"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「为什么电池能发电」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_ZvWyJgbC", "terms": ["化学反应与能量变化", "能源利用与环境保护", "能源化学", "燃料电池与锂离子电池"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「为什么电池能发电」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_ZvaFUkqY", "terms": ["时评类文本阅读", "评论的立场与观点", "怎么读懂新闻评论", "时评", "《以工匠精神雕琢时代品质》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_ZwceC6wS", "terms": ["能源与可持续发展（人教版九年级物理第22章）", "化石燃料与温室效应", "碳达峰碳中和是啥意思", "双碳目标", "化石燃料燃烧排放二氧化碳"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_ZwRfMtzz", "terms": ["投影向量及其计算", "向量投影公式", "向量投影是什么意思", "向量的正射影"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去更属于相邻能力点的说法。"}
@@ -4159,7 +4159,7 @@
 {"id": "ca_bEb3LYmT", "terms": ["分数的意义和性质单元", "数轴上的点表示分数", "分数怎么画图表示", "分数的图示法", "把单位'1'平均分成若干份"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_bF2EHkmg", "terms": ["水分进入植物体内的途径", "导管运输水和无机盐", "植物靠什么喝水的", "导管输导作用", "芹菜茎泡红墨水实验"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_bHGFZqeN", "terms": ["动物体细胞核移植技术", "去核卵母细胞与重组细胞", "克隆动物是怎么造出来的", "核移植与体细胞克隆", "克隆猴中中和华华的培育"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_bCTbsDhB", "terms": ["英美主流体育运动", "美国人平时都爱做什么运动", "体育文化意识", "课文Living Legends", "必修一Unit 3运动与健身"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「必修二Unit 3运动与健身」（知识或教材出处有误），补充「必修一Unit 3运动与健身」。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_bCTbsDhB", "terms": ["英美主流体育运动", "美国人平时都爱做什么运动", "体育文化意识", "课文Living Legends", "必修一Unit 3运动与健身"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「必修二Unit 3运动与健身」（知识或教材出处有误），补充「必修一Unit 3运动与健身」。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_bHpxRRqr", "terms": ["第十课 绽放生命之花", "生命意义 人生规划", "人活着到底为了什么", "生命教育", "怎样的一生是值得的"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_bHcJErYX", "terms": ["跨媒介阅读与交流", "多媒介信息筛选与整合", "网上资料怎么找靠谱的", "跨媒介阅读", "信息时代的语文生活"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_bHJ4qbwH", "terms": ["探究种子萌发的环境条件", "单一变量与对照实验", "为什么实验里只能改一个条件", "控制变量法", "绿叶在光下制造有机物"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -4432,7 +4432,7 @@
 {"id": "ca_dPQcVatX", "terms": ["古今贯通中外关联", "历史能不能解释现在", "鉴往知来", "人类命运共同体的历史渊源"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「纲要下：世界多极化与经济全球化」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_dQQYWX8F", "terms": ["预防性侵害专题教育课", "校园欺凌的危害", "孩子遇到校园欺凌怎么办", "校园霸凌", "《未成年人保护法》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_dSqmDFG2", "terms": ["环境保护与绿色化学", "大气水体土壤污染", "污染怎么用化学治理", "三废治理", "燃煤脱硫的化学原理"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_dQgAvzw6", "terms": ["磁生电", "电磁感应现象", "发电机是怎么发电的", "手摇发电机实验"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「磁电感应」（知识错误）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_dQgAvzw6", "terms": ["磁生电", "电磁感应现象", "发电机是怎么发电的", "手摇发电机实验"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「磁电感应」（知识错误）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_dNRTSPmi", "terms": ["词语的语体色彩辨析", "语体对比 词语 句式", "说话和写作用词有什么不同", "表达得体（语体）", "语段修改题（口语书面语转换）"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_dU3VbbqB", "terms": ["旅游资源成因分析", "旅游资源价值", "为什么说这个景点有价值", "旅游资源评价", "丹霞地貌成因与价值"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_dTfJCmx7", "terms": ["化石与生物进化", "猛犸象和大象像吗", "古生物对比", "猛犸象与亚洲象对比"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去疑似编造或张冠李戴的课名/单元名。"}
@@ -4455,7 +4455,7 @@
 {"id": "ca_dYRZtaAF", "terms": ["中国革命传统作品研习", "革命文学审美鉴赏", "作者写这篇文章想表达什么", "红色经典阅读", "《记念刘和珍君》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_dfMU3ZAZ", "terms": ["图形化APP开发", "手机上的APP是怎么做的", "APP开发（应用开发）", "App Inventor搭积木"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去更属于相邻能力点的说法。"}
 {"id": "ca_dgnYxQYI", "terms": ["可能性单元", "随机现象", "会不会发生的叫什么", "不确定现象", "抛硬币摸球实验"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_dih6GU38", "terms": ["翁卷《乡村四月》背诵", "孩子背不出乡村四月怎么办", "背乡村四月古诗", "绿遍山原白满川"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「四年级下册《古诗词三首》」（知识或教材出处有误）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_dih6GU38", "terms": ["翁卷《乡村四月》背诵", "孩子背不出乡村四月怎么办", "背乡村四月古诗", "绿遍山原白满川"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「四年级下册《古诗词三首》」（知识或教材出处有误）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_djCWV2Ad", "terms": ["《法律为我们护航》", "依法维权", "孩子被欺负怎么维权", "《未成年人保护法》", "六大保护"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「四大保护」（知识或教材出处有误），补充「六大保护」。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_dmkMSaLU", "terms": ["安全记心上", "交通消防环保法规", "过马路有哪些法律规定", "常用法律常识", "《中华人民共和国消防法》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_dnAe83m7", "terms": ["水上或冰雪类运动单元", "游泳滑雪基本动作技术", "游泳滑雪动作要领怎么练", "水上冰雪项目基本功", "蛙泳蹬腿与滑行技术"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -4488,7 +4488,7 @@
 {"id": "ca_dxmPa8fX", "terms": ["西班牙语综合语用能力", "competencia pragmática", "西语知识怎么用到对话里", "综合语言运用能力", "购物与问路情景对话"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_dyQNHCBB", "terms": ["音乐体裁与表现形式分析", "分析音乐表现要素与体裁", "这首曲子是什么体裁", "音乐鉴赏分析", "拉德茨基进行曲体裁听辨"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_dyA8AaVY", "terms": ["探究电流与电压、电阻的关系", "控制变量法设计实验方案", "实验怎么一次只改一个因素", "变量控制法"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「伏安法测电阻」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_dyVSmcTf", "terms": ["生态系统的能量流动与生态金字塔", "数量金字塔、生物量和能量金字塔", "能量为什么越往上越少", "能量传递效率10%～20%"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「生态塔（能量塔）」（说法生僻易误解）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_dyVSmcTf", "terms": ["生态系统的能量流动与生态金字塔", "数量金字塔、生物量和能量金字塔", "能量为什么越往上越少", "能量传递效率10%～20%"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「生态塔（能量塔）」（说法生僻易误解）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_dydhQ2QD", "terms": ["热机（九年级物理课题）", "热机原理与内能利用", "汽油机是怎么把油变成动力的？", "内燃机、四冲程汽油机", "汽油机四个冲程模型演示"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_dxsT5vCN", "terms": ["必修一水循环", "水循环示意图", "水是怎么循环的", "水分循环", "海陆间循环"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_dyx6mhEu", "terms": ["乙醇与乙酸（必修二第七章）", "官能团 反应类型 对应", "乙烯乙醇乙酸都会发生什么反应", "烃的衍生物的性质", "乙烯使溴水褪色与乙醇催化氧化实验"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -4570,7 +4570,7 @@
 {"id": "ca_eU2k79E4", "terms": ["动词て形的补助用法", "ておく 提前准备", "日语里提前做某件事怎么说", "补助动词おく", "買っておく／決めておく"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_eZHw7cjC", "terms": ["新兴体育项目比赛问题解决", "技战术运用与应变", "比赛中遇到问题怎么办", "技战术运用能力", "定向越野读图选路"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_eYc5Kzn5", "terms": ["晶体三极管的开关作用", "二极管三极管电路分析", "三极管电路是干什么用的", "晶体管电路类型识别", "三极管开关与放大电路"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_eYTM8W6M", "terms": ["人教版八下第十章《浮力》", "浮力影响因素", "阿基米德原理", "浮力公式F浮=ρ液gV排"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「船为什么能浮在水面上」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_eYTM8W6M", "terms": ["人教版八下第十章《浮力》", "浮力影响因素", "阿基米德原理", "浮力公式F浮=ρ液gV排"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「船为什么能浮在水面上」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_eaeRgXdX", "terms": ["电解池的构成和电解原理", "阳极阴极放电顺序", "电解池阴阳极怎么判断", "电解槽", "电解饱和食盐水实验"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_eZsq94gv", "terms": ["《机器人设计与制作》控制器开发", "控制器软硬件开发环节", "机器人是怎么被控制的", "机器人主控板（MCU）", "Arduino主控板搭建与编程"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_eaRAYnXk", "terms": ["圆内接四边形的性质定理", "对角互补 求角", "四边形对角相加180度", "对角互补定理", "∠A+∠C=180°"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -4627,7 +4627,7 @@
 {"id": "ca_f47FtUfK", "terms": ["理想与信念单元教学", "时代背景读懂内涵", "为什么要了解写作背景", "知人论世", "《十六年前的回忆》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_f4gwrVvk", "terms": ["从分数到分式", "分式取值范围", "x取什么数分式才有意义", "分母不能为零", "例：1/(x+2)中x≠-2"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_f6Z8kJrp", "terms": ["课题1 质量守恒定律", "质量守恒定律 微观解释", "为什么反应前后质量不变", "质量不灭定律", "铁钉与硫酸铜溶液反应"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_f4yX4K4z", "terms": ["四时田园杂兴背诵默写", "范成大的四时田园杂兴怎么背", "昼出耘田夜绩麻", "五下《古诗三首》四时田园杂兴"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「四下第一课古诗词三首背诵」（知识或教材出处有误）、「《四时田园杂兴·其二十五》」（知识或教材出处有误），补充「五下《古诗三首》四时田园杂兴」。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_f4yX4K4z", "terms": ["四时田园杂兴背诵默写", "范成大的四时田园杂兴怎么背", "昼出耘田夜绩麻", "五下《古诗三首》四时田园杂兴"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「四下第一课古诗词三首背诵」（知识或教材出处有误）、「《四时田园杂兴·其二十五》」（知识或教材出处有误），补充「五下《古诗三首》四时田园杂兴」。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_f5DBZDCy", "terms": ["中华民族一家亲", "维护祖国统一", "各民族为什么要团结", "民族大团结", "各民族谁也离不开谁"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_f8WjzDd5", "terms": ["第六章 质量与密度", "物体质量的数量级", "一个苹果有多重", "掂量物体的轻重", "质量单位换算表"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_f5T2nfEX", "terms": ["踏上强国之路", "社会主要矛盾转化", "我国现在的主要矛盾是什么", "美好生活需要与不平衡不充分的发展", "中国特色社会主义进入新时代"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -4707,7 +4707,7 @@
 {"id": "ca_fb63Yhad", "terms": ["现代家政技术", "家居空间规划设计", "家里怎么收拾整理", "家居平面布置图"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「家政课」（过于空泛）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_fbGG9Rsr", "terms": ["委婉与礼貌表达专题归纳", "西班牙语委婉语气", "怎么用西语礼貌地说话", "委婉语与客套话", "礼貌请求句式¿Podría…?"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_fcC35IDz", "terms": ["给动物分类", "生物分类", "动物怎么分类", "生物归类", "动物分类卡片"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_fbhZybhB", "terms": ["化学科学与人类文明", "我国化学科技成就", "我国的化学成就有哪些", "人工合成结晶牛胰岛素"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「化学与职业栏目」（说法生僻易误解）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_fbhZybhB", "terms": ["化学科学与人类文明", "我国化学科技成就", "我国的化学成就有哪些", "人工合成结晶牛胰岛素"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「化学与职业栏目」（说法生僻易误解）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_fctHvPkz", "terms": ["实验报告的表达与交流", "用证据讨论并改进实验", "实验做错了怎么改好", "探究实验的反思与评价", "对照实验的误差与改进"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_fYgUSXPU", "terms": ["加速器与探测器", "粒子加速器原理", "加速器怎么发现新粒子", "对撞机"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「α粒子散射实验」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_fdcCAWxT", "terms": ["综合与实践：藏宝图", "藏宝图设计与寻宝", "怎么画藏宝图找到宝藏", "藏宝图寻宝活动", "用方向和距离确定位置"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -4759,7 +4759,7 @@
 {"id": "ca_fxdVfb5z", "terms": ["生活用品的设计原则", "好看又好用的设计", "什么样的东西算美观又实用", "形式与功能结合"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去「别致的小花瓶」（知识错误或编造）。"}
 {"id": "ca_fvtQLUfG", "terms": ["唐宋城市繁荣与商品经济", "坊市界限打破与市场活跃", "唐宋的都城为什么那么繁华", "唐宋变革论", "《东京梦华录》与北宋东京城"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_fximGWgZ", "terms": ["我国的个人收入分配与社会保障", "居民收入影响消费", "收入高了就花钱多吗", "多彩的消费", "恩格尔系数"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_ftTSBa3H", "terms": ["学写文学短评", "文学评论写作", "看完书怎么写评论", "书评"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「《短歌行》《归园田居》」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_ftTSBa3H", "terms": ["学写文学短评", "文学评论写作", "看完书怎么写评论", "书评"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「《短歌行》《归园田居》」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_fxtdTiMi", "terms": ["看图说话训练", "图片场景描述", "看图怎么用西语讲", "看图叙事", "describir fotos"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_fzAzBjHT", "terms": ["地球仪的认识与制作", "地球仪模型制作", "怎么做地球仪模型", "地球仪手工模型", "乒乓球制作地球仪"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_fxq6uyiG", "terms": ["中国书画模块", "书画美化生活空间", "学书画能用来做什么", "翰墨丹青应用", "为校园题写匾额楹联"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -4785,14 +4785,14 @@
 {"id": "ca_g9Mayi7h", "terms": ["基态与激发态 光谱", "电子跃迁 吸收放出能量", "电子跳到高能级为什么会发光", "量子跃迁", "氢原子线状光谱"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_gAPtyVLw", "terms": ["内能的利用 热机的效率", "能量利用率 热机效率 100%", "为什么能源利用率不能百分之百", "热机效率", "热机效率公式η=W有用/Q放"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_gBE67izk", "terms": ["地球公转与月球绕地运动", "三球仪演示", "三球仪怎么转", "日地月运行仪", "三球仪操作实验"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_gAAiHzKL", "terms": ["章节书阅读与复述", "读故事书抓大意", "孩子能看懂带图英文书吗", "英语阅读复述"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「Story Time板块」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_gAAiHzKL", "terms": ["章节书阅读与复述", "读故事书抓大意", "孩子能看懂带图英文书吗", "英语阅读复述"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「Story Time板块」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_gB8ySwKi", "terms": ["法语字母表认读", "法语字母读音", "法语字母怎么念", "法语字母表alphabet", "字母A至Z读音"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_fxVtNjCu", "terms": ["依法维权", "食品安全维权", "买到假货怎么赔", "3·15维权", "生产日期与保质期"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_gBLQtYiA", "terms": ["机械能及其转化", "能量守恒", "能量为什么会转化", "能的转化和守恒定律", "滚摆实验"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_gCmxq6MC", "terms": ["网页设计与制作", "HTML网页编辑", "怎么自己做一个网页", "网站建设", "HTML标签"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_gBnJG9b6", "terms": ["集合的概念与表示", "空集∅与全集U", "全集到底是什么", "空集合与论域", "空集是任何集合的子集"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_gCkQkSwy", "terms": ["中华民族的抗日战争", "侵华日军暴行", "日本在抗战中犯了哪些罪", "抗战时期日本暴行", "南京大屠杀与七三一部队"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_gCpP9CZ3", "terms": ["科学论证与质疑创新", "用证据支持结论", "怎样让物理答案有理有据", "论证与质疑能力"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「验证动量守恒定律」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_gCpP9CZ3", "terms": ["科学论证与质疑创新", "用证据支持结论", "怎样让物理答案有理有据", "论证与质疑能力"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「验证动量守恒定律」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_gDPxfgxk", "terms": ["成对数据的统计分析", "散点图与相关系数", "两个变量是不是有关系", "相关分析", "样本相关系数r的计算"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_gDeAVWwr", "terms": ["欧洲西部的旅游业", "旅游业发展的有利条件", "为啥这里适合发展旅游", "旅游资源评价", "东南亚的旅游业"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_gCyvaWwi", "terms": ["选修模块访谈听力教学", "陌生话题访谈听力", "西语访谈听不懂怎么办", "entrevista听力题", "文化话题访谈录音"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -4954,7 +4954,7 @@
 {"id": "ca_hQMu9jp3", "terms": ["口语交际《请你帮个忙》", "提问、想办法、说理由", "孩子遇到问题该怎么问", "提问与说理"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「《图书借阅公约》讨论发言」（与本能力点关联不大或属于别的能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_hSlcj1E6", "terms": ["情绪认识与表达", "说出情绪和原因", "孩子说不清为什么生气", "情绪管理", "情绪词语积累与运用"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_hSdpDTNS", "terms": ["消化和吸收探究实验", "对照实验探究人体生理", "怎么做人体健康小实验", "生理卫生实验设计", "馒头在口腔中的变化"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_hStRdXqF", "terms": ["酸雨的形成与防治", "污染防治法规", "环保政策化学考不考", "绿色化学"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「中和法处理酸性废水」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_hStRdXqF", "terms": ["酸雨的形成与防治", "污染防治法规", "环保政策化学考不考", "绿色化学"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「中和法处理酸性废水」（更贴近其他能力点）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_hT4FqavQ", "terms": ["水的三态变化", "云雨雾露的形成", "为什么天会下雨", "物态变化", "水循环示意图"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_hUK9WqjT", "terms": ["离子反应与氧化还原反应", "离子方程式书写", "离子方程式怎么写", "氧化还原方程式配平", "盐酸与碳酸钠反应的离子方程式"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_hTTinYwz", "terms": ["我们的校园", "校园场所与用途", "学校里都有哪些地方？", "熟悉校园环境", "认识操场图书馆医务室的用途"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -5052,7 +5052,7 @@
 {"id": "ca_i9aywprS", "terms": ["表内乘法（一）", "乘法口诀表", "怎样口算乘除法又快又对", "九九乘法表", "用乘法口诀求商"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_iAgtE9rV", "terms": ["德语语法对比与迁移教学", "德语多语迁移与创新解题", "怎么用德语讲清事情还给出办法", "德语任务型问题解决", "Lösungen finden"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_iAuEGqaE", "terms": ["温度—时间图像分析", "图像法处理实验数据", "怎么看图像题，线说明什么", "小灯泡伏安特性曲线"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「图象法、曲线图（旧称）」（知识错误）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_iAaPtPBU", "terms": ["天然物和人造物的区别", "哪些东西是人做出来的", "人工制品", "铅笔、书包、课桌是谁做的"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去疑似编造或张冠李戴的课名/单元名。"}
+{"id": "ca_iAaPtPBU", "terms": ["天然物和人造物的区别", "哪些东西是人做出来的", "人工制品", "铅笔、书包、课桌是谁做的"], "status": "AI 共创版·已按审定修订", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "reviewNote": "删去疑似编造或张冠李戴的课名/单元名。", "recheck": "codex 复核通过"}
 {"id": "ca_iBSNEX8v", "terms": ["事理说明文写作", "逻辑顺序与说明方法", "孩子讲不清道理怎么办", "科学小品文", "《中国建筑的特征》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_i7hpNJ8Y", "terms": ["跨文化专题研讨", "古今中外文化观念比较", "读课文时怎么比较中西文化差异", "跨文化比较阅读", "《哈姆莱特》与《窦娥冤》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_iCGCRJTL", "terms": ["口语交际《我们做朋友》", "校园见闻分享", "孩子在学校不敢说话怎么办", "口语交际能力", "《上学歌》"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -5119,7 +5119,7 @@
 {"id": "ca_iipEcSLU", "terms": ["基因在亲子代间的传递", "基因和DNA的包含关系", "基因是不是在染色体上", "脱氧核糖核酸", "基因在染色体上的位置图"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_ijBLggBF", "terms": ["图形的相似 成比例线段", "线段成比例判定", "怎么判断四条线段成比例", "比例的基本性质", "内项之积等于外项之积"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_ikcXt3Cz", "terms": ["观察草履虫的结构", "单细胞与多细胞的区分", "有的生物只有一个细胞吗", "单细胞动物、单细胞植物", "草履虫、变形虫、眼虫"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
-{"id": "ca_ij7BRsyT", "terms": ["《江畔独步寻花》古诗诵读", "江畔独步寻花能背全吗", "黄四娘家花满蹊", "七言绝句《江畔独步寻花》"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「古诗整首背准确无错漏」（与原话几乎重复）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
+{"id": "ca_ij7BRsyT", "terms": ["《江畔独步寻花》古诗诵读", "江畔独步寻花能背全吗", "黄四娘家花满蹊", "七言绝句《江畔独步寻花》"], "status": "AI 共创版·已按审定修订", "reviewNote": "删去「古诗整首背准确无错漏」（与原话几乎重复）。", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude", "recheck": "codex 复核通过"}
 {"id": "ca_ihMZe3Sn", "terms": ["四下《同伴与交往》单元", "听清楚、说明白", "怎么帮孩子好好听别人说话", "沟通表达能力", "《当冲突发生》一课"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_ik4btupj", "terms": ["随机变量及其分布", "分布列与离散型随机变量", "什么是分布列", "分布律", "分布列的两个性质"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
 {"id": "ca_ihBbyX6X", "terms": ["口语表达微技能：叙事与评价", "英语口语讲经历说观点", "怎么用英语把一件事讲清楚", "口语叙事与评述", "必修三Unit1节日经历口头介绍"], "status": "AI 共创版·已交叉审定", "draftedBy": "mimo-v2.6-pro", "reviewedBy": "claude"}
@@ -5209,3 +5209,603 @@
 {"id": "ca_yzQUSDWj", "terms": ["用字母呈现运算定律", "运算律字母表达式", "乘法分配律用字母怎么写", "运算定律的字母形式", "a×b等于b×a"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-gpt-6", "reviewedBy": "claude"}
 {"id": "ca_z5thZXiz", "terms": ["圆柱的体积和表面积", "圆柱底面积和高", "知道圆柱底面和高能算什么", "圆柱体积公式", "圆柱侧面积加两个底面积"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-gpt-6", "reviewedBy": "claude"}
 {"id": "ca_zuvjgu93", "terms": ["扇形统计图", "调查结果按占比制图", "怎么把全班爱好调查画成一个圆", "调查数据做成饼图", "把人数换成百分比画扇形"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-gpt-6", "reviewedBy": "claude"}
+{"id": "ca_l3Knq2wo", "terms": ["除法与乘法的关系", "乘除法逆运算", "除法和乘法有什么关系", "乘法和除法互逆", "用乘法口诀想除法"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_tUKZPC5e", "terms": ["用符号比较数的大小", "大于小于等于号填空", "两个数中间填什么符号", "数的大小关系符号", "3和2之间填什么符号"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_z9uWrDmV", "terms": ["生活中的数学问题", "生活情境数量关系", "买东西一共要花多少钱", "用运算解决生活问题", "苹果送人后还剩几个"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_qgb8gyYh", "terms": ["数学跨学科主题活动", "数学与其他学科主题活动", "数学和科学能一起做活动吗", "多学科知识参与主题活动"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "删去「主题活动中计算物体体积」：纯数学计算，不体现跨学科主题活动。", "reviewedBy": "claude"}
+{"id": "ca_jAMXcyrq", "terms": ["合作制订称重方案", "称重实践中的合作与反思", "和同学商量怎么称重", "称量方案执行与调整", "曹冲称象称重方案"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "「两次称重读数不同」指向测量误差，与合作制订称重方案关系弱，换成课标中的曹冲称象。", "reviewedBy": "claude"}
+{"id": "ca_mRRj9PUT", "terms": ["计量单位人为规定举例", "米和千克是人为规定的吗", "哪些计量单位是人定的", "举两个约定计量单位的例子"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "删去「长度和质量为什么各有单位」：讲的是不同量需要不同单位，不是单位人为规定。", "reviewedBy": "claude"}
+{"id": "ca_mcsy9V8v", "terms": ["数据分析与信息表达", "统计图中的信息交流", "从班级身高数据能看出什么", "用数据描述和交流", "描述统计图的主要信息"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mvpNKgHp", "terms": ["正反比例关系的判断", "判断两个量是否成比例", "这两个量是正比例还是反比例", "辨别正比例和反比例", "单价固定时总价与数量的关系"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_qN8BFAbQ", "terms": ["计量单位的规定", "计量单位人为约定", "计量单位是谁定的", "为什么大家要用一样的单位", "单位是人规定的吗"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_skPgpj3L", "terms": ["选择单位估算实际问题", "生活估算单位选择", "估计苹果多重用什么单位", "选合适单位解决估算问题", "估算几件商品的总价"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_tcMgvYM9", "terms": ["平均数与最大最小数的关系", "平均数的取值范围", "平均数会比最大数还大吗", "平均数与数据范围", "平均数会比最小数还小吗"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_trhRE2Vb", "terms": ["探索两个量的变化规律", "变量之间的变化趋势", "表格里一列数总是另一列的五倍", "表格中的数量变化规律", "探索y=5x的规律"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_tznPAsEp", "terms": ["长度和面积的单位选择与估测", "物体长度面积估测", "估计桌子面积用什么单位", "选择单位估计长和面积", "估测课桌面积"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ukzubxSe", "terms": ["平均数的实际应用", "用平均数表示一般水平", "怎样用平均数表示一般水平", "生活情境中应用平均数", "三个数的平均数代表什么"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_vPWdAUPC", "terms": ["长方形周长和面积的计算", "长方形周长面积", "长方形一圈多长有多大", "计算长方形的周长和面积", "计算长方形课桌面周长"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xGT7Yi0b", "terms": ["最初的度量方法", "早期度量与日常用品", "以前的人用什么东西度量", "没有尺子时怎样量长度", "用绳子或木棍当尺"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_yHpF8d4D", "terms": ["选择合适的长度单位", "生活中的长度单位选择", "量铅笔用厘米还是米", "根据实际情况选择长度单位", "教室门高用什么单位"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ycm6izW8", "terms": ["四则混合运算解决问题", "实际问题中的混合运算", "两种商品各买几件怎么列式", "用混合运算解决实际问题", "根据题意列混合算式"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ydqijQaz", "terms": ["判断平均数与数据范围", "平均数是否在最大最小数之间", "这个平均数在数据范围内吗", "平均数范围判断", "判断平均数是否超过最大数"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_yyMBrshz", "terms": ["加减法和乘除法的关系", "四则运算之间的关系", "减法和加法有什么关系", "加减互逆与乘除互逆", "用乘法验证除法"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ztNAvSFg", "terms": ["认识常用面积单位", "平方厘米平方分米平方米", "面积单位有多大", "面积单位的具体表示", "边长一米的正方形面积单位"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jQVMHu9D", "terms": ["随机现象的可能性", "比较随机事件可能性", "哪些事情发生的机会更大", "随机事件可能性举例", "掷骰子出偶数和出六点哪个更容易"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_rRMwLLnU", "terms": ["根据数据判断可能性", "从频数判断事件机会大小", "看记录能知道发生机会吗", "利用统计数据判断可能性", "抛硬币记录与正面朝上"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_uHD2N9is", "terms": ["数与代数的基础作用", "数与代数支撑几何", "代数对学几何有什么用", "数与其他数学知识的联系", "用代数式表示图形周长"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xGmxAb8a", "terms": ["选择合适的估算方法", "实际问题中的估算", "这道题大约得多少", "结合情境选择估算策略", "298乘3估算"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_zDWZ5UXm", "terms": ["同一数轴上比较两个数", "两个数比较大小", "这两个数哪个大", "比较分数或小数的大小", "二分之一和零点五比较"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_zGiyvwHS", "terms": ["简单随机现象可能性大小", "判断事件发生的可能性", "摸到哪种颜色的球机会大", "比较随机事件的可能性", "掷骰子偶数与1点的机会"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ztnJbaUv", "terms": ["设计一周营养午餐食谱", "午餐食谱营养搭配", "一周午饭怎么搭配有营养", "按营养要求编排午餐", "根据热量和脂肪选午餐"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_sffNyTz9", "terms": ["制订节水方案", "节水工具或方法设计", "怎么设计节水小装置", "节约用水方案与创意", "洗衣水冲厕所节水"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jAkqmr2V", "terms": ["两直线平行于同一条直线", "两条线都平行于第三条线", "用第三条直线推断两线平行"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "删去「平行线的性质推理」（平行线性质指同位角等角关系，张冠李戴）和「练习本横线互相平行」（只是平行实例，无推理）。", "reviewedBy": "claude"}
+{"id": "ca_jPN3bymp", "terms": ["角的度分秒换算与计算", "角度单位和角的和差", "角度的分秒相加怎么算", "角的单位换算及加减", "36.25度换成度和分"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jZMpnDyA", "terms": ["平行线性质求角度", "内错角与同旁内角求角", "两条平行线中角度怎么算", "利用平行线求角", "已知内错角求另一角"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kijkwpad", "terms": ["过直线外一点画平行线", "三角板直尺作平行线", "用三角板怎么画平行线", "过线外点作已知直线平行线"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "删去「用直尺和三角板画平行线」：与第二、三个说法及能力点原话几乎重复。", "reviewedBy": "claude"}
+{"id": "ca_kmat9amh", "terms": ["点到直线的距离", "度量点到直线的距离", "点离直线有多远怎么量", "点到直线的垂线段长度", "跳远落地点到起跳线距离"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mVRZfvzX", "terms": ["数轴上的相反数和绝对值", "相反数绝对值的几何意义", "数轴怎么看相反数和绝对值", "用数轴理解相反数与绝对值", "数轴上3和负3的位置"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_p5chiLUg", "terms": ["单项式与多项式", "单项式系数次数与多项式项数次数", "多项式的项和次数怎么看", "整式的系数次数和项", "负3x²y的系数和次数"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_r7GHBmDU", "terms": ["字母表示数量的实际含义", "代数式的实际意义", "式子里的字母代表什么", "现实情境中的代数式", "每支笔a元买5支"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_rUHHcPBd", "terms": ["有理数与无理数的判断", "实数分类辨认", "怎么分辨有理数和无理数", "区分有理数与无理数", "π和3.14分别属于哪类数"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_raBjBCpp", "terms": ["解一元一次不等式", "数字系数不等式求解", "一元一次不等式怎么解", "求一元一次不等式的解集", "2x减1小于5"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_s72AkZFZ", "terms": ["列频数分布表", "数据分组与频数统计", "怎样把数据分组填表", "编制频数分布表", "按身高分组统计人数"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_txZ6qq3t", "terms": ["有理数混合运算", "有理数加减乘除乘方", "负数的乘方怎么算", "三步有理数运算", "含乘方的有理数运算"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_uNugsUZH", "terms": ["数轴确定不等式组解集", "一元一次不等式组数轴", "两个不等式怎么用数轴找解", "数轴找不等式组公共解", "不等式组无解的数轴表示"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_vZPLgWiF", "terms": ["线段长短的比较", "两条线段长度比较", "怎么看哪条线段长", "比较线段的长度", "用圆规比较线段长短"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_vwDgRKEN", "terms": ["随机现象的变化趋势", "表格折线图看变化趋势", "怎样从图表看变化趋势", "随机现象趋势描述", "看掷硬币的频率折线图"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wShrL7c5", "terms": ["合并同类项做整式加减", "简单整式加减运算", "整式相减怎么算", "整式加减化简", "含括号的整式加减"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_k7zcMgS8", "terms": ["数学跨学科实践", "数学与其他学科综合实践", "数学能和音乐一起研究吗", "数学与物理跨学科活动", "琴弦长度与音高的关系"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kyxR3a8k", "terms": ["实数大小比较", "实数的大小排序", "根号二和圆周率谁大", "比较几个实数的大小", "√2、π、3.14排序"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_m49djdHc", "terms": ["矩形的对角线判定定理", "对角线相等的平行四边形", "平行四边形对角线等长就是矩形吗", "矩形判定定理的证明", "用平行四边形对角线证明矩形"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mIx7SWqv", "terms": ["用反例判断命题错误", "命题真假与反例", "怎么说明一个命题是错的", "举反例否定命题", "解释反例为何否定命题"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mPeNYzFW", "terms": ["计算器与近似计算", "计算器求近似值", "计算器算完怎么保留小数", "用计算器取近似数", "计算√2的近似值"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mVsTNkkK", "terms": ["等式的基本性质与变形", "等式两边的运算", "等式两边能同时除以一个数吗", "利用等式性质变形", "方程两边同时减去同一个数"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mfkqXvbL", "terms": ["直径所对的圆周角", "识别直径所对圆周角", "圆里哪个角对着直径", "找出直径对应的圆周角", "找出三顶点在圆上且对着直径的角"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_n6hq6DFs", "terms": ["事件发生的可能性大小", "随机事件可能性举例比较", "哪些事发生的可能性不一样", "比较两个事件发生的可能性", "硬币正面与骰子出现6点"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_nCRdhiKP", "terms": ["反比例函数图象画法", "反比例函数图象与象限", "k正负不同时图象画在哪", "按k的符号画反比例函数", "y=k/x图象所在象限"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_nQutTKqH", "terms": ["数轴上表示实数", "实数在数轴上的位置", "圆周率在数轴的哪里", "用数轴上的点表示实数", "数轴上标出π的大致位置"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_niUiNXNC", "terms": ["代数式求值的方法选择", "代数式代入求值", "代数式能先化简再算吗", "选择合适方法求代数式的值", "整体代入求代数式的值"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_o3F0sWDT", "terms": ["反比例函数图象的整体特征", "k的符号与反比例函数图象", "反比例函数的图象长什么样", "反比例函数图象特征描述", "k正负时反比例函数图象"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_pgXiycdV", "terms": ["直角圆周角所对的弦", "90°圆周角与直径", "圆周角是直角时对着什么弦", "圆周角为直角的弦"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "删去「直角圆周角所对弦的性质」：与第一个说法重复。", "reviewedBy": "claude"}
+{"id": "ca_qikVHL75", "terms": ["一次函数图象的变化趋势", "一次函数k的符号与升降", "一次函数图象什么时候上升", "一次函数图象的升降性", "根据k的正负判断图象倾斜"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_r2jfswmu", "terms": ["加权平均数的计算", "一组数据的加权平均数", "加权平均数怎么算", "按各项所占比例求平均", "平时分和考试分按比例合成"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_r5pwkeWJ", "terms": ["简单随机事件的特点", "有限个等可能结果", "公平骰子的六个点一样容易出现吗", "有限等可能试验的所有结果", "列举公平骰子的基本结果"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_tVZua9Bk", "terms": ["频数直方图的数据分析", "直方图中的分布趋势", "频数直方图能看出什么", "用频数直方图解释数据", "频数最高的组说明什么"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_taC1JpOJ", "terms": ["离差平方和与方差的计算", "数据离差平方和及方差", "一组数的离差平方和和方差怎么算", "各数减平均数后的平方和", "三次成绩的离差平方和"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_tuxZRKFG", "terms": ["简单数据的方差计算", "一组数据的方差", "这几个数的方差怎么算", "求一组数的方差", "三个数的方差动手算"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_uKxKjXHr", "terms": ["立方根的根号表示", "立方根的符号", "一个数的立方根用根号怎么写", "用根号写立方根", "负数的立方根用根号表示"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_vxr36jj8", "terms": ["分式的约分通分与化简", "分式基本性质的运用", "分式怎么约分和通分", "利用分式性质化简", "分母不同的分式通分"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_vz9wYSMe", "terms": ["数学模型的检验与解答", "模型结论与问题背景", "模型算出的结果符合实际吗", "结合实际反思模型", "比较不同假设下的模型结果"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wFuXYUtX", "terms": ["列表法与树状图求可能结果", "随机事件的所有可能结果", "摸球的可能情况怎么列全", "用树状图列举随机结果", "列表列全两枚骰子的点数组合"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wpQJXaLk", "terms": ["根据实际问题列方程或不等式", "买笔的问题怎么列方程", "把实际问题转化为方程或不等式", "根据价格条件列不等式"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "删去「现实问题中的数量关系」：过于空泛，会命中大量能力点。", "reviewedBy": "claude"}
+{"id": "ca_xaJFEOfI", "terms": ["直径所对圆周角的性质", "直径与圆周角的关系", "直径对着的圆周角有多大", "半圆所对圆周角的性质", "半圆弧所对的圆周角是多少度"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xdeD3grN", "terms": ["用计算器求平方根和立方根", "计算器开平方与开立方", "计算器怎么算平方根和立方根", "用计算器计算两种方根", "用计算器求根号二的近似值"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_yNQm93sv", "terms": ["用坐标表示图形顶点", "平面直角坐标系中的顶点位置", "三角形顶点怎么用坐标表示", "几何图形顶点的坐标表示", "写出三角形三个顶点的坐标"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_yU983c3b", "terms": ["坐标系与几何代数的联系", "平面直角坐标系的作用", "坐标系怎么把图形和数联系起来", "坐标系沟通几何与代数"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "删去「用数对表示平面上的点」：数对属小学确定位置，非坐标系沟通几何与代数。", "reviewedBy": "claude"}
+{"id": "ca_ygUHy3xh", "terms": ["实际问题中方程解的检验", "方程解的实际合理性", "算出的方程解符合实际吗", "结合问题情境判断方程解", "解释实际问题中舍去的解"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jYZtxx3d", "terms": ["直角三角形斜边中线求长", "斜边中线性质的应用", "知道斜边怎么求斜边中线", "利用斜边中线性质求线段长", "直角三角形斜边中线长度"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jfj2sXyJ", "terms": ["用计算器处理复杂数据", "计算器的数据统计功能", "数据太多怎么用计算器处理", "借助计算器进行数据处理", "用计算器求多个数据的平均数和方差"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jv9PGBvU", "terms": ["平行线间距离的度量", "两条平行线的距离", "两条平行线之间有多远", "测量平行线间的距离", "量平行线间的垂线段"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kNHcD7yL", "terms": ["轴对称的垂直平分性质", "对称轴与对应点连线", "对称轴和对应点连线有什么关系", "对称轴为什么平分对应点的连线", "利用对称轴确定对应点"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_krsaZWZT", "terms": ["二元一次方程与一次函数的关系", "方程的解与函数图象上的点", "方程的解和直线上的点有啥关系", "方程解与对应直线上点的一一对应", "从直线上的点看方程的解"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mbMXuixV", "terms": ["角边角判定三角形全等", "三角形全等的ASA判定", "两个角和夹边能判定全等吗", "两角及夹边判定全等", "用两个角和它们的夹边证明全等"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mgb6VHqy", "terms": ["直角三角形尺规作图", "已知直角边和斜边作图", "知道斜边和直角边怎么画", "斜边直角边作直角三角形", "根据斜边和一条直角边画图"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_pMc8YKTx", "terms": ["直角三角形全等的HL定理", "斜边直角边判定全等", "直角三角形怎样判全等", "斜边和直角边相等判全等", "用HL证明直角三角形全等"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_pquByJcu", "terms": ["正比例函数的图象和性质", "正比例函数图象变化规律", "正比例函数的图象长什么样", "正比例函数增减性", "y＝3x的图象和变化"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_qKWaqvA5", "terms": ["平方差与完全平方公式应用", "乘法公式计算与推理", "平方差公式能用来证明什么", "运用乘法公式简算和证明", "连续奇数平方差的整除性"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_qMnj3NDW", "terms": ["三角形中位线定理的应用", "中位线求长和证明平行", "三角形中位线能求边长吗", "三角形中位线性质应用", "用中位线求池塘两端距离"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_rqHabCnW", "terms": ["三角形的重心", "三角形中线交点", "三角形的重心在哪里", "找三角形重心", "三角形纸板的重心位置"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_s4W6iFXt", "terms": ["三角形内角和与外角求角", "三角形内外角计算", "知道两个内角怎么求外角", "利用三角形角的性质求角", "多个三角形中的外角求角"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_sQYJnynw", "terms": ["二次根式和最简二次根式", "判断是否为最简二次根式", "根号下有分数是最简的吗", "二次根式的识别与判断", "√12是不是最简二次根式"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_tNYXf7Wu", "terms": ["多边形外角和的应用", "多边形外角和求角", "正多边形每个外角怎么求", "利用外角和解决问题", "正十二边形的外角"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_uG8a7PvR", "terms": ["三角形全等的边边边判定", "SSS判定三角形全等", "三条边相等能证明全等吗", "三边对应相等判全等", "尺规作等角的全等依据"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_urzapefU", "terms": ["平行四边形的性质应用", "平行四边形求边长和角度", "平行四边形对角线能求长吗", "利用平行四边形性质计算", "平行四边形对角线求线段"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_vdnB5LiN", "terms": ["二次根式的混合运算", "二次根式四则混合运算", "根号的加减乘除怎么算", "简单二次根式综合运算", "含根号数字的乘法与减法"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wisd2sQB", "terms": ["同底数幂与积的乘方运算", "同底数幂乘除与乘方", "同底数的幂相除怎么算", "幂的乘方和积的乘方", "字母幂的乘除和乘方"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wn9NTXNR", "terms": ["确定一次函数表达式", "根据条件求一次函数解析式", "知道两个点怎么求一次函数", "求一次函数关系式", "根据起步费和里程写函数"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wsur2n7Y", "terms": ["全等三角形的对应边和角", "识别全等三角形对应元素", "全等三角形的对应角怎么找", "全等三角形对应关系", "旋转后全等三角形的对应顶点"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_x6MgBB6Y", "terms": ["尺规作线段垂直平分线", "线段垂直平分线作图", "用圆规怎么画线段的中垂线", "尺规作线段中垂线", "用垂直平分线作图找中点"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xY5z6FVZ", "terms": ["菱形的性质及应用", "菱形边和对角线求长", "知道菱形对角线怎么求边长", "利用菱形性质解决问题", "菱形边长与对角线计算"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_y2Xfs2pH", "terms": ["用一次函数模拟费用变化", "一次函数解决费用问题", "用一次函数怎么比较套餐", "一次函数应用题", "通话费用方案比较"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_yFJ9YzVD", "terms": ["提公因式法分解因式", "公因式与因式分解", "怎么提公因式分解因式", "用提取公因式法分解多项式", "公因式互为相反数的分解"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_yyawg5Ka", "terms": ["样本平均数和方差估计总体", "用样本统计量估计总体", "抽样能看出机器稳不稳定吗", "以样本均值和方差估计总体", "用抽样苹果估计整批的平均质量"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jS8sCVRV", "terms": ["有感情地朗读课文", "朗读语气语调和节奏", "读书怎么读出心情", "通过朗读表达感受", "儿歌朗读的停顿"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kK9QdSws", "terms": ["借助偏旁猜字音字义", "生字偏旁推测与表达", "不认识的字怎么猜", "说说猜字的依据", "从蜻蜓的偏旁猜意思"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kUSmRj58", "terms": ["读短文发现生活的奇妙", "日常事物的奇妙与想法", "冰箱有什么神奇的地方", "读有趣短文谈发现", "读短文说说种子传播的奇妙"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_npnfQi7n", "terms": ["汉语拼音音节拼读", "准确拼读音节", "拼音怎么拼出来", "声母韵母连起来读", "看拼音卡片读音节"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_pjPNfcyr", "terms": ["跨学科观察探究与展示", "观察提问呈现学习所得", "怎么把观察到的问题画出来", "探究活动中的发现交流", "用画图展示观察结果"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_rsmZavjn", "terms": ["讲革命英雄的童年故事", "英雄童年故事与敬仰", "讲讲英雄小时候的事", "爱国志士童年故事分享", "向少年周恩来学什么"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_tbvTPqDe", "terms": ["认识传统节日和风俗", "传统节日名称与习俗", "过端午节有哪些习俗", "说说身边的节日风俗", "春节贴春联"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_vGTCmgyD", "terms": ["简单汉字笔顺与结构", "简单字书写及结构特点", "这个字先写哪一笔", "按笔顺写字说结构", "林字和花字的结构"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xiYBH5JZ", "terms": ["讨论交流中的倾听与表达", "倾听礼貌回应清楚表达", "同学说完我该怎么接话", "小组讨论礼貌交流", "用我想补充回应同学"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_yrruSwCw", "terms": ["儿歌集朗诵", "儿歌韵味和童趣", "儿歌里的好玩怎么读出来", "有节奏地读儿歌", "怎样把押韵的儿歌读顺"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_zmzjJCMH", "terms": ["普通话朗读课文", "课文朗读发音", "读课文怎样说好普通话", "用普通话读准课文", "朗读时读清前后鼻音"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jmgiM5RZ", "terms": ["《赠汪伦》背诵", "李白赠汪伦", "桃花潭送别那首诗怎么背", "听到踏歌声的送别诗", "赠汪伦四句按顺序背"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kBTZapT5", "terms": ["《春晓》背诵", "孟浩然春晓", "写春天鸟叫的古诗怎么背", "春晓四句接背", "从春眠那句背到落花"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kRPh3WWN", "terms": ["秋夜将晓出篱门迎凉有感背诵", "陆游秋夜将晓出篱门迎凉有感", "三万里河那首诗怎么背", "陆游写黄河和华山的绝句", "背出遗民泪尽前后句"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_n27yfMeg", "terms": ["《饮湖上初晴后雨》背诵", "苏轼饮湖上初晴后雨", "把西湖比作西子的诗怎么背", "西湖晴天雨天那首诗", "背全饮湖上初晴后雨四句"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_nFL97czj", "terms": ["《惠崇春江晚景》背诵", "苏轼惠崇春江晚景", "写鸭子先知道春天的诗怎么背", "苏轼写竹桃鸭的题画诗", "惠崇春江晚景四句接背"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_qbVs4xQw", "terms": ["《泊船瓜洲》背诵", "王安石泊船瓜洲", "写春风吹绿江岸的诗怎么背", "京口瓜洲的思乡诗", "泊船瓜洲结尾怎样背"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_r2SrgTTt", "terms": ["《小池》背诵", "杨万里小池", "写蜻蜓停在小荷上的诗怎么背", "泉眼和小荷那首古诗", "小池四句接背"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_rxn3fpnH", "terms": ["《题西林壁》背诵", "苏轼题西林壁", "写庐山正面侧面那首诗怎么背", "题西林壁四句接背", "背出写庐山真面目的两句"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_tC4V96pn", "terms": ["《墨梅》背诵", "王冕墨梅", "写洗砚池旁梅花的诗怎么背", "写梅花清气的古诗", "墨梅四句接背"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_u9THriNM", "terms": ["《忆江南》背诵", "白居易忆江南", "写江花和春水的词怎么背", "江南好词句接背", "背出忆江南写江南春色的句子"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_uWHkrTWD", "terms": ["《望洞庭》背诵", "刘禹锡望洞庭", "写洞庭湖和月亮的诗怎么背", "洞庭湖白银盘青螺的诗", "望洞庭四句接背"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_x5v2JREx", "terms": ["《回乡偶书》背诵", "贺知章回乡偶书", "老人回乡孩子不认识的诗怎么背", "少小离家那首古诗", "回乡偶书后两句接背"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xZ5xiFhC", "terms": ["《三衢道中》背诵", "曾几三衢道中", "写黄梅天山路的诗怎么背", "三衢山路黄鹂的古诗", "三衢道中四句接背"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_yT5A6MiW", "terms": ["《观书有感》背诵", "朱熹观书有感", "写池塘里有活水的诗怎么背", "半亩方塘那首诗", "观书有感其一四句接背"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_yYX8TwpK", "terms": ["《山行》背诵", "杜牧山行", "写秋天山上枫叶的诗怎么背", "山行寒山石径接背", "背出山行写霜叶的一句"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ybLmMKcp", "terms": ["《早发白帝城》背诵", "李白早发白帝城", "写轻舟已过万重山的诗怎么背", "白帝城千里行舟的诗", "早发白帝城按行船顺序背"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "原句「轻舟过江陵」与诗意不符（轻舟过的是万重山），改为原诗句。", "reviewedBy": "claude"}
+{"id": "ca_jiACpuDW", "terms": ["图文结合材料阅读", "图文关联与主要内容", "这张图和文字有什么关系", "看图读文说大意", "科普小报图文互补"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jmp85G7q", "terms": ["中华智慧故事阅读", "故事道理思维导图", "故事告诉我们什么道理", "用提纲表达故事道理", "王戎不取道旁李思维导图"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jutkAKe4", "terms": ["儿童文学中的真善美", "稻草人与爱的教育主题", "稻草人让人感受到什么", "儿童文学作品的美好情感", "爱的教育传达的真善美"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kkSHAuLc", "terms": ["优美词句摘录", "精彩句段积累", "读书时哪些句子值得摘", "按需要摘抄好词好句", "摘录生动的比喻句"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_pPAsxzrL", "terms": ["学习成果展示与分享", "图文视频展示学习成果", "怎么给同学展示学习成果", "用多种形式分享学习收获", "照片图表成果展板"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_q3dARC9i", "terms": ["汉字分类与交流", "按共同特征给汉字分类", "这些字为什么能分一组", "汉字归类并说明理由", "江河湖海的共同特点"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_q6FLBRxx", "terms": ["习作中运用积累的词句", "积累语言用于写作", "作文里能用哪些新鲜词句", "把平时积累用进习作", "用层林尽染写秋景"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_rkt7nARs", "terms": ["讲述人物事迹和美德故事", "革命英雄劳动模范事迹讲述", "怎么把英雄的故事讲生动", "讲清科学家事迹和美德故事", "讲述小英雄雨来的事迹"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_sTsIxpdv", "terms": ["记实与想象作文要求", "两类作文的内容和感情要求", "记实作文和想象作文要注意啥", "记实和想象习作的共同要求", "记实与想象习作感情真实"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_sfgXdLSr", "terms": ["多音多义字与错别字辨析", "语境中辨字音字义和纠错", "句子里的字读什么有没有错", "结合语境辨音义改错字", "重要重新的重和常见错字"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_tMsBEGef", "terms": ["讲述叙事性作品主要内容", "故事主要内容复述", "这个故事主要讲了什么", "把故事大意讲给别人听", "讲故事的开头经过和结果"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_uCdz4pvg", "terms": ["创意设计并参与校园活动", "跨学科策划朗诵会故事会", "我们怎样办一场有趣的故事会", "运用多种知识参加校园戏剧节", "设计故事会节目单和海报"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_umtEdMXg", "terms": ["创编儿童诗和故事", "口头或图文创编", "我能编首小诗或故事吗", "用说或画写创作诗与故事", "画图配文编童话"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_vqSiw74j", "terms": ["理解句子标点图表的作用", "联系上下文体会表达作用", "这段话里的省略号有什么用", "关键语句和图表的表达效果", "文章开头中心句的作用"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_vqhDzph4", "terms": ["体会同义词和反义词的作用", "近义词用法的细微差别", "为啥这里要用一对反义词", "美丽漂亮秀丽的用法"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "删去「词语在表达中的作用」：过于空泛。", "reviewedBy": "claude"}
+{"id": "ca_wTecRftn", "terms": ["自然观察手记", "用日记展示科学探索收获", "我能写下豆芽的变化吗", "记录观察自然的发现", "连续记录蚕的变化"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wn42zV7E", "terms": ["结合关键词句分析人物", "人物行为原因与评价", "他为什么这么做", "从一个角度评价故事人物", "用人物说的话解释行为"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wps6jdxZ", "terms": ["中年级常用字识字写字", "认识约2500个常用字", "硬笔规范书写约1600字", "常用字笔画正确端正整洁"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "删去「这些常用字我会认会写吗」：空泛，无可检索的指向。", "reviewedBy": "claude"}
+{"id": "ca_xNwFrwfr", "terms": ["阅读中借助拼音工具书识字", "读书时主动认识生字", "看书遇到不认识的字咋办", "借助字典词典自主识字", "记录阅读中新认识的字"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xehZrK7R", "terms": ["想象作文内容要求", "想象作文的内容和感情", "想象作文要写成什么样", "说说想象作文的要求", "想象作文怎样写得具体"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ybVrqvEj", "terms": ["口头和图文结合表达观点", "用图文与讲述分享思考", "我能画图讲自己的想法吗", "图文结合的观点表达", "看图讲述自己的观点"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ymeiBH9x", "terms": ["文化遗产与传统文化介绍", "参观文物了解非遗", "我能给大家介绍一个节气吗", "介绍传统节日和民间工艺", "节气和相关农谚介绍"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jpWwtqd7", "terms": ["信息整理与呈现方法", "笔记提纲脚本思维导图", "读完文章怎么整理主要信息", "用多种方式梳理信息", "科技说明文思维导图"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_juSS9p65", "terms": ["倾听要点与简要转述", "认真耐心听取主要内容", "听完通知怎么告诉别人", "抓住讲话要点转述", "广播通知要点转述"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_k5uXb2rL", "terms": ["根据字形推断字音字义", "用语境和工具书验证猜字", "这个生字的读音和意思能猜吗", "字形推断与查证", "根据日字旁推测字义"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kDxw6BZD", "terms": ["常用标点符号的准确使用", "根据表达需要选用标点", "这里该用顿号还是分号", "按表达需要正确用标点", "修改习作中用错的标点"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kbzQXaJB", "terms": ["梳理记录语言运用实例", "分类积累可借鉴的表达", "读到好的写法怎么记下来", "整理写作可借鉴的语句", "按用法记录表达实例"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mAMDQdNR", "terms": ["校园内外语言文字调查", "普通话规范字标点使用调查", "校园周围的用字规范吗", "调查并分享语言使用情况", "记录店招用字与标点"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mcMv8ynW", "terms": ["跨媒介分享研学成果", "研学成果的多媒介呈现", "研学发现能用图文和讲解分享吗", "用不同媒介展示研学收获", "研学成果图文与口头讲解"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mpRyDDzf", "terms": ["田字格硬笔写常用字", "本学期生字规范书写", "田字格里的生字怎么写好看", "硬笔字端正整洁", "生字笔画清晰结构匀称"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_nGFv7ca2", "terms": ["文学科普科幻作品阅读交流", "梳理作品内容交流感兴趣话题", "读完科幻故事能聊些什么", "作品基本内容与话题讨论", "海底两万里阅读交流"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_nSM3zQ4C", "terms": ["朗读中的语气重音和节奏", "用朗读传递汉语声韵之美", "怎样读出诗歌的节奏", "语调节奏与声韵朗读", "散文朗读的重音和停顿"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ndCKv0OV", "terms": ["准确清楚地介绍说明", "事物或程序的语言说明", "怎么把一个现象讲清楚", "用准确语言说明程序", "介绍彩虹成因"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_nmhWr8ct", "terms": ["记实作文与想象作文", "写具体事例和真实感受", "想象作文怎样写得有趣", "真实经历和想象故事写作", "写一次活动的经历"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ntieG49n", "terms": ["成语典故格言对联积累", "按主题整理语言材料", "写作文能用哪些格言", "分类积累并运用传统语句", "整理勤学主题的成语"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_pDrUpvGE", "terms": ["积累运用精彩词句段", "富有表现力的语言摘录", "读到好句子怎样用", "好词佳句记录与表达", "在习作中化用精彩句式"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_rYm5gzdF", "terms": ["读书笔记和应用文写作", "常见应用文写作", "读完书怎样写笔记", "读书记录与实用文体", "写一封感谢信"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_sdP5RiWr", "terms": ["讨论中发表自己的观点", "小组讨论清楚表达意见", "我不同意同学该怎么说", "讨论发言与观点表达", "说出对课文主题的看法"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_tBdEfMGg", "terms": ["交流身边感人的人和事", "难忘的人和事口头书面表达", "怎么讲身边让我感动的人", "讲述和叙写难忘的经历", "写一件难忘的事"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ttxB7FXF", "terms": ["根据对象和场合发言", "不同场合的简单发言", "班会上发言该怎么说", "面向不同听众讲话", "升旗仪式上的发言"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ujc8zFvc", "terms": ["表达自然观察与感受", "自然体验的口头书面表达", "怎么说出看雷雨的感受", "观察自然并抒发情感", "写景物特点和自己的感受"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_vQWT3RmQ", "terms": ["阅读交流革命人物作品", "革命领袖和先烈作品评析", "读革命先烈的故事有什么感受", "讲述革命人物作品的情感体验", "交流《七律·长征》的阅读感受"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wBxzhYwH", "terms": ["同音字形近字辨析", "辨别并改正错别字", "已和己怎么区分", "易混汉字辨认与纠错", "区分在和再"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wfwq5QCr", "terms": ["多形式表达未来生活畅想", "人工智能时代未来生活设计", "怎样向同学展示未来学校", "用多种形式分享奇思妙想", "讲述配图画介绍未来生活"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xsWj66pc", "terms": ["诵读改写表演感人作品", "表达对情境和形象的审美体验", "怎么演出课文感人的地方", "用多种方式表现阅读感受", "把古诗改写成写景短文"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_yKHQiyQU", "terms": ["梳理文章行文思路", "用结构图呈现文章思路", "文章先写什么再写什么", "作品写作思路梳理", "画散文结构图"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_yZQfkeWm", "terms": ["结合材料评价文本人物事件", "依据关键语句提出阅读看法", "怎样评价草船借箭里的人物", "联系相关资料评说人物", "引用关键语句评价诸葛亮"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_zWwptuba", "terms": ["观察周围事物表达独特感受", "留心生活细节写习作", "怎么写出观察后的感受", "观察与个性化习作表达", "描写雨点打在窗上的样子"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_zgsfpp5t", "terms": ["运用文本信息解决生活问题", "阅读信息的实际应用", "读了说明书怎么用这个东西", "用阅读获得的信息解决问题", "根据短文信息分类投放垃圾"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_zr2QQzBm", "terms": ["说明文要点和说明方法", "识别举例子列数字等方法", "这篇说明文用了什么方法", "阅读说明性文章抓要点", "找出《太阳》中的作比较"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jYy6Uz8X", "terms": ["活动设计方案呈现", "用流程图或文字展示活动方案", "读书会方案怎样画出来", "图文表达活动设计", "画读书会流程和分工图"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_k6D3pjzf", "terms": ["背诵《送杜少府之任蜀州》", "王勃送杜少府之任蜀州", "写天涯也像邻居的诗怎么背", "送杜少府四联接背", "王勃送别友人去蜀州的诗"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kKS2pHw6", "terms": ["理论文章与思辨文本阅读", "理解作者立场观点与方法", "怎么从论述里看出作者立场", "分析思辨性文本的论述方法", "《论语》中孔子的观点和说法"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kPNnkpXk", "terms": ["《杂说》全文背诵", "韩愈杂说四", "写伯乐千里马的文章怎么背", "马说全文背诵", "杂说第四篇逐段接背"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_m73NYnmz", "terms": ["抓住特征安排详略作文", "描写抒情与详略安排", "作文怎样写出自己的感受", "突出中心的详略安排", "记叙中穿插描写和抒情"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_m7YjngdB", "terms": ["文学社活动策划与成果发布", "社区文化活动记录和宣传", "文学社朗诵会怎么组织", "文艺活动方案与海报制作", "朗诵会策划与成果展示"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mFzkYDnC", "terms": ["名著与影视改编比较", "文学和影视的媒介特点", "原著和电视剧各有什么魅力", "经典作品跨媒介欣赏", "《西游记》原著与电视剧"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mNUbTAWd", "terms": ["议论文观点与材料的关系", "区分观点和论证材料", "这个例子支持哪个观点", "观点与材料对应分析", "事实材料证明什么观点"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mUqyJpCc", "terms": ["《卖炭翁》全文背诵", "白居易卖炭翁", "卖炭老人进城的诗怎么背", "卖炭翁按事情顺序背", "背出卖炭翁写老人外貌的诗句"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mYQ3fyAH", "terms": ["《泊秦淮》全文背诵", "杜牧泊秦淮", "写夜宿秦淮河的诗怎么背", "泊秦淮四句接背", "写秦淮歌声的古诗背诵"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mZrjantn", "terms": ["《满江红》全文背诵", "秋瑾满江红", "小住京华的那首词怎么背", "满江红小住京华上下片", "秋瑾满江红分片接背"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mnKVG93w", "terms": ["阅读中区分事实与观点", "事实和个人看法的辨别", "新闻里哪些是事实哪些是看法", "客观事实与主观判断", "新闻报道中的事实与观点"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_nBxuqYN4", "terms": ["新闻和说明文阅读", "提取主要信息与基本观点", "新闻主要讲了什么", "概括新闻与说明文的内容", "新闻的时间地点和事件"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_nTmLIjpz", "terms": ["每学年名著阅读数量要求", "初中每年读几部名著", "一学年要读多少名著", "学年名著阅读量", "初中语文名著年度阅读要求"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ohdfFfiE", "terms": ["读书活动中的文学鉴赏写作", "结合阅读体会写鉴赏文章", "读书会后怎么写一段文学鉴赏", "文学鉴赏文章与读书活动", "用阅读感受写文学鉴赏"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_p4DMayBW", "terms": ["借鉴写景名篇表达自然感受", "学习名篇写景手法", "怎样借鉴名篇写自己看到的景", "仿写名篇表达自然观察", "借鉴《春》的写景手法"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_pV6oK7k2", "terms": ["初中语文文学名著举例", "初中整本书文学名著书目", "《朝花夕拾》是名著吗", "中外文学名著作品", "《西游记》和《骆驼祥子》"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_paZgBwTD", "terms": ["《三峡》全文背诵", "郦道元三峡", "写三峡四季的古文怎么背", "水经注三峡选段", "三峡按段落顺序背诵"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_pbRBNCGi", "terms": ["表达中的详略安排", "表达时合理安排详略", "作文里哪些要详写哪些略写", "写作内容的详略取舍", "写一次活动怎样突出重点"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_pes9nwh4", "terms": ["简单说明文写作", "把事物介绍清楚", "怎样写清楚一件物品", "明白清楚地说明事物", "介绍一处建筑的说明文"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_q9hNbyTA", "terms": ["利用图书馆和网络辅助阅读", "阅读所需资料搜集", "读书时怎样查找相关资料", "查阅资料帮助理解阅读", "从图书馆找与阅读相关的书"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_qcz26vSj", "terms": ["分享阅读启示并调整表达", "交流读书感悟借鉴他人经验", "读书后的启示怎么跟同学交流", "阅读交流与表达改进", "参考同学经验修改作文表达"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_rfNa5YYK", "terms": ["多媒介名著推荐与理由", "用视频或演讲推荐名著", "怎么向同学推荐喜欢的名著", "讲述名著并说明推荐原因", "制作名著推荐卡"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_n4BD2rPj", "terms": ["溶解现象的观察与描述", "溶解实验现象记录", "糖溶在水里看到了啥", "区分溶解观察和猜想", "溶解时颜色形状的变化"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_s6GHEVvf", "terms": ["观察事物的组成", "熟悉事物的构成要素", "手电筒里能看到哪些部分", "描述身边事物的组成", "按部件说说一盏台灯"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_x2UHx9VU", "terms": ["动植物的生存需要", "生存需要与身体结构", "植物和动物靠什么活着", "动植物结构的生存作用", "根吸水和翅膀助飞"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jtNpMbmt", "terms": ["用方位词描述位置", "物体的位置和方向", "积木在盒子的哪一边", "用方向词说物体在哪", "公园在学校东边"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jv53GyN7", "terms": ["力改变物体的形状", "力与物体形状变化", "橡皮泥为什么被压扁了"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "删去「形变中的力」（空泛）和「吹大的气球」（是气体撑大，不是推拉改变形状的典型例子）。", "reviewedBy": "claude"}
+{"id": "ca_kYACHdrw", "terms": ["常见动物的名称和特征", "不同动物的共同特点", "猫和鱼有什么一样的地方", "认识动物的外形和共性", "猫鸡鱼都会运动"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kx5AEixl", "terms": ["月亮形状的变化", "每天看到的月亮", "月亮每天看着一样吗", "观察月亮形状变化", "不同日子的月亮形状"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_l78Frdub", "terms": ["用识别软件认识身边生物", "校园社区生物识别", "手机能认出校园里的植物吗", "借助信息化手段观察生物", "用平板识别社区动物"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_p9J3GsY9", "terms": ["观察植物生长条件", "植物生存条件的现象证据", "豆苗放暗处会怎样", "从观察现象认识植物需要", "浇水与不浇水的植物"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_pBLr2Olr", "terms": ["生活中常见的金属", "列举日常金属", "家里有哪些金属", "身边的金属材料", "教室里的金属物品"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_q0RxiAu7", "terms": ["常见的力：推力和拉力", "认识推力与拉力", "推和拉都是力吗", "生活中的推力拉力", "推力与拉力举例"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_q9hxLg3N", "terms": ["如实记录观察信息", "观察记录的真实性", "看到什么就记什么吗", "用文字和图画记录观察", "记录叶片形状和颜色"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_sKAdjvME", "terms": ["认识周围常见植物", "植物的名称和特征", "校园里的植物叫什么", "身边植物的外形特点", "柳树月季狗尾草"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_su9uOypk", "terms": ["地球是共同的家园", "人类动植物与地球", "地球是谁的家", "地球上的共同家园", "人和动植物的家园"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_uB5KTNRk", "terms": ["比较动物感知环境的器官", "不同动物的感觉器官", "猫和鱼用什么感觉周围", "动物感知器官的异同"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "删去「猫的胡须和鱼的侧线」：鱼的侧线属初中生物，超出1-2年级。", "reviewedBy": "claude"}
+{"id": "ca_vHYWXcfd", "terms": ["观察区分自然物与人造物", "身边的自然物和人造物", "石头和杯子有什么不同", "辨别自然物和人工制品", "树叶和铅笔分类"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wDTVjGeM", "terms": ["磁铁的不同形状", "常用磁铁形状举例", "磁铁都长什么样", "认识各种形状的磁铁", "条形蹄形环形磁铁"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wMzJwdXk", "terms": ["认识常见天气现象", "阴晴雨雪风", "今天是晴天还是阴天", "天气现象有哪些", "天气日历里的晴与阴"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_x8emHlDT", "terms": ["识别生物和非生物", "身边的生物与非生物", "花和石头哪个是生物", "区分周围有生命和无生命的事物", "校园里的花和石头"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xzbECV7K", "terms": ["空气和水的形态特点", "空气与水的外部特点", "空气和水是什么样的", "观察空气和水的样子", "杯中水的形状和流动"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_zGhKkWk6", "terms": ["观察并提出制作问题", "发现制作中的问题", "从观察中描述制作问题", "纸飞机飞不远的问题"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "删去「玩具坏了哪里要修」：是维修不是制作问题。", "reviewedBy": "claude"}
+{"id": "ca_znunDVjR", "terms": ["空气的颜色和气味", "空气的感官特征", "空气有颜色和味道吗", "空气看不见也闻不到吗", "纯净空气有没有气味"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jBkpBRGV", "terms": ["塑造地表的力量", "流水与地壳运动", "什么力量改变地表形态", "地表形态形成的力量", "流水对地表的作用"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_k4tmKQlR", "terms": ["科学课程核心概念数量", "科学学科核心概念", "科学课有几个核心概念", "义务教育科学核心概念数", "科学课标核心概念数量"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_qXYgQ24V", "terms": ["细胞与生物体", "生物结构和活动中的细胞", "植物和动物都离不开细胞吗", "细胞是生命的基本单位", "根茎叶的细胞组成"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ufd5aRGQ", "terms": ["地球内圈和外圈的分层", "地球内外圈层组成", "地球里外有哪些圈层", "地球各圈层的名称", "大气圈和地壳等圈层"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_vRCKBuX3", "terms": ["流水和地壳运动塑造地表", "地表形态形成实例", "河流和地壳怎样改变地表", "地表变化的两种作用举例", "流水侵蚀与山脉隆起"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xmROhvzD", "terms": ["化学变化的特征", "物质性质与新物质", "什么样的变化是化学变化", "化学变化的含义", "化学变化中有没有新物质"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xryQqMe6", "terms": ["化学变化实例分析", "性质改变与新物质举例", "铁生锈发生了什么变化", "用实例说明化学变化"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "删去「铁生锈前后的物质变化」：与第三个说法重复。", "reviewedBy": "claude"}
+{"id": "ca_mCSatHY7", "terms": ["测量物体与材料性能", "工具测量和描述", "物体特征与材料性能测量", "测课本尺寸和布料透光性"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex-cli", "reviewNote": "删去「怎样了解物体和材料」：过于空泛。", "reviewedBy": "claude"}
+{"id": "ca_uSHwCu4t", "terms": ["用工具描述材料性能", "材料性能的工具观察", "怎样比较布料透不透光", "借助工具认识材料特性", "手电筒比较布料透光性"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ypSwnRdE", "terms": ["水的三态比较", "冰水水蒸气形状体积", "冰和水蒸气有什么不同", "水的三种状态特征比较", "冰水水蒸气的体积"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_k3Gj7XvF", "terms": ["用模型解释溶解程度", "一定量水中的溶解模型", "水里的盐为什么溶不下了", "溶解程度的直观模型", "用座位模型表示盐的溶解"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_k4JwNiQg", "terms": ["水是生命之源手抄报", "制作展示节水手抄报", "怎么用手抄报讲水和生命", "生命之源主题手抄报", "给同学讲水主题手抄报"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_k4naq7dX", "terms": ["创意电路项目制作", "简单电路项目研究", "能给小模型装一盏灯吗", "项目式制作简单电路", "给自制灯设计简单电路"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ktExETxK", "terms": ["当地主要经济作物", "本地经济作物名称", "家乡有哪些作物是种来卖的", "列举当地三种经济作物", "调查本地棉花油料等作物"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_m48cVRo5", "terms": ["地球的形状", "地球球体", "地球是什么形状的", "认识地球的形状", "看地球仪说地球外形"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_m7wu6UwF", "terms": ["根据特征给动物分类", "动物分类依据", "动物可以按什么分组", "按动物特征分类", "按有无羽毛给动物分类"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mjB6Nvnh", "terms": ["材料特性与用途", "透光性导电性及用途", "玻璃和铜为什么有不同用途", "材料性质决定用途", "玻璃做窗户和铜做电线"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_n5eY8J7Z", "terms": ["气温测量与一天的变化", "气温计与日气温变化", "一天的气温怎样变化", "测量并描述一天气温", "记录一天几个时刻的气温"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_nCCmJWwZ", "terms": ["溶解快慢的对比实验", "搅拌温度与溶解速度", "怎样让水里的东西溶得快", "溶解速度的影响因素", "搅拌和水温对溶解的影响"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_nPwcQb37", "terms": ["动物帮助植物繁殖", "动物传粉和传播种子", "动物怎么帮植物传种子", "动物帮植物传粉的例子", "蜜蜂传粉与苍耳传播"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_pWPTeFJR", "terms": ["空气有质量的实验", "称量充气前后的小球", "空气也有重量吗", "证明空气有质量", "同一个篮球充气前后称重"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_pZBEVPfg", "terms": ["混合物的分离", "根据性质分离两种物体", "沙和糖混在一起怎么分开", "利用物体特征分离混合物", "铁屑和木屑的分离"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_qF2LZfhm", "terms": ["土壤与农业生产", "土壤对作物的作用", "土壤能帮庄稼做什么", "土壤在种植中的作用", "土壤供养分和固定根系"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_qniq5VnE", "terms": ["生活中风的形成", "制造风的方法和原理", "扇扇子为什么会有风", "生活中怎样产生空气流动", "扇子和电风扇形成风"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_rTDUZbG4", "terms": ["植物的身体", "植物的六个部分", "一棵植物有哪些部分", "植物的基本组成", "根茎叶花果实和种子"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_rsPVSMBg", "terms": ["运动的快慢与速度", "交通工具的大致速度", "自行车和飞机大概有多快", "用速度描述运动快慢", "火车和飞机的速度"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_sDQFaQX7", "terms": ["噪声防治与听力保护", "噪声危害和护耳方法", "声音太响怎么保护耳朵", "减少噪声和保护听力", "耳机音量与隔音墙"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_sMYvzFrd", "terms": ["动物适应季节变化", "动物过冬方式的生存作用", "动物用不同办法过冬有什么用", "比较动物的季节适应方式", "动物迁徙和冬眠的作用"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_sSV5kf7F", "terms": ["表达设计思路", "草图表格模型说明设计", "怎么让别人看懂我的设计", "用不同方式讲清设计方案", "用实物模型演示设计"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_sU8bdSGL", "terms": ["地球表面的海陆分布", "地球海陆与水体类型", "地球上的水都在哪里", "海洋陆地和主要水体", "地球仪上的海洋和陆地"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_svn5ERDq", "terms": ["声音与振动的探究", "教师指导设计声音实验", "怎样看见发声物体的振动", "声音和物体振动的关系实验", "鼓面米粒与音叉入水"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_tExgYxu3", "terms": ["弹射纸飞机项目制作", "弹射纸飞机工程实践", "怎样做能弹出去的纸飞机", "纸飞机弹射制作项目", "弹射纸飞机的发射结构"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_tXKLb2A2", "terms": ["天气观测与天气符号", "气象数据测量和记录", "怎么记录天气认天气符号", "测天气数据和识别天气符号", "气温风向风力降水量"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_tvr5zQit", "terms": ["当地植物调查的对象", "本地经济观赏珍稀植物", "调查本地植物要看哪些", "当地植物调查范围", "经济作物和珍稀植物调查"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_u4ff3yER", "terms": ["动植物生命周期", "生长各阶段的特点", "蚕长大的各阶段有什么不同", "动植物生命各阶段特征", "种子幼苗成株的形态比较"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_u7LQkLvE", "terms": ["动植物生存条件探究", "设计方案收集生长条件证据", "怎么知道植物生长需要什么", "动植物生长需求的证据收集", "不同光照下植物生长观察"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ujLNkxf9", "terms": ["物体特征的测量与记录", "长度质量体积温度测量", "量完物体要用什么单位记", "测量工具和计量单位", "尺秤量筒温度计的使用"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_v6jn7Cdv", "terms": ["土壤成分与土壤类型", "三类土壤特点和适生植物", "不同土壤适合种什么植物", "土壤组成及三类土壤比较", "砂质土黏质土壤质土"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_w2CVhy55", "terms": ["地球磁场与指南针", "指南针辨别南北", "指南针怎么找北面", "小磁针指示方向", "找教室的北面"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wcHRPCmY", "terms": ["植物的共同特征", "植物有哪些相同点", "植物都需要什么", "植物的共同特点", "植物需要阳光和水"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wdNyu3ey", "terms": ["当地珍稀植物名称", "本地珍稀植物有哪些", "家乡有哪些珍稀植物", "找本地珍稀植物名录", "整理家乡三种珍稀植物清单"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_wehvTaw9", "terms": ["按试做结果改进实物模型", "模型的不足与改进", "做好的模型哪里要改", "制作并完善实物模型", "模型与设计图不符"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xcTl8fJ8", "terms": ["按食物给动物图片分类", "食草和食肉动物图片归类", "这些动物图片为啥分一组", "依据动物食物给图片分类", "给吃草和吃肉的动物分组"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xcvmCdHs", "terms": ["用工具测量距离和时间", "尺子和秒表的使用", "怎么量课桌有多长", "距离和时间的测量", "测量走到操场的时间"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ybBCwC2B", "terms": ["植物各器官的功能", "根茎叶花果实种子的作用", "植物的根和叶有什么用", "植物器官与生存", "花和种子对植物的作用"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_ygqBLHBt", "terms": ["电的用途与安全用电", "雷电高压电和家庭用电安全", "湿手能碰电灯开关吗", "用电的好处与危险", "电灯照明和雷雨安全"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_yvUKxAb3", "terms": ["太阳地球月球的相对运动", "月球和地球绕谁转", "月亮绕着什么转", "太阳地球月球的转动关系", "地球带着月球绕太阳转"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_j9i8nKgd", "terms": ["常见材料的用途", "材料用途和特点", "为什么锅常用金属做", "生活中材料的用处", "木头造船和金属做锅"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_jD4ZHzAw", "terms": ["飞船模型制作的主要步骤", "飞船模型艺术处理和电路", "飞船模型先做什么再做什么", "制作飞船模型的环节顺序", "飞船模型加入电路的步骤"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_k4YJVvaJ", "terms": ["动物体的基本结构单位", "动物与细胞的关系", "动物身体是由什么组成的", "动物身体的细胞结构", "举例说明动物由细胞构成"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kHTvSQcA", "terms": ["科学发现促进技术发明", "科学发现与新技术", "科学发现能带来什么发明", "科学研究推动技术发明", "光的研究与激光发明"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_kZk8n4BJ", "terms": ["能的形式及相互转化", "动能声能光能热能电能磁能", "电灯亮时能量怎么变化", "不同形式能量之间的转化", "摩擦生热中的能量转化"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_m5BPrBNe", "terms": ["城市行道树树种变化及原因", "行道树更换树种的原因", "街边的树为什么换了", "同一城市行道树变化实例", "行道树飞絮与树种更换"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_m859i382", "terms": ["水的三态变化及原因", "水的状态变化和温度", "冰块为什么会融化", "生活中水的物态变化", "水蒸气遇冷形成水珠"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mFz3Zx8c", "terms": ["卫星与载人航天历史", "航天发展与太空健康影响", "人在太空身体会怎样", "航天历史和人体健康", "失重对航天员的影响"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mGLcSiJ2", "terms": ["生活中的蒸发和凝结", "水蒸发与水蒸气凝结实例", "窗户上的水珠哪来的", "日常生活中的水汽变化", "晾干衣服和窗上水珠"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mV2gSx6m", "terms": ["动物的食物与能量", "动物以其他生物为食", "动物活动的力气从哪来", "动物从食物中获得能量", "兔子吃草与狐狸吃兔子"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mg2PUJUB", "terms": ["常用发明方法及实例", "仿生法和组合法", "发明东西有哪些办法", "发明创造的常见方法", "带橡皮擦的铅笔"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_mpi9Lzth", "terms": ["影响健康的因素", "健康与生活习惯", "哪些事会影响身体健康", "身体健康受什么影响", "饮食运动睡眠与健康"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_nCpAVCJJ", "terms": ["火山和地震的成因", "地壳运动与火山地震", "火山和地震是怎么来的", "火山喷发和地震的原因", "岩浆上升与岩层断裂"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_nDWHTAzq", "terms": ["海洋为人类提供的资源", "海洋资源的种类", "大海能给我们什么资源", "人类利用的海洋资源", "海洋中的鱼类石油和海盐"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_nPzTqrU2", "terms": ["模拟飞船对接的计划实施", "飞船模型与电路制作", "模拟对接时要做什么模型", "模拟对接活动的实施内容", "飞船模型中加入电路"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_oAeZBU4s", "terms": ["行道树树种变化调查", "各地行道树变化及原因", "路边种的树为什么变了", "调查各地行道树种类变化", "各地行道树树种变化原因"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_pJ5V2Jsc", "terms": ["栖息地提供的基本条件", "生物栖息地与生存条件", "动物住的地方给它什么", "栖息地中的光空气水和食物", "池塘给鱼提供什么"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_q6hKhmWa", "terms": ["常见能源的认识", "太阳能风能水能地热能", "煤和石油属于什么能源", "能源的种类", "天然气与化石能源"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_qpVCFvGv", "terms": ["青春期变化与保健", "青春期身心变化及保健", "青春期身体和心情会怎样", "青春期特征与健康", "青春期睡眠营养和沟通"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_qw3U6UGE", "terms": ["影响热传递的因素及应用", "传热快慢与生活应用", "为什么锅柄和锅底材料不同", "热传递影响因素的实例", "金属勺和木勺传热快慢"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_r8Q5WWfk", "terms": ["自然资源灾害过程与人类活动", "自然条件对人类活动的影响", "地震会怎样影响交通", "自然环境对人类活动的影响", "地震对城市交通和通讯的影响"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_rgOqS7Df", "terms": ["细胞与生物体结构", "生物体的基本结构单位", "生物的身体由什么构成", "生物体结构的基本单位", "生物体由细胞构成"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_s4YMTTgY", "terms": ["动植物之间的食物链", "动植物吃与被吃的链状关系", "草兔子狐狸谁吃谁", "动植物的链状食物关系", "草兔狐食物链"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_sm7Zmphx", "terms": ["海洋能源生物和矿产资源", "海洋资源分类与举例", "海里有哪些能源和资源", "海洋为人类提供的资源种类", "潮汐能海带和海底石油"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_tdvmbahN", "terms": ["工程主要系统与中国大科学工程", "工程系统及中国大科学工程", "中国有哪些大科学工程", "工程系统和大科学工程实例", "工程系统的名称和作用"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_twrkzHpZ", "terms": ["根据特征给植物分类", "植物分类的依据", "可以按什么给植物分组", "植物特征与分类", "按有无花或种子给植物分类"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_v6qqsgkD", "terms": ["表达设计创意与分析影响因素", "多种方式阐明设计方案", "怎样让别人看懂我的设计", "创意表达及设计因素关系", "纸桥承重与形状材料的关系"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_v7RRQBmp", "terms": ["四种月相与变化规律", "一个月内月相的变化", "月亮一个月里形状怎么变", "新月上弦月满月下弦月", "四种月相的先后顺序"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_vGBjyU7H", "terms": ["营养物质与消化吸收", "人体生长发育的营养与消化", "吃进去的营养怎么被身体吸收", "主要营养物质及其消化吸收", "蛋白质等营养物质的消化吸收"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_veuXDubK", "terms": ["生活中的光反射现象", "光的反射实例", "水里为什么能看到倒影", "身边的光反射", "镜子成像和湖面倒影"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xTVKZCgn", "terms": ["热传递方式的推测与实验", "用实验证据研究热传递", "热是怎样传过去的", "探究热传递方式", "金属条传热的蜡油实验"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex-cli", "reviewedBy": "claude"}
+{"id": "ca_xKvDFhSV", "terms": ["反证法的含义", "初中几何反证法", "为什么要假设结论不成立", "假设结论不成立推矛盾", "证明√2是无理数"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_m6U7D4gZ", "terms": ["黄金分割及应用", "黄金比例建筑艺术", "什么是黄金分割", "黄金比", "黄金矩形的长宽比"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_m9g8eztg", "terms": ["特殊角三角函数值", "初中三角函数值表", "30度的正弦是多少", "特殊锐角函数表", "sin30°＝1/2"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_mAhw86Kn", "terms": ["圆的基本元素识别", "圆的弦弧角图解", "圆周角在哪里", "圆中弦弧和角"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去「直径是最长的弦」，属圆的性质而非识别弦弧角", "reviewedBy": "claude"}
+{"id": "ca_nmgSwJTY", "terms": ["扇形面积公式", "初三扇形面积计算", "扇形面积怎么算", "圆的扇形面积", "半径6圆心角60度"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_qbMZ4f54", "terms": ["相似三角形的性质", "相似三角形面积比", "相似比是三，面积比是多少", "相似形对应线段与面积", "相似比1比3面积比1比9"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_sDPv7ubw", "terms": ["同弧所对圆周角定理", "同弧圆周角相等", "同一段弧对着的角为何一样大", "等弧所对圆周角相等", "同弧的∠ACB和∠ADB"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tdKGTzd8", "terms": ["解直角三角形", "三角函数求直角三角形边角", "知道斜边和锐角怎么求边", "直角三角形边角求解", "斜边8锐角30度求对边"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tm424hYh", "terms": ["二次函数图象与性质", "抛物线顶点对称轴增减性", "怎么看抛物线的增减", "二次函数图象特征", "看图判断开口和顶点"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_uxZ3D8Ni", "terms": ["相似三角形判定定理", "两角相等判定三角形相似", "两组角对应相等就相似吗", "AA判相似", "两个三角形各有30度和60度角"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_wSpDhhqp", "terms": ["二次函数与一元二次方程", "抛物线与方程根的关系", "图象和横轴交点有什么用", "二次函数零点与方程根", "y＝x²−1与横轴交点"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_y3wvFvDe", "terms": ["旋转的性质及应用", "图形旋转求线段角度", "旋转前后边长会变吗", "旋转前后对应关系", "旋转60度构造等边三角形"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yEK5SNyX", "terms": ["三角形外心的确定", "三角形外心怎么找", "外心到三个顶点距离相等吗", "三角形外接圆圆心", "作三边垂直平分线"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_sQszGrR4", "terms": ["典型形象与社会文化现象", "名著人物遭遇反映社会", "祥子的遭遇反映了什么", "从人物事件看社会现象", "祥子三起三落"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_sTKBqAag", "terms": ["讨论中有理有序表达", "孩子讨论发言有条理", "讨论时怎么说清自己的观点", "观点理由分条表达"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去具体讨论题目「是否设班级图书角」，搜到会困惑", "reviewedBy": "claude"}
+{"id": "ca_sUiFSM55", "terms": ["依据目的对象选择交流媒介", "孩子如何选择沟通方式", "给长辈拜年用什么方式", "按交流对象选媒介"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去「班级群发布全班通知」，更像写通知", "reviewedBy": "claude"}
+{"id": "ca_swmgn0LN", "terms": ["学习资料获取渠道", "孩子查资料有哪些途径", "除了上网还能去哪找资料", "信息来源途径", "去图书馆查地方志"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tBKyLEwb", "terms": ["《望岳》全文背诵", "杜甫望岳背诵", "望岳怎么背", "背泰山诗杜甫望岳", "岱宗夫如何齐鲁青未了"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tBrj6hLx", "terms": ["标点符号的表意作用", "初中标点符号用法", "句号和问号语气有什么不同", "标点表达语气", "“你来了。”和“你来了？”"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tHnYfbi9", "terms": ["名著片段改编与鉴赏", "名著改编和读后鉴赏写作", "怎样把名著片段改成剧本", "经典片段戏剧化与赏析", "三打白骨精改编课本剧"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tSXNvU5x", "terms": ["个性化语言表达", "作文怎样选好词句", "我该用哪句话写高兴", "按语境选用词句", "用比喻写兴奋心情"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tWqKrVjJ", "terms": ["孟子三则全文背诵", "孟子三篇老是串句怎么办", "先秦散文背书孟子"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去含义模糊和学习技巧式的说法", "reviewedBy": "claude"}
+{"id": "ca_uA2Jzmyw", "terms": ["使至塞上背诵", "王维使至塞上全文", "使至塞上怎么背", "王维边塞诗背书", "大漠孤烟直长河落日圆"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_uEOIgP8e", "terms": ["表达方式与详略条理", "孩子表达怎样有条理", "说话怎样做到清楚", "讲一件事先后详略"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去空泛的「表达要点归纳」", "reviewedBy": "claude"}
+{"id": "ca_uN8uREZd", "terms": ["借助注释读文言文", "孩子看不懂文言文", "古文注释怎么看", "利用工具书理解古文", "陈太丘与友期读注释"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_uVdQtRs9", "terms": ["情境与文本样式选择", "不同场合怎么写作文", "运动会报道写什么", "按表达目的选择文体", "春游见闻写成书信"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_umwh88EP", "terms": ["语言现象梳理与赏析", "课文语言表达赏析", "反复用词有什么作用", "探究语言运用规律", "找出文中反复出现的词"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_uuGHERWJ", "terms": ["邹忌讽齐王纳谏背诵", "邹忌讽齐王纳谏全文", "邹忌讽齐王纳谏怎么背", "邹忌劝齐王的古文背书", "臣诚知不如徐公美"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_v3vWaTUw", "terms": ["渔家傲天接云涛背诵", "李清照渔家傲全文", "天接云涛这首词怎么背", "李清照记梦词背书", "天接云涛连晓雾"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_vLBGjWyv", "terms": ["整本书阅读与笔记", "名著阅读笔记怎么写", "读完一章记什么", "按进度记录读书收获", "骆驼祥子章节读书笔记"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_vMXiLmzt", "terms": ["浏览阅读策略", "孩子快速了解文章内容", "怎样快速看懂文章大意", "快速浏览文章", "浏览标题和段落开头"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_vaviCUAJ", "terms": ["运用文论观点评析作品", "古代文论怎么赏析诗歌", "诗中有画怎么理解", "借经典观点评论作品", "用诗中有画评王维诗"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_wE42d4xF", "terms": ["渔家傲秋思背诵", "范仲淹渔家傲全文", "塞下秋来这首词怎么背", "范仲淹的边塞词背书", "塞下秋来风景异"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_wdTHkTrB", "terms": ["联系生活阐释阅读感悟", "读后感怎样联系生活", "这篇文章让我想到了什么", "结合经历谈人生道理", "读走一步再走一步谈感悟"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_wvs6gCpa", "terms": ["活动方案呈现形式", "学习活动方案怎么呈现", "活动计划能画出来吗", "用图文展示活动设计", "用流程图展示活动步骤"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xYzT5Dc7", "terms": ["学年名著阅读计划", "初中生年度名著书单", "今年我准备读哪几本", "规划本学年名著阅读", "列出两三本计划读的名著"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_y5XznxWt", "terms": ["礼记一则全文背诵", "礼记这段从哪句接着背", "礼记古文背书"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去背诵技巧式说法（漏背虚词、遮句末字）", "reviewedBy": "claude"}
+{"id": "ca_yC8yqBv5", "terms": ["吕氏春秋一则全文背诵", "吕氏春秋背诵断句", "怎么顺着意思背吕氏春秋", "吕览选段背书"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去背诵技巧式说法「打乱句子再背」", "reviewedBy": "claude"}
+{"id": "ca_ya2sWWET", "terms": ["变换文体改写", "记叙文改说明文", "故事怎么改成说明文", "转换表达方式改写", "把制作过程改写成说明"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_zWTWJPum", "terms": ["梳理材料提炼观点", "材料作文怎样提炼观点", "读完材料我怎么看", "从材料中归纳看法", "列出材料要点后提出观点"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_zz9BzwpU", "terms": ["科技作品科学精神", "科技说明文阅读", "文章怎样体现严谨", "科学思想方法"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去「中国石拱桥数据」，指向列数字而非科学精神", "reviewedBy": "claude"}
+{"id": "ca_xVkSKDyz", "terms": ["亮星与星座辨识", "北极星辨认方向", "北斗怎么找北极星", "星空辨方向", "从北斗斗口找北极星"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xZWyEG45", "terms": ["空气成分体积分数", "空气中氮气氧气比例", "空气里什么最多", "大气组成比例", "氮气约占百分之七十八"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yXHHyqPG", "terms": ["仿生发明与原型", "生活中的仿生发明", "搭扣模仿了什么", "模仿生物发明", "苍耳与尼龙搭扣"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_AfmqQ4Xz", "terms": ["依据共同属性分类", "动物按脊柱分类", "蚯蚓和鱼怎么分", "按本质特征归类", "有无脊柱分类"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_j9pFmPVS", "terms": ["遗传变异与环境适应", "生物适应环境的原因", "不同生物怎么适应干旱", "适应性与遗传变异", "仙人掌与骆驼适应干旱"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_jDYk7M5c", "terms": ["测量数据整理与结论", "多次测量取平均值", "为什么不能只量一次", "重复测量处理数据", "三次测量求平均"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_jRe37vqz", "terms": ["质量守恒证据与微观解释", "质量守恒定律实验证据", "化学反应前后原子变吗", "质量守恒的微观本质", "密闭反应前后称重"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_ja89YmaW", "terms": ["日地月相对运动模拟", "太阳地球月亮的位置变化", "月球绕地球时地球在动吗", "日地月运动模型", "摇三球仪看两种公转"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_jeNQmF3T", "terms": ["月球公转三球仪演示", "三球仪演示月球绕地球", "月球在三球仪上怎么转", "月绕地运动演示", "转动摇柄观察月球公转"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_jud8Pjda", "terms": ["泌尿系统结构与排尿", "尿液形成和排出过程", "尿是怎么产生并排出的", "人体排尿过程", "肾脏输尿管膀胱尿道"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_kE3ELBYy", "terms": ["有性生殖与营养繁殖", "植物嫁接扦插繁殖", "扦插和种子繁殖有啥不同", "有性与无性繁殖", "月季扦插和播种"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_kKfvGtUH", "terms": ["光合作用呼吸作用模型", "光合作用和呼吸作用图解", "植物怎样制造和消耗养分", "植物物质与能量转化", "画两种作用过程图"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_kZdmambs", "terms": ["叶芽结构与枝条发育", "叶芽将来长成什么", "芽里的幼叶长成什么", "芽发育为枝条", "叶芽与枝条对应图"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_lktqMaB5", "terms": ["我国自然灾害概况", "中国常见自然灾害", "我国有哪些自然灾害", "洪涝干旱地震"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去与能力点原话几乎相同的「中国自然灾害多发」", "reviewedBy": "claude"}
+{"id": "ca_mAzTfxNq", "terms": ["地球形状大小及认识历程", "地球大小和形状的发现", "人们怎么知道地球是球形", "地球形状的探索", "麦哲伦船队环球航行"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_mNJQwqTJ", "terms": ["单质氧化物酸碱转化", "金属非金属氧化物转化", "氧化钙遇水变成什么", "单质到酸碱的转化", "氧化钙加水生成氢氧化钙"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_mR3Sf6Jc", "terms": ["环境因素与人体健康", "空气水噪声对健康影响", "噪声会影响健康吗", "环境污染与健康", "长期吸入细颗粒物"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_mhXfKHsi", "terms": ["质量守恒定律解释现象", "蜡烛燃烧质量守恒", "蜡烛烧完质量去哪了", "反应前后总质量不变", "蜡烛燃烧产生气体"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_mm4MxSfL", "terms": ["电流热效应影响因素探究", "电流通过电阻发热实验", "什么影响电阻丝发热", "焦耳热影响因素", "比较不同电阻通电发热"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_mmBs9fCf", "terms": ["微观粒子的基本性质", "分子运动和间隔", "花香为什么飘过来", "微粒的基本特征", "墙内开花墙外香"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_nBmFz4SC", "terms": ["生物进化观点与证据", "生物进化历程资料", "生物是怎么进化的", "生物演化的不同解释", "比较化石与现生物种"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_nCLXkPhB", "terms": ["磁体周围的磁场", "磁场存在的证据", "磁铁周围有什么", "磁铁周围看不见的作用", "铁屑显示磁场"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_nMAjvK6t", "terms": ["植物类群的主要特征", "藻类苔藓蕨类区别", "海带有根茎叶吗", "孢子植物和种子植物对照", "蕨类具有输导组织"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_niKJ76zg", "terms": ["发明方案分析与阐述", "根据需求设计发明", "怎样设计省力书包", "创意方案设计"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去任务式说法「画两种书包结构草图」", "reviewedBy": "claude"}
+{"id": "ca_om7Ilykz", "terms": ["太阳能与地球能量来源", "地球能量主要来自哪里", "地球的能量从哪来"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去复述原话的一条和更属光合作用的「植物通过光合作用储能」", "reviewedBy": "claude"}
+{"id": "ca_pEYqXNhh", "terms": ["植物呼吸作用的物质能量变化", "植物呼吸吸收什么", "种子呼吸会放出什么", "植物细胞呼吸", "萌发种子使石灰水变浑浊"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_pEqdERUH", "terms": ["技术工程的伦理论证", "科技伦理争议如何判断", "人脸识别该不该用", "技术应用的伦理权衡", "讨论校园人脸识别隐私"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_pqoMNF40", "terms": ["物质的微观构成", "物质由什么粒子构成", "食盐是由什么构成的", "构成物质的粒子", "氯化钠由离子构成"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_qEpEsRuN", "terms": ["生态破坏的成因分析", "生态环境破坏的原因", "森林砍伐有什么影响", "生态退化的原因", "过度放牧导致草地退化"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_qN2X8D8S", "terms": ["化合价与化学式书写", "根据化合价写化学式", "氧化铝的化学式怎么写", "化合价推求化学式", "铝为正三价氧为负二价"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_qPTTmyCm", "terms": ["物态变化图像与粒子模型", "冰熔化温度时间图", "冰融化时温度怎么变", "熔化曲线与微观解释", "画冰熔化的温度曲线"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_qRu5AW3Z", "terms": ["串并联电路的连接", "串联并联电路怎么接", "两个灯泡怎么并联", "串并联电路搭建", "用电池导线连接两灯"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_qhG86o7R", "terms": ["二力平衡与运动状态", "二力平衡条件及实例", "力为什么能改变运动", "平衡力与运动状态变化", "书静止在水平桌面上"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_qx7QmKrD", "terms": ["光的反射折射与平面镜成像", "光的反射折射成像知识", "水里的筷子为什么弯了", "反射定律及镜面成像", "反射角等于入射角"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_r38sLk9n", "terms": ["太阳系的动态演化", "太阳系形成和变化实例", "太阳系会一直不变吗", "太阳系的形成与演变", "行星形成与陨石撞击"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_r9gHQFJL", "terms": ["经纬网定位", "经纬度怎么确定位置", "有两串度数怎么找地方", "经纬度定位", "北纬40度东经116度"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rZNzGFRt", "terms": ["世界气候类型分布与中国气候", "世界气候分布图", "中国气候有什么特点", "季风区和气候带", "我国季风气候显著"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_riUhmcVS", "terms": ["串并联电路电流电压规律", "电流分流电压分配", "并联各支路电压一样吗", "串并联电路的电流电压关系", "串联电路总电压等于分压之和"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rpnw2JgZ", "terms": ["资源短缺的原因分析", "水资源短缺的原因", "为什么会缺水", "自然资源供需不足", "过度开采地下水"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rrDF9uku", "terms": ["水循环过程示意图", "水循环各环节图解", "雨水怎样循环的", "自然界水循环", "蒸发凝结降水径流"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rsT8tsNc", "terms": ["液体压强影响因素", "液体深度与压强关系", "水越深压强越大吗", "液体内部压强规律", "拦河坝下宽上窄"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_sA97Acf2", "terms": ["基因工程应用实例", "基因工程在医药中的应用", "胰岛素药也算基因工程成果吗", "遗传工程的医药用途", "重组人胰岛素治疗糖尿病"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_sAxZgqVD", "terms": ["元素概念与符号", "常见元素符号读写", "元素符号怎么读", "元素符号的意义", "氧元素符号O"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_sBKyArTT", "terms": ["创造性思维多角度发想", "培养孩子多角度思考", "发散思维提出新观点", "为节水提出三种方案"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去「一个问题还有别的解法吗」，易被当作数学解题", "reviewedBy": "claude"}
+{"id": "ca_sDTLUba8", "terms": ["板块构造与地壳运动", "火山地震与板块的关系", "火山地震怎么形成的", "板块构造学说", "板块交界地壳活跃"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_sEzfUzvq", "terms": ["燃烧条件控制变量探究", "燃烧需要什么条件", "东西为什么会燃烧", "燃烧条件对比实验", "燃烧与氧气的关系"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_sHBihScw", "terms": ["科学假设的提出与论证", "如何培养科学假设能力", "对研究问题作出假设", "植物向光生长的猜想"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去「植物为什么朝光长」，是向光性现象问题而非提出假设", "reviewedBy": "claude"}
+{"id": "ca_sN8vQh7L", "terms": ["功功率与机械效率辨析", "功率和机械效率的区别", "水平提桶时提力做功吗", "机械做功与做功快慢"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去语义不清的「用时更短和有用功占比」", "reviewedBy": "claude"}
+{"id": "ca_sNAjMvSH", "terms": ["化学反应多角度分析", "化学反应现象和本质", "镁燃烧发生了什么", "从宏观微观认识化学反应", "镁燃烧生成氧化镁"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_sR6Yym94", "terms": ["食物链书写与食物网分析", "食物网有几条食物链", "食物链箭头指向谁", "生态系统中的捕食关系", "草→兔→狐"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_shf6Ne3A", "terms": ["磁场对通电导体的作用力", "电流磁场和受力方向关系", "电流反向导线怎么动", "通电导体的磁场受力", "改变电流方向导线反向运动"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_svbwh2hU", "terms": ["传染病特点与预防措施", "学校传染病如何预防", "为什么饭前要洗手", "传染病防控常识", "校园饭前便后洗手"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_swmLhGBF", "terms": ["生物体作为开放系统", "生物体与环境的物质能量交换", "人为什么要呼吸和吃饭", "生物体的开放性", "人体进食呼吸排泄"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_szswjzhs", "terms": ["电流周围磁场模型", "通电导线和螺线管磁场", "通电导线周围有磁场吗", "电流的磁场分布", "小磁针显示直导线磁场"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_t5n6WzpD", "terms": ["现代工程的系统性与复杂性", "大型工程涉及哪些系统", "大桥为什么要建海底隧道", "工程系统的相互关联", "港珠澳大桥桥隧岛"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tKaq6rjE", "terms": ["生物群落类型及意义", "森林和池塘有哪些生物", "池塘里有哪些生物一起生活", "不同生物群落的组成", "森林中的植物动物和真菌"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tKd4PYiU", "terms": ["天文学新发现与我国进展", "中国天眼有哪些发现", "中国天眼是干什么的", "我国天文观测成就", "中国天眼发现脉冲星"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tYaLcmDD", "terms": ["家庭电器使用与用电安全", "家用电器安全常识", "电器为什么要接地", "家庭安全用电", "金属外壳电器使用三孔插座"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tZU9baHQ", "terms": ["化学反应中原子的重新组合", "化学反应微观示意图", "水分解后原子去哪了", "化学反应的微观过程", "水分子重组为氢分子和氧分子"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tmPx3NqU", "terms": ["生态系统组成与功能", "生态系统有哪些类型", "森林生态系统有什么", "生态系统的结构和作用", "湿地中的生产者和分解者"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tnZDZY6b", "terms": ["电磁继电器自动控制", "继电器控制电路", "继电器怎么控制电铃", "电磁继电器应用", "温度自动报警器"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tyL9zg8e", "terms": ["牛顿第一定律与惯性", "惯性现象及解释", "急刹车为什么前倾", "惯性定律", "公交车启动人向后倾"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_ue9iSjpY", "terms": ["常见意外伤害急救", "触电溺水气道异物急救", "有人噎住了怎么办", "意外伤害现场救护"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去任务式说法「模拟向急救人员描述噎食情况」", "reviewedBy": "claude"}
+{"id": "ca_ut6arhj8", "terms": ["常见气体与酸碱鉴别", "氧气二氧化碳酸碱检验", "怎么区分氧气和二氧化碳", "物质性质与鉴别", "澄清石灰水检验二氧化碳"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_uyeyuKiS", "terms": ["海陆变迁与地形类型", "海陆变化和五种地形", "山顶为什么有海洋化石", "地表形态与海陆变化", "喜马拉雅山海洋生物化石"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_vApYCJFx", "terms": ["植物水分运输与蒸腾作用", "植物怎样吸水和散失水分", "根吸的水怎么到叶子", "植物水分和无机盐的运输", "根毛吸水导管运输"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_vGVGOabh", "terms": ["种群的概念与范围", "生物种群怎么判断", "一片树林的松树是种群吗", "同一地区的同种生物", "一个池塘里的全部鲤鱼"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_vHHnCiNZ", "terms": ["声音的产生与传播", "声音怎样产生和传播", "声音能在真空中传播吗", "发声与传声", "拨动桌边的尺子"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_w4vqm7xA", "terms": ["电流形成与电压作用", "电流是怎么形成的", "电荷定向移动与电压", "导线中电子定向移动"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去「电流和电压的关系」，通常指欧姆定律探究", "reviewedBy": "claude"}
+{"id": "ca_wm8s2k9w", "terms": ["材料选择与成本分析", "选材料和计算成本", "哪种材料更省钱", "材料成本与权衡", "比较纸桥材料价格与承重"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_x2v6ASkt", "terms": ["日食月食成因模拟", "三球仪演示日食月食", "月食时地球在哪里", "日月食形成原理", "三球仪演示日食"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xPbFSvga", "terms": ["工具使用与工程设计实践", "用工具设计制作模型", "怎样用纸做一座桥", "简单工程任务设计与实施", "用尺子和剪刀制作纸桥"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xQQjJuQf", "terms": ["科学原理的技术应用", "用科学原理制作小装置", "潜水器为什么能浮沉", "科学原理制作技术产品", "塑料瓶和吸管做潜水器"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xWzfKCg4", "terms": ["环境污染问题及成因", "环境污染的原因和例子", "河水为什么会变脏", "污染现象与污染来源", "生活污水导致水体污染"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xhhKsHu4", "terms": ["废弃金属污染与回收", "废金属回收有什么意义", "废电池为什么不能乱扔", "金属废弃物的环境影响", "含重金属废电池污染土壤"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xqSiX5Yb", "terms": ["节气与地球公转", "二十四节气怎么形成", "节气和地球公转有啥关系", "节气变化的天文原因", "公转示意图中的夏至位置"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xrtQTMnS", "terms": ["资源环境问题及成因", "资源短缺污染生态破坏", "河边砍光树后水土会怎样", "资源与生态环境问题", "采矿影响水源和植被"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_y1m87TsQ", "terms": ["常见力的识别与举例", "生活中的重力摩擦力弹力", "鞋底为什么会打滑", "生活中常见的力", "拉伸的弹簧产生弹力"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_y7BB6Qka", "terms": ["消化系统与消化吸收", "食物消化过程和消化酶", "食物在哪里被吸收", "消化道结构与营养吸收", "小肠消化吸收营养物质"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yJWVXMAK", "terms": ["细胞结构模型建构", "植物细胞模型制作", "细胞模型怎么做", "细胞立体模型", "橡皮泥制作植物细胞"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yUvv8RCP", "terms": ["人体发育阶段及特点", "孩子各年龄段发育特点", "人从出生到老怎样长大", "人的生长发育过程", "婴儿到老年阶段排序"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yYxNaiBS", "terms": ["科学原理的技术转化", "科学原理应用小制作", "指南针为什么能指方向", "科学原理与技术应用", "用漂浮小磁针演示指北"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yuEmGrQ2", "terms": ["改变内能的两种途径", "做功和热传递改变内能", "搓手为什么会发热", "内能改变的方式", "搓手取暖与热水暖手"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_zNH7bxRh", "terms": ["摩擦起电与电荷相互作用", "静电同种相斥异种相吸", "塑料尺为什么吸纸屑", "带电体间的相互作用", "摩擦塑料尺吸碎纸屑"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_zd6VKMDs", "terms": ["物质利用与环境议题讨论", "塑料污染与资源回收讨论", "该禁用一次性塑料袋吗", "化学与环境社会议题", "比较纸袋和塑料袋的环境成本"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_pkyXZHvw", "terms": ["光的折射现象探究", "光的折射生活例子", "水里的铅笔为什么弯了", "光线折射现象", "斜插水中的铅笔"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_qejhLsuT", "terms": ["摄像设备拍摄实践", "孩子学习用摄像设备", "怎么给玩具拍视频", "使用摄像机拍摄", "摆好泥塑进行拍摄"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_wxy93nLa", "terms": ["中国传统工艺文化价值", "中国传统工艺文化介绍", "传统工艺为什么珍贵", "中华传统工艺之美", "欣赏剪纸与景泰蓝"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_y3iJdP8v", "terms": ["生活标识识别及用途", "常见公共标识认识", "安全出口标志什么意思", "认识生活中的标志", "辨认人行横道和停车标志"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_srqGVdHz", "terms": ["自制乐器与演奏实践", "儿童废旧材料制作乐器", "橡皮筋怎么做乐器", "敲敲打打做小乐器", "纸杯橡皮筋弹拨乐器"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rMDduP6H", "terms": ["美术跨学科问题解决", "美术结合数学设计方案", "怎么用对称设计图案", "美术与其他学科融合", "运用轴对称设计图案"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tFy2gJGf", "terms": ["随音乐即兴表演", "孩子听音乐即兴表演", "听到欢快的音乐怎么表演", "用动作表现音乐情绪", "随悲伤音乐即兴表演"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_ugSgRPcr", "terms": ["广义音乐作品的认识", "一段旋律算音乐作品吗", "音乐作品的广义理解", "一段自编的节奏"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去「不带歌词的节奏创作」，更属编创能力点", "reviewedBy": "claude"}
+{"id": "ca_jTXkKuP3", "terms": ["美术作品的情感表达", "绘画如何表达心情", "画画怎么表达难过", "用美术表达情绪", "说出画面表达的心情"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_kMJGYbpW", "terms": ["节奏旋律的重复与变化编创", "音乐重复变化创作练习", "怎么把一段节奏变一变", "节奏或旋律的变化创作", "为旋律编配重复变化节奏"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_n2A3hBPG", "terms": ["中国民歌体裁听辨", "劳动号子山歌小调区别", "怎么听出山歌和小调", "民歌基本体裁辨别", "听辨劳动号子与山歌"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_nN3MyATF", "terms": ["程序设计与生活空间造型", "少儿编程设计家具", "怎么用编程画椅子", "用程序设计物品和居室", "编程绘制椅子并设定颜色"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tYiB4tEC", "terms": ["姊妹艺术中音乐的作用分析", "舞蹈戏剧影视配乐作用", "舞蹈配乐有什么作用", "舞台与影视音乐赏析", "分析舞蹈配乐的节奏变化"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_zuQyhCPT", "terms": ["舞蹈动态与风格表现", "孩子模仿舞蹈动作风格", "怎么跳出舞蹈的感觉", "舞蹈风格观察与表演", "模仿动作的节奏和力度"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tQfZRxzX", "terms": ["器乐演奏音乐主题", "怎样练习歌曲旋律演奏", "怎么用乐器弹出强弱", "乐曲旋律器乐表现", "用竖笛吹歌曲的开头乐句"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_upzCRU68", "terms": ["歌曲演唱个性化处理", "孩子唱歌怎样表达感情", "同一首歌怎么唱出新意", "歌曲演唱创意表达", "比较两种演唱处理"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_zF3qaSwZ", "terms": ["绘画工具材料的使用", "孩子学画画怎么选工具", "水彩笔和水粉笔怎么用", "绘画媒材使用", "用画笔蘸取水彩颜料"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_jK4i2ceb", "terms": ["植物水分运输与蒸腾", "植物根吸水后去了哪里", "叶子里的水从哪来", "植物体内水分的去向", "根吸水后从叶散失"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_kJHvjbJV", "terms": ["种子植物繁殖适应陆地", "种子植物繁殖为什么不靠水", "种子植物受精需要水吗", "种子植物的陆生繁殖", "花粉管将精子送达胚珠"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_kX7aLjCX", "terms": ["人类活动对生态环境的影响", "破坏环境的行为有哪些", "砍树为什么会造成水土流失", "人类活动与生态破坏", "围湖造田导致湿地减少"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_mzdXjVcp", "terms": ["种子萌发的条件", "种子发芽需要哪些条件", "种子为什么不发芽", "种子发芽的内外条件", "干湿两组种子的发芽记录"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rmZijCta", "terms": ["植物对生物圈的作用", "植物怎样为动物提供食物", "我们吃的食物和植物有关吗", "绿色植物的生态作用", "草为牛提供食物和氧气"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_sFHUvKvp", "terms": ["生物分类的基本单位", "生物分类最基本单位是什么", "分类表里属的下面是什么", "同种生物亲缘关系最密切"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去与原话几乎相同的「种是基本分类单位」", "reviewedBy": "claude"}
+{"id": "ca_vKSQcMpU", "terms": ["植物无土栽培实践", "孩子怎样用营养液种菜", "不用土怎么种植物", "营养液栽培", "用营养液水培生菜"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xDDAMQLW", "terms": ["可遗传变异与不可遗传变异", "外形变化会不会传给后代", "晒黑了会遗传给孩子吗", "遗传变异和环境变异", "晒黑的皮肤和天生的卷发"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yMKt6HaH", "terms": ["鱼类适应水生环境的特征", "鱼为什么能在水里生活", "鱼在水里怎么呼吸", "鱼的水生适应", "鱼用鳃呼吸和鳍游泳"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_p6JHv75S", "terms": ["生物圈中的生态系统类型", "生物圈包括哪些生态系统", "森林和海洋都属于生物圈吗", "生物圈内的生态系统", "森林和海洋生态系统"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tmtysh6f", "terms": ["生态系统的组成", "生态系统由什么组成", "池塘里哪些东西构成生态系统", "生物部分与非生物部分", "池塘里的生物和非生物环境"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_wPZ9yHl9", "terms": ["动植物细胞临时装片制作", "初中生物临时装片怎么做", "怎么看洋葱细胞", "临时玻片标本制作", "制作口腔上皮细胞装片"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xIMHmtWO", "terms": ["基因与DNA的关系", "基因和DNA有什么关系", "基因是DNA的一部分吗", "基因位于DNA分子上"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去与原话几乎相同的「基因是含遗传信息的片段」", "reviewedBy": "claude"}
+{"id": "ca_xsLaLvtN", "terms": ["细胞结构与功能模型构建", "细胞结构和功能怎么画图", "细胞各部分怎么合作", "用模型说明细胞结构功能", "画图标注线粒体的功能"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yQRt3Kx3", "terms": ["DNA是遗传物质的证据", "怎么证明DNA是遗传物质", "遗传物质的实验证据", "艾弗里的证据支持哪种分子"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去表述别扭的「凭哪条证据选DNA而非蛋白质」", "reviewedBy": "claude"}
+{"id": "ca_kDfTWpmD", "terms": ["酸碱性对健康与作物的影响", "土壤酸碱度影响植物生长吗", "胃酸太多和酸碱性有关吗", "溶液酸碱性的生活影响", "测茶园土壤的酸碱度"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_nQ4e6RZ3", "terms": ["化学实验报告撰写", "初中化学实验报告怎么写", "实验现象怎么写进报告", "化学实验记录整理"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去「记录铁钉生锈的现象」，更属记录实验现象", "reviewedBy": "claude"}
+{"id": "ca_nnmdcP4z", "terms": ["化学实验报告撰写与评价", "小组化学报告怎么互评", "同伴的实验结论有证据吗", "实验过程交流评价", "比较两组记录找结论差异"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_pp72WUWb", "terms": ["溶解性与物质分离方案", "粗盐提纯步骤", "泥沙和盐怎么分开", "利用溶解性分离混合物", "溶解过滤蒸发"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_qZpGKUS2", "terms": ["金属化学性质实验与方程式", "初三金属性质实验", "铁和稀盐酸会怎样", "金属与氧气酸的反应", "铁钉与硫酸铜溶液的反应"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_qf8DcZWS", "terms": ["化学反应的多角度描述", "镁燃烧现象和反应类型", "镁燃烧能从哪些方面描述", "化学反应的多维认识", "镁燃烧的现象与能量变化"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rWh5Wdwq", "terms": ["实验仪器与试剂的选择", "初三化学仪器怎么选", "量八毫升水选什么量筒", "按实验需求选用仪器", "在量筒和烧杯之间选"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rZNYUphi", "terms": ["反应前后元素守恒推断", "化学反应推断物质元素组成", "反应后出现的元素从哪来", "元素种类不变的应用", "由生成物推断反应物元素"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rdM4ppAU", "terms": ["科学探究中的合作与交流", "化学小组实验分工的作用", "做实验为什么要分工", "探究合作的意义", "分工观察操作和记录"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_sYGebRWg", "terms": ["化学实验探究的一般步骤", "初三化学实验探究流程", "做化学实验先想什么", "围绕实验目的规划探究", "从实验目的到结论"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tgr66e2h", "terms": ["社会性科学议题的理性讨论", "化学社会议题怎么找证据", "建垃圾焚烧厂要考虑什么", "科学议题的证据权衡", "讨论垃圾焚烧的利弊"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tnd7PaWA", "terms": ["酸碱化学性质实验与方程式", "初三酸碱性质反应", "稀盐酸能和什么反应", "酸碱的典型化学反应", "稀盐酸与碳酸钙反应"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_uNJBjPmz", "terms": ["实验基本操作与条件控制", "化学实验装置气密性检查", "怎么检查装置漏不漏气", "安全实施实验方案", "检查气体发生装置气密性"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_uW2ZEdqJ", "terms": ["常见盐的生活用途", "食盐小苏打纯碱有什么用", "碳酸钙能用来做什么", "常见盐的实际应用", "碳酸钙用作补钙剂"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_vVQg95j6", "terms": ["燃烧条件与灭火原理", "初三燃烧与灭火知识", "火为什么能被扑灭", "燃烧三要素与灭火", "锅盖盖住油锅灭火"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_wJfpqM2z", "terms": ["简单实验方案设计", "初中化学实验方案怎么写", "设计实验要写哪些内容", "探究活动方案规划", "列出目的材料步骤和安全事项"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xqi4VSx9", "terms": ["绿色化学实验方案设计", "初中物质制备与检验方案", "怎样让实验产生更少废物", "环保型化学探究方案", "比较不同方案的废物量"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yh5tuZL5", "terms": ["必做实验实施与过程记录", "初三化学实验记录怎么写", "实验时要记下哪些现象", "按方案操作并记录", "记录实验装置操作和现象"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_sRbDSa8f", "terms": ["文化现象与价值观解读", "英语阅读文化价值观", "节日庆祝体现了什么观念", "从文化习俗推断态度", "从家庭聚会看团聚观念"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xkDNtkD2", "terms": ["语法的形式意义与使用", "英语语法三维讲解", "这个句型什么时候用", "语法的形意用", "现在进行时的结构与语境"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_nHN5edEp", "terms": ["赞扬道歉致谢的得体回应", "小学英语感谢道歉怎么回答", "别人感谢我怎么回答", "英语礼貌回应", "You’re welcome"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rtnp2aSv", "terms": ["借助非语言线索推断情绪态度", "小学英语听力判断人物情绪", "他皱眉是生气了吗", "通过语调表情理解情绪", "从皱眉和语气判断情绪"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_vqVkwkn3", "terms": ["一般现在时语境教学", "英语日常习惯时态", "每天做的事怎么说", "经常性动作表达", "I walk to school"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yUV9X5ic", "terms": ["英语礼貌用语教学", "小学英语礼貌表达", "借铅笔怎么礼貌地说", "借东西时加please"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去生造的「英语礼貌三用语」", "reviewedBy": "claude"}
+{"id": "ca_ycUZ9MiY", "terms": ["个人家庭信息口语交际", "英语介绍自己和家人", "怎么用英语介绍家人", "家庭成员信息交流", "用英语介绍姐姐和弟弟"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_jTbZaU38", "terms": ["英语写作素材收集与整理", "英语作文写前资料准备", "写英语作文去哪找素材", "写前语言文化素材归纳", "整理节日词汇和习俗"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_lbiHj20K", "terms": ["国名国籍语言词汇教学", "英语国家国籍语言单词", "中国人用英语怎么说", "国家与语言英文名称", "China和Chinese"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_ui7xikPj", "terms": ["语篇文化信息提取与归纳", "英语阅读中外文化知识", "这篇短文讲了什么习俗", "从英语文章了解文化", "概括春节习俗短文"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_y3Mwbi8J", "terms": ["英语写作评价与修改", "英语作文互评修改", "同学作文怎么提建议", "作文自评互评", "标出语法错误并建议"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_kSzCMqmP", "terms": ["事件叙述中的时空表达", "英语描述事情经过和地点", "春游经过用英语怎么讲", "按时间地点叙事", "讲述春游出发到回家"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_n2T3dgYy", "terms": ["英语多模态创意表达", "英语海报绘本制作", "怎么做英文活动海报", "图文结合表达意义", "制作班级活动英文海报"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_nG2f95Zm", "terms": ["段落主题句与支撑句关系", "英语阅读主题句", "怎样找到段落中心句", "段落中心句", "找出校园段落的主题句"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_qR6wf2ZC", "terms": ["英语学习自评反思与调整", "小学英语学习效果自评", "我这周英语学得怎么样", "反思英语学习效果", "填写一周英语自评表"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rFsX9pPy", "terms": ["英语学习策略选择与阐释", "孩子英语学习方法有哪些", "我为什么用单词卡", "说说自己的英语学习做法", "听英文歌和用单词卡"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_wGcNYi2b", "terms": ["一般过去时语境理解", "英语过去发生的事怎么表达", "昨天做的事用什么时态", "过去动作时态"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去语义不清的「根据昨天判断动作已发生」", "reviewedBy": "claude"}
+{"id": "ca_xwjS4aSy", "terms": ["英语生活情境交际", "英语购物问路日常对话", "买东西怎么用英语问价", "生活场景英语交流"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去任务式说法「听懂报价后回应购买」", "reviewedBy": "claude"}
+{"id": "ca_jHufAaCL", "terms": ["英语学习目标计划与监控", "初中英语学习计划制定", "怎么安排这学期英语学习", "英语学习规划与调整", "制定学期目标和周计划"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_m3hXJW6x", "terms": ["跨文化青少年生活比较", "中外中学生生活差异英语", "外国同学放学后做什么", "各国青少年学习生活对比", "比较中美学生课外活动"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_nEAkqwLF", "terms": ["国际体育赛事历史与精神", "奥运会历史体育精神英语", "现代奥运会哪年开始", "奥林匹克运动与精神", "介绍北京两届奥运会"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_nGDgGjdE", "terms": ["英语阅读语篇预测", "英语阅读看标题预测内容", "看图片能猜到文章讲什么", "根据线索预测文章", "读到转折词猜下一句"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tbcFZzVC", "terms": ["语法知识的语篇运用", "初中英语语法描述叙事", "怎么用定语从句介绍人", "用语法描述和叙述", "用过去时讲述比赛经过"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_q66fKAVX", "terms": ["人物经历与熟悉事物写作", "初中英语写人叙事作文", "怎么写爷爷小时候的故事", "描写人物经历的短文", "用英语写家人的校园往事"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_zr42nNdu", "terms": ["英语主题演讲", "初二英语演讲怎么准备", "怎样用英语演讲", "英语演说", "校园手机使用演讲"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_kaFqf7up", "terms": ["英语观点与理由表达", "英语口语表达看法", "怎么用英语说出理由", "英语口头表态"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去单列讨论话题「谈作业是否必要」，搜到会困惑", "reviewedBy": "claude"}
+{"id": "ca_nHiqjhZY", "terms": ["英语课外阅读量统计", "初中英语阅读十五万词", "我读了多少英语词", "英语阅读词数累计", "统计读过的书的词数"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_pjt9ENxu", "terms": ["英语讨论与礼貌交际", "英语小组讨论礼貌用语", "怎样礼貌地加入讨论", "英语交流礼貌表达", "讨论时请求补充发言"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xkGkvZY9", "terms": ["英语课外视听活动", "初中英语每周听看多久", "每周看英语节目多久", "英语课外听看"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去生造的「给英语动画做半小时记录」", "reviewedBy": "claude"}
+{"id": "ca_xnuReiVv", "terms": ["英语写作过程教学", "英语短文素材提纲修改", "英语作文怎样从头写", "英语写作全过程", "收集素材并修改短文"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_zPu2D3fX", "terms": ["英语表达自我修正", "孩子说错英语自己改", "英语说错了怎么改口", "英语表达自我纠错", "说错时态后改口"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_pL5THAiX", "terms": ["天气符号识读与播报", "初中地理天气符号表", "这个天气符号表示什么", "看天气图报天气", "识别雨雪符号并播报"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_pS5f6xZc", "terms": ["地球自转公转比较", "地球运动规律初中地理", "怎么知道地球在运动", "地球两种运动", "一天中杆影移动的证据"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rAMrAqWH", "terms": ["地球公转的地理意义", "四季昼夜长短五带成因", "四季为什么会变化", "公转产生的现象", "太阳直射点南北移动"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rGS8FEN4", "terms": ["国家地理概况读图", "日本位置领土首都", "日本由哪些岛组成", "认识一个国家的地理", "地图上找日本四大岛"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tBPLmhha", "terms": ["海洋对人类活动的影响", "海洋资源和海运作用", "大海能给我们带来什么", "海洋与生产生活", "鱼类资源和海上运输"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yA53hkDM", "terms": ["区域自然环境与人类活动", "东南亚气候对农业的影响", "东南亚为什么适合种水稻", "自然条件影响生产生活", "湿热气候与水稻种植"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tDKEo7MP", "terms": ["钓鱼岛领土主权教育", "东海钓鱼岛及附属岛屿位置", "钓鱼岛在哪里看地图", "钓鱼岛及其附属岛屿", "地图上找钓鱼岛"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_wy2TaEP8", "terms": ["中国地理信息获取与运用", "如何用地图查中国地理", "查找运用中国地理资料"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去两条黄河流向说法，更属黄河特点能力点", "reviewedBy": "claude"}
+{"id": "ca_m6KgyQbf", "terms": ["中国区域位置与自然特征", "青藏地区位置自然环境", "青藏地区在哪里", "中国区域自然地理概况", "地图上找青藏高原"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_mjTGxNrh", "terms": ["港澳地理与区域经济联系", "香港澳门特点与内地关系", "港澳和内地怎样互相帮助", "港澳自然人文与经济", "读图比较港澳的位置"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xjGQstyw", "terms": ["中国工业空间分布", "我国主要工业基地分布图", "中国工业主要分布在哪", "我国工业布局", "地图上找东部工业基地"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xvXUZtrs", "terms": ["黄河水系特征及其影响", "黄河流域特点和经济生活", "黄河下游为什么是地上河", "黄河地理与人类活动", "黄河泥沙与下游地上河"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_jQc2Y5cH", "terms": ["七七事变及其历史意义", "七七事变时间和影响", "七七事变发生在哪一年", "卢沟桥事变", "1937年7月7日"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_jhftCi87", "terms": ["近代中国沦为半殖民地的内因", "清朝为什么屡战屡败", "清政府为什么挡不住侵略", "半殖民地半封建社会形成原因", "清朝封建制度腐朽"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_k5fsDihB", "terms": ["新文化运动与思想解放", "新文化运动的主张和影响", "新文化运动提倡什么", "民主科学与旧思想", "白话文冲击文言文"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_kH96Lrw4", "terms": ["毛泽东思想的指导意义", "毛泽东思想历史作用", "毛泽东思想有什么作用", "毛泽东思想的实践意义", "实事求是与中国革命实践"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_kfhbkuGr", "terms": ["社会主义市场经济体制建立", "中国市场经济体制改革", "市场经济体制怎么建立", "社会主义市场经济改革", "国有企业改革"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_mCZYa5ec", "terms": ["改革开放的社会影响", "改革开放后生活的变化", "改革开放改变了什么", "改革开放带来的变化", "商品供应从短缺到丰富"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_nDBy28yK", "terms": ["中国特色社会主义建设的意义", "中国特色社会主义建设成就", "中国发展对世界有什么贡献", "中国特色社会主义发展成果", "中国脱贫攻坚成就"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_pDGQZL3W", "terms": ["唐蕃和亲与民族交往", "文成公主入藏历史", "文成公主为什么入藏", "文成公主进藏", "文成公主与松赞干布"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_pEfDN39h", "terms": ["中国近代新式教育发展", "京师大学堂与废科举", "近代学校怎么兴办的", "近代教育制度变革", "京师大学堂开办"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_pePASpCB", "terms": ["九一八事变的时间与发动者", "九一八事变历史知识", "日本哪年发动九一八事变", "九一八事变", "1931年沈阳事变"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_qCZpmXGW", "terms": ["七七事变的发动者", "七七事变是谁发动的", "谁发动了卢沟桥事变", "卢沟桥事变侵略方", "1937年日军进攻卢沟桥"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rD4CWTJb", "terms": ["中古世界历史发展多样性", "中古时期各地区文明发展", "中古世界有哪些不同文明", "中世纪世界多元发展", "大化改新与阿拉伯帝国"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_thNhaCmX", "terms": ["宋元时期文化与社会成就", "宋元时期有哪些成就", "宋元时期有什么发明", "宋元经济文化的发展", "交子与瓦子"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_vnQRDp9r", "terms": ["改革开放后党的理论创新成果", "邓小平理论等三大成果", "哪些理论指导现代化建设", "社会主义建设理论发展", "科学发展观与可持续发展"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yj7LiRq6", "terms": ["战国秦汉医学成就", "扁鹊和黄帝内经知识点", "哪部古医书讲经络", "战国至秦汉的医学", "扁鹊运用望闻问切"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yE2iQxpz", "terms": ["数字设备健康安全使用", "孩子用电子设备注意事项", "看屏幕多久要休息", "正确使用电子设备", "设置屏幕使用时间"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_nWctPyqV", "terms": ["数据记录与规律表达", "小学生如何记录天气数据", "这周哪种天气最多", "用数据描述变化规律", "记录一周晴雨天数"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_jb9My7E4", "terms": ["个人信息保护与数据安全", "孩子如何保护网络隐私", "照片发出去谁能看见", "网络隐私保护", "调整账号可见范围"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_zSycsv8d", "terms": ["控制过程中的反馈作用", "生活中的反馈控制案例", "空调怎么知道温度到了", "反馈在控制中的作用", "空调根据室温调节运行"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_kEFjRXsv", "terms": ["数据加密工具的作用", "加密软件能保护什么", "给文件加密后别人能直接看吗", "信息加密保护", "加密保存个人文件"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_mtTl8y4T", "terms": ["互联网协议与数据传输", "网络协议是做什么的", "互联网通信规则", "设备按协议交换数据"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去「电脑上网怎么遵守规则」，易被理解为文明上网", "reviewedBy": "claude"}
+{"id": "ca_xN55mbW7", "terms": ["网页编辑与制作", "网页编辑器图文排版", "怎么做一个网页", "创建网络文档", "插入图片并保存网页"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_ub5qsGEk", "terms": ["社区公共环境维护", "孩子参加社区环保", "维护社区卫生", "捡起小区垃圾投进垃圾桶"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去含糊的「小区垃圾该怎么办」，易指向垃圾分类", "reviewedBy": "claude"}
+{"id": "ca_whjNht8G", "terms": ["室内物品分类收纳", "孩子整理书桌", "文具和书怎么放", "整理居室物品", "书本文具分区摆放"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rA6qnP83", "terms": ["家常菜的炖制", "小学生认识炖菜", "炖菜和炒菜有什么不同", "列举土豆炖牛肉和炖排骨"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去与原话几乎相同且别扭的「说出炖制家常菜」", "reviewedBy": "claude"}
+{"id": "ca_uWDqaJza", "terms": ["家庭居室整体收纳", "初中生整理全屋", "家里东西怎么分区放", "多空间整理收纳", "客厅物品按使用频率摆放"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xfYzUpwt", "terms": ["现代服务业劳动变革", "服务业工作有哪些变化", "以前排队现在手机预约算什么变化", "现代服务劳动发展", "线上预约改变就医服务"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_jIvSvX4F", "terms": ["低年级情绪平复", "孩子生气怎么冷静", "我生气了怎么办", "平静自己的情绪", "游戏输了先深呼吸"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yEKwxdYq", "terms": ["课前学习用品准备", "孩子按课表准备文具", "上课前要准备什么", "按课程表备好用品", "美术课前准备画笔"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_pa8EZbx4", "terms": ["课余时间规划", "孩子放学时间安排", "放学后先做什么", "安排课余生活", "放学后先写作业再画画"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_wSLtloe9", "terms": ["消极情绪调适", "初中生负面情绪管理", "考试没考好怎么调节", "应对不良情绪"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去任务式说法，且「模拟考」易被误读为模拟考试", "reviewedBy": "claude"}
+{"id": "ca_mVt2UTc5", "terms": ["道路交通标志识别", "儿童认识交通标志", "这个路牌是什么意思", "认识交通标识", "辨认禁止通行标志"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rga8pSMz", "terms": ["小目标制定与落实", "孩子如何坚持小目标", "怎么完成自己的目标", "给自己定个小目标", "一周每天整理一次书桌"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_u49rVRNK", "terms": ["家乡风物与发展", "孩子认识家乡特色", "家乡有什么特产", "家乡景物物产和变化", "介绍家乡景点和特产"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_wdYtN6pi", "terms": ["英雄模范事迹与榜样", "孩子了解英雄榜样", "雷锋做过什么好事", "讲述英雄人物故事", "雷锋帮助战友和群众"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_x9hseM9L", "terms": ["身边安全隐患识别", "孩子如何发现危险", "教室哪里可能有危险", "发现并避开危险", "远离外露的电线"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_zGWZ5MjT", "terms": ["小学生角色与校园认识", "孩子入学后熟悉校园", "小学和幼儿园有啥不同", "认识新身份和学校", "找图书室并说出用途"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_lJc7sv3D", "terms": ["各民族共创中华文化", "中华文化和各民族的关系", "中华文化是谁创造的", "中华文化的多民族贡献"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去「介绍蒙古族长调民歌」，搜到更像音乐能力点", "reviewedBy": "claude"}
+{"id": "ca_prrjgM2T", "terms": ["自我认识与接纳", "孩子如何认识自己", "我有哪些优点和不足", "了解并接纳自己", "我擅长画画但不太会跳绳"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_ryEKJFMP", "terms": ["网络道德与文明上网", "孩子上网文明用语", "网上聊天要注意什么", "网络文明规范", "聊天不辱骂不传谣"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_vhxSYwn5", "terms": ["规则制定程序与参与", "孩子参与制定班规", "班规是怎么定出来的", "共同商定规则", "征求意见后讨论表决班规"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_w2ekS5SS", "terms": ["个人隐私与陌生人交往", "孩子遇到陌生人怎么保护隐私", "陌生人问我住哪怎么办", "个人信息保护", "拒绝向陌生人透露住址"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xrTXYhEB", "terms": ["挫折应对与心理韧性", "孩子遇到困难就放弃怎么办", "比赛输了我该怎么办", "面对挫折不放弃", "比赛失利后继续练习"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_jtP6HifZ", "terms": ["国家安全的重要性", "粮食安全和日常生活", "国家安全为什么重要"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去含糊的「国泰民安怎样理解」和任务式说法", "reviewedBy": "claude"}
+{"id": "ca_mRPKBwrJ", "terms": ["合法权益受损的救济途径", "买到假货如何投诉维权", "买到假货找谁帮忙", "依法维护自身权益"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去任务式说法「拿购物凭证模拟投诉」", "reviewedBy": "claude"}
+{"id": "ca_yNUznkDQ", "terms": ["宪法的主要内容", "小学生了解宪法规定什么", "宪法里都写了什么", "国家根本法写了什么", "宪法中的国家机构"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_mHDABQzs", "terms": ["公民基本权利与义务", "初中公民权利义务知识点", "受教育是权利还是义务", "权利行使与义务履行", "受教育既是权利也是义务"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_pE9Wrne2", "terms": ["维护国家安全的公民义务", "公民维护国家安全有什么责任", "维护国家安全有我的责任吗", "人人有责维护国家安全", "发现危害国家安全线索及时报告"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rxR13JRH", "terms": ["中国共产党成立的历史意义", "中国共产党成立有什么影响", "中国共产党成立意味着什么", "党的诞生的历史意义", "1921年中国共产党成立"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xNstJ8P8", "terms": ["主要国际组织及其作用", "初中国际组织知识点", "联合国是做什么的", "重要的国际组织", "世界贸易组织促进国际贸易"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xsMFS87z", "terms": ["伟大建党精神的内涵", "伟大建党精神包括哪些内容", "建党精神和精神谱系是什么关系", "中国共产党人的精神之源", "坚持真理坚守理想"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_zkcB97Jh", "terms": ["和平统一与一国两制的意义", "一国两制有什么意义", "为什么要坚持一国两制", "和平统一方针的意义", "香港回归后实行一国两制"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_tmptcaiW", "terms": ["基本运动技能参与兴趣", "孩子不爱参加体育游戏怎么办", "自愿加入跑跳投活动", "主动加入跳跃游戏"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去含义不清的「我能参加跑跳游戏吗」", "reviewedBy": "claude"}
+{"id": "ca_qh7HmucZ", "terms": ["水上冰雪运动参与与情绪", "孩子上游泳课紧张怎么办", "孩子怕水不敢下水怎么办"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去别扭、任务式和复述原话的三条，补一条家长常搜说法", "reviewedBy": "claude"}
+{"id": "ca_tC4b9uzz", "terms": ["饮食卫生与食品安全", "小学生饮食卫生常识", "吃东西前为什么要洗手", "安全卫生饮食", "处理食物时生熟分开"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_uGnwxtTw", "terms": ["课外球类锻炼频次与时长", "小学生课外球类锻炼要求", "每周打球要练多久", "坚持课外球类运动", "每周三次每次运球半小时"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_yhsRhX5z", "terms": ["烟草危害与拒烟教育", "儿童吸烟和二手烟的危害", "有人在我旁边抽烟怎么办", "远离烟草与二手烟", "拒绝吸烟并远离烟雾"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_nuNiw3Mt", "terms": ["田径动作要领与竞赛规则", "小学田径动作和比赛规则", "短跑起跑时脚怎么蹬", "田径技术练习与规则", "说出短跑起跑蹬地要领"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_qCLmAtWa", "terms": ["体能与生活健康的关系", "孩子体能好对生活有什么帮助", "体能好爬楼会更轻松吗", "体能对日常生活的作用", "背书包上楼用到哪些体能"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_rWJUVXLJ", "terms": ["新兴体育项目展示与比赛", "孩子如何自信参加飞盘比赛", "我敢上场参加飞盘比赛吗", "自信参与新兴运动"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去语义不清的「飞盘比赛中完成一回合」", "reviewedBy": "claude"}
+{"id": "ca_uhGtGD9f", "terms": ["田径运动安全参与", "小学生短跑练习安全注意事项", "练短跑时怎么避免碰撞", "安全开展田径活动"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去「按老师示范姿势练习起跑」，属技术要领而非安全", "reviewedBy": "claude"}
+{"id": "ca_wpvrWJuS", "terms": ["水上运动器材使用", "孩子游泳镜怎么调", "泳镜带怎么调松紧", "游泳装备使用", "游泳镜调节与存放"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_mLCQb56R", "terms": ["武术比赛体育品德", "孩子武术比赛尊重裁判", "武术比赛判罚不服怎么办", "传统体育赛场礼仪"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去生硬的「接受裁判判罚示意」", "reviewedBy": "claude"}
+{"id": "ca_n3wKn2tJ", "terms": ["球类比赛规则与裁判", "中学生球赛裁判怎么当", "球赛裁判手势怎么做", "班级球赛执裁", "篮球走步判罚手势"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_pkBOdn1m", "terms": ["健美操成套练习与体能", "健美操怎么提高心肺耐力", "跳健美操能练心肺吗", "健美操连续动作练习"], "status": "AI 共创版·已按审定修订", "draftedBy": "codex", "reviewNote": "删去与前一条重复且近乎复述原话的说法", "reviewedBy": "claude"}
+{"id": "ca_t3XGzU9e", "terms": ["常见运动损伤预防", "孩子运动怎么防拉伤", "跑步前怎样避免拉伤", "运动伤害防护", "跑前动态拉伸"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_wqJHctvz", "terms": ["体能锻炼计划设计", "中学生每周运动计划", "我该怎么安排一周锻炼", "个人体能训练安排", "每周三次慢跑计划"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xRStSyaj", "terms": ["中国式摔跤文化教学", "中国式摔跤传统文化", "中国式摔跤有什么文化", "中国跤文化内涵", "认识中国跤的跤衣"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_kSeQzReV", "terms": ["滑动摩擦力影响因素", "初中摩擦力大小和什么有关", "路面撒沙为什么不滑", "滑动摩擦力大小的决定因素", "冰面撒沙增大摩擦"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_kmUABB6T", "terms": ["机械与社会发展", "生活中机械对社会的作用", "水车对人们有什么用", "机械发展与生产生活", "水车提水灌溉"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_kvMMNhRd", "terms": ["浮力大小影响因素探究", "初中浮力实验控制变量", "浮力大小跟什么有关", "探究影响浮力的因素", "比较物块在水和盐水中受力"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_vqUXSmvU", "terms": ["物理模型应用", "初中物理模型解决实际问题", "怎么用电路模型分析问题", "用物理模型解释现象", "把手推车看作杠杆"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_zXUAWguj", "terms": ["物理学研究的特点", "物理研究为什么要观察", "物理发现离不开观察吗", "观察与物理科学发现", "伽利略观察摆的运动"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_knBNdwTM", "terms": ["导体电阻的影响因素", "初中导线电阻与长度关系", "为什么细长导线电阻大", "电阻大小与导线因素", "同种材料导线长短对比"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_msSNmaCK", "terms": ["通电导体受力方向", "磁极对调后导线受力方向", "导线往哪边动由什么决定", "磁场对电流的作用方向", "对调电源两极导线反向运动"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_n6SqG9uT", "terms": ["电压与电流形成", "电压和电流是什么关系", "为什么电路需要电源", "电源电压与电流", "电池接入闭合电路"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_n8zb4RYe", "terms": ["可再生与不可再生能源", "初中能源分类有哪些", "太阳能会用完吗", "能源的可再生性", "煤和风能的分类"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xAJfv6wd", "terms": ["感应电流产生条件探究", "初中电磁感应实验条件", "导线怎样运动才有感应电流", "电磁感应现象实验", "闭合电路导线切割磁感线"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_xrKziNnV", "terms": ["电流与电压电阻关系探究", "欧姆定律控制变量实验", "电阻不变时电流怎样变化", "探究电流与电压的关系", "定值电阻两端电压变化"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_zAGmF2Gf", "terms": ["电源与用电器的能量转化", "电池和灯泡的能量转化", "电池里的能量去哪了", "电路中的能量转化", "干电池化学能转化为电能"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
+{"id": "ca_zEgrWTrs", "terms": ["静电的防止与利用", "生活中静电的危害和应用", "梳头时头发为何被吸起来", "静电防护与应用", "静电除尘和油罐车接地"], "status": "AI 共创版·已交叉审定", "draftedBy": "codex", "reviewedBy": "claude"}
