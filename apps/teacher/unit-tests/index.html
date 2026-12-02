@@ -1,0 +1,44 @@
+<!doctype html>
+<html class="oka" lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>单元前测与后测 · 教师工作台</title>
+  <!--#oka-icon-->
+  <link rel="stylesheet" href="/assets/oka/oka.css?v=__OKA_V__">
+  <link rel="stylesheet" href="/apps/assets/apps.css?v=__V__">
+  <link rel="stylesheet" href="unit.css?v=__V__">
+</head>
+<body><a class="oka-skip" href="#main">跳到正文</a><!--#oka-header-->
+<main class="oka-main oka-container" id="main">
+  <ol class="oka-breadcrumb"><li><a href="/apps/teacher/">教师工作台</a></li><li aria-current="page">单元前后测</li></ol>
+  <header class="oka-pagehead"><h1 class="oka-h1">单元前测与后测</h1><p class="oka-lede">同一组学习目标，上课前后各测一次。作答按学号记在本机。</p></header>
+  <section id="setup" class="box">
+    <h2>选出本次学习目标</h2>
+    <div class="selectors"><label>教材册 <select id="volume"><option value="">选择教材</option></select></label>
+    <label>单元 <select id="unit" disabled><option>先选教材</option></select></label>
+    <button type="button" id="add-unit" disabled>加入本单元能力点</button></div>
+    <label for="search">手选能力点</label>
+    <input id="search" type="search" placeholder="输入学习内容或能力点编号">
+    <div id="matches" class="matches"></div>
+    <ul id="picked"></ul><div class="selectors"><label>班级人数 <input id="size" type="number" min="1" max="200" value="30"></label>
+    <button type="button" id="create" class="oka-btn oka-btn--primary">生成前后测</button>
+    <button type="button" id="demo">试用 30 位虚构学生的示例</button></div>
+  </section>
+  <p id="notice" role="status" aria-live="polite"></p>
+  <section id="assessment" hidden>
+    <h2 id="assessment-title"></h2>
+    <div class="actions" aria-label="测次"><button id="pre" aria-pressed="true">前测</button><button id="post" aria-pressed="false">后测</button>
+      <button id="print">打印当前测次</button><button id="present">屏幕展示</button></div>
+    <div id="paper"></div>
+    <section class="box"><h2>记录本班选项</h2><label>学号 <select id="student"></select></label><div id="entry"></div></section>
+    <section class="box" id="summary" aria-label="班级汇总"></section>
+  </section>
+  <div class="actions manage"><button id="new" hidden>新建测评</button><button id="save" hidden>导出 CSV</button>
+    <label class="file">导入 CSV <input id="restore" type="file" accept=".csv,text/csv"></label>
+    <button id="clear" hidden>清空本次测评</button></div>
+</main><!--#oka-footer-->
+<script defer src="/assets/oka/oka.js?v=__OKA_V__"></script>
+<script defer src="/apps/assets/atlas.js?v=__V__"></script>
+<script type="module" src="unit.js?v=__V__"></script>
+</body></html>
