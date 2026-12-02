@@ -1,0 +1,240 @@
+{
+  "base": "37d33e31230cbc6757d49cb31b948809f3e209e9",
+  "ledger": {
+    "date": "2026-12-02",
+    "round": "R3",
+    "actor": "codex",
+    "line": "L2",
+    "task": "teaching-pilot",
+    "batch": "r3-teaching-pilot",
+    "phase": "generate",
+    "model": "codex-cli-account-default",
+    "total_tokens": 200800,
+    "input_tokens": 192602,
+    "cached_input_tokens": 79872,
+    "output_tokens": 8198,
+    "source": "log",
+    "retries": 0,
+    "items_attempted": 50,
+    "items_valid": 50,
+    "items_passed": null
+  },
+  "prompt": "为小学数学老师写可直接实施的课堂活动。每个能力点写1至2个不同活动，activity用不超过80汉字说明老师给出的材料/情境、学生具体怎么做及能观察到的作品或回答。level填写1、2、3之一，活动应实际对应给出的那一级量规。pitfall 必须逐字选用该记录给出的一个卡点。materials用简短中文指出常用教具及数量，无额外教具写纸笔。核算数值和年级边界，不评价学生。",
+  "counts": {
+    "课堂活动": 94
+  },
+  "shards": [
+    {
+      "shard": "teaching/math-001",
+      "count": 5,
+      "completed_calls": [
+        {
+          "input_tokens": 19092,
+          "cached_input_tokens": 15872,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 846,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "prompt_sha256": "3156171554242dbcddf8ed7b3a9c34d98bc150c7d5a5a8d0b9660893159815c9",
+      "answer_sha256": "f9fd7f8a464144d957de8e6b3d169d9081b27e98c943df72bc6de35e0ccf4741",
+      "attempt": 1
+    },
+    {
+      "shard": "teaching/math-002",
+      "count": 5,
+      "completed_calls": [
+        {
+          "input_tokens": 19142,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 893,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "prompt_sha256": "420e145d5017a50a0d61cf27e574fc0ac5a2e5628509b12b4a9432b4d9e7a2f8",
+      "answer_sha256": "c6ff2b7260f4c9157625dc4ac0e8801a0934a1f25af2d96a26c140b458da7f65",
+      "attempt": 1
+    },
+    {
+      "shard": "teaching/math-003",
+      "count": 5,
+      "completed_calls": [
+        {
+          "input_tokens": 19064,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 824,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "prompt_sha256": "704b29deb2c8457985ac7c1aa28351013004b0eeef8cdff53b8ab1f3ff440aff",
+      "answer_sha256": "ac2f693f720eaffdfacc7893fc5382bd6835ffb2742c8eb1db76bdfa497522fb",
+      "attempt": 1
+    },
+    {
+      "shard": "teaching/math-004",
+      "count": 5,
+      "completed_calls": [
+        {
+          "input_tokens": 20097,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 850,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "prompt_sha256": "0fca830402dabdf616a67e17e0565029d4549536d4fd48c08945a33edfe3aae2",
+      "answer_sha256": "e475dad85f5b15a818cf27dc52e61d7b3f178d51a325e3b4e325b6ca34b7da4d",
+      "attempt": 1
+    },
+    {
+      "shard": "teaching/math-005",
+      "count": 5,
+      "completed_calls": [
+        {
+          "input_tokens": 18996,
+          "cached_input_tokens": 8192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 830,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "prompt_sha256": "98b0f51331e23425875a3cbe234190a2209266fd5bb18c454622258e0df7f895",
+      "answer_sha256": "1b59c1d3688812ed812f1a747ad72721a3bef871d31c0c6dc44fd52fc2d6cdff",
+      "attempt": 1
+    },
+    {
+      "shard": "teaching/math-006",
+      "count": 5,
+      "completed_calls": [
+        {
+          "input_tokens": 19013,
+          "cached_input_tokens": 15872,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 904,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "prompt_sha256": "bf72a51d5efd204c478e8dcfdf43801efa4e03facfd9c060c81841aeb4835311",
+      "answer_sha256": "1ec8035e18e69c528248989ab060c008656f0149ad144f3d91d4dfc8b42e7633",
+      "attempt": 1
+    },
+    {
+      "shard": "teaching/math-007",
+      "count": 5,
+      "completed_calls": [
+        {
+          "input_tokens": 20221,
+          "cached_input_tokens": 8192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 895,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "prompt_sha256": "9b8fed00ffe2fa7d27a3ebfa382625c3ba54c0606478729c88ebcb28561f080d",
+      "answer_sha256": "cf2b47b4ca70acf1bccdc73ad74a4587bc494f8db2fa49f8707d3019980f7001",
+      "attempt": 1
+    },
+    {
+      "shard": "teaching/math-008",
+      "count": 5,
+      "completed_calls": [
+        {
+          "input_tokens": 19013,
+          "cached_input_tokens": 15872,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 813,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "prompt_sha256": "1c701af05d01fc3e6cc923e75db74a91643ed7ebe5e63fdd227001c4c8de4aa5",
+      "answer_sha256": "b860a1ab62cf03d562658b76991ae2c7d6d1e9a9d21ed47461af5444f5da95c3",
+      "attempt": 1
+    },
+    {
+      "shard": "teaching/math-009",
+      "count": 5,
+      "completed_calls": [
+        {
+          "input_tokens": 18969,
+          "cached_input_tokens": 15872,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 840,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "prompt_sha256": "408c7452870a71b56c4c02a4398cc5ab6da00bd83ec8db0c04a406c8e77719ba",
+      "answer_sha256": "f82392c1a0b3e5fd2e6de9e59acbb020e56e79eb3a980247768e8c01a2d31538",
+      "attempt": 1
+    },
+    {
+      "shard": "teaching/math-010",
+      "count": 5,
+      "completed_calls": [
+        {
+          "input_tokens": 18995,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 503,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "prompt_sha256": "be0c45594b2d064cf65f50e0630e4e29c3d5b19a3d67f38f7a6eb21b4cdd7d3b",
+      "answer_sha256": "8dafe0a1765978ebc896c143ec26a96863d337a36c3b8ea99b07996891f05995",
+      "attempt": 1
+    }
+  ],
+  "reviewed_ids": [
+    "ca_5fsRVrVM",
+    "ca_6bSdNiKJ",
+    "ca_6eLIhoVb",
+    "ca_7GwmFATu",
+    "ca_7VhGafE2",
+    "ca_7azt5xcD",
+    "ca_7qYhQY75",
+    "ca_8j4wQEUf",
+    "ca_9as97ZGM",
+    "ca_DSkasCAW",
+    "ca_DsBgrziV",
+    "ca_FE7WAAKH",
+    "ca_FTnQUjww",
+    "ca_FWJ7BU5E",
+    "ca_FizWGFFt",
+    "ca_Frd9SZA4",
+    "ca_GZwzWXSS",
+    "ca_J9Yid8Sc",
+    "ca_JWaA2wPV",
+    "ca_JhGQL2FW",
+    "ca_KgmFbKtS",
+    "ca_L5KBCNMM",
+    "ca_MGricJDF",
+    "ca_PKQreZGH",
+    "ca_QVOW8KDI",
+    "ca_QjvsVmbW",
+    "ca_TmxSnW4W",
+    "ca_VVpHJTxd",
+    "ca_Waku2y9E",
+    "ca_WgCehUEC",
+    "ca_Z3Qq9cZj",
+    "ca_ZFMFdbHN",
+    "ca_ZTbcvvYy",
+    "ca_aCGiaqar",
+    "ca_cL2uhWND",
+    "ca_eRCZHBCG",
+    "ca_fdcCAWxT",
+    "ca_fuzXvYOU",
+    "ca_jQVMHu9D",
+    "ca_nMYCawbc",
+    "ca_qRtVPjsA",
+    "ca_qaCBdY9k",
+    "ca_s9Z7bNDm",
+    "ca_sffNyTz9",
+    "ca_wZVh8fyL",
+    "ca_wuucjwD4",
+    "ca_x7bwcn4T",
+    "ca_xLmq8gwy",
+    "ca_ydqijQaz",
+    "ca_zGiyvwHS"
+  ]
+}
