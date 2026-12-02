@@ -1,4 +1,4 @@
-"""Validate the round-two ledger and report totals by source and phase."""
+"""Validate the project ledger and report totals by source and phase."""
 import json
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -30,7 +30,7 @@ def summarize(path):
         counts = [v for v in (attempted, valid, passed) if v is not None]
         if any(not isinstance(v, int) or v < 0 for v in counts) or counts != sorted(counts, reverse=True):
             raise ValueError(f"line {number}: inconsistent item counts")
-        scope = "R1" if row["line"] == "R1" else "R2"
+        scope = row.get("round", "R1" if row["line"] == "R1" else "R2")
         group = groups[scope, row["actor"], source, row["phase"]]
         group["total_tokens"] += total
         group["rows"] += 1
