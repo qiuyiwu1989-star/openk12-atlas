@@ -1,0 +1,458 @@
+{
+ "note": "第三轮审定后留给 Codex 的后续活（Claude 12-02）。每项的做法见 docs/plans/2026-12-round4.md",
+ "deprecatePending": [
+  {
+   "id": "ca_7HRfRGPQ",
+   "replacedBy": "ca_0PmQ3XrM",
+   "reason": "与0PmQ3XrM同为三部书归类，确属同一件事；0PmQ3XrM另改写为阅读能力"
+  },
+  {
+   "id": "ca_pV6oK7k2",
+   "replacedBy": "ca_vLBGjWyv",
+   "reason": "说出六部是名著非能力；按建议改写会与vLBGjWyv独立读完名著重复，改为弃用并入"
+  },
+  {
+   "id": "ca_g8uDKxm7",
+   "replacedBy": null,
+   "reason": "60%~70%是教材选文比例，不是学生能力，弃用"
+  },
+  {
+   "id": "ca_WVk3SK7E",
+   "replacedBy": "ca_hqaAnBWy",
+   "reason": "两条同出一句课标，“使用”与“选择并使用”是同一件事，留更完整的"
+  },
+  {
+   "id": "ca_P9gPDTGW",
+   "replacedBy": "ca_0PmQ3XrM",
+   "reason": "问题成立，但照建议改会与0PmQ3XrM改后完全同句；改为弃用并入"
+  },
+  {
+   "id": "ca_5P6VQtq5",
+   "replacedBy": "ca_aKJXFnk6",
+   "reason": "说出字体名称非能力；aKJXFnk6已是实际用行楷书写，替代合适"
+  },
+  {
+   "id": "ca_63WQf5pd",
+   "replacedBy": "ca_hTPxJPYj",
+   "reason": "问题成立，但建议句与hTPxJPYj一字不差；改为弃用并入"
+  },
+  {
+   "id": "ca_pbRBNCGi",
+   "replacedBy": "ca_uEOIgP8e",
+   "reason": "说法残缺属实；同组另两条已弃用，照建议改会与uEOIgP8e同句，并入"
+  },
+  {
+   "id": "ca_CcSmE3iN",
+   "replacedBy": "ca_3KKREUj1",
+   "reason": "“说出单词属哪个主题”无意义；与3KKREUj1改后同句，并入"
+  },
+  {
+   "id": "ca_BZkEy9u7",
+   "replacedBy": "ca_sRbDSa8f",
+   "reason": "原句是复述学习理念；改写后与sRbDSa8f同义，弃用并入"
+  },
+  {
+   "id": "ca_8nj8xC9P",
+   "replacedBy": "ca_7AbztAgh",
+   "reason": "残缺属实，是7AbztAgh的后半截；照建议改会与FtJHz5pg同句，并入7AbztAgh"
+  },
+  {
+   "id": "ca_r2lQxQtn",
+   "replacedBy": null,
+   "reason": "技能分类是课程内容说明，非学生能力；改写成“通过说写表达”过泛，弃用"
+  },
+  {
+   "id": "ca_7Sn6ZC1l",
+   "replacedBy": null,
+   "reason": "技能分类是课程内容说明，非学生能力；改写成“通过听读看理解”过泛，弃用"
+  },
+  {
+   "id": "ca_GhgVOL6i",
+   "replacedBy": null,
+   "reason": "主题活动分类是课程设计说明，非学生能力"
+  },
+  {
+   "id": "ca_JBPnXs7s",
+   "replacedBy": "ca_QVOW8KDI",
+   "reason": "同一课标同一结论，“指出两点”无实质增量，确为重复"
+  },
+  {
+   "id": "ca_7GA5cZwn",
+   "replacedBy": "ca_vQgMrPTN",
+   "reason": "整理成两种统计图与用其呈现数据是同一能力"
+  },
+  {
+   "id": "ca_K2SGBCiC",
+   "replacedBy": null,
+   "reason": "是对课程内容地位的说明，非学生能力"
+  },
+  {
+   "id": "ca_gp69U1k0",
+   "replacedBy": "ca_7VhGafE2",
+   "reason": "两条对象、动作、学段完全等价"
+  },
+  {
+   "id": "ca_zDWZ5UXm",
+   "replacedBy": "ca_3uHyEjN5",
+   "reason": "范围扩大属实；照建议改与3uHyEjN5一字不差，弃用并入"
+  },
+  {
+   "id": "ca_xaJFEOfI",
+   "replacedBy": "ca_er4da4jH",
+   "reason": "同一结论（直径所对圆周角为90°），确属重复"
+  },
+  {
+   "id": "ca_Z3Qq9cZj",
+   "replacedBy": "ca_NIeVRoGG",
+   "reason": "学段错属实；且与NIeVRoGG同句同页，直接弃用并入比只改学段干净"
+  },
+  {
+   "id": "ca_4WjO3EYz",
+   "replacedBy": null,
+   "reason": "课标主题目录，非学生能力"
+  },
+  {
+   "id": "ca_r5pwkeWJ",
+   "replacedBy": "ca_e8CgbmJc",
+   "reason": "两条描述同一组特征，确属重复"
+  },
+  {
+   "id": "ca_J65hmfaF",
+   "replacedBy": "ca_qN8BFAbQ",
+   "reason": "拔高属实；照建议改与qN8BFAbQ一字不差，弃用并入"
+  },
+  {
+   "id": "ca_MYtgfxW4",
+   "replacedBy": "ca_HBtrliy3",
+   "reason": "同一性质，“指出任意一角”无实质增量"
+  },
+  {
+   "id": "ca_BJiThwjS",
+   "replacedBy": "ca_0PmQ3XrM",
+   "reason": "只列书名非阅读能力；照建议改会与0PmQ3XrM同句，并入"
+  },
+  {
+   "id": "ca_HK6TDssW",
+   "replacedBy": null,
+   "reason": "选文比例是教材要求，转成学生统计任务无课标依据"
+  },
+  {
+   "id": "ca_xYzT5Dc7",
+   "replacedBy": "ca_nTmLIjpz",
+   "reason": "说出计划书名不是阅读；照建议改会与nTmLIjpz同句，并入"
+  },
+  {
+   "id": "ca_2PSeTyQj",
+   "replacedBy": "ca_zgsfpp5t",
+   "reason": "两条仅差一个“能”，同一要求"
+  },
+  {
+   "id": "ca_47gaCvYg",
+   "replacedBy": "ca_5uADSB3c",
+   "reason": "#17 第 4 问：与 ca_5uADSB3c 同引一条课标、任务和量规都覆盖不出区别，并入后者"
+  }
+ ],
+ "rubricNotes": [
+  {
+   "id": "ca_5jt43pUh",
+   "note": "3级例子改为比较两位的关系，如说出万位的5是千位的5的10倍，或迁移到新数，不再用题目原数",
+   "reason": "题目正是3级例子55000，答对两个5就满足3级，2、3级分不开"
+  },
+  {
+   "id": "ca_e5u7YFZu",
+   "note": "2级只要求指出哪一处是专门设计的；讲清这样设计的好处或迁移到新物品才算3级，2级例子删去好处",
+   "reason": "2级例子已讲把手盖子的好处，与3级说清设计好处重合"
+  },
+  {
+   "id": "ca_uyeyuKiS",
+   "note": "3级例子改为讲清证据链，如化石只能在海里形成、板块挤压把海底抬升成山，或按海拔起伏判断陌生地形",
+   "reason": "3级例子“有化石说明曾是海洋”就是2级举例，两级分不开"
+  },
+  {
+   "id": "ca_fkvGYga5",
+   "note": "3级改为说出判断依据并能排除反例（双峰、偏斜），或区分μ与样本x̄的估计关系，不以“新情境判断”作分界",
+   "reason": "题目正是3级“新情境判断是否正态”，2级作答也须判断，两级混"
+  },
+  {
+   "id": "ca_VPQ5B2eY",
+   "note": "3级改为能用键能数据定量估算断键吸热与成键放热之差并说清判断依据，不以反应是否陌生分级",
+   "reason": "题中H₂与Cl₂对2级算陌生反应，2、3级只差“熟悉/陌生”分不开"
+  },
+  {
+   "id": "ca_rga8pSMz",
+   "note": "3级改为说出这个目标自己为什么做得到（如时间够、自己会做）或在新情境自定目标并坚持，不再用三要素作3级标志",
+   "reason": "3级“讲清”定义为说清做什么、多久、做好样子，正是题目和2级要求"
+  },
+  {
+   "id": "ca_5ZxWWVJ8",
+   "note": "2级改为能用三边关系判断能否围成并联系两点间线段最短；3级改为说清只需比较较短两边之和与最长边的理由或迁移到新长度",
+   "reason": "2级已用两点间线段最短讲理由，3级只是判断小棒，级序倒置"
+  },
+  {
+   "id": "ca_qaCBdY9k",
+   "note": "3级只认讲出为什么（分的份数少每份大），说出比较规则本身归2级",
+   "reason": "3级把“同分子看分母”规则当理由，2级说方法就撞上3级"
+  },
+  {
+   "id": "ca_YpkdcP6p",
+   "note": "3级改为能说出记住句序的方法（如按画面）或背错时自己发现并改正，删去单次作答无法呈现的“隔几天再背”",
+   "reason": "题目让人人都从任一句接背，“隔几天”又无法单次呈现，2、3级难分"
+  },
+  {
+   "id": "ca_GfkKhKtA",
+   "note": "3级改为说清为什么纸板对应表面积、容量对应体积，并迁移到新情境，如包装纸与装沙",
+   "reason": "题目本身要求区分纸板与容量，2级答对就等于3级“判断该算哪个”"
+  },
+  {
+   "id": "ca_NNkvk2Sy",
+   "note": "3级改为反推时说出判断理由（如为何用铁做夹子），或推到题外没见过的物品",
+   "reason": "3级“从身边物品反推矿产”就是题目要求，2级答对即撞3级"
+  },
+  {
+   "id": "ca_CJHAqdMm",
+   "note": "3级改为说明改后为何同时做到具体与真实，或用两条要求检查一篇新习作，不以本题句子为例",
+   "reason": "3级例子正是题目要做的检查修改，2级答对就撞3级"
+  },
+  {
+   "id": "ca_ydqijQaz",
+   "note": "3级改为说出平均数为何必在最大最小数之间（移多补少），或迁移检查新数据，不用本题例子",
+   "reason": "3级例子正是本题85、90、95算出98，2级照做即撞3级"
+  },
+  {
+   "id": "ca_BqWnjQmY",
+   "note": "3级只认用生物迁移、物质循环等说明各生态系统彼此联系的理由，删去稻田归属这一2级就要答的例子",
+   "reason": "3级例子“稻田只是生物圈一个生态系统”就是题目问的，2级必然撞上"
+  },
+  {
+   "id": "ca_pkyXZHvw",
+   "note": "3级改为把折射迁移到题外新现象（如叉鱼、池水变浅）并讲清光路，筷子现象解释归2级",
+   "reason": "题目要用光解释筷子折断，2级答对就是3级“用折射讲清一个现象”"
+  },
+  {
+   "id": "ca_HoNtLGQO",
+   "note": "3级改为用概率解释新情况或说明0到1取值、概率不是保证，不用题目里的硬币例子",
+   "reason": "3级例子就是题目硬币1/2，2级解释1/2含义必撞3级"
+  },
+  {
+   "id": "ca_SZzX4KAu",
+   "note": "3级改为迁移到题外新情况（如划船、火箭）用相互作用解释，溜冰推墙归2级",
+   "reason": "3级例子正是题目溜冰推墙，2级答对即撞3级"
+  },
+  {
+   "id": "ca_sYGebRWg",
+   "note": "3级改为讲清为何选石灰水、为何要控制等量对比，或迁移到新探究目的",
+   "reason": "3级情境就是题目原题，2级按步骤答对即满足3级"
+  },
+  {
+   "id": "ca_6LQmFtZ8",
+   "note": "3级改为结合本地条件权衡利弊并给出有理由的取舍，只列特点和问题归2级",
+   "reason": "3级就是题目的建核电站讨论，2级说利弊也必然在讨论中撞3级"
+  },
+  {
+   "id": "ca_MQ57rcRz",
+   "note": "3级改为迁移到新变化（如碘升华）或补上离子的形成联系，对比蒸发电解归2级",
+   "reason": "题目正是3级的蒸发与电解对比，2级答对必撞3级"
+  },
+  {
+   "id": "ca_Lqwj7gR2",
+   "note": "3级改为说清为何选这类卫星、能区分易混用途（如空间站不管定位）或迁移到新需求",
+   "reason": "题目就是“按救援需要选卫星”，2级答对即满足3级按需选星"
+  },
+  {
+   "id": "ca_nMAjvK6t",
+   "note": "3级改为对题外陌生植物（如满江红）按特点判断并说理，或澄清假根等易混点",
+   "reason": "题目要求判断类别并写依据，正是3级，2级答对即撞3级"
+  },
+  {
+   "id": "ca_4WjO3EYz",
+   "note": "3级改为说出归类理由或纠正易混归类（如统计概率不属此领域），举例归入归2级",
+   "reason": "题目要求每个主题各举例，正是3级“把学过内容归到主题”"
+  },
+  {
+   "id": "ca_nmFxUNG3",
+   "note": "3级改为讲清法则成立的理由并迁移到题外新情形（如对数、负指数及条件），不适用判断归2级",
+   "reason": "3级的“判断何时不适用”被题目直接问到，2级答题必撞3级"
+  },
+  {
+   "id": "ca_9cd64r5L",
+   "note": "3级改为说清各表示法的长处并迁移到题外新情境（如水费、增长快慢用图象），按需选法归2级",
+   "reason": "题目问“哪种表示法便于看清各档价格”，正是3级例子，2级必撞"
+  },
+  {
+   "id": "ca_anashh7U",
+   "note": "3级改为用反例说明不成立并迁移到字母集合；按元素归属说明理由归2级，题目不必再要求说理由",
+   "reason": "题目要求说明理由，3级又以“讲清判断理由”分级，1、2级都被抬高"
+  },
+  {
+   "id": "ca_bj2DeP9G",
+   "note": "3级改为说明每步相乘的理由或用分类法交叉验证，迁移到题外限制条件；0不在首位归2级",
+   "reason": "题目就是3级例子“0不在首位的三位数”，2级答对即撞3级"
+  },
+  {
+   "id": "ca_yGZyY5cV",
+   "note": "3级改为说清∈与⊆为何不能混用，或迁移到题外新集合刻画；求a值归2级",
+   "reason": "3级例子a∈{x|x²−1=0}被题目直接要求，2级答题必撞3级"
+  },
+  {
+   "id": "ca_8ssxsWsR",
+   "note": "3级改为讲清措施的适度条件或迁移到题外新情境（如合理密植），大棚增产解释归2级",
+   "reason": "题目正是3级大棚增产情境，2级答对即撞3级"
+  },
+  {
+   "id": "ca_hs3Ti67P",
+   "note": "3级改为从结构与反应类型比较两种原料取舍，或迁移到题外新产品；只说选乙烯加聚归2级",
+   "reason": "题目就是3级“选乙烯还是苯并说理由”，2级答对即撞3级"
+  },
+  {
+   "id": "ca_4epEddtn",
+   "note": "3级改为迁移到题外新词组（如oír/escuchar）讲清差别，题中词组辨析归2级",
+   "reason": "题目就是3级例子mirar与ver，2级讲区别造句即撞3级"
+  },
+  {
+   "id": "ca_fdfsCuq6",
+   "note": "3级改为说明差异的理由或迁移到新作品作观念分析，分别说清两件作品观念手法归2级",
+   "reason": "题目要求比较两件作品，正是3级“比较差异”，2级必撞"
+  },
+  {
+   "id": "ca_rnSZrnEV",
+   "note": "3级改为解释明锐峰的成因（周期排列散射相互加强）并说明如何据峰定结构，判断是晶体归2级",
+   "reason": "题目就是3级“由明锐峰判断晶体”，2级答对即撞3级"
+  },
+  {
+   "id": "ca_RGzpJuH7",
+   "note": "3级改为定量说清截面高度与抗弯的关系并据此改进，或迁移到新结构；定性说明归2级",
+   "reason": "题目正是3级纸桥梁高例子，2级解释受弯即撞3级"
+  },
+  {
+   "id": "ca_BXMD5uTD",
+   "note": "3级改为迁移到题外新情境（如集热板倾角）并讲清理由，日影变化解释归2级",
+   "reason": "题目就是3级“正午日影年内变化”，2级答对即撞3级"
+  },
+  {
+   "id": "ca_JUvS7Y9a",
+   "note": "3级改为讲清认定依据（合同、质量担保）并迁移到题外案例，网购识别权利责任归2级；1级样例另须去掉商家赔钱",
+   "reason": "题目即3级网购质量例子，2级必撞3级；1级也已指出责任者"
+  }
+ ],
+ "lessonSource": [
+  {
+   "lesson": "db24fae0e4-011",
+   "reason": "mode 是课名元数据拼写问题，不在标注"
+  },
+  {
+   "lesson": "e4af7733eb-069",
+   "reason": "册名为必修二而单元写旧版选修三，属课时元数据不一致"
+  },
+  {
+   "lesson": "f4a03788cd-046",
+   "reason": "“高考复习/诗歌鉴赏”不是该册单元课名，属元数据问题"
+  },
+  {
+   "lesson": "887a2ae397-040",
+   "reason": "解三角形挂在选必三“高考复习”下，属课时元数据问题"
+  },
+  {
+   "lesson": "c8a8e8c2df-036",
+   "reason": "细胞物质运输挂在选必3伦理单元下，属课时元数据问题"
+  }
+ ],
+ "enRetranslate": [
+  "ca_0PmQ3XrM",
+  "ca_1W2aA2JT",
+  "ca_2agwgxaY",
+  "ca_3KKREUj1",
+  "ca_4dRu9Nbc",
+  "ca_4wLMEvXn",
+  "ca_7u2RC86Y",
+  "ca_9mV62ahn",
+  "ca_AfEuP717",
+  "ca_CJHAqdMm",
+  "ca_D75ELQGv",
+  "ca_EJRB6ve4",
+  "ca_Ehwr5KJ5",
+  "ca_FtJHz5pg",
+  "ca_HPgp6H9y",
+  "ca_JEJnDMSm",
+  "ca_JbM3iZw3",
+  "ca_KQVDenaS",
+  "ca_LT7lyAS1",
+  "ca_MBI0BGXL",
+  "ca_N53CAPMG",
+  "ca_NE8NnHya",
+  "ca_NNhnOpEZ",
+  "ca_OHz7AOHA",
+  "ca_PakDhNTs",
+  "ca_Qj8XukqC",
+  "ca_RFMSAf7k",
+  "ca_ShpPNYa9",
+  "ca_TSILelvD",
+  "ca_UMWv6gQt",
+  "ca_UxHtsXCb",
+  "ca_W7Ter2ps",
+  "ca_XzIpTcX4",
+  "ca_ZIdiXTsX",
+  "ca_aqianqex",
+  "ca_bU1qCy44",
+  "ca_dsY0pQzz",
+  "ca_eDMMeFsu",
+  "ca_fdcCAWxT",
+  "ca_guSTydlN",
+  "ca_hJnCwl0e",
+  "ca_hhpy4KUa",
+  "ca_jutkAKe4",
+  "ca_mIx7SWqv",
+  "ca_mpRyDDzf",
+  "ca_n6hq6DFs",
+  "ca_nTmLIjpz",
+  "ca_ohdfFfiE",
+  "ca_rpCjJJ6a",
+  "ca_swmgn0LN",
+  "ca_tUKZPC5e",
+  "ca_uCdz4pvg",
+  "ca_uEOIgP8e",
+  "ca_vEjBSv5I",
+  "ca_vUz251QZ",
+  "ca_vVyFaxv7",
+  "ca_vdnB5LiN",
+  "ca_ybVrqvEj",
+  "ca_ycm6izW8",
+  "ca_z9uWrDmV"
+ ],
+ "diag2Returned": [
+  {
+   "id": "ca_rjapWFfz",
+   "class": "reject",
+   "reason": "题目主张“必须用同一单位”和课标“统一单位的重要性”容易混淆，卡点②“橡皮短所以选米”不合常理，没对准米/厘米量感"
+  },
+  {
+   "id": "ca_jv9PGBvU",
+   "class": "reject",
+   "reason": "考的是刻度尺不从0起读数的减法，垂线段已直接给出，没考平行线间距离的概念（垂线段、处处相等）"
+  },
+  {
+   "id": "ca_f4yX4K4z",
+   "class": "reject",
+   "reason": "考的是“耘”“绩”两个字音，不是全文背诵；题干绕且出现“录音稿”"
+  },
+  {
+   "id": "ca_y5XznxWt",
+   "class": "reject",
+   "reason": "只考“学学半”一个字音，没考全文背诵、虚词和句间衔接，和能力点不是一回事"
+  },
+  {
+   "id": "ca_FkHRkmq9",
+   "class": "duplicate",
+   "reason": "与第一套雷同：第一套诵读题已要求读一首学过的诗、变换语气并说明为何这样读，本题只把诗指定为《春晓》，考法（诵读+说理由）和卡点（联系诗意、发音停顿）相同"
+  },
+  {
+   "id": "ca_EL5hbPqa",
+   "class": "duplicate",
+   "reason": "与第一套雷同：第一套任务题“老师念‘鱼戏莲叶西’接下一句”已考句序，本题换成“莲叶何田田后接哪句”，同样是从中间某句接下一句，卡点都是句序靠一口气带"
+  },
+  {
+   "id": "ca_gFZrPNbn",
+   "class": "reject",
+   "reason": "题干已写明甲是东南沿海台风多、乙是西南山区泥石流多，学生照抄即可，没有诊断价值"
+  }
+ ]
+}
