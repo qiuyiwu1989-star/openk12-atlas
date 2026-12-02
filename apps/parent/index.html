@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN" class="oka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>这学期学什么 · 家长版｜中国 K12 素养图谱</title>
+<meta name="description" content="找到孩子正在用的教材，看每个单元要学什么，带着三个问题在家聊一聊。">
+<!--#oka-icon-->
+<link rel="stylesheet" href="/assets/oka/oka.css?v=__OKA_V__">
+<link rel="stylesheet" href="/apps/assets/apps.css?v=__V__">
+<link rel="stylesheet" href="/apps/parent/parent.css?v=__V__">
+</head>
+<body>
+<a class="oka-skip" href="#main">跳到正文</a><!--#oka-header-->
+<main id="main" class="oka-main"><div class="oka-container pg-container">
+  <ol class="oka-breadcrumb"><li><a href="/">首页</a></li><li><a href="/apps/">应用</a></li><li aria-current="page">家长版</li></ol>
+  <header class="oka-pagehead"><h1 class="oka-h1">这学期学什么</h1>
+    <p class="oka-lede">找到孩子正在用的书，看看这一单元能做什么，再挑一个问题和孩子聊聊。</p></header>
+  <section class="oka-panel" aria-label="选择孩子的教材">
+    <div class="pg-selectors" id="selectors"></div>
+    <p class="oka-small oka-muted" id="term-note"></p>
+  </section>
+  <div id="status" role="status" aria-live="polite"></div>
+  <div class="pg-layout" id="guide" hidden>
+    <nav class="oka-panel pg-nav" aria-labelledby="book-title"><h2 id="book-title" class="oka-panel__title"></h2><div id="units"></div></nav>
+    <section id="unit-content" aria-live="polite" aria-busy="false"></section>
+  </div>
+</div></main>
+<!--#oka-footer-->
+<script defer src="/assets/oka/oka.js?v=__OKA_V__"></script>
+<script defer src="/apps/assets/atlas.js?v=__V__"></script>
+<script type="module" src="/apps/parent/parent.js?v=__V__"></script>
+</body></html>
