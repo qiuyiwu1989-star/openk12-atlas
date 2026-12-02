@@ -7,7 +7,7 @@
   var KEY = 'ok12.teacher.v1';
   var db = OK.store.get(KEY, null) || {};
   db.version = 1; db.designs = db.designs || {}; db.records = db.records || []; db.roster = db.roster || [];
-  var rubrics = null, index = null, cur = null, curRb = null, step = 1, brush = 0, last = null;
+  var index = null, cur = null, curRb = null, step = 1, brush = 0, last = null;
   var subjSel = $('#subject'), gradeSel = $('#grade'), q = $('#q');
   var STEPS = ['', '选能力点', '看量规', '设计任务', '记录课堂证据', '打印本课目标'];
   var storeOk = true;
@@ -79,14 +79,10 @@
     count.innerHTML = '<span class="oka-spinner" style="width:14px;height:14px"></span> 正在读取…';
     p.then(function (items) {
       if (my !== listRun) return;
-      var has = function (x) { return rubrics && rubrics.items[x.id]; };
-      var ready = items.filter(has);
-      if (!text) items = ready.concat(items.filter(function (x) { return !has(x); }));
-      count.textContent = '共 ' + items.length + ' 条' + (items.length > 150 ? '，先显示前 150 条，可以再加关键词' : '') +
-        (ready.length && ready.length === items.length ? '，都有三级量规' : ready.length ? '；' + ready.length + ' 条有三级量规' : '');
+      count.textContent = '共 ' + items.length + ' 条' + (items.length > 150 ? '，先显示前 150 条，可以再加关键词' : '');
       hits.innerHTML = items.slice(0, 150).map(function (x) {
         return '<li><button class="oka-pick__item" type="button" data-id="' + esc(x.id) + '"' + (cur && cur.id === x.id ? ' aria-current="true"' : '') + '>' + esc(x.statement) +
-          '<span class="oka-pick__meta">' + OK.capMeta(x, has(x) ? '<span class="oka-tag oka-tag--ok">有三级量规</span>' : '') + '</span></button></li>';
+          '<span class="oka-pick__meta">' + OK.capMeta(x) + '</span></button></li>';
       }).join('') || '<li><p class="oka-muted" style="padding:16px;margin:0">没有找到。换个关键词，或者放宽年级。</p></li>';
     }, function () { if (my === listRun) count.textContent = '读取失败，请稍后刷新。'; });
   }
@@ -110,7 +106,7 @@
     box.innerHTML = OK.loading('正在读取能力点…');
     if (toStep) { cur = cur || { id: id, statement: '' }; }
     return OK.cap(id).then(function (c) {
-      cur = c; curRb = OK.rubric(c, rubrics); brush = 0; last = null;
+      cur = c; curRb = OK.rubric(c); brush = 0; last = null;
       // 选择框跟着能力点走，回到第一步时列表就在附近
       if (index) index.subjects.forEach(function (s) { if (s.name === c.subject) subjSel.value = s.slug; });
       if (c.grades && c.grades.from && !q.value.trim()) gradeSel.value = String(c.grades.from);
@@ -125,7 +121,7 @@
   }
 
   function renderCapbar(c) {
-    var has = rubrics && rubrics.items[c.id], bar = $('#capbar');
+    var has = !!curRb, bar = $('#capbar');
     if (OK.slug(c.subject)) bar.setAttribute('data-subject', OK.slug(c.subject)); else bar.removeAttribute('data-subject');
     bar.innerHTML = '<div class="oka-capbar__main"><span class="oka-muted oka-small">本课能力点</span>' +
       '<span class="oka-capbar__title">' + esc(c.statement) + '</span>' +
@@ -137,7 +133,7 @@
 
   // ---------- ② 看量规 ----------
   function renderS2(c) {
-    var rb = curRb, pits = OK.pitfalls(c, rubrics), ev = OK.evidence(c), pre = OK.sortPre(c.prerequisites);
+    var rb = curRb, pits = OK.pitfalls(c), ev = OK.evidence(c), pre = OK.sortPre(c.prerequisites);
     var L2 = rb && rb.levels.filter(function (l) { return l.level === 2; })[0];
     var answer = L2 ? '学生做到第 2 级<b>「' + esc(L2.label || '基本达到') + '」</b>就算会了：' + esc(L2.text) + '。'
       : ev.length ? '这一条的三级量规还在建设中。先把这个当作「基本达到」：<b>' + esc(ev[0]) + '</b>。'
@@ -275,7 +271,7 @@
   function renderLast() {
     var box = $('#e-last');
     if (!last) { box.innerHTML = '<span class="wb-last__text oka-muted">点一个学号就会记下一条。</span>'; return; }
-    var pits = cur ? OK.pitfalls(cur, rubrics) : [];
+    var pits = cur ? OK.pitfalls(cur) : [];
     box.innerHTML = '<span class="wb-last__text">' + esc(last.text) + (last.rec && last.rec.note ? '<br><span class="oka-small oka-muted">备注：' + esc(last.rec.note) + '</span>' : '') + '</span>' +
       (last.rec ? '<button class="oka-btn oka-btn--sm" type="button" data-act="note">加一句备注</button>' : '') +
       '<button class="oka-btn oka-btn--sm oka-btn--ghost" type="button" data-act="undo">撤销</button>' +
@@ -286,7 +282,7 @@
   $('#e-last').addEventListener('click', function (e) {
     var b = e.target.closest('[data-act],[data-pit]'); if (!b || !last) return;
     var act = b.dataset.act;
-    if (b.dataset.pit != null) { var p = OK.pitfalls(cur, rubrics)[+b.dataset.pit]; $('#e-note').value = p.slice(0, 60); return; }
+    if (b.dataset.pit != null) { var p = OK.pitfalls(cur)[+b.dataset.pit]; $('#e-note').value = p.slice(0, 60); return; }
     if (act === 'note') { last.editing = true; renderLast(); return; }
     if (act === 'note-save') { last.rec.note = $('#e-note').value.trim(); last.editing = false; save(); renderLast(); renderTable(); OK.toast('备注已保存'); return; }
     if (act === 'undo') {
@@ -346,7 +342,7 @@
   // ---------- ⑤ 打印 ----------
   function renderPaper() {
     if (!cur) return;
-    var c = cur, st = c.standard || {}, pits = OK.pitfalls(c, rubrics);
+    var c = cur, st = c.standard || {}, pits = OK.pitfalls(c);
     function para(t) { return t && t.trim() ? '<p>' + esc(t.trim()).replace(/\n/g, '<br>') + '</p>' : '<div class="oka-paper__fill">（课前填写）</div>'; }
     $('#paper').innerHTML = '<h1>本课目标与量规</h1><p class="oka-meta-line">' + esc(c.subject) + ' · ' + OK.gradeRange(c.grades) + ' · 能力点 ' + esc(c.id) + ' · ' + OK.today() + '</p>' +
       '<h2>目标</h2>' + para(dGoal.value || c.statement) +
@@ -370,8 +366,8 @@
   if (idFromUrl()) { $('[data-step="2"]').classList.add('is-on'); $('#s2').innerHTML = OK.loading('正在打开能力点…'); $('#step-now').textContent = '正在打开能力点…'; }
   else go(1, { noScroll: true });
   renderRecent();
-  Promise.all([OK.api('index.json'), OK.data('rubrics')]).then(function (r) {
-    index = r[0]; rubrics = r[1];
+  OK.api('index.json').then(function (data) {
+    index = data;
     index.subjects.forEach(function (s) { subjSel.insertAdjacentHTML('beforeend', '<option value="' + esc(s.slug) + '">' + esc(s.name) + '</option>'); });
     var p = new URLSearchParams(location.search), id = idFromUrl();
     subjSel.value = p.get('subject') || 'chinese';

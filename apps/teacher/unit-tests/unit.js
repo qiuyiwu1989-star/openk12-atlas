@@ -164,19 +164,25 @@ function renderSummary() {
     const totals = counts(db,phase,q.id);
     const lines = Object.entries(item.options).map(([k]) => {
       const d = item.distractors?.[k];
-      if (d?.prereq && q.prerequisites[d.prereq] && totals[k]) {
-        const target = targets.get(d.prereq) || {name:q.prerequisites[d.prereq],count:0};
-        target.count += totals[k]; targets.set(d.prereq,target);
-      }
-      const why = k === item.answer ? '正确选项' : d?.why || '暂无卡点说明';
-      return '<li>'+esc(k)+' · '+totals[k]+' 人 · '+esc(why)+'</li>';
+      if (k === item.answer) return '<li>'+esc(k)+' · '+totals[k]+' 人 · 正确选项</li>';
+      const ids = [...new Set([d?.prereq, d?.prereqs].flat().filter(id => typeof id === 'string' && Object.hasOwn(q.prerequisites,id)))];
+      const candidates = ids.map(id => {
+        if (totals[k]) {
+          const target = targets.get(id) || {name:q.prerequisites[id],count:0};
+          target.count += totals[k];
+          targets.set(id,target);
+        }
+        return '<a href="'+OK.atlasUrl(id)+'">'+esc(q.prerequisites[id])+'</a>';
+      });
+      const why = d?.why ? '可能的原因：'+esc(d.why) : '可请学生说说作答思路';
+      return '<li>'+esc(k)+' · '+totals[k]+' 人 · '+why+(candidates.length ? '。可以回看：'+candidates.join('、') : '')+'</li>';
     }).join('');
     return '<h3>第 '+(i+1)+' 题</h3><ul>'+lines+'</ul>';
   }).join('');
   const links = [...targets].sort((a,b) => b[1].count-a[1].count)
     .map(([id,t]) => '<li><a href="'+OK.atlasUrl(id)+'">'+esc(t.name)+'</a> · '+t.count+' 次错选</li>').join('');
   const comparison = db.questions.map((q,i) => '<tr><th scope="row">第 '+(i+1)+' 题</th><td>'+accuracy(q,'pre')+'</td><td>'+accuracy(q,'post')+'</td></tr>').join('');
-  $('summary').innerHTML = '<h2>班级汇总</h2><p>正确率按已录入的选择题作答计算。</p><table><thead><tr><th>题号</th><th>前测正确率</th><th>后测正确率</th></tr></thead><tbody>'+comparison+'</tbody></table><h3>全班可先复习的能力点</h3>'+(links ? '<ol>'+links+'</ol>' : '<p>当前测次还没有指向前置能力点的错选记录。</p>')+'<h3>'+phaseLabel(phase)+'选项分布与卡点</h3>'+ (results || '<p>当前测次没有选择题。</p>');
+  $('summary').innerHTML = '<h2>班级汇总</h2><p>正确率按已录入的选择题作答计算。同一个错项可能有多种原因，请结合学生的解题思路核实。</p><table><thead><tr><th>题号</th><th>前测正确率</th><th>后测正确率</th></tr></thead><tbody>'+comparison+'</tbody></table><h3>可以回看的能力点</h3>'+(links ? '<ol>'+links+'</ol>' : '<p>当前测次还没有指向前置能力点的错选记录。</p>')+'<h3>'+phaseLabel(phase)+'选项分布与可能的原因</h3>'+ (results || '<p>当前测次没有选择题。</p>');
 }
 $('student').onchange = renderEntry;
 for (const p of ['pre','post']) $(p).onclick = () => { phase = p; render(); say(''); };
