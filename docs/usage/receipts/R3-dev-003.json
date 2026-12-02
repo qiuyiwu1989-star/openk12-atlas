@@ -1,0 +1,275 @@
+{
+  "batch": "dev-003",
+  "source": "Codex CLI turn.completed.usage",
+  "shards": [
+    {
+      "shard": "P01",
+      "items": 20,
+      "started": "2026-12-02T11:05:12.267076+00:00",
+      "finished": "2026-12-02T11:07:26.700884+00:00",
+      "usage": {
+        "input_tokens": 21186,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 837,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "3c49cc7848fe13dafc0faf1166450e065ecfbc8b3d16000a8a944c7c22bfd6a5",
+      "answerSha256": "27af5cfe7ff8d5ee1043bf6bf5e527aa0b1683445f926b06d0f6f5e93be30220",
+      "attempts": 1
+    },
+    {
+      "shard": "P02",
+      "items": 20,
+      "started": "2026-12-02T11:05:16.477898+00:00",
+      "finished": "2026-12-02T11:07:35.504518+00:00",
+      "usage": {
+        "input_tokens": 21369,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1001,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "2a18a8fa362b3689a386e1a17959b5a25e9d7c5e675b2a9a69af03c99f8cef94",
+      "answerSha256": "603d42c521b2293e7aacf37592f8420856b39d99b0b9db21c9d07dda29db446c",
+      "attempts": 1
+    },
+    {
+      "shard": "P03",
+      "items": 20,
+      "started": "2026-12-02T11:07:26.702000+00:00",
+      "finished": "2026-12-02T11:09:47.367809+00:00",
+      "usage": {
+        "input_tokens": 22206,
+        "cached_input_tokens": 8064,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 875,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "d9a251944467c3911b500043c11b89425696586f66db73866156f76151f40e2a",
+      "answerSha256": "58609b8b9653a2dff00a00f03cc534e47611f85f55442fc959497dbcdc90a6f0",
+      "attempts": 1
+    },
+    {
+      "shard": "P04",
+      "items": 20,
+      "started": "2026-12-02T11:07:31.818326+00:00",
+      "finished": "2026-12-02T11:09:43.298426+00:00",
+      "usage": {
+        "input_tokens": 21211,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 680,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "c34c4799e9f0af4fb8b22e81595ee31ff1bb3f12cb5655b8b0510333f5c9d9ba",
+      "answerSha256": "c4680c1b8ba8f2e58c4d04bfa52322fb676c0701a8a1e6977ca0a367b4483fbf",
+      "attempts": 1
+    },
+    {
+      "shard": "P05",
+      "items": 20,
+      "started": "2026-12-02T11:07:32.130641+00:00",
+      "finished": "2026-12-02T11:09:45.623081+00:00",
+      "usage": {
+        "input_tokens": 21549,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 817,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "303932931e7a01dfd0d4c8970082ec0025c2c7e137753d91bdcd3648c81ef384",
+      "answerSha256": "89e0b7a40826714524b18445d7c0b17018ff13d84ad54c4b2ced3f4f56d08af6",
+      "attempts": 1
+    },
+    {
+      "shard": "P06",
+      "items": 20,
+      "started": "2026-12-02T11:07:32.869739+00:00",
+      "finished": "2026-12-02T11:09:48.608088+00:00",
+      "usage": {
+        "input_tokens": 21288,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 684,
+        "reasoning_output_tokens": 46
+      },
+      "inputSha256": "ee0be64208cd62a0589533a40344c344780497e20e37de65f453e0b5abe55ff3",
+      "answerSha256": "be7b34cc2167f797b620f7aa1e8f3d7989b05b40fc1fe2b07e450fbee09f825c",
+      "attempts": 1
+    },
+    {
+      "shard": "P07",
+      "items": 20,
+      "started": "2026-12-02T11:07:35.505260+00:00",
+      "finished": "2026-12-02T11:09:48.823181+00:00",
+      "usage": {
+        "input_tokens": 21220,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 769,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "2ce8321fa6a81f8752506095a23aa3fcb49132330699ade97a98216cd7893ba5",
+      "answerSha256": "454d4d678beea24261e8779ee16fa832f800a57211052e300a39b3d816db1596",
+      "attempts": 1
+    },
+    {
+      "shard": "P08",
+      "items": 20,
+      "started": "2026-12-02T11:07:36.531239+00:00",
+      "finished": "2026-12-02T11:09:51.729036+00:00",
+      "usage": {
+        "input_tokens": 21527,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 771,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "078ea7c4fdd20c427bc8f4cee7bf7fd9c10fae4df30f816cfc456f920c4c64e3",
+      "answerSha256": "3b01f29d5cb2aee63405486ddb1b2ee2ea144132055821f3b78cecb2a556f1de",
+      "attempts": 1
+    },
+    {
+      "shard": "P09",
+      "items": 20,
+      "started": "2026-12-02T11:09:43.300069+00:00",
+      "finished": "2026-12-02T11:12:02.152858+00:00",
+      "usage": {
+        "input_tokens": 21177,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 871,
+        "reasoning_output_tokens": 13
+      },
+      "inputSha256": "f2effff191bfe841d0a51030852402d6f1787c6107abfbfa8106fe545d39bfe7",
+      "answerSha256": "bcc7d47984e19a13d40f88651d62e780da53ef1db92b5889a072042833f0cfaa",
+      "attempts": 1
+    },
+    {
+      "shard": "P10",
+      "items": 20,
+      "started": "2026-12-02T11:09:45.623741+00:00",
+      "finished": "2026-12-02T11:11:58.764823+00:00",
+      "usage": {
+        "input_tokens": 21196,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 729,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "45fb042f11ec1d748403f0e183c9cb66d2873aecc20305f4fa6a6dd5cbde9b1b",
+      "answerSha256": "a3be0aeecdd2f8bfa36979a516362f6b7ebb10f92de60a0035406c5f3239ce11",
+      "attempts": 1
+    },
+    {
+      "shard": "P11",
+      "items": 20,
+      "started": "2026-12-02T11:09:47.371030+00:00",
+      "finished": "2026-12-02T11:12:01.059794+00:00",
+      "usage": {
+        "input_tokens": 21326,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 767,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "7df95e11b892ef8393d3f11cb17de7fef54fd3f35530d8c85a92f91d5dfa1261",
+      "answerSha256": "fc26f20be859af1be1bb5731357dce76221db8c654cb5c97047ddcf462c9d36d",
+      "attempts": 1
+    },
+    {
+      "shard": "P12",
+      "items": 20,
+      "started": "2026-12-02T11:09:48.608763+00:00",
+      "finished": "2026-12-02T11:12:05.625660+00:00",
+      "usage": {
+        "input_tokens": 21135,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 621,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "36771275448c014d0c1fda8d05f03364b397087a62270787963fab0f5a551e36",
+      "answerSha256": "974010c8480eb278792e04510fc14f917be425bf45ae8bccf59831f778ece8ca",
+      "attempts": 1
+    },
+    {
+      "shard": "P13",
+      "items": 20,
+      "started": "2026-12-02T11:09:48.823872+00:00",
+      "finished": "2026-12-02T11:12:06.100305+00:00",
+      "usage": {
+        "input_tokens": 21324,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 805,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "ac11f2605a84ea410ff92e3b943845dcb34b7d51b4e0aaf51d9ff098500c7101",
+      "answerSha256": "109e8593ae693288a490774f685b77664bc1d113018d6f627c9bd05820316133",
+      "attempts": 1
+    },
+    {
+      "shard": "P14",
+      "items": 20,
+      "started": "2026-12-02T11:09:51.729669+00:00",
+      "finished": "2026-12-02T11:12:05.598817+00:00",
+      "usage": {
+        "input_tokens": 21412,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 781,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "2adc4fe854b2e08ba90bf0b468a322a1d20245cb4f1112b9c429f4177feeaab8",
+      "answerSha256": "bf5b9c6644fdbfcfe0796fcb6556dd3c73abaf0bb9903204ae6c2db437b771e5",
+      "attempts": 1
+    },
+    {
+      "shard": "P15",
+      "items": 20,
+      "started": "2026-12-02T11:11:58.765834+00:00",
+      "finished": "2026-12-02T11:14:13.493886+00:00",
+      "usage": {
+        "input_tokens": 21454,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 837,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "5173557a6462b4ed1d065e63cde997e05e7c176ad6bba9833d40f9e31f6127b9",
+      "answerSha256": "ca9ea68e03d74a14e59a58a6b2a1c8fa8a44b06f6406b0c83b18084c436847f9",
+      "attempts": 1
+    }
+  ],
+  "totals": {
+    "input_tokens": 320580,
+    "cached_input_tokens": 230272,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 11845,
+    "reasoning_output_tokens": 59
+  },
+  "retries": 0,
+  "postEditCount": 3,
+  "postEditSha256": "3c672e4861170630fe0e8e1a5457d92abc337faedf2d67bc87f86290f84c82f0",
+  "ledgerRow": {
+    "date": "2026-12-02",
+    "actor": "codex",
+    "line": "R3-L2",
+    "task": "K1-development",
+    "batch": "R3-dev-003",
+    "phase": "generate",
+    "model": "codex-cli-account-default",
+    "input_tokens": 320580,
+    "cached_input_tokens": 230272,
+    "output_tokens": 11845,
+    "total_tokens": 332425,
+    "retries": 0,
+    "items_attempted": 300,
+    "items_valid": 300,
+    "items_passed": null,
+    "source": "log",
+    "evidence": "docs/usage/receipts/R3-dev-003.json"
+  }
+}
