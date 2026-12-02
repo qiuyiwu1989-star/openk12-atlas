@@ -11,6 +11,21 @@ async function run() {
   const key = 'ok12.teacher.unit.v1';
   const shots = process.env.ATLAS_SCREENSHOTS;
   const errors = [], writes = [], rubricBundles = [];
+  const cold = await chromium.launch();
+  try {
+    for (const width of [390,1280]) {
+      const fresh = await cold.newContext({viewport:{width,height:844}});
+      const page = await fresh.newPage();
+      await page.goto(base+'/apps/teacher/',{waitUntil:'networkidle'});
+      const entries = await page.evaluate(() => [...performance.getEntriesByType('navigation'),...performance.getEntriesByType('resource')]
+        .map(r => ({path:new URL(r.name).pathname,bytes:r.encodedBodySize})));
+      assert.ok(entries.every(r => !r.path.endsWith('/data/rubrics.json')));
+      const bytes = entries.reduce((sum,r) => sum + r.bytes,0);
+      assert.ok(bytes>0 && bytes<1000000,'首次导航超出 1 MB：'+bytes);
+      console.log('教师首访',width+'px',entries.length+' 个请求',bytes+' 字节');
+      await fresh.close();
+    }
+  } finally { await cold.close(); }
   let context;
   async function open() {
     context = await chromium.launchPersistentContext(dir, {viewport:{width:1280,height:860}});
