@@ -1,0 +1,4 @@
+{"id":"demo-1","stem":"1米等于多少厘米？","chosen":"10厘米","accepted":[{"reason":"unit-factor","basis":"把米到厘米的换算倍率当成10，会得到这个选项。"},{"reason":"missed-zero","basis":"知道倍率是100，但写答案时漏一个零，也会得到这个选项。"}]}
+{"id":"demo-2","stem":"填出1千克合多少克。","chosen":"100克","accepted":[{"reason":"unit-factor","basis":"用100当作换算倍率，会得到100克。"},{"reason":"missed-zero","basis":"1000克遗漏一个零后等于100克。"}]}
+{"id":"demo-3","stem":"一盒彩笔分3层，每层4支，一共有多少支？","chosen":"7支","accepted":[{"reason":"added-factors","basis":"把层数3和每层4支直接相加会得到7。"}]}
+{"id":"demo-4","stem":"下午3点的24时记法是？","chosen":"03:00","accepted":[{"reason":"missed-afternoon","basis":"漏读下午，会写成凌晨3时。"},{"reason":"clock-format","basis":"未把下午时间转换为24时制，也会原样写3。"}]}
