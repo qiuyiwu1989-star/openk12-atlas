@@ -1,0 +1,440 @@
+{
+  "time": "2026-12-01T16:22:17.522Z",
+  "origin": "https://k12.chaoneng.net",
+  "production": true,
+  "pages": [
+    {
+      "app": "lesson",
+      "device": "mobile",
+      "status": 404,
+      "finalPath": "/apps/lesson/"
+    },
+    {
+      "app": "teacher",
+      "device": "mobile",
+      "status": 200,
+      "finalPath": "/apps/teacher/",
+      "requests": 10,
+      "bodyBytes": 2407876,
+      "resources": [
+        {
+          "path": "/apps/teacher/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5950
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9503
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5575
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4922
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5345
+        },
+        {
+          "path": "/apps/teacher/teacher.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9127
+        },
+        {
+          "path": "/api/v1/index.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1221
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 308476
+        },
+        {
+          "path": "/apps/data/rubrics.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2030880
+        },
+        {
+          "path": "/api/v1/subjects/chinese.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 26877
+        }
+      ],
+      "errors": [],
+      "accessibility": []
+    },
+    {
+      "app": "companion",
+      "device": "mobile",
+      "status": 200,
+      "finalPath": "/apps/companion/",
+      "requests": 10,
+      "bodyBytes": 374855,
+      "resources": [
+        {
+          "path": "/apps/companion/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 7080
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9503
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5575
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4922
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5345
+        },
+        {
+          "path": "/apps/companion/companion.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4428
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 308476
+        },
+        {
+          "path": "/apps/data/probes.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 25954
+        },
+        {
+          "path": "/api/v1/capabilities/ca_juXGkySv.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2835
+        },
+        {
+          "path": "/apps/data/probes/ca_juXGkySv.json",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 737
+        }
+      ],
+      "errors": [],
+      "accessibility": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 1,
+          "example": [
+            ".is-now > b"
+          ]
+        },
+        {
+          "rule": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": 3,
+          "example": [
+            "#tab-json > .oka-codebox > pre"
+          ]
+        }
+      ]
+    },
+    {
+      "app": "monitoring",
+      "device": "mobile",
+      "status": 200,
+      "finalPath": "/apps/monitoring/",
+      "requests": 11,
+      "bodyBytes": 2575187,
+      "resources": [
+        {
+          "path": "/apps/monitoring/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3706
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9503
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5575
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5345
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4922
+        },
+        {
+          "path": "/apps/monitoring/monitoring.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5309
+        },
+        {
+          "path": "/apps/data/monitoring.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 194240
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 308476
+        },
+        {
+          "path": "/apps/data/rubrics.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2030889
+        },
+        {
+          "path": "/api/v1/capabilities/ca_yZQfkeWm.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4057
+        },
+        {
+          "path": "/api/v1/capabilities/ca_wn42zV7E.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3165
+        }
+      ],
+      "errors": [],
+      "accessibility": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 3,
+          "example": [
+            ".oka-small.oka-muted:nth-child(1)"
+          ]
+        }
+      ]
+    },
+    {
+      "app": "parent",
+      "device": "mobile",
+      "status": 404,
+      "finalPath": "/apps/parent/"
+    },
+    {
+      "app": "path",
+      "device": "mobile",
+      "status": 404,
+      "finalPath": "/apps/path/"
+    },
+    {
+      "app": "portfolio",
+      "device": "mobile",
+      "status": 200,
+      "finalPath": "/apps/portfolio/",
+      "requests": 11,
+      "bodyBytes": 353969,
+      "resources": [
+        {
+          "path": "/apps/portfolio/",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4456
+        },
+        {
+          "path": "/assets/oka/oka.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 9503
+        },
+        {
+          "path": "/apps/assets/apps.css",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5575
+        },
+        {
+          "path": "/assets/oka/oka.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4922
+        },
+        {
+          "path": "/apps/assets/atlas.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 5345
+        },
+        {
+          "path": "/apps/portfolio/portfolio.js",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4010
+        },
+        {
+          "path": "/apps/data/portfolio.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 1035
+        },
+        {
+          "path": "/assets/oka/fonts/MonaSans-Variable.woff2",
+          "status": 200,
+          "encoding": "identity",
+          "bytes": 308476
+        },
+        {
+          "path": "/api/v1/capabilities/ca_juXGkySv.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 2835
+        },
+        {
+          "path": "/api/v1/capabilities/ca_yZQfkeWm.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 4057
+        },
+        {
+          "path": "/api/v1/capabilities/ca_7VhGafE2.json",
+          "status": 200,
+          "encoding": "gzip",
+          "bytes": 3755
+        }
+      ],
+      "errors": [],
+      "accessibility": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 1,
+          "example": [
+            "#talk > .oka-small.oka-muted"
+          ]
+        }
+      ]
+    }
+  ],
+  "workflows": [],
+  "issues": [
+    {
+      "app": "lesson",
+      "device": "mobile",
+      "issue": "入口不可用",
+      "status": 404,
+      "finalPath": "/apps/lesson/"
+    },
+    {
+      "app": "teacher",
+      "device": "mobile",
+      "issue": "首次导航达到 1 MB",
+      "bodyBytes": 2407876
+    },
+    {
+      "app": "companion",
+      "device": "mobile",
+      "issue": "无障碍检查",
+      "rule": "color-contrast",
+      "impact": "serious",
+      "nodes": 1,
+      "example": [
+        ".is-now > b"
+      ]
+    },
+    {
+      "app": "companion",
+      "device": "mobile",
+      "issue": "无障碍检查",
+      "rule": "scrollable-region-focusable",
+      "impact": "serious",
+      "nodes": 3,
+      "example": [
+        "#tab-json > .oka-codebox > pre"
+      ]
+    },
+    {
+      "app": "monitoring",
+      "device": "mobile",
+      "issue": "首次导航达到 1 MB",
+      "bodyBytes": 2575187
+    },
+    {
+      "app": "monitoring",
+      "device": "mobile",
+      "issue": "无障碍检查",
+      "rule": "color-contrast",
+      "impact": "serious",
+      "nodes": 3,
+      "example": [
+        ".oka-small.oka-muted:nth-child(1)"
+      ]
+    },
+    {
+      "app": "parent",
+      "device": "mobile",
+      "issue": "入口不可用",
+      "status": 404,
+      "finalPath": "/apps/parent/"
+    },
+    {
+      "app": "path",
+      "device": "mobile",
+      "issue": "入口不可用",
+      "status": 404,
+      "finalPath": "/apps/path/"
+    },
+    {
+      "app": "portfolio",
+      "device": "mobile",
+      "issue": "无障碍检查",
+      "rule": "color-contrast",
+      "impact": "serious",
+      "nodes": 1,
+      "example": [
+        "#talk > .oka-small.oka-muted"
+      ]
+    }
+  ]
+}

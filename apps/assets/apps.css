@@ -13,6 +13,7 @@
 @media (max-width: 600px) { .oka-pagehead { margin-bottom: var(--oka-sp-6); } .oka-pagehead .oka-lede { font-size: var(--oka-fs-base); } }
 .oka-hidden { display: none !important; }
 .oka-print-only { display: none; }
+.wb-modes .oka-btn[aria-pressed="true"] { color: var(--oka-on-primary) !important; }
 
 /* ---------- 表单控件 ---------- */
 .oka-form-row { display: flex; flex-wrap: wrap; gap: var(--oka-sp-3); align-items: flex-end; }
