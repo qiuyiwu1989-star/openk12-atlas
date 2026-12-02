@@ -598,3 +598,503 @@
 {"kind": "search", "id": "ca_5KUZWfRS", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
 {"kind": "search", "id": "ca_eYTM8W6M", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
 {"kind": "search", "id": "ca_P97uwy3H", "verdict": "pass", "problems": [], "suggest": "", "reviewedBy": "codex-cli"}
+{"kind":"samples","id":"ca_jMpm9NqX","verdict":"revise","problems":["第3级只解释时态区别，没有完成任务要求的“写出你使用它们时的优点和不足”；“«ayer» + indefinido、«antes/normalmente» + imperfecto”也把时间词与时态的关系说得过于绝对。"],"fields":["answers.answer"],"suggest":"补充自己的优点与不足，并说明这些时间词常与相应时态搭配，但具体仍取决于语境。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Jzt3GsAh","verdict":"revise","problems":["第3级称“恐龙化石只出现在中生代地层”，忽略了鸟类属于延续至今的恐龙支系；且答案没有按任务要求概述从前寒武纪到新生代的演化。"],"fields":["answers.answer"],"suggest":"改用非鸟恐龙化石举例，并补充各主要阶段的演化概述。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_S4Dc6Dic","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Suzs5DE4","verdict":"revise","problems":["第1级评价说“背对同伴”，作答中没有这一动作依据。","第3级增加语气表情并换结局，但没有说明理由，也没有呈现可辨认的新情境迁移。"],"fields":["answers.answer","answers.why"],"suggest":"删除“背对同伴”；第3级补充角色处理的理由或在新情境中的运用。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_svwCiC3k","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_ff9ciqNC","verdict":"revise","problems":["任务要求回答“遇到问题怎么办”，第3级只写了调查步骤及迁移，没有回答这一条件。"],"fields":["answers.answer"],"suggest":"补充调查中遇到问题时会怎样自行解决。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_jyQF3Zg6","verdict":"revise","problems":["第3级答案是编号文字，没有呈现三格简图；评价却说“用三格简图梳理情节”。"],"fields":["answers.answer","answers.why"],"suggest":"将答案呈现为三格简图，或把评价改为编号梳理情节。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_cNiSjR6u","verdict":"revise","problems":["第1级作答说“图我还没画”，评价却说“图示只画外观”，与原文不符。"],"fields":["answers.why"],"suggest":"改为“尚未画出技术构成图”。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_3AtMu2FK","verdict":"revise","problems":["第3级邮件只说有空并约时间，没有说周六下午的具体安排；它解释了“mit meinem Freund”，但该短语没有出现在邮件正文的实际安排中，也没有呈现评价所说的校对或修改。"],"fields":["answers.answer","answers.why"],"suggest":"补充具体安排及修改前后的句子，并让评价对应实际呈现的内容。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_qcDitkP3","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_jat8GtL2","verdict":"revise","problems":["任务要求听对话，但没有提供对话录音或文字材料；答案中的“on Monday, I mean, Tuesday”无法由任务材料核对。","第3级评价称结合了“语气和上下文”，答案实际只指出停顿和“I mean”。"],"fields":["task","answers.why"],"suggest":"补充包含改口的听力材料，并将评价改为依据停顿和“I mean”判断。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_anbfMTnm","verdict":"revise","problems":["任务只注明“公园场景”，未提供图片或足以核对人物位置、活动的具体材料。","任务要求写3—4句，第3级答案只有两句。"],"fields":["task","answers.answer"],"suggest":"提供对应图片；将第3级答案写成3—4句，同时保留从近到远的顺序。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_umtEdMXg","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_TcknU9qY","verdict":"revise","problems":["第2级只说“具体怎么测还没想好”，未完成任务要求的另一种测量方案，却被判为基本达到。"],"fields":["answers.answer","answers.why"],"suggest":"第2级补充一个可行的测量方案及其依据，并相应修改评价。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_upzCRU68","verdict":"revise","problems":["任务要求“当场唱出你的处理”，第2、3级只有处理设想，没有呈现实际演唱；第2级评价却称已在演唱中做出处理。"],"fields":["answers.answer","answers.why"],"suggest":"在第2、3级答案中补出演唱及处理表现，再按实际表现评价。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_4TVpRHN8","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_wHzpzwPM","verdict":"revise","problems":["第3级断言“需要破冰作业”，但材料没有海冰厚度、范围等足以确定破冰需求的信息；“夏季水温升高、海冰融化即可通航”也缺少夏季资料支持。"],"fields":["answers.answer"],"suggest":"将破冰表述为视冰情采取的措施；夏季改为假设海冰融化后通航条件可能改善。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_BE4edJpX","verdict":"revise","problems":["任务未提供独白内容，无法核对答案中的自带购物袋、乘公交和生词解释。","第1级量规要求听到生词后继续听，答案却明确说停住并错过后文；第3级只解释生词，未回答说话人希望大家做什么。"],"fields":["task","answers.answer","answers.why"],"suggest":"补充独白原文或音频；调整第1级为继续听但未理解整段，第3级补充说话人意图。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_WFpizMmU","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_5v7qeABv","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_TwhkCUe6","verdict":"revise","problems":["第3级只说“先用俄语解释，再请求帮助”，没有说明为何选择这一策略；评价却称已说明理由。"],"fields":["answers.answer","answers.why"],"suggest":"补充选择该策略的具体理由，并让评价与答案一致。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_A78FWMMu","verdict":"revise","problems":["给出的片段只有“I have a dream… I have a dream today!”；第2级分析的自由意象和第3级引用的“every valley shall be exalted”均未在所给片段中出现。"],"fields":["task","answers.answer","answers.why"],"suggest":"补充包含相关意象的演讲片段，或将答案和评价改为只分析所给句子的反复与节奏。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_wqGzJN7Z","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_dreWFBHM","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_pf3TQRtw","verdict":"revise","problems":["任务给出的文字只有结构和太阳的位置，却要求说明“怎样演化”；材料未提供回答所需的演化信息。"],"fields":["task"],"suggest":"补充银河系形成与演化的资料，再要求学生作答。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_VPRHCctp","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_YTLK6NyC","verdict":"revise","problems":["第2级回答介绍了春节的习俗和意义，但没有回答任务要求的“怎样让对方听懂”。"],"fields":["answers.answer"],"suggest":"在第2级回答中补充一种帮助德国交换生理解的做法。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_iipEcSLU","verdict":"revise","problems":["第1级量规要求说出三者之间的一条正确关系，但回答说“染色体和DNA是一回事”，没有给出正确关系。","第3级理由称学生已在新图上正确标注，原文却只说“换一张新示意图我也能标”，没有实际完成标注。"],"fields":["answers.answer","answers.why"],"suggest":"第1级补充一条正确关系；第3级提供新图并实际标注，或将理由改为准确描述回答内容。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_2Zu2uF7s","verdict":"revise","problems":["第1级理由称学生“只是照搬背过的句子”，但回答包含多个不同动词，不能据此证明只是照搬。"],"fields":["answers.why"],"suggest":"只指出「たい」与「つもり」混用及「使うて」形式错误。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_6ZB34AQt","verdict":"revise","problems":["第3级回答提到在英语角学到新表达，但没有完成本次小组讨论中记下同伴新表达的任务。"],"fields":["answers.answer"],"suggest":"补充本次小组讨论中同伴使用的表达及记录，同时保留英语角的迁移经历。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_45bm5EXV","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_nyYYxHHV","verdict":"revise","problems":["第2级回答只有四句，未满足任务要求的“5—6句”。","第3级的“Had I been you, I would start”混用了过去虚拟条件和现在建议；回答主要是在解释写法，也未写成任务要求的5—6句建议信。"],"fields":["answers.answer","answers.why"],"suggest":"第2级补至5—6句；第3级用正确的建议表达写成符合句数的信，再简要说明选用该表达的理由。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_7MqFXK3Y","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_NuqymrqQ","verdict":"revise","problems":["第3级回答所称“第一条、第二条、第三条”的依据，与第2级列出的三条发现没有清楚对应；《湘夫人》的落叶诗句也不能证明“一叶知秋”与“落叶知秋”意思相近。"],"fields":["answers.answer","answers.why"],"suggest":"明确列出每条发现及其对应材料，为近义判断补充适当的词典依据，并据此修改理由。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_nPANUyJ6","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_V6wsULtb","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_uNRHPMj9","verdict":"revise","problems":["第3级称仅凭“réveillon”就能推断“bûche”是蛋糕，但题目材料没有提供足以确定食物种类的线索。"],"fields":["task","answers.answer"],"suggest":"在材料中补充蛋糕或甜点的语境线索，再据此推断词义。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Z614y40F","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_AZiTaUW3","verdict":"revise","problems":["任务指定介绍最喜欢的季节，无法体现课标要求的“自选主题”；第2级评语却称学生“能自选主题”。"],"fields":["task","answers.why"],"suggest":"允许学生自选主题，并将喜欢的季节作为示例；保留对应评语。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_THPhcbaP","verdict":"revise","problems":["任务要求说出2.406中各个数字的数位和意义，第2级漏掉整数位上的2；第3级还漏掉百分位上的0。第2级评语却称“每个数字”均对应准确。"],"fields":["answers.answer","answers.why"],"suggest":"第2、3级补充2在个位、表示2个1；第3级补充0在百分位、表示0个0.01。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_5hyVdink","verdict":"revise","problems":["任务要求说明怎样避免读数出错，第2级只写了石块不碰底，第3级未交代测量时的注意事项，均未明确回应这一要求。"],"fields":["answers.answer"],"suggest":"在第2、3级补充读数注意事项，如石块静止、不碰容器，视线与指针相平。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_dapDGPxc","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_JYxBRa5z","verdict":"revise","problems":["第3级没有回答自己执裁时的一次判罚，也未交代哨声和手势，缺少任务要求的具体经历。","第3级越位判断只说比倒数第二名防守队员更靠近球门线，遗漏还须比球更靠近对方球门线的条件。"],"fields":["answers.answer"],"suggest":"补写一次实际判罚及哨声、手势，并补全越位位置判断条件。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_fGwXkDEK","verdict":"revise","problems":["任务仅给出文字尺寸，没有提供机械加工图或尺寸线，第2级却称依据视图和尺寸线读图，第3级也要求看尺寸界线；现有材料无法验证这些读图表现。"],"fields":["task","answers.answer"],"suggest":"提供带视图和尺寸标注的实际图样，或将任务与答案改为依据文字描述辨认尺寸。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_9QNrNzZu","verdict":"revise","problems":["任务只要求汇报本周记录，无法据此判断量规要求的“坚持每周”不少于30分钟。","第1级只说节目开着、说不出故事，评语将其断定为“只是开着当背景声”，原文不足以支持。"],"fields":["task","answers.why"],"suggest":"要求提供连续数周的视听记录；第1级评语改为只陈述时长、记录和复述情况。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_tekywtW4","verdict":"revise","problems":["任务把“水蒸气能被压缩装进饮料罐里”作为事实，饮料罐不能作为水蒸气压缩储存的恰当常见实例。","第3级称固体、液体“压不动”，将较难压缩说成完全不能压缩。"],"fields":["task","answers.answer"],"suggest":"改用注射器中空气被压缩的实例；第3级改称固体和液体通常较难压缩。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_UEwSR699","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_mKHjbqBH","verdict":"revise","problems":["第①句没有说明要询问地点，也可用 cuándo、por qué 等疑问词，不能唯一确定 dónde。","第2级已说“cuántos 作形容词修饰 alumnos”，评语却称其“未说明词类依据”。","第2、3级把 cuál es tu nombre 中的 cuál 解释为从若干选项中选一个；该句是在询问姓名，并未提供候选项。"],"fields":["task","answers.answer","answers.why"],"suggest":"为第①句明确提问意图；删去第2级评语中的矛盾表述，并将第③句解释为询问姓名。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_cBiJyRib","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_q7DBFkdf","verdict":"revise","problems":["第2级回答未对史料来源或内容提出疑问，也未回答能否用新出简牍核《史记》；why 却称其已提疑问。","第3级称简牍“是为上报而写”，题目未提供这一依据。"],"fields":["answers.answer","answers.why"],"suggest":"第2级补充对史料的疑问和能否核对《史记》的判断，并调整评价；第3级删除未经材料支持的上报用途。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_LHC5dhGX","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_mJfKGsv3","verdict":"revise","problems":["任务要求举出两种无机化合物，第2级只举出 NaCl；金刚石和石墨是单质。","第3级未按任务举出两种无机化合物和两种有机化合物；“含—OH是醇”也过于绝对。"],"fields":["answers.answer"],"suggest":"第2、3级补足符合要求的化合物实例；将羟基判断限定为羟基与饱和碳原子相连等适当条件。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_DTLqH5Qw","verdict":"revise","problems":["第3级判断了通知类型和意图，却未说出图书馆关闭及重开的主要内容，未完成任务。"],"fields":["answers.answer"],"suggest":"补充图书馆因清洁于5月20日关闭、21日重开的内容。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_ZiLA6bDk","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_6LPp6i4X","verdict":"revise","problems":["第3级说明了防腐原理和迁移，但未回答较强酸性溶液与中性海水中分别发生哪种腐蚀，未完成任务。"],"fields":["answers.answer"],"suggest":"补充两种条件下的腐蚀类型，并保留防护原理及迁移。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_GcHZA1D2","verdict":"revise","problems":["年级范围包含7年级，但所引课标注明该任务属于“8～9年级”。","任务要求说明忘词时如何接戏，第2、3级回答均未涉及；第2级仅描述排练处理，why 却称已完整演出。"],"fields":["task","answers.answer","answers.why"],"suggest":"将适用年级改为8～9年级；补充第2、3级忘词时的应对，并使评价与回答中的证据一致。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_mmXxM4wA","verdict":"revise","problems":["第1级回答已有交替问答，why 称“无角色分工与轮次”与原文不符。"],"fields":["answers.why"],"suggest":"改为说明虽有问答轮次，但主要重复原句，缺少实质性角色互动。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_xKfQtnXK","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_zrGivNjk","verdict":"revise","problems":["第2级以“至不再产生沉淀”作为加酸终点不可靠，继续加酸可能使已生成的沉淀溶解；why 将其评价为完整方案。"],"fields":["answers.answer","answers.why"],"suggest":"调整为能避免酸过量的制备路线或明确可靠的终点判断，并相应修改评价。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_5h7CNunB","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_sc55wzx4","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_AAMk2e55","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_66nzAXSf","verdict":"revise","problems":["能力点和第2级量规要求独立背诵《出师表》全文，任务却只要求背开头一段，第2级答案不能证明达到全文背诵要求。","第3级答案用“……”省略背诵内容，且仅凭“隔一周再背也不错”的自述，不能支持评语“隔一周仍不错漏”。"],"fields":["task","answers.answer","answers.why"],"suggest":"任务改为全文背诵，第2级提供完整背诵记录；第3级补充任意起点接背及间隔复测记录，评语依据实际表现填写。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_ahArK8YR","verdict":"revise","problems":["任务要求解释三句中的冠词选择，第2级答案没有解释“Compro libros”为什么不用冠词，未完成任务。","第3级把un解释为“no es concreto”，将不定指与不具体混同；un也可指具体但尚未明确识别的对象。"],"fields":["answers.answer","answers.why"],"suggest":"第2级补充不定数量复数宾语不用冠词的说明；第3级将“no es concreto”改为“听者尚不能确定具体所指”，相应调整评语。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_trkJaMEA","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_GsJgWzyb","verdict":"revise","problems":["任务要求说明“国家性质和根本政治制度”，第3级答案只说明人民代表大会制度，没有回答我国的国家性质。"],"fields":["answers.answer"],"suggest":"在第3级情境解释中补充我国是人民民主专政的社会主义国家，并联系人民当家作主说明。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_2aWqJVAq","verdict":"revise","problems":["能力点要求探究像的性质与物距的关系，第2级量规也要求“改变物距”；任务及第2级答案只考察u=30 cm这一个物距，不能据此认定已完成关系探究。"],"fields":["task","answers.answer","answers.why"],"suggest":"增加不同物距下的观察与记录，要求比较成像性质的变化；第2级答案及评语据比较结果填写。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_PN7JPiZN","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_2SUYhTJz","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Fv89nqXy","verdict":"revise","problems":["任务明确要求“说3—4句话”，第3级答案只有两句话，未满足任务条件。"],"fields":["answers.answer"],"suggest":"将第3级扩充为3—4句话，保留介绍图书馆及说明喜欢理由的内容。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_TMzeW5Mj","verdict":"revise","problems":["第2级以“2是属和弦里的音”直接判定“算半终止”，依据不足：半终止取决于结束在属和声，仅凭旋律末音为2不能确定；评语也直接认定“前句半终止”。"],"fields":["answers.answer","answers.why"],"suggest":"为前句注明以属和弦结束的和声安排，再据此说明半终止；或仅描述旋律的未结束感，不直接判定半终止。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_PTf4Qt7Q","verdict":"revise","problems":["第2级量规要求说明两岸融合发展的意义，答案只有“两岸要融合发展”，没有解释意义；评语却把未要求的“城市人口分布的因果”列为欠缺，评价依据错位。","第3级量规要求依据一份贸易或旅游数据，答案仅称“据贸易资料”，没有呈现可核对的数据；任务也未提供相应资料。"],"fields":["task","answers.answer","answers.why"],"suggest":"第2级补充融合发展如何促进市场、就业等的说明，删除评语中对城市人口分布的额外要求；任务补充贸易或旅游数据，第3级据具体数据作解释。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_cTYw3V8n","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_qmPPydLA","verdict":"revise","problems":["第3级理由称“并说出可学的做法”，但答案只说“Neither is wrong”，没有指出值得学习的做法。"],"fields":["answers.answer","answers.why"],"suggest":"在第3级答案中补充一项值得自己学习的做法，并使理由与答案对应。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_mjB6Nvnh","verdict":"revise","problems":["第1级说铜丝“会导热，也能导电”是在分别列举两种特性，理由中的“把导热和导电混在一起说”没有原文依据。"],"fields":["answers.why"],"suggest":"删除混淆导热和导电的评价，保留未说明用途这一缺漏。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_9VNasAem","verdict":"revise","problems":["任务要求“用小棒摆一摆，编一个生活小故事”，第2级只描述分小棒，没有编生活故事；第3级编了桃子故事，但未交代用小棒摆出的过程。"],"fields":["answers.answer"],"suggest":"第2级补充生活故事，第3级补充用12根小棒表示并平均分的摆法。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_BqE5FiMF","verdict":"revise","problems":["任务只提供火星和某小天体的轨道数据，没有提供量规第1、2级要求使用的太阳系模式图或能支持结构描述的资料。","任务要求描述太阳系结构并判断该天体运动是否典型；第2级没有判断，第3级没有描述太阳系结构。"],"fields":["task","answers.answer"],"suggest":"补充太阳系模式图或相关资料，并让第2、3级答案覆盖题目要求；第3级保留基于数据的判断理由。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_j8g28KBb","verdict":"revise","problems":["第2级和第3级把带疑问词的特殊疑问句一概说成降调，过于绝对；实际语调也会随语境和表达意图变化。","第3级只写出新对话，没有标示或描述其中的升降调，不能据此确认理由所称“读对升调”。"],"fields":["answers.answer","answers.why"],"suggest":"将特殊疑问句的降调表述为常见读法，并在新对话中标示实际调型。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_zkvV855n","verdict":"revise","problems":["任务要求“阅读材料”，但未提供材料。","第1级理由仅以郑和下西洋早于新航路开辟为由，将其判为全球性经济互动的错误例子，时间先后本身不足以证明这一判断。","第3级分析清中叶后落后原因，却没有按任务各举一例说明明清经济发展的内因、外因及其推动作用。"],"fields":["task","answers.answer","answers.why"],"suggest":"补充相关材料；第1级理由聚焦未区分内外因及缺少因果说明；第3级先完成发展内外因的举例和解释，再分析落后原因。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_kQGqTZpp","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_tGyqrfei","verdict":"revise","problems":["任务要求先举两条开普勒定律提供的依据，再迁移举例；第2级给出两条依据但没有迁移例子，第3级有迁移例子但没有交代题目要求的两条依据。"],"fields":["task","answers.answer"],"suggest":"让第2级任务聚焦两条依据，第3级在此基础上补充迁移例子；或在两级答案中补齐原任务的要求。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_qMnj3NDW","verdict":"revise","problems":["题目已给定BC＝10 cm，并设BC为池塘宽；第3级却在同一情境中写“DE＝8米，池塘宽BC＝16米”，与已知条件矛盾。"],"fields":["answers.answer"],"suggest":"将池塘问题明确设为另一独立情境，或只说明量DE后乘2的方法，不另给矛盾数据。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_9hbKt4Gx","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_7iAKxMzy","verdict":"revise","problems":["第3级答案写到一位女士看到寻狗启事并道谢，但没有明确交代她是狗的主人或小狗已找到主人，结尾未充分对应任务提示。","第3级理由称各部分对应图片，但题目只概述了首尾，未提供第二、三幅图的具体内容，无法核对答案与各图的对应关系。"],"fields":["task","answers.answer","answers.why"],"suggest":"补充四幅图的具体内容，并在第3级答案中交代女士是主人及小狗回到主人身边。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Wsz6m6fU","verdict":"revise","problems":["第3级称“力气大的那块显得硬”，刻划用力更大反而可能使岩石更易留下刻痕；作答也未比较花岗岩和砂岩的硬度、颗粒粗细。"],"fields":["answers.answer"],"suggest":"改为用力不同会影响刻痕、使比较不可靠，并补充两种岩石的硬度和颗粒比较。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_229bCfEN","verdict":"revise","problems":["任务要求说出喜欢这个地方的什么，第2级仅描述环境和去公园的活动，未表达喜欢之处。"],"fields":["answers.answer"],"suggest":"补充一句说明喜欢公园或家乡的原因。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_tjwnKWXq","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_CrEsD52A","verdict":"revise","problems":["第3级介绍了阿根廷夺冠，但未交代决赛对手法国，缺少任务要求的参赛队伍；“欧冠淘汰赛主客场两回合”也未考虑决赛为单场。"],"fields":["answers.answer"],"suggest":"补充法国队，并说明欧冠淘汰赛通常为两回合、决赛为单场。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Y3DBGveb","verdict":"revise","problems":["第2级记录第一天仍在筑巢、第三天已有雏鸟；第3级记录第5天起产卵、第二周孵出雏鸟，均与燕子产卵和孵化所需时间不符。"],"fields":["answers.answer"],"suggest":"将筑巢、产卵和孵化的观察时间调整为符合燕子繁殖周期的跨度。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_KjUc6uXb","verdict":"revise","problems":["第3级迁移到 Fe₂O₃ 与 CO 的反应时，算出了电子数，但未按第3级量规指出电子由 C 转移到 Fe。"],"fields":["answers.answer"],"suggest":"补充该反应中电子由 CO 中的 C 转移到 Fe₂O₃ 中的 Fe。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_bkQV1jwr","verdict":"revise","problems":["第3级称24000升与2400升“差约10倍”；两者相差21600升，24000升是2400升的10倍。"],"fields":["answers.answer"],"suggest":"改为“模型结果约是估计饮水量的10倍”或“相差约21600升”。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_NvAtYBdV","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_j7ChqBRJ","verdict":"revise","problems":["第1级解释称学生“没听完就打断”，但作答只显示妈妈说完周六要上英语课后学生提出要求，不能据此认定打断。"],"fields":["answers.why"],"suggest":"改为“只顾提要求，没有体谅并回应妈妈提出的时间冲突”。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_fcC35IDz","verdict":"revise","problems":["第3级按体形大小排序，但未给出图片中各动物的实际大小，无法确定青蛙、鲫鱼等的先后；解释称“换标准再分类”，作答实际是换标准排序。"],"fields":["task","answers.answer","answers.why"],"suggest":"提供可比较大小的图片或具体尺寸后排序，并把解释中的“再分类”改为“再排序”。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_wn9NTXNR","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_XpVetDA4","verdict":"revise","problems":["第3级未按任务要求翻译原来的两个句子；“明日先生が来られます”缺少上下文，也可能表示“明天老师能来”，不能仅凭主语确定是尊敬表达。"],"fields":["answers.answer","answers.why"],"suggest":"补充原句中文翻译，并为新例句提供足以判断尊敬意义的上下文，或说明该句也可能表示可能。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_875qvGfw","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_6EwGGEP2","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_NQWsWbxr","verdict":"revise","problems":["第3级只谈工具选择和健康话题，没有完成任务要求的生态话题3个词组及查询过程。"],"fields":["answers.answer"],"suggest":"补充生态话题的3个词组和查询过程，再保留选用理由与迁移。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_qmWavwPj","verdict":"revise","problems":["能力点和第2级量规要求背诵全文，任务只抽背第二段结尾；第2级的“一句不漏”只能证明指定片段，不足以证明全文达标。"],"fields":["task","answers.answer","answers.why"],"suggest":"将任务改为背诵全文，并让第2级答案和说明体现全文准确；第3级再补充位置与作用。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Gj9pfFjp","verdict":"revise","problems":["第3级仅有两句活动内容，没有满足3—4句话及说清活动顺序的任务条件；“累了所以休息”与“下雨所以早走”之间的 however 也未体现清楚的转折。"],"fields":["answers.answer","answers.why"],"suggest":"补足活动顺序和句数，用有明确转折关系的句子展示 however，并说明选择理由。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_dw3D4RVi","verdict":"revise","problems":["第3级只从“白毛浮绿水”接背，没有完成先背全文的任务，也不能仅凭一次接背证明“从中间任意一句”都能接背。"],"fields":["answers.answer","answers.why"],"suggest":"先补出全文，再完成指定接背；说明只评价本次展示的接背和记忆方法。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_X9GKY7wk","verdict":"revise","problems":["第2级用条约款文说明赔款、用公车上书说明士人抗议，两个不同事实不能仅因时代相近就称为互证。","第3级只笼统说《申报》报道，没有注明具体篇目或日期，也没有说明所选史料体现的社会影响；把文学加工一概视为不能当史实过于绝对。"],"fields":["answers.answer","answers.why"],"suggest":"第2级选择能核对同一事实的两则有具体出处的史料；第3级注明报道篇目或日期、说明影响，并将小说作为需审慎辨析的史料。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Bdn9TZpa","verdict":"revise","problems":["第1级已给出 unhappy 和 unfriendly 两个有效的词缀分析例子，满足能力点要求的两个具体例子；说明却把缺少语境猜测视为未达标。","第2级的 fall asleep 是词组，任务要求的是单词例子。"],"fields":["answers.answer","answers.why"],"suggest":"第1级只保留一个有效例子并说明缺第二个；第2级改用可由语境猜出的单词。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_KVR536zL","verdict":"revise","problems":["能力点包括识别陈述句和感叹句语调，任务只提供三类疑问句，无法检查这两类句子的听辨。","第3级说明了选择疑问句的选项和语调，但没有展示量规所要求的语调变化带来的句意差别；说明中的“排除了一般疑问句的句意”缺少答案依据。"],"fields":["task","answers.answer","answers.why"],"suggest":"加入陈述句和感叹句听辨材料；第3级补充具体的语调与句意对照，并据此修改说明。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_FbpEkHFX","verdict":"revise","problems":["给定材料只说长安坊市分置、日中开市和东京夜市、瓦子，未提供东京坊市界限被打破的直接信息，第2级却称其为依据材料得出的变化。","第3级称城市功能“由政治军事转向经济娱乐”，把变化说成单一功能的整体转变，过于绝对；也未清楚分列两处变化。"],"fields":["task","answers.answer","answers.why"],"suggest":"补充东京沿街设店等材料以支持坊市变化；第3级明确两处变化，改说城市商业和娱乐功能增强。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_TbePnTgb","verdict":"revise","problems":["两盒分别采用单侧透光和四周透光，但放在同一桌上不能保证对照组接受均匀光照；说明直接称“条件相同”缺少依据，无法排除对照组也受到单侧光的影响。"],"fields":["answers.answer","answers.why"],"suggest":"明确对照组使用均匀光照，并控制幼苗、水分等条件；按实际设计说明控制条件。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_kZTsngGk","verdict":"revise","problems":["第3级没有按任务列出记录表，未完整展示第2级要求的实验方案。"],"fields":["answers.answer"],"suggest":"补充器材和包含 G、F、浮力及单位的数据记录表，保留步骤理由和迁移比较。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_LYmq9iFk","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_fFSTp7uT","verdict":"revise","problems":["课标和第2级要求比较不同国家的“特点及其发展状况”，任务材料与第2级答案只涉及国家结构形式，未提供或比较发展状况。","第3级答案只分析我国，未完成任务要求的两国比较。"],"fields":["task","answers.answer","answers.why"],"suggest":"补充两国发展状况的可比较实例，并在第2、3级答案中完成比较；相应调整评语。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_FfTxJH2w","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_4RjkEyR5","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_6dEVDzfX","verdict":"revise","problems":["第1级答案写出“pro-non-cia-tion”，但没有标出实际发音；评语断言把 -tion 读成 ti-on，缺少原文依据。"],"fields":["answers.answer","answers.why"],"suggest":"在答案中明确标示错误读音，或删除评语中无法由文本确认的读音判断。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_AW68278J","verdict":"revise","problems":["第2级评语称“两周内”“流利”且“语音语调基本正确”，但任务未给出准备周期，文字答案也不能证明口头表现。"],"fields":["task","answers.why"],"suggest":"在任务中注明两周准备期限，并依据实际口头表现评价流利度和语音语调。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_BSgdF8hx","verdict":"revise","problems":["任务要求写4句，第2级答案写了5句，第3级校园描写只有1句。","第3级称“-ed means the noun receives the action”，把 -ed 定语一概解释为被动，过于绝对；评语还称完成了迁移，但答案没有展示新语篇中的迁移。"],"fields":["answers.answer","answers.why"],"suggest":"将第2、3级校园描写调整为4句；结合具体例子说明 -ing 和 -ed 的区别，补充迁移实例或删去迁移评价。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_HriapWW4","verdict":"revise","problems":["第2级量规要求举出观测证据，但任务只要求解释引力修正，第2级答案也未举出观测证据，评语称其达到完整要求缺少依据。","第3级把38微秒对应的光程直接断定为“定位每天会偏约11 km”，忽略了定位误差与卫星钟差及定位解算之间的关系。"],"fields":["task","answers.answer","answers.why"],"suggest":"增加引力红移等观测证据的材料或提问，并在第2级回答中对应；将11 km表述为钟差对应的光程量级，不直接等同于定位误差。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_KCMMvAd6","verdict":"revise","problems":["给定材料只说明新闻主题，未说明新闻包含个人事例；第3级却称“新闻提到个人事例”。","第2、3级把挣钱、积累经验或追求独立作为资料的社会背景，但所给材料没有提供这些依据。","第3级未概括图表中的37%及主要行业等重要信息，未完整承接第2级要求。"],"fields":["task","answers.answer","answers.why"],"suggest":"补充支持个人事例和社会背景的资料，或将其明确标为待验证的推测；第3级补充图表重要信息后再比较资料视角。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_2nTFnBjx","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_nHN5edEp","verdict":"revise","problems":["第3级评语称“迁移到新说法也选得对”，但答案只回应任务中已给出的三句话，没有展示其他新说法。"],"fields":["answers.why"],"suggest":"删除该迁移判断，保留能识别夸奖并解释回应的评价。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_29GwG37d","verdict":"revise","problems":["第2级答案只写了放慢和停顿，没有指定重音；评语却称已用“停顿、重音”表现。"],"fields":["answers.answer","answers.why"],"suggest":"在第2级答案中标明重读的词及其作用，或调整评语并补足任务要求。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_6dbVj6au","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_H3zRFEJf","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_fk2zENwf","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_pzm4bTaD","verdict":"revise","problems":["任务只给出文字信息，没有提供能力点要求比较的“两幅不同朝代疆域图”。"],"fields":["task"],"suggest":"提供秦、元两朝疆域图，并要求学生依据图示比较。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_szFzD6Pp","verdict":"revise","problems":["任务未提供音频或指定乐段，第3级却判断“这段弦乐连贯地拉主旋律，木管轻快地接句”，材料不足以核验。"],"fields":["task","answers.answer"],"suggest":"提供指定版本的音频及乐段，再依据实际听到的配器编写示范。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_GY44eV9r","verdict":"revise","problems":["任务要求提醒同学穿什么、可以做什么；第2级只说自己穿衣，未完成提醒和活动两项要求。","第3级虽提醒同伴，但未说明理由或迁移到新情境。"],"fields":["answers.answer"],"suggest":"第2级补充对同学的穿着和活动提醒；第3级再说明建议的理由或迁移到另一种天气。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_c3v3qDQ6","verdict":"revise","problems":["第3级只提及方案B的试验结果，没有比较两种截面方案或明确选定方案，未完成任务。"],"fields":["answers.answer"],"suggest":"补充两种截面的承重结果与选择，再说明试验局限和迁移。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_wehCHTcP","verdict":"revise","problems":["第3级说明只解释了斜率b̂，未解释截距â；评语却称“讲清了b̂、â的统计意义”。"],"fields":["answers.answer","answers.why"],"suggest":"补充â=4表示模型预测自习0小时时成绩为4分，并据此调整评语。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_CqbBr6mV","verdict":"revise","problems":["任务要求判断顺序类型并排序，第3级没有列出完整顺序。"],"fields":["answers.answer"],"suggest":"补充山脚、寺庙、半山喝茶、缆车、山顶的顺序。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Q8Up8vHT","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_CbD5Rgga","verdict":"revise","problems":["第1级评语称“mañana和fines de semana时间矛盾”，但明天可能恰逢周末，不能据此认定矛盾。","第3级未回应同伴的提问，不满足任务条件。"],"fields":["answers.why","answers.answer"],"suggest":"删除第1级关于时间矛盾的判断；第3级补充同伴的问题及回应。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_2zAynw6u","verdict":"revise","problems":["第3级中学生讲述他人经历的回答只有4句，未达到任务要求的“不少于5句”。"],"fields":["answers.answer"],"suggest":"补充一句与这次经历有关的经过或细节。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Rw9zkXRs","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_PAEzU2Ns","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_qvk5edHU","verdict":"revise","problems":["第2级称“la educación empieza con la primaria”，遗漏了小学前的幼儿教育；幼儿教育虽非义务教育，仍属于西班牙教育体系。"],"fields":["answers.answer","answers.why"],"suggest":"补充幼儿教育，并说明小学是义务教育的起点。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_lbiHj20K","verdict":"revise","problems":["任务要求说出中国、法国和美国各自的国民与语言，第3级只回答了美国，另举日本，未完成指定任务。"],"fields":["answers.answer"],"suggest":"第3级补充中国、法国的国民和语言表达，保留美国与日本的对比。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_pKfRGwpd","verdict":"revise","problems":["第3级比较了两支舞的动作和主题，但没有回答任务要求的《雀之灵》与音乐的关联。"],"fields":["answers.answer"],"suggest":"补充《雀之灵》的动作如何与音乐的节奏或旋律相配合。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_ZtLyK2LA","verdict":"revise","problems":["第2级只重复密度数值，没有解释它表示每立方厘米铝的质量。","仅凭另一块金属的密度相同不能确定它是铝；任务要求判断“是不是铝”，第2、3级的表述应说明判断的限度。"],"fields":["task","answers.answer","answers.why"],"suggest":"说明2.7 g/cm³表示每立方厘米铝的质量为2.7 g；将判断改为可能是铝，但还需其他证据。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_5bhDML4t","verdict":"revise","problems":["任务要求说明交往交流交融的意义，第2级举例后只说“这就是交往交流交融”，未说明其意义。"],"fields":["answers.answer"],"suggest":"补充共同活动有助于增进各民族之间的了解和认同。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_FPqrLhYm","verdict":"revise","problems":["第3级只说调整场景及镜头、剪辑意图，没有说明已完成拍摄；why却断言“并完成拍摄”。"],"fields":["answers.answer","answers.why"],"suggest":"补充完成拍摄的事实，或删除why中完成拍摄的断言。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_iMLR8kt4","verdict":"revise","problems":["第3级列出了空气的呼吸和轮胎充气用途，但没有明确举出空气在生产活动中的用途；why却称已各举生活和生产用途。"],"fields":["answers.answer","answers.why"],"suggest":"补充空气在生产中的具体用途，并相应说明其作用。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_AazZJuda","verdict":"revise","problems":["任务要求使用指示代词，第2级的“this policy”和第3级的“this plan”中，this均限定名词，是指示限定词，并非指示代词。"],"fields":["answers.answer","answers.why"],"suggest":"在第2、3级中使用指代清楚的独立指示代词，例如“This reduces smog”，并相应调整解析。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_HHGzjmDV","verdict":"revise","problems":["第3级提出替代方案，但没有比较可重复使用餐具的清洗成本、资源消耗等代价，why称其“讲清化学依据”不足以支撑量规要求的利弊权衡。"],"fields":["answers.answer","answers.why"],"suggest":"补充清洗耗水、洗涤剂等代价，以及选择该方案的权衡理由。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_KdMpVbWU","verdict":"revise","problems":["第1级只给出猜测的含义，没有说自己依据了词缀；why称“只凭词缀猜出中文意思”缺少作答依据。"],"fields":["answers.why"],"suggest":"改为“猜出了大意，但没有判断词性，也没有说明推断依据”。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_4hbystG9","verdict":"revise","problems":["第3级把降落伞“增大阻力让它掉得慢”和加缓冲层说成“道理是一样的”，混淆了减小落地速度与延长碰撞减速时间。"],"fields":["answers.answer"],"suggest":"说明两者都能减轻撞击，但降落伞主要减小落地速度，缓冲层主要延长碰撞减速时间。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_mHDABQzs","verdict":"revise","problems":["第3级称发照片侵犯“隐私权”，题目没有给出照片涉及私人生活或私密信息的条件。","第3级只说“权利和义务是统一的”，没有说明统一的理由；解析却称已说明理由。"],"fields":["answers.answer","answers.why"],"suggest":"删除未经条件支持的隐私权判断，并说明行使权利时负有尊重他人合法权益的义务。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_wygfbtVj","verdict":"revise","problems":["第3级说“-ing 部分必须与主句共用主语”过于绝对，独立主格等结构可有自己的逻辑主语；该作答也未解释为何主语不一致会造成垂悬修饰。"],"fields":["answers.answer","answers.why"],"suggest":"将规则限定为无独立逻辑主语的此类状语，并说明其动作通常由主句主语发出；否则会错误地修饰主句主语。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_rkmdqAkE","verdict":"revise","problems":["第3级只是询问海报是否讲国家安全，并未认出海报或新闻画面中的全民国家安全教育日主题；解析却说已经认出。"],"fields":["answers.why"],"suggest":"将解析改为只说明其说出了国家安全与每个人的关系；若保留迁移判断，需在任务中提供相应海报并让学生辨认。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_uAeMaeLi","verdict":"revise","problems":["第2级声称短文说节日展示安达卢西亚传统、人们可以集体享乐，但所给短文只写了节日持续七天、有棚屋和弗拉门戈。","第3级仅凭未给出作者就断言内容“不完全可靠”，证据不足。"],"fields":["answers.answer","answers.why"],"suggest":"第2级用七天、棚屋或弗拉门戈等已给信息支持评价；第3级改为指出作者和其他来源信息不足，因此需要核查，解析与作答保持一致。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_C7CJUU4M","verdict":"revise","problems":["第2级称变压器副线圈磁通量变化就产生感应电流，但题目没有说明副线圈形成闭合回路；第3级对发电机也直接作出相同判断。"],"fields":["answers.answer","answers.why"],"suggest":"表述为磁通量变化产生感应电动势，回路闭合时产生感应电流；或明确补充闭合回路条件。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_j5EhDamy","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_6NSbtL86","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_y8TG2EPR","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_4LL4dCBV","verdict":"revise","problems":["第2级只说女孩有伞、两人去学校，遗漏了题目中女孩与男孩一起撑伞这一关键情节。","第3级用连接词并补充结尾，但没有说明理由或迁移到新情境。"],"fields":["answers.answer","answers.why"],"suggest":"第2级补出两人共伞；第3级增加简短说明，例如为什么用 and 连接相关动作，解析同步调整。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_fQXZMrZU","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_f8CRLni2","verdict":"revise","problems":["任务直接展示完整对话，却要求默写；第1、2级解析声称是脱离原文或无原文参照，任务条件未作保证。","第3级只列出不能漏的符号并计划下次圈词，没有说明易错处的理由，也没有实际迁移到新短文的默写；解析称两者均已做到。"],"fields":["task","answers.answer","answers.why"],"suggest":"说明先学习对话、遮住原文后默写；第3级补充易错处的理由或实际完成一个新短文片段的默写，并相应修改解析。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_fgYRqB92","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_NVFSNBnM","verdict":"revise","problems":["任务要求写3个比较级句子；第2级只写了2句，第3级只列规则和词例，没有完成句子比较。"],"fields":["answers.answer"],"suggest":"第2级补足第3个比较句；第3级先写3个比较句，再说明规则或例外。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_nGdSVq4W","verdict":"revise","problems":["任务要求写3—4句英文介绍海报；第3级主要是信息列表，且自行设定朋友已经报名，题目没有提供这一条件。"],"fields":["task","answers.answer"],"suggest":"在任务中给出朋友已报名的条件；第3级写成3—4句，并说明省去报名日期的原因。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_m3hXJW6x","verdict":"revise","problems":["第3级只谈差异原因和借鉴理由，没有完成任务要求的至少两点中英学生生活比较。"],"fields":["answers.answer"],"suggest":"补充两点中英学生生活的比较，再说明原因和借鉴理由。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_yatkXzTv","verdict":"revise","problems":["第3级说明了角色情绪的处理，却没有汇报完整演完的3—4个作品片段，也没有说明与同伴如何配合。"],"fields":["answers.answer"],"suggest":"补充演完的3—4个片段及所选片段中的同伴配合方式。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_PebEtBch","verdict":"revise","problems":["任务要求选一部作品举例说明，第3级比较了两部作品，还提及第三部，未按任务条件作答。"],"fields":["answers.answer"],"suggest":"以一部作品为主，结合具体内容说明其地位、价值及判断依据。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Xkk69LU6","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_FJ4uyWtS","verdict":"revise","problems":["任务未提供《A Day at the Science Museum》短文，无法核对讲述内容或评价朗读；第2级未说明心情，第3级未讲述所给短文的主要内容。","第3级仅提出另一个因果例句，不能支持“换成因果结构也讲得清”的评价。"],"fields":["task","answers.answer","answers.why"],"suggest":"提供短文；第2级补充心情，第3级先完成讲述并说明逻辑，评价与实际作答保持一致。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_6T4ydATL","verdict":"revise","problems":["第1级已指出“湿手插插头”不安全，解析却说“指不出图中问题”。","第3级只解释了题图中的三处情况，解析却说已“迁移到新情境判断”。"],"fields":["answers.why"],"suggest":"第1级改为“能指出湿手插插头不安全，但未识别另外两处”；第3级删去迁移表述，保留能讲清判断理由。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Mx3yEfq9","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_hrJDJCkh","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_4mJsvcU2","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_aGHs4iAJ","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_KrHUxigu","verdict":"revise","problems":["任务只要求从“水击三千里”接背，无法检验第2级要求的全文独立背诵；第3级也未说明怎样防止句末虚词添漏。"],"fields":["task","answers.answer"],"suggest":"增加全文独立背诵检查；第3级补充防止句末虚词添漏的方法。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_8E6saD6Y","verdict":"revise","problems":["第3级称《临时约法》“足以证明帝制终结”，仅凭宪法性文件的规定不能充分证明历史现实；提及改革开放的文献也未说明它支持什么观点及证明力。"],"fields":["answers.answer","answers.why"],"suggest":"结合清帝退位等史实说明制度终结；迁移部分补充具体观点及史料如何支持该观点。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_xMPjr3zt","verdict":"revise","problems":["原句“The letter was written by my grandmother”是完整陈述，改写答案添加“is on the desk”并改变了原句信息，任务未提供这一条件。"],"fields":["task","answers.answer"],"suggest":"提供含定语从句及主句的完整原句，再要求改写为-ed定语。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_SBs2EqW8","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_9hUJwg7p","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_AlhgEsD5","verdict":"revise","problems":["任务允许使用“全国”数据，但量规第2级要求使用本地数据；第2级说明却把未注明地域的数据称为“本地数据”。","第3级称“北方降幅明显，但成本高”，未提供支持对煤改气效果和成本作出判断的调查依据。"],"fields":["task","answers.answer","answers.why"],"suggest":"要求调查并注明本地数据来源；补充治理措施效果及成本的依据。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_TWRrGJYs","verdict":"revise","problems":["任务要求说明制度“解决了什么问题”，第2级只称其为“根本政治制度”，未回答其意义。"],"fields":["answers.answer","answers.why"],"suggest":"第2级补充人民通过人民代表大会行使国家权力等制度意义，并相应调整说明。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_FRgazW7S","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_mRwAS9EG","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_34kGfPtu","verdict":"revise","problems":["任务要求判断水杯是否完全不动并说明理由，第2级明确表示“说不清里面什么在动”，未完成该任务条件。"],"fields":["answers.answer","answers.why"],"suggest":"第2级补充简单理由，例如水杯随地球运动；保留第3级对分子运动的解释。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_cHUDqLuL","verdict":"revise","problems":["任务要求写出每次保留的区间，第3级只给出次数和结果，没有列出区间。"],"fields":["answers.answer"],"suggest":"第3级补充七次二分后依次保留的区间。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_UTWKdUvU","verdict":"revise","problems":["题目未提供汽油热值，却要求计算具体数值；答案使用了“4.6×10⁷ J/kg”。"],"fields":["task"],"suggest":"在题目中给出汽油热值为4.6×10⁷ J/kg。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_2D7JR8ju","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_E9AHUB9C","verdict":"revise","problems":["题目要求收集5条并提出问题；第2级只列出4条，第3级只列出2条且没有提出探究问题。"],"fields":["answers.answer"],"suggest":"补足第2级和第3级的5条语料，并为第3级补充探究问题。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_JctgqUym","verdict":"revise","problems":["第3级以“同第2级完整无误”代替实际背诵；解析却称“默写准确”，答案没有展示默写。"],"fields":["answers.answer","answers.why"],"suggest":"第3级写出完整背诵内容，并将解析改为与实际作答一致。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_yU983c3b","verdict":"revise","problems":["题目要求说明坐标系与数轴的关系，第3级只举例说明桥梁作用，没有回答数轴关系。"],"fields":["answers.answer"],"suggest":"在第3级补充坐标系由两条互相垂直的数轴组成，是数轴的拓展。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_KmQ4KuKJ","verdict":"revise","problems":["第3级完成了协商，但没有说明表达理由，也未迁移到新情境，无法体现规定的第3级特征。"],"fields":["answers.answer","answers.why"],"suggest":"补充为何用“How about...?”继续商量的说明，并调整解析以对应答案。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_BmaP74xV","verdict":"revise","problems":["第3级迁移例句是向同学请求帮助“¿me ayudas?”，解析却称其为“同学邀请等新情境”。"],"fields":["answers.why"],"suggest":"将解析改为迁移到向同学请求帮助的情境。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_RjrfhQYu","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_7sp8MP2X","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_D43MBiEe","verdict":"revise","problems":["题目没有提供视频或文字材料，第1级解析中的录音内容、第2级的北京天气和第3级的“雨伞代表昨天”均缺少共同材料依据。"],"fields":["task","answers.answer","answers.why"],"suggest":"补充视频画面与音频的明确内容，并据此统一各级答案及解析。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_MqpPKbT8","verdict":"revise","problems":["题目要求解释信号为什么能说明黑洞存在；第3级只解释高温气体如何发出X射线，并未说明如何依据观测证据判断黑洞。","第2级已指出X射线来自黑洞周围高温气体，解析却称“未解释信号来源”。"],"fields":["answers.answer","answers.why"],"suggest":"第3级补充观测信号如何支持黑洞判断，并将第2级解析改为尚未解释判断依据。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_ayQ5nCgs","verdict":"revise","problems":["第3级未按题目画出光控路灯完整信号流向，也未明确标出灯所属部分；“只能它测光”错误地排除了其他光传感器。"],"fields":["answers.answer"],"suggest":"补全光控路灯方框图及灯的角色，将“只能它测光”改为“用于检测光强”。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_xiRfmevn","verdict":"revise","problems":["第2、3级用“E=nΔΦ/Δt”直接计算锅底涡流，但题目没有给出适用的线圈匝数或等效回路。"],"fields":["answers.answer","answers.why"],"suggest":"改用感应电动势与磁通量变化率的关系定性解释锅底涡流，并同步调整理由。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_PyEVdcWp","verdict":"revise","problems":["第3级解释了模型修改，却没有按任务要求说出科学家认识原子的时间顺序。"],"fields":["answers.answer"],"suggest":"补充道尔顿、汤姆孙、卢瑟福模型的先后，再保留修改理由和玻尔模型的迁移。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_As4VywBb","verdict":"revise","problems":["第2级量规要求结合实例说明数据对信息社会的重要性，但作答未涉及。","第3级称“分析异常扣款可为补助发放和错峰就餐提供依据”，异常扣款与这两项决策之间缺少明确联系。"],"fields":["answers.answer","answers.why"],"suggest":"第2级补充数据支持决策的实例；第3级分别用消费水平和就餐时段数据说明补助、错峰决策。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_4XMhQFRe","verdict":"revise","problems":["任务要求阅读英文寻物启事，但未提供启事原文，无法核对水杯、地点和送交方式。","第2级没有写读完后自己会怎么做；其理由将送到203室称为“怎样联系”，原文依据不足。"],"fields":["task","answers.answer","answers.why"],"suggest":"补充含物品和联系或送交方式的启事；第2级写出自己的行动，并按启事内容修改理由。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_27Asw8mL","verdict":"revise","problems":["任务未提供短文，无法核对观点句、两条理由和对比内容；第3级还引用了未提供的另一篇文章。","第2级没有指出具体论证方法；第3级没有完成找观点句和说明全文结构的任务。"],"fields":["task","answers.answer","answers.why"],"suggest":"补充短文及迁移所需材料；第2级指出文中的论证方法，第3级先完成观点与结构分析，再解释对比的作用。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_8AsDYe7j","verdict":"revise","problems":["材料只说“连绵沙丘”，不足以确定第2级所说的“新月形”。","第3级将阶地形成归结为“老河漫滩抬升”，表述过于限定；河流下切使原河漫滩相对高出新河床也可形成阶地。","第1级理由称未描述形态特点，但作答已有“一层一层”等描述。"],"fields":["task","answers.answer","answers.why"],"suggest":"补充沙丘形态观察依据或改用材料可支持的特征；将阶地成因改为河流下切使原河漫滩相对高出河床；修正第1级理由。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_g6Rd6UE8","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_mJsmjWw3","verdict":"revise","problems":["第1级已说出侧棱与底面、侧面与底面的垂直关系，理由却称“没分清线面、面面关系”，与作答不符，也不符合量规中尚不能把关系连起来的描述。","第2级判断了面面垂直，但没有按任务要求说明这一判断的理由。"],"fields":["answers.answer","answers.why"],"suggest":"调整第1级作答或理由，使其对应量规卡点；第2级补充侧面包含底面的一条垂线，因此两面垂直。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_qR6wf2ZC","verdict":"revise","problems":["第2级勾选了“听录音跟读”，又说“只听不读”，自评前后矛盾。","第3级没有按任务要求勾出已完成的作业。"],"fields":["answers.answer"],"suggest":"第2级将勾选项与实际学习情况统一；第3级补充已完成作业的勾选。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_LQQLabwV","verdict":"revise","problems":["第2级量规要求说明词的作用，但作答只给出词性和意思，理由却称已说明作用。"],"fields":["task","answers.answer","answers.why"],"suggest":"任务中增加说明词语作用的要求，第2级分别说明 light 作谓语动词和作主语名词的作用，并同步调整理由。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_PUmxFZJ2","verdict":"revise","problems":["第3级说明了范例的性数配合并写出句子，但没有按任务要求另写一个仿照范例的词组。"],"fields":["answers.answer"],"suggest":"补充一个性数配合正确的词组，并保留理由和简单句。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_NJgLV2fz","verdict":"revise","problems":["任务要求写3—4句，第2级写了5句。"],"fields":["answers.answer"],"suggest":"将第2级合并为3—4句，保留年龄、爱好和具体经历。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_FhWzZ54J","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_QZCfPzFA","verdict":"revise","problems":["任务要求指出原句“哪里用升调”，而第2级示例说句末用降调；第3级只读新句，未完成原句跟读和标注。"],"fields":["task","answers.answer"],"suggest":"将任务改为指出语调及停顿，并让第3级先完成原句，再读新句。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_CCKgJz6u","verdict":"revise","problems":["第3级只讨论模型与实际的差异，未说明制作了哪些圈层及其顺序，无法体现已完成模型任务。"],"fields":["answers.answer"],"suggest":"先描述做出的地壳、地幔、地核及顺序，再说明模型与实际的差异。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_AeBHLfNa","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_rPqr6AWu","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_q2ZVfvvY","verdict":"revise","problems":["任务要求叠加地形、降水、植被图层，但给出的材料只有文字描述，未提供图层或足以进行空间叠加的地图。"],"fields":["task"],"suggest":"提供对应图层或地图，或改为根据给定文字分析。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_7AjSFe33","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Pmd6kEAT","verdict":"revise","problems":["任务未提供《保护大熊猫》短文，却要求判断其结构；答案中的卧龙事例、保护区和法律及总—分—总结构均无法从所给材料核实。"],"fields":["task","answers.answer"],"suggest":"补充与各级答案一致的短文，或依据实际短文重写答案。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_fSLyUmHA","verdict":"revise","problems":["任务要求每类各举两个例子并说明判断依据；第2级未说明区分依据，第3级只给出一个化学性质例子。"],"fields":["answers.answer"],"suggest":"让第2级补充判断依据，第3级补充第二个化学性质例子。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_3vvwpkE5","verdict":"revise","problems":["第2级称报道似乎支持该措施，材料没有给出报道立场；第3级称与另一篇有数据的报道作了对照，但任务未提供该报道，也未回答是否支持。"],"fields":["answers.answer","answers.why"],"suggest":"依据现有材料评价证据并回答是否支持；若要对照报道，先提供报道及其数据。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Zt3jj6J7","verdict":"revise","problems":["任务要求用5句以上讲述上周经过，第2级和第3级均未满足句数要求，且用“Hier”不能确定发生在上周。","第1级的“je suis visité”助动词有误，但其过去分词“visité”本身并未写错。"],"fields":["answers.answer","answers.why"],"suggest":"让第2、3级用至少6句讲述明确发生在上周的经过；第1级解释只指出助动词错误。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_dvuntXU5","verdict":"revise","problems":["第1级解释称学生“照抄时大多写对”，答案没有提供照抄表现；第2级解释称笔画、笔顺不错，仅凭文字答案无法核实笔顺。","第3级说检查后没找到错字，没有体现量规要求的自行检查出错字并说出错误部位。"],"fields":["answers.answer","answers.why"],"suggest":"删除无法从答案核实的照抄和笔顺判断；第3级展示发现并改正一个错字的过程。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_LVPwuUmf","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_rpD2vb9X","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_p84rWHDz","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Qq6v2Ubj","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_AvcnCXCJ","verdict":"revise","problems":["题目只提供图名、图例和注记，未提供丝路走向及都城符号的位置；第2级的“丝路从长安向西”和第3级的“都城·标在长安”不能从所给材料中读出。"],"fields":["task","answers.answer"],"suggest":"补充地图或相应的位置、路线文字说明，再据材料作答。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_HPbus4tR","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_eummyipE","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_CSggQJKF","verdict":"revise","problems":["第3级只解释了泛称和笼统表达为何要改具体，没有比较近义词；why所说“近义词差别”缺少作答依据。"],"fields":["answers.why"],"suggest":"删除“近义词差别”，保留语境和表达准确性的依据。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_iiMLktRV","verdict":"revise","problems":["第3级why称“迁移到新材料的分析中”，但题目和作答均未提供新材料。"],"fields":["answers.why"],"suggest":"改为说明学生结合英国和美国的历史条件解释政体差异。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_raamBawY","verdict":"revise","problems":["第2级只说明并示范了非重读 о、а 的弱化，没有展示 why 所称的 е、я 弱化，也未说明题中每个元音的读法。"],"fields":["answers.answer","answers.why"],"suggest":"补充题中含 е 的词的读法；如保留对 я 弱化的评价，另给含非重读 я 的词并示范。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_mm4MxSfL","verdict":"revise","problems":["第2、3级提到密闭容器和U形管，却未说明将电阻分别置于容器中、容器与U形管如何连接，实验装置不完整。","第1级用“手摸”“更烫”表示热量差异，why称其“没说用什么现象显示热量”与原文不符。"],"fields":["answers.answer","answers.why"],"suggest":"补充两个电阻分别放在相同密闭容器中并各自连接U形管；第1级改评手摸的比较不可靠。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_QQi9v3aM","verdict":"revise","problems":["第2级给出三句话，但没有展示量规要求的列提纲和修改习作，why仅凭成文便认定达到要求。","第3级只给出写作过程说明，没有按题目写出三句周末计划；why称解释了列提纲和修改每一步为什么重要，原文也未给出这些理由。"],"fields":["answers.answer","answers.why"],"suggest":"第2级补充简短提纲和修改前后示例；第3级写出三句计划，并说明至少一步的作用，相应调整why。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_VJFBAS6E","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_2XQgazn5","verdict":"revise","problems":["任务要求说明组间衔接的“节奏、方向与呼吸”，第2级答案说明了节奏和方向，但没有说明呼吸。"],"fields":["answers.answer"],"suggest":"在第2级答案中补充组间呼吸如何配合。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_4Bya54t3","verdict":"revise","problems":["第3级将“宣纸吸水渗墨，落笔就定，不能像油画那样涂改覆盖”概括为一律不能修改，并称油画靠罩染“才”能塑造明暗和体积，表述过于绝对。"],"fields":["answers.answer"],"suggest":"改为水墨画通常较难覆盖修改；油画可通过罩染等多种技法塑造明暗和体积。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_6cKaKtAz","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_a2azYPTe","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_6kLb5kYy","verdict":"revise","problems":["题目只给出转帖标题，第2级却称转帖未写发表出处、样本量，且提及“专家”；第3级称已查看两家媒体并比较其说法。题目没有提供这些材料，无法据此判断。"],"fields":["task","answers.answer","answers.why"],"suggest":"在题目中补充转帖内容及两家媒体的具体说法，或将答案改为基于现有标题提出待核查事项，解析随之调整。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_7X6LEw6f","verdict":"revise","problems":["第1级解析称“核酸是1981年合成的”，将某项具体核酸合成成果误说成核酸首次人工合成的统一时间。"],"fields":["answers.why"],"suggest":"删除笼统的年份判断，或指明所说核酸的具体种类及对应成果。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_EQK8Ec4u","verdict":"revise","problems":["第1级写“一个人称量、定容，其他人围在旁边看”，未体现量规要求的“在小组实验中分工操作”。","第2级只推断俯视定容会使浓度偏大，没有给出观察或测量证据；解析却称已说明“假设—证据—结论关系”。"],"fields":["answers.answer","answers.why"],"suggest":"第1级补充小组分工；第2级补充与假设相关的操作记录或测量证据，并据此说明结论及其限度。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_9dRRPrLU","verdict":"revise","problems":["第2级只写“以 A 为原点建系”，未说明坐标轴方向；第3级也未按任务要求写出建系和向量坐标。"],"fields":["answers.answer"],"suggest":"第2级补明以 AB、AD、AA₁ 方向为坐标轴；第3级补充同一建系及向量坐标，再展示基向量解法。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_5HyV3iwt","verdict":"revise","problems":["第3级未给出题目要求的亚克力板与松木板的划痕、弯曲比较，也未说明松木锯割和钻孔的影响；其新材料迁移不能替代原任务。"],"fields":["answers.answer"],"suggest":"先补充两种材料的实验比较及其对锯割、钻孔的影响，再保留新材料迁移。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_8WRU6LA9","verdict":"revise","problems":["第1级只显示学生在无提示时指错狗、不会 kite，未体现量规所要求的“老师边说边指时认出实物”。"],"fields":["answers.answer","answers.why"],"suggest":"补充教师边说边指时学生能认出的表现，再保留独立辨认时出错。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_E72EF3CQ","verdict":"revise","problems":["任务要求“跟录音说唱”并配动作，第3级只展示自编对话和动作，没有体现跟录音说唱。"],"fields":["answers.answer"],"suggest":"先补充跟录音完成原歌谣，再展示自编饮品对话的迁移表演。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_KKi6qQw5","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_YLDimsei","verdict":"revise","problems":["第2级称“中国语は語順だけで関係を表す”，将中文表达关系的方式绝对化；其解析称归纳了语序规则，但答案没有写出具体语序差异。第3级称“「が」は新しい主語に使う”，把「が」的用法过度限定。"],"fields":["answers.answer","answers.why"],"suggest":"说明中文主要借助语序等方式表达关系，日语常用助词标示；补充本例中日语宾语位于谓语之前，并避免将「が」限定为只用于新主语。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_Psi4cLve","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_iSbhPL3R","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_EJKrM43Y","verdict":"revise","problems":["第3级将“returned in 1920”写成“back home”，又将“recalled Paris”写成“missing Paris”；原文没有说明返回家乡或怀念巴黎。"],"fields":["answers.answer"],"suggest":"改为“returned in 1920”和“recalled Paris”，不补入原文未给的信息。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_4BsFSN8z","verdict":"revise","problems":["第3级没有写出题目要求的认识历史的基本原则；并且仅凭“瓦特等发明家推动工业革命”就断定该解释“脱离社会存在”，依据不足。"],"fields":["answers.answer","answers.why"],"suggest":"补充结合具体时空认识历史的原则；比较时说明单独强调发明家的解释未充分考虑社会经济条件。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_LN2uTuLq","verdict":"revise","problems":["题目要求推测挂6 kg时的长度，第2级只回答了变化趋势，未完成该任务条件。"],"fields":["answers.answer"],"suggest":"在第2级答案中补充按表中规律推测约为9 cm。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_gGvKXXhM","verdict":"revise","problems":["题目要求演示把3片移到另一根银针上，第2级只演示了第一步，第3级没有演示；第2级解析却称已按规则演示。"],"fields":["answers.answer","answers.why"],"suggest":"补充完成三片转移的演示或操作记录，并让解析与实际展示的过程一致。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_axmjTr9j","verdict":"revise","problems":["第3级介绍了春节习俗的象征意义和端午节，但没有交代题目要求的春节时间。"],"fields":["answers.answer"],"suggest":"在3–5句内补充春节通常在1月或2月，并保留习俗及意义的说明。","reviewedBy":"codex-cli"}
+{"kind":"samples","id":"ca_QSxjcHMy","verdict":"revise","problems":["题目只提供“疆域图的文字说明”，没有提供疆域图，不能据此完成能力点要求的观察疆界；第2级解析却称“据图指出”。"],"fields":["task","answers.why"],"suggest":"提供秦、唐疆域图供学生观察比较，并使解析与实际材料一致。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"441933706b-021","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"d2832fe505-037","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"36393e2ac1-025","verdict":"revise","problems":["课文《朱德的扁担》讲述朱德在井冈山时期挑粮的故事；能力点要求讲述革命领袖等的“童年故事”，与课文内容不匹配。"],"fields":["caps"],"suggest":"将该能力点替换为讲述革命领袖事迹、表达敬仰之情的相关能力点。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1f99b63bcf-019","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"dc4c67f25c-020","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"441933706b-023","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"aab8b570de-038","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"98ea892d79-003","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"6effdf6c27-034","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"da6ce23f4c-052","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"d6447cd8d2-027","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"3c442b73cd-009","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"10b3423d12-019","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"303b846d4b-015","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"537ccd8442-013","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"02d3e5e62d-052","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"02b2201350-032","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"f18d1da048-002","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"8f27f4e7fa-014","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"441933706b-012","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"d75f0b630a-042","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1dcc6089a2-013","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"441933706b-017","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1dcc6089a2-011","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"675a2d88d4-029","verdict":"revise","problems":["本课 Reading and Writing 的阅读材料是通过学生的肢体语言了解其课堂状态；“跨文化肢体语言差异”及以处理中外行为差异为核心的 main 能力点与该课材料不匹配。"],"fields":["knowledge","caps"],"suggest":"将知识点改为解读学生的课堂肢体语言；将 main 能力点调整为根据肢体语言推断情绪和课堂状态。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"11e2b8ac94-016","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"852ae70e84-004","verdict":"revise","problems":["“制定班级公约”与“根据校园、社会活动的需要撰写活动计划、实施方案或活动总结”所指任务不同，不能仅据课名判定后者部分涉及。"],"fields":["caps"],"suggest":"删除该能力点，或在有具体教学内容依据时再标注。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"cc192a2193-003","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a840bd35e2-013","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"fe143adc22-044","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"32e65e99f2-003","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"9f139b5578-038","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"5629a715b2-013","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"02d3e5e62d-005","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"fe143adc22-046","verdict":"revise","problems":["“分式方程的解法”“增根与验根”是本课核心知识，但“能解可化为一元一次方程的分式方程并检验”标为 part。"],"fields":["caps"],"suggest":"将该能力点的 fit 改为 main。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"aab8b570de-017","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"c96deff61d-006","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"64fecc8551-032","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"7ede7cf684-010","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1bd83e6799-002","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"192253a541-053","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"d09ad92265-008","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"6effdf6c27-033","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"5f8b42cbd5-045","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"c4cf22474e-027","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"f4a03788cd-001","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"da6ce23f4c-023","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"db24fae0e4-026","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a25527e5d5-020","verdict":"revise","problems":["“Appendix l Songs”是歌曲附录，不能据此认定涉及“每周不少于 30 分钟的课外英语视听活动”。"],"fields":["caps"],"suggest":"删除该课外视听时长能力点。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"8eb1698656-040","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1bd83e6799-010","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"e857f00ff4-030","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"675a2d88d4-038","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"02d3e5e62d-045","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"98ea892d79-011","verdict":"revise","problems":["“UNIT 2 HEALTHY LIFESTYLE”的 Structures 聚焦动词不定式作主语，知识点和主能力点却写成了过去分词或动词 -ed 形式作定语、状语和补语。"],"fields":["knowledge","caps"],"suggest":"将知识点及对应的 main 能力点改为动词不定式作主语的形式、意义和用法。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"60c6f86cf9-015","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"012abda8a7-033","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"486e4c7f09-006","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1e668c3e1a-008","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"8c19eb79ed-048","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"36393e2ac1-028","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"875ec35aa5-003","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a4cfae1904-004","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"979b7bf017-002","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"0325b0e87e-034","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a395a2f7d7-010","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"8eb1698656-024","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1dcc6089a2-015","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1837814d7b-047","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1b22535586-010","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"ec71cae95e-004","verdict":"revise","problems":["课题是“三维设计的一般过程”，却将“掌握三维设计中关于建模的基本知识与技能”标为 main；建模是过程中的一个环节，不能据此认定其技能掌握为本节核心。"],"fields":["caps"],"suggest":"将建模知识与技能的标注调整为 part，并将体现三维设计一般过程的能力点标为 main。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"7af9f0fd07-052","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1134e32dc0-028","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"32e65e99f2-009","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"cffc1c931d-019","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"02d3e5e62d-053","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"576c681f36-007","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"482730e701-003","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"c0f1ac3fb2-007","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"da6ce23f4c-040","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"4403ec3373-025","verdict":"revise","problems":["知识点标为“书信体语篇结构与写作意图”，但 Reading and Thinking 的语篇是志愿者日志博客。"],"fields":["knowledge"],"suggest":"将“书信体”改为“博客日志”。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"675a2d88d4-022","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"e528519f28-018","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"de03b697f0-029","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"d09ad92265-002","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"012abda8a7-009","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"b5734b6b9e-009","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"486e4c7f09-021","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"726f7728f9-013","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"98ea892d79-037","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"e6bbf3806f-034","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"8ab3482490-029","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"b7d9b5712d-001","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"de03b697f0-031","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"aaa4128b50-001","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1346359b26-009","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"cefdca7229-003","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"e857f00ff4-035","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"da6ce23f4c-055","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a4cfae1904-007","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1176a01219-002","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"0325b0e87e-019","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a25527e5d5-023","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"c0f1ac3fb2-034","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"d99892d030-006","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"192253a541-038","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"8d1e2a1636-009","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"cd142aa239-001","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1dd7e67b2a-017","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"d99892d030-003","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"875ec35aa5-021","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"ed580982f0-017","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"8e57e4b216-020","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"f73779c105-034","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"6bd9c2882f-027","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1e668c3e1a-003","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a98b7a73f6-056","verdict":"revise","problems":["能力点称日常记录“应使用的规范、通行的字体是行楷字”，将行楷说成唯一应使用的字体；楷书也可用于日常书写。"],"fields":["caps"],"suggest":"改为“能在日常书写中使用规范、通行的字体，如楷书或行楷”。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"4403ec3373-017","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"f18d1da048-030","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"b0db6629f2-030","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"875ec35aa5-020","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"9f139b5578-028","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"8f27f4e7fa-042","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"27231366d0-026","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"10b3423d12-001","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"b0db6629f2-009","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"c0f1ac3fb2-036","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"27231366d0-020","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"bcef744602-024","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1f99b63bcf-044","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"94aec543a6-014","verdict":"revise","problems":["本课知识点涉及“复分解反应发生的条件”，而标为 main 的能力点要求辨别化合、分解、置换和复分解四类反应，范围超出本课核心。"],"fields":["caps"],"suggest":"将该能力点改为 part，并以辨别复分解反应或判断其发生条件的能力点作为 main。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"02d3e5e62d-042","verdict":"revise","problems":["能力点写作“背诵《《礼记》一则》全文”，未明确对应本课《虽有嘉肴》。"],"fields":["caps"],"suggest":"改为“能背诵《虽有嘉肴》全文且不错漏”。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"db24fae0e4-011","verdict":"revise","problems":["课题末尾为“community mode”，与知识点中的“社区模型制作”不匹配；模型应为 model。"],"fields":["kind"],"suggest":"将课题末尾的 mode 改为 model。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"d2832fe505-040","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"54362a21b7-036","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"460c2b9b99-005","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"537ccd8442-044","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"875ec35aa5-026","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a395a2f7d7-023","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"e528519f28-030","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"aaaeeb8cbc-004","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"27231366d0-033","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"875ec35aa5-007","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"666a3de4b3-022","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"e2c7a8e70f-031","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"4403ec3373-005","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"fe143adc22-064","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"8eb1698656-030","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"332a577f7b-010","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"482730e701-017","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"4403ec3373-009","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"3a6352e6e4-019","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"d75f0b630a-031","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"486e4c7f09-020","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"3361fc8817-006","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"875ec35aa5-001","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"441933706b-029","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"aab8b570de-008","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"e6bbf3806f-018","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"2b40ba4851-002","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"ed580982f0-030","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"8f27f4e7fa-037","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"11e2b8ac94-014","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"b0db6629f2-024","verdict":"revise","problems":["能力点“能阐明生态系统在受到一定限度的外来干扰时”在条件处中断，缺少要阐明的内容。"],"fields":["caps"],"suggest":"补全为“能阐明生态系统在受到一定限度的外来干扰时，如何通过自我调节维持相对稳定”。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"cd654ae818-027","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"441933706b-026","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"b5734b6b9e-016","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1176a01219-006","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"f4a03788cd-049","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"726f7728f9-032","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"5d5072b49a-016","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"9a786338e8-003","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1134e32dc0-016","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"303b846d4b-037","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"10b3423d12-026","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1346359b26-011","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"bdb75195d6-007","verdict":"revise","problems":["课题是“探究‘束水攻沙’原理”，标为 main 的能力点却侧重“运用地图描述黄河的特点”及其影响，与课题核心不匹配。"],"fields":["caps"],"suggest":"将该能力点改为 part，并补充与探究束水攻沙原理相应的核心能力点。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"e857f00ff4-027","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1346359b26-021","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"fe143adc22-068","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"02d3e5e62d-047","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1a0dabf3f4-027","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"0325b0e87e-020","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"bcef744602-017","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"675a2d88d4-003","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"f73779c105-035","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"6effdf6c27-028","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"02d3e5e62d-050","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"b8a9f6834c-035","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"5f8b42cbd5-029","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"852ae70e84-022","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"cf6cc7dec3-015","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1d909ff215-032","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"303b846d4b-053","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"f18d1da048-043","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"cefdca7229-002","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1a0dabf3f4-007","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"666a3de4b3-020","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a4cfae1904-006","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1d909ff215-022","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"675a2d88d4-030","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"332a577f7b-012","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"7af9f0fd07-049","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1e668c3e1a-030","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"62c1625706-034","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"b7d9b5712d-004","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"36393e2ac1-024","verdict":"revise","problems":["《八角楼上》讲述毛泽东在井冈山艰苦工作时的事，能力点要求讲述革命领袖等人的童年故事，与课文内容不匹配。"],"fields":["caps"],"suggest":"删除童年故事能力点，改选与理解课文、体会革命精神相符的能力点。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a2a20e96cb-001","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"4403ec3373-027","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"f4a03788cd-036","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"da6173fadd-018","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a395a2f7d7-020","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"fe143adc22-078","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1e668c3e1a-017","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a25527e5d5-022","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"1134e32dc0-009","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a9bb43cd0e-013","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"280b4b3e09-016","verdict":"revise","problems":["“第三单元 勇担社会责任”与“追求自由平等”“珍视自由”的内容不匹配；自由平等属于八年级下册相关内容。"],"fields":["kind","knowledge","caps"],"suggest":"核对并更正教材册次、单元和课题，使其与“珍视自由”的内容一致。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"64fecc8551-034","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"eb87feea56-009","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"3361fc8817-030","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"3361fc8817-024","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"ec71cae95e-001","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"d09ad92265-003","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"482730e701-033","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"bcef744602-010","verdict":"revise","problems":["课题为“金与南宋对峙”，知识点涉及岳飞抗金；标为 main 的能力点却要求讲述“岳飞、文天祥各一件英雄事迹”，包含本课所不涉及的文天祥。"],"fields":["caps"],"suggest":"将该能力点改为 part，或选用只涉及岳飞抗金事迹的能力点。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a98b7a73f6-060","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"576c681f36-003","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"da6ce23f4c-012","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"6bd9c2882f-030","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"a98b7a73f6-003","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"537ccd8442-020","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"d2832fe505-030","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"64c2621788-032","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"8e57e4b216-023","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"25340aa2fc-012","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"c0f1ac3fb2-010","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"3094c8b372-022","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"dc4c67f25c-012","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"e6bbf3806f-038","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"ca89a064af-049","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"b0db6629f2-010","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"e4af7733eb-069","verdict":"revise","problems":["教材册次标为「地理必修 第二册」，单元却标为「旅游地理（旧版人教版选修三）」，两者所属教材不一致。"],"fields":["教材.volume","教材.unit"],"suggest":"核对课目来源，将册次和单元统一为同一版教材。","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"887a2ae397-037","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"02d3e5e62d-024","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"e2c7a8e70f-024","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"cefdca7229-011","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"6bd9c2882f-006","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"fcd86ed44f-011","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
+{"kind":"lessons","id":"fe143adc22-012","verdict":"pass","problems":[],"fields":[],"suggest":"","reviewedBy":"codex-cli"}
