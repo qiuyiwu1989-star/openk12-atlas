@@ -72,13 +72,8 @@ TD = {x['id']: x for x in json.load(open(os.path.join(A, 'frameworks', 'task-dem
 
 
 def show_items(items):
-    out = []
-    for it in items:
-        if it.get('type') == 'choice':
-            out.append('选择题：%s %s（答案 %s）' % (it['stem'], ' '.join('%s.%s' % kv for kv in sorted(it['options'].items())), it['answer']))
-        else:
-            out.append('观察任务：%s' % it['stem'])
-    return '；'.join(out)
+    """Keep the first diagnostic intact so the second can target different difficulties."""
+    return json.dumps(items, ensure_ascii=False)
 
 
 def gtext(c):
@@ -157,7 +152,7 @@ TASKS = {
         ']}（items 里 1–2 道，类型按需选）']),
     'diag2': lambda c: TASKS['diag'](c).replace('通常只出 1 道；只有这个能力点明显包含两个不同部分、一道题看不全时，才出第 2 道。',
         '【已经有的诊断题】' + show_items(DIAG1[c['id']]['items']) + '\n'
-        '再出 1 道新题，给老师换着用或做前后测：换一个情境，最好对准已有题没覆盖的卡点；考法和已有的题不能雷同，'
+        '再出 1 道新题，给老师换着用或做前后测：更换情境，并对准第一套没用到的卡点。起草后对比规范化题干与两套题的卡点集合；题干相同或卡点集合相同就重写。所有错因说明均以“多半是”开头，'
         '不能只是换数字或换人名。已有题是观察任务、而这个能力点其实能用选择题看出来的，就出选择题。').replace(
         '（items 里 1–2 道，类型按需选）', '（items 里只出 1 道）'),
     'dev': lambda c: '\n'.join([

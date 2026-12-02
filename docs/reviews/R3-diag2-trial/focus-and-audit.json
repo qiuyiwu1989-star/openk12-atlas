@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ca_JR3y3aFF",
+    "similar": false,
+    "why": "第一题判断幂的乘方及其适用条件；第二题把同底数幂相除的公式转成文字。",
+    "defect": ""
+  },
+  {
+    "id": "ca_s4W6iFXt",
+    "similar": false,
+    "why": "第一题通过外角性质计算具体角度；第二题利用外角大于不相邻内角判断说法是否可能。",
+    "defect": ""
+  },
+  {
+    "id": "ca_qKWaqvA5",
+    "similar": false,
+    "why": "第一套考完全平方展开及连续整数平方差的推理；第二套考识别相邻两数的乘积并逆用平方差公式。",
+    "defect": ""
+  },
+  {
+    "id": "ca_D3LSNuyN",
+    "similar": false,
+    "why": "第一题要求完整作出角平分线；第二题只考查第一步圆弧所保证的线段相等关系。",
+    "defect": ""
+  },
+  {
+    "id": "ca_mPeNYzFW",
+    "similar": false,
+    "why": "第一题考计算结果的四舍五入；第二题考中途取近似值引入的误差。",
+    "defect": ""
+  },
+  {
+    "id": "ca_rjapWFfz",
+    "similar": false,
+    "why": "第一题根据物体的实际长度选择合适单位；第二题判断不同长度是否必须使用同一单位并解释。",
+    "defect": ""
+  },
+  {
+    "id": "ca_yEK5SNyX",
+    "similar": false,
+    "why": "第一套考钝角三角形外心的位置及中垂线作法；第二题根据三点等距确定直角三角形的外心。",
+    "defect": ""
+  },
+  {
+    "id": "ca_YhTDZjhW",
+    "similar": false,
+    "why": "第一套考两边及夹角、三边作三角形；第二题考两角及夹边作三角形，确定第三顶点的操作不同。",
+    "defect": ""
+  },
+  {
+    "id": "ca_NF7v7HSa",
+    "similar": false,
+    "why": "第一套判断2月天数和平闰年；第二套判断月底到次月的日期。",
+    "defect": ""
+  },
+  {
+    "id": "ca_zDWZ5UXm",
+    "similar": false,
+    "why": "第一套比较小数或常规分数；第二套针对分子分母相差相同的分数，比较它们与1的差。",
+    "defect": ""
+  },
+  {
+    "id": "ca_wZVh8fyL",
+    "similar": false,
+    "why": "第一套通过叠合法比较角并排除边长干扰；第二套根据钟面刻度计算角度后比较。",
+    "defect": ""
+  },
+  {
+    "id": "ca_y3wvFvDe",
+    "similar": false,
+    "why": "第一套直接找旋转中的对应角或对应边；第二套还需利用等腰三角形性质求底角。",
+    "defect": ""
+  },
+  {
+    "id": "ca_fdcCAWxT",
+    "similar": false,
+    "why": "第一套侧重识别起点和完整描述路线；第二套侧重构造终点相同的不同路线。",
+    "defect": ""
+  },
+  {
+    "id": "ca_W7nynAyn",
+    "similar": false,
+    "why": "第一套用方差比较数据的稳定性；第二套针对异常值选择合适的典型值。",
+    "defect": ""
+  },
+  {
+    "id": "ca_WKnw8HY3",
+    "similar": false,
+    "why": "第一套侧重从公平问题中确定要比较的量；第二套侧重发现求砖数缺少的测量数据。",
+    "defect": ""
+  },
+  {
+    "id": "ca_niUiNXNC",
+    "similar": false,
+    "why": "第一套侧重代入计算及化简后求值；第二套侧重提取公因数并整体代入。",
+    "defect": ""
+  },
+  {
+    "id": "ca_vdnB5LiN",
+    "similar": false,
+    "why": "第一套考查根式乘法分配律和完全平方公式；第二套考查根式除法与化简。",
+    "defect": ""
+  },
+  {
+    "id": "ca_SNDQ8JEp",
+    "similar": false,
+    "why": "第一套侧重判断四类图形的包含关系及矩形判定；第二套侧重补充直角条件并排列包含链。",
+    "defect": ""
+  },
+  {
+    "id": "ca_jv9PGBvU",
+    "similar": false,
+    "why": "第一套侧重识别和作出平行线间的垂线段；第二套已给出垂线段，侧重刻度尺非零起点的读数计算。",
+    "defect": ""
+  },
+  {
+    "id": "ca_d9HY2WWq",
+    "similar": false,
+    "why": "第一套侧重辨认两个不同的随机现象；第二套侧重改变确定现象的条件，使结果变得不确定。",
+    "defect": ""
+  },
+  {
+    "id": "ca_f4yX4K4z",
+    "similar": false,
+    "why": "第一套检查全文背诵、句序和接背；第二套只检查首句及两个字的读音。",
+    "defect": ""
+  },
+  {
+    "id": "ca_XqUqbaVt",
+    "similar": false,
+    "why": "第一套辨认后两句原文，第二套要求独立背诵全诗，操作和覆盖范围不同。",
+    "defect": ""
+  },
+  {
+    "id": "ca_uuGHERWJ",
+    "similar": false,
+    "why": "第一套考查指定句辨认和前两段背诵；第二套要求背诵全篇，重点延伸到后半部分。",
+    "defect": ""
+  },
+  {
+    "id": "ca_wvs6gCpa",
+    "similar": false,
+    "why": "第一套侧重识别两种呈现形式及其用途；第二套要求实际绘制含条件分支的流程图并转写文字。",
+    "defect": ""
+  },
+  {
+    "id": "ca_bCNzBZSs",
+    "similar": false,
+    "why": "第一套辨析词语的表现效果；第二套按描写声音或动作分类。",
+    "defect": ""
+  },
+  {
+    "id": "ca_Zm3rzWaU",
+    "similar": false,
+    "why": "第一套侧重准确、顺序完整地背诵；第二套还要求从中间指定句独立提取并分段背诵。",
+    "defect": ""
+  },
+  {
+    "id": "ca_VxNy2L84",
+    "similar": false,
+    "why": "第一套侧重辨别形声字的形旁和声旁；第二套侧重结合偏旁、字音和句意区分选字。",
+    "defect": ""
+  },
+  {
+    "id": "ca_gndVJAg9",
+    "similar": false,
+    "why": "第一套要求按原顺序完整背诵；第二套增加了从中间句独立提取并分段背诵的要求。",
+    "defect": ""
+  },
+  {
+    "id": "ca_gkYXuLZG",
+    "similar": false,
+    "why": "第一套侧重区分事实与观点、组织立场和理由；第二套侧重回应不同意见并提出兼顾双方的建议。",
+    "defect": ""
+  },
+  {
+    "id": "ca_swmgn0LN",
+    "similar": false,
+    "why": "第一套侧重辨认多种资料渠道；第二套侧重根据不同资料需求选择合适渠道。",
+    "defect": ""
+  },
+  {
+    "id": "ca_y5XznxWt",
+    "similar": false,
+    "why": "第一套侧重全文背诵中的虚词、顺序和完整性；第二套侧重引用句中多音字的读音。",
+    "defect": ""
+  },
+  {
+    "id": "ca_d7cDMEV4",
+    "similar": false,
+    "why": "第一套侧重辨别错误注音和根据词义确定多音字读音；第二套要求直接认读形近字组成的词语。",
+    "defect": ""
+  },
+  {
+    "id": "ca_FkHRkmq9",
+    "similar": false,
+    "why": "第一套要求同一首诗读两遍并改变读法；第二套要求为不同诗句选择读法并说明理由。",
+    "defect": ""
+  },
+  {
+    "id": "ca_EL5hbPqa",
+    "similar": false,
+    "why": "第一套考查全文逐字背诵和中间接背；第二套只考查相邻诗句的顺序。",
+    "defect": ""
+  },
+  {
+    "id": "ca_uA2Jzmyw",
+    "similar": false,
+    "why": "第一套要求完整背诵并检查全诗错漏；第二套只辨认首句的字词顺序。",
+    "defect": ""
+  },
+  {
+    "id": "ca_L5dOKbhB",
+    "similar": false,
+    "why": "第一套判断永动机为何不可能；第二套依据遮光现象判断转轮的能量来源。",
+    "defect": ""
+  },
+  {
+    "id": "ca_WY9cYTvq",
+    "similar": false,
+    "why": "第一套辨认合金定义并比较导电性；第二套结合具体硬度和用途选择材料、解释合金。",
+    "defect": ""
+  },
+  {
+    "id": "ca_KUdtaErK",
+    "similar": false,
+    "why": "两套都涉及反思和改进，但第一套还要求讲清完整探究过程；第二套侧重依据重复测量评价结论可靠性。",
+    "defect": ""
+  },
+  {
+    "id": "ca_k3Gj7XvF",
+    "similar": false,
+    "why": "第一套考查溶解限度，并区分已溶解与未溶解的盐；第二套用模型比较不同水量下已溶解的盐。",
+    "defect": ""
+  },
+  {
+    "id": "ca_JUkLvu4d",
+    "similar": false,
+    "why": "第一套判断引力是否需要接触及其作用范围；第二套判断上升物体所受引力的方向。",
+    "defect": ""
+  },
+  {
+    "id": "ca_dv32R2fF",
+    "similar": false,
+    "why": "第一套考查动物类型和数量的记录；第二套考查比较调查中时间和范围的控制。",
+    "defect": ""
+  },
+  {
+    "id": "ca_CWZkBQ3J",
+    "similar": false,
+    "why": "第一套考查制取药品的选择和二氧化碳验满；第二套考查能否依据非独有性质识别气体。",
+    "defect": ""
+  },
+  {
+    "id": "ca_ypSwnRdE",
+    "similar": false,
+    "why": "第一套比较三态的形状和体积特点；第二套辨别物质体积与容器体积。",
+    "defect": ""
+  },
+  {
+    "id": "ca_b8MKXGBY",
+    "similar": false,
+    "why": "第一套考查对模拟实验结论的理解，以及区分个体发育和生物进化；第二套考查区分生命起源和生物进化。",
+    "defect": ""
+  },
+  {
+    "id": "ca_gFZrPNbn",
+    "similar": false,
+    "why": "第一套要求凭知识判断灾害多发地区；第二套提供对应记录，主要考查读取和对应信息。",
+    "defect": ""
+  },
+  {
+    "id": "ca_KjzCcUTJ",
+    "similar": false,
+    "why": "第一套考查空气成分的体积分数及用途；第二套考查绝对体积与体积分数的区别。",
+    "defect": ""
+  },
+  {
+    "id": "ca_CYEeuLED",
+    "similar": false,
+    "why": "第一套考查神经系统组成和反射弧顺序；第二套考查反射的识别。",
+    "defect": ""
+  },
+  {
+    "id": "ca_ZmsvagWd",
+    "similar": false,
+    "why": "第一套考查遮光对光合作用的影响和降低呼吸消耗；第二套考查补充二氧化碳与有机物积累的关系。",
+    "defect": ""
+  },
+  {
+    "id": "ca_nPzTqrU2",
+    "similar": false,
+    "why": "第一套辨认实施计划的步骤；第二套判断电路能否随模型对接动作触发，诊断操作不同。",
+    "defect": ""
+  },
+  {
+    "id": "ca_YfgBpQ0g",
+    "similar": false,
+    "why": "第一套辨认热机能量转化的方向；第二套判断燃烧燃料是否为热机的必要条件。",
+    "defect": ""
+  }
+]
