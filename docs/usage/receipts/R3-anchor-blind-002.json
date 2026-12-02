@@ -1,0 +1,995 @@
+{
+  "sourceRevision": "37d33e31230cbc6757d49cb31b948809f3e209e9",
+  "model": "Codex CLI account default",
+  "instructions": "你是盲评教师。只按量规原文对每份学生作答独立定为1、2或3级，各写一句对应该作答与量规的依据。不要假定每一级一定出现一次，勿强行配对。依次返回 predicted 三个整数和 notes 三条简短依据。 不使用任何工具。若内容涉及操作性高风险，交 skip=true、不要提供技术建议。每个 qid 原样交回一次。",
+  "scope": {
+    "初中": 1995,
+    "小学": 1399,
+    "高中": 3038
+  },
+  "results": {
+    "allRight": 419
+  },
+  "byGroup": {
+    "小学": {
+      "allRight": 140,
+      "total": 167
+    },
+    "初中": {
+      "allRight": 140,
+      "total": 167
+    },
+    "高中": {
+      "allRight": 139,
+      "total": 166
+    }
+  },
+  "flaggedFields": {},
+  "confusion": {
+    "3": {
+      "3": 474,
+      "2": 22,
+      "1": 4
+    },
+    "2": {
+      "2": 454,
+      "3": 43,
+      "1": 3
+    },
+    "1": {
+      "1": 485,
+      "2": 14,
+      "3": 1
+    }
+  },
+  "flaggedSafetyPresentations": 1,
+  "usage": {
+    "date": "2026-12-02",
+    "actor": "codex",
+    "line": "R3-L3",
+    "task": "K7",
+    "batch": "anchor-blind-002",
+    "phase": "review",
+    "model": "Codex CLI account default",
+    "input_tokens": 718822,
+    "cached_input_tokens": 349312,
+    "output_tokens": 42118,
+    "total_tokens": 760940,
+    "retries": 0,
+    "items_attempted": 501,
+    "items_valid": 500,
+    "items_passed": null,
+    "source": "log"
+  },
+  "shards": [
+    {
+      "packet": "anchor-blind-002/001",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24589,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1370,
+        "reasoning_output_tokens": 42
+      },
+      "rows": 18,
+      "promptSha256": "2f6eefb10c41bcb74a6b077b10e2872f095e0d7c18df614fd623b42bbf73ded7",
+      "answerSha256": "77324430ff07f85759260a8403793ef843b4ea324b9ae1ea3719f2b4f7daee58",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/002",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24634,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1511,
+        "reasoning_output_tokens": 105
+      },
+      "rows": 18,
+      "promptSha256": "b31e0d42bcc68a73ecb1f8dedb10404683f37509ec381dda7d4b0f8e9172d7be",
+      "answerSha256": "6c1d1cc762ff9c80199402f4d3193b5da6ce014182880e2d754249de56a5bbaa",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/003",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24792,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1293,
+        "reasoning_output_tokens": 0
+      },
+      "rows": 18,
+      "promptSha256": "81004f243da23b41697fd93685b641a131fe5bfe12f0de31b7ecfb618b05c3a3",
+      "answerSha256": "0d2f39c5be8414b36e6c69cd9f32ff8d1aab1722244b73fff6d0f75e8f61944e",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/004",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24707,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1431,
+        "reasoning_output_tokens": 0
+      },
+      "rows": 18,
+      "promptSha256": "6e51421cca77f92bc15951fb01361c694f5899db57031fa6c42d49c136472038",
+      "answerSha256": "91184105fbbcd64a61dfa71edc4fba92c8cc53ef727654ee776f412388f04ec1",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/005",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24796,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1357,
+        "reasoning_output_tokens": 78
+      },
+      "rows": 18,
+      "promptSha256": "2f74cf9deb9bb2a33726abf875973572465f0cdb49a568dd22c3a76d4157e68e",
+      "answerSha256": "202248d98eafd4060d166b1c3a36eb1de27fb108509f1ddba2ffbdbdd436517c",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/006",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24718,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1712,
+        "reasoning_output_tokens": 108
+      },
+      "rows": 18,
+      "promptSha256": "62733008ebcb35b47b0498b11b83a06137745525bb89bd247abb7c4ab1861ed6",
+      "answerSha256": "deeabb923265c679c62fa9e129e30270d8663d5a44e828e631e0c2eab4c2f196",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/007",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24607,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1400,
+        "reasoning_output_tokens": 78
+      },
+      "rows": 18,
+      "promptSha256": "92d73cc171fbc7f955f0321bd8d7ca3e0ca96c7e1ceb88fad074e31134bb6ab1",
+      "answerSha256": "c4cf35e0bc3a7646c63b671b8e93e97a6e2ec12539cce34731773aec736b5ca8",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/008",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 25031,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1479,
+        "reasoning_output_tokens": 88
+      },
+      "rows": 18,
+      "promptSha256": "c3e991142fd37cca3d7d4fa4a924844919fb9342834c291b9f1c03b1abe95f0c",
+      "answerSha256": "c82817a4ab480257499d3a2942707d8acb9cd80674b56346816c6359bd3351fd",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/009",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24836,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1534,
+        "reasoning_output_tokens": 149
+      },
+      "rows": 18,
+      "promptSha256": "38f6b4386cb0025a0936f2f4cd90102781e53b062b1cf0bad06d8e6d3dcde85d",
+      "answerSha256": "e25e5e1be19de5ced5f1008b577f75293d3ed65cf86d36ae4293da12c78163ae",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/010",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 25040,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1615,
+        "reasoning_output_tokens": 167
+      },
+      "rows": 18,
+      "promptSha256": "c787ca331378fd1377836cb9d2944256977acff8a5eb35293fb7697699c8a10c",
+      "answerSha256": "d65eba17009f26b6d1c51af90e33861e16159591b3187516b49a7ca58bc3e428",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/011",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24626,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1519,
+        "reasoning_output_tokens": 74
+      },
+      "rows": 18,
+      "promptSha256": "8b17517af78c53e65b238e940de2bead6a5faabed50e1ac80b15b06367e410d6",
+      "answerSha256": "b1d100ca35ef5d2a8608cb2b15030b20e3026647aab8a89779f133b2c6b78fc8",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/012",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 25271,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1631,
+        "reasoning_output_tokens": 99
+      },
+      "rows": 18,
+      "promptSha256": "4298db5d35f6118720770cd0cd03017289ca400dc449314ea6b998b4c90062d0",
+      "answerSha256": "2f4510ff0be680d2220c245935a26bc927c9d89b964139197cec8380ba918aba",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/013",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24748,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1550,
+        "reasoning_output_tokens": 63
+      },
+      "rows": 18,
+      "promptSha256": "5390e2142a69b445459bd670ab4aed6bdf425573f8418684afb6bdab60237afd",
+      "answerSha256": "0b9acb8845ba5a6dd1fa88fcb57209c8bc0f59500b622817fdd54da1fa91d2a9",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/014",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 25531,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1433,
+        "reasoning_output_tokens": 80
+      },
+      "rows": 18,
+      "promptSha256": "af93a314f29f9060f13210631f5d694a982fdb56e9615849805973de376d1e7b",
+      "answerSha256": "8f2f1bd808583d26641c84067ecca65cb08d23d7ef0175e9394a5cc6fb5d86e8",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/015",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 25178,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1475,
+        "reasoning_output_tokens": 118
+      },
+      "rows": 18,
+      "promptSha256": "e082285f904b0618646e008c161a0f660aa95fa893c8b22bd550fe0ffc84624f",
+      "answerSha256": "28d0751eb09e0e6e4367449d6e64a73681cbaf32615f305cd1b395668b98d4c8",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/016",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 25687,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1448,
+        "reasoning_output_tokens": 60
+      },
+      "rows": 18,
+      "promptSha256": "262987740b0942b1f3ff3ba96fe6313e84a9dcac1edb536ea9eafd7bc0408ba0",
+      "answerSha256": "815417afc097aa7c0c6924f557f92131be9cfa9027da1b8f1a78b0fac4bf9028",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/017",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 25198,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1484,
+        "reasoning_output_tokens": 78
+      },
+      "rows": 18,
+      "promptSha256": "898a3e747bedaa10f1ab9df8aa46c0376d2ce1a406b3f042aa1db7cfcdc5438c",
+      "answerSha256": "f76d0ead18e4657f28380806363d991bf8729cff9945ae75fe670a7b780672a0",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/018",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 25394,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1416,
+        "reasoning_output_tokens": 62
+      },
+      "rows": 18,
+      "promptSha256": "8187a7cd342a9f3077a7ff268e2d51e31c62862d1fe9472c54f6807c66f2a257",
+      "answerSha256": "c47f0d3ac35b9c5aad29f433593e43702df83eba6ecbaa455191d99b9e6ac825",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/019",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 25932,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1460,
+        "reasoning_output_tokens": 92
+      },
+      "rows": 18,
+      "promptSha256": "03673bed3d122d81f103ec0278769eb3771d10a39cde2afabcc5edbf6c446295",
+      "answerSha256": "4d25bd73fde104b49e8cc1af8dabed989400a063bea28381be62996fd382e6bd",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/020",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 26171,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1756,
+        "reasoning_output_tokens": 321
+      },
+      "rows": 18,
+      "promptSha256": "a9e7607b572e29c8ac98057b41c8a592f20f071a6e7ae515ff3b2570f04ae443",
+      "answerSha256": "5c3fea21c352f298a40768ac4790fc264466147cc00afcfa89c304c2c558c4ad",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/021",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 25614,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1621,
+        "reasoning_output_tokens": 227
+      },
+      "rows": 18,
+      "promptSha256": "23c33f08dee09751b233cc0e0d91901ea5b1da186fc503a9976a2880080e01a6",
+      "answerSha256": "cea6d124730cd601def1f95a6b3aed69adb7f6d43bafa48fb667afaf3a4f583e",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/022",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 25745,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1597,
+        "reasoning_output_tokens": 117
+      },
+      "rows": 18,
+      "promptSha256": "5fb2619cab1a4bc00890844d425f0a6aeb7cad8624be5431773390a7343c77e8",
+      "answerSha256": "3aec271885e0e78ab87b6d4fe4903be008634d3c102f68ff0678a6571ee1c3b3",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/023",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 25396,
+        "cached_input_tokens": 17024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1565,
+        "reasoning_output_tokens": 149
+      },
+      "rows": 18,
+      "promptSha256": "4747be6432cd57ed45723c6be7ca7df750037aba8f434a65d268b8f1ad73e597",
+      "answerSha256": "aec2e4850a93ec849915caddbc5251aecab907705cd93f65fffe82fbd7467650",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/024",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24679,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1512,
+        "reasoning_output_tokens": 47
+      },
+      "rows": 18,
+      "promptSha256": "948ffc291f60561e41710abd22aeb6a462671813069e3ec2333c6e414e1a7471",
+      "answerSha256": "bc65f32b74848a0e5c575f591b48fbf3dc949317dedf9fdd2a8e914798273689",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/025",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24990,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1559,
+        "reasoning_output_tokens": 121
+      },
+      "rows": 18,
+      "promptSha256": "829efa24cdbd5e77dc71d4f2b375e045032b38efd2b79d42da90a01447a01077",
+      "answerSha256": "142914fbc1ab7077a656a9c5b5a2deb48e1bebf108eaeeb12ac9144e0727fbd7",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/026",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24909,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1342,
+        "reasoning_output_tokens": 45
+      },
+      "rows": 18,
+      "promptSha256": "1b039c73200649deb811aa6cf8da54bce42f56d362f6b0bc217083a01467b597",
+      "answerSha256": "e361454bfbd54ef15a1af22d49cd55862191d1d18edb219f45ec33a142c73b2b",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/027",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24838,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1418,
+        "reasoning_output_tokens": 93
+      },
+      "rows": 18,
+      "promptSha256": "1e61d553e350dcf2ab63edf8b698cee5e0c9c7d154d6c7c2dd1b85ed7879194f",
+      "answerSha256": "58c3f9d33f6b0bb2c251d41aaf44a6bef2c7f84b53191f292b97ee927c0e3ac7",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002/028",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 23088,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1427,
+        "reasoning_output_tokens": 95
+      },
+      "rows": 14,
+      "promptSha256": "9ff00440cd8bc21e7d40cc841cde6f3d0cd54b8c962dbd236dd3e07c6fc5779a",
+      "answerSha256": "c62c422664082e9804e50060c315e1b14dfd6cbdf27383f32134ec2c67079de2",
+      "completedTurns": 1
+    },
+    {
+      "packet": "anchor-blind-002-supp1/001",
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 18077,
+        "cached_input_tokens": 15872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 203,
+        "reasoning_output_tokens": 74
+      },
+      "rows": 1,
+      "promptSha256": "1aaea316daf8662e97449991f4598ba3fa5682dd797e4a6207feb0a202ea2ada",
+      "answerSha256": "580309162e531d5b9c0b932d314f35ac9aa1c42d95ddb0f2e33e90a4f34a39a5",
+      "completedTurns": 1
+    }
+  ],
+  "needsArbitration": [
+    {
+      "id": "ca_7ymzeXLL",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_i9aywprS",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_jtNpMbmt",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_NaLTXsht",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_rga8pSMz",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_5ZxWWVJ8",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_qaCBdY9k",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_dXThj42G",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_J2438suE",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_YpkdcP6p",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_GfkKhKtA",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_y8igaEis",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_NNkvk2Sy",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_qCLmAtWa",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_rsPVSMBg",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_CJHAqdMm",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_tUKZPC5e",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_ij7BRsyT",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_H3vY5Wei",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_kRPh3WWN",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_KYMvmgyA",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_ZNwKmDYZ",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_cDtCKSBC",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_eDHJRm4h",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_kZk8n4BJ",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_ydqijQaz",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_ZqUMbs3B",
+      "disagreePositions": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "ca_VkCQ8rcq",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_BqWnjQmY",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_CfTgWZ7q",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_WPMpGgF7",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_H8QXzyjZ",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_YNuyc3iC",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_E9MjHgAY",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_pkyXZHvw",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_qcz26vSj",
+      "disagreePositions": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "ca_HoNtLGQO",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_i5bLbGkg",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_g4UF2CkY",
+      "disagreePositions": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "ca_ABj67EpW",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_SZzX4KAu",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_sYGebRWg",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_xkGypT9L",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_kfR8FRKS",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_6LQmFtZ8",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_MQ57rcRz",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_Lqwj7gR2",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_xNstJ8P8",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_nMAjvK6t",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_MDZPX3pZ",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_4WjO3EYz",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_sumLCC7d",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_BLEGKKrm",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_QkZ5MVTk",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_wHszcdaJ",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_cFDzQHY2",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_KVR536zL",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_xtKZhvkF",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_nmFxUNG3",
+      "disagreePositions": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "ca_kXsBw7dp",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_8AwHBgsW",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_9cd64r5L",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_MHgscWAq",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_anashh7U",
+      "disagreePositions": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "ca_8wFpeBRb",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_bj2DeP9G",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_tSiJziP3",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_yGZyY5cV",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_V3KjADVN",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_tGc5Aakd",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_8ssxsWsR",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_hs3Ti67P",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_vxDP4MuG",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_4epEddtn",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_fdfsCuq6",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_rnSZrnEV",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_RGzpJuH7",
+      "disagreePositions": [
+        3
+      ]
+    },
+    {
+      "id": "ca_BXMD5uTD",
+      "disagreePositions": [
+        2
+      ]
+    },
+    {
+      "id": "ca_EQK8Ec4u",
+      "disagreePositions": [
+        1
+      ]
+    },
+    {
+      "id": "ca_JUvS7Y9a",
+      "disagreePositions": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "ca_fejAwNtm",
+      "disagreePositions": [
+        1
+      ]
+    }
+  ]
+}
