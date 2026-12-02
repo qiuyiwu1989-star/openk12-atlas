@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN" class="oka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>课时备课包 · 中国 K12 素养图谱</title>
+<meta name="description" content="按教材选一课，看学习目标、量规和样例，打印课堂诊断单。">
+<!--#oka-icon-->
+<link rel="stylesheet" href="/assets/oka/oka.css?v=__OKA_V__">
+<link rel="stylesheet" href="/apps/assets/apps.css?v=__V__">
+<link rel="stylesheet" href="/apps/lesson/lesson.css?v=__V__">
+</head>
+<body>
+<a class="oka-skip" href="#main">跳到正文</a>
+<!--#oka-header-->
+<main id="main" class="oka-main">
+<div class="oka-container">
+  <ol class="oka-breadcrumb"><li><a href="/">首页</a></li><li><a href="/apps/">应用</a></li><li aria-current="page">课时备课包</li></ol>
+  <header class="oka-pagehead">
+    <h1 class="oka-h1">课时备课包</h1>
+    <p class="oka-lede">找到明天要上的一课，看看学生要学会什么，再带一张诊断单进教室。</p>
+  </header>
+  <section class="oka-card lesson-picker" aria-labelledby="picker-title">
+    <h2 id="picker-title" class="oka-h3">按教材选课</h2>
+    <div id="selectors"></div>
+  </section>
+  <p id="status" role="status">正在读取教材目录…</p>
+  <div id="result"></div>
+  <noscript>请开启 JavaScript，以便按教材查找课时并生成诊断单。</noscript>
+</div>
+</main>
+<!--#oka-footer-->
+<div id="sheets" inert aria-hidden="true"></div>
+<script src="/assets/oka/oka.js?v=__OKA_V__" defer></script>
+<script src="/apps/assets/atlas.js?v=__V__" defer></script>
+<script src="/apps/lesson/lesson.js?v=__V__" defer></script>
+</body>
+</html>

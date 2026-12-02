@@ -1,0 +1,55 @@
+.lesson-embedded .oka-header, .lesson-embedded .oka-footer, .lesson-embedded .oka-breadcrumb { display: none; }
+.lesson-picker { border-top: 3px solid var(--oka-primary); }
+#selectors { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px 20px; margin-top: 16px; }
+#selectors select { width: 100%; min-height: 44px; text-overflow: ellipsis; }
+#status { color: var(--oka-text-2); margin: 16px 0; }
+#status:empty { display: none; }
+#result { margin-top: var(--oka-sp-8); overflow-wrap: anywhere; }
+.lesson-heading { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.lesson-context, .lesson-meta { color: var(--oka-text-2); font-size: var(--oka-fs-sm); margin: 4px 0; }
+.lesson-heading h2 { margin: 4px 0 8px; }
+.lesson-print { text-align: end; }
+.lesson-print button { min-height: 44px; }
+.lesson-group { margin-top: var(--oka-sp-6); }
+.lesson-group > h3 { font-size: var(--oka-fs-lg); margin-bottom: 10px; }
+.lesson-group > h3 small { margin-left: 8px; color: var(--oka-text-3); font-weight: 400; }
+.lesson-group .oka-disclosure { overflow: clip; }
+.lesson-material { padding: 14px 0; border-bottom: 1px solid var(--oka-border); }
+.lesson-material:first-child { padding-top: 0; }
+.lesson-material h4 { margin: 0 0 8px; font-size: var(--oka-fs-base); }
+.lesson-material ul, .lesson-material ol { margin: 6px 0; padding-left: 1.6em; }
+.lesson-material p { margin: 6px 0; }
+.lesson-levels { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+.lesson-level { background: var(--oka-surface-2); padding: 12px; border-radius: var(--oka-r-md); }
+.lesson-level b { color: var(--oka-primary); }
+.lesson-question { margin-top: 14px; }
+.lesson-question > summary, .lesson-answer > summary { cursor: pointer; color: var(--oka-primary); min-height: 44px; padding-block: 8px; }
+.lesson-ref { display: inline-block; margin-top: 12px; }
+@media (max-width: 720px) {
+  #selectors { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+  .lesson-levels { grid-template-columns: 1fr; }
+  .lesson-print { text-align: start; }
+}
+@media (max-width: 460px) {
+  #selectors label:nth-child(n+5) { grid-column: 1 / -1; }
+}
+/* Use the same physical width and typography while selecting questions and when printing. */
+#sheets { position: fixed; left: -10000px; top: 0; visibility: hidden; pointer-events: none; }
+.sheet { box-sizing: border-box; width: 180mm; display: flow-root; color: #111; background: white; font: 11pt/1.45 var(--oka-font); overflow-wrap: anywhere; }
+.sheet h1 { margin: 0; font-size: 19pt; line-height: 1.35; }
+.sheet header { border-bottom: 1pt solid #333; padding-bottom: 3mm; margin-bottom: 5mm; }
+.sheet p { margin: 1.2mm 0; }
+.sheet h2 { font-size: 11pt; margin: 0 0 2mm; }
+.sheet .question { margin: 0 0 5mm; }
+.sheet ol, .sheet ul { margin: 1mm 0; padding-left: 6mm; }
+.sheet ul li { margin: 1mm 0; }
+.sheet .choices { list-style: none; padding: 0; }
+.sheet .writing { height: 15mm; border-bottom: .2mm solid #999; }
+.sheet a { color: inherit; text-decoration: none; }
+@page { size: A4 portrait; margin: 15mm; }
+@media print {
+  body:has(.sheet) > :not(#sheets) { display: none !important; }
+  html.oka, .oka body { padding: 0 !important; margin: 0 !important; background: white; }
+  #sheets { position: static; visibility: visible; pointer-events: auto; }
+  .sheet + .sheet { break-before: page; }
+}
