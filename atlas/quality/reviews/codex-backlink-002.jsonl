@@ -1,0 +1,300 @@
+{"id":"ca_SQYXnSE4","series":1,"item":0,"option":"C","oldPrereq":"ca_6bFgemfr","suggestedPrereq":"ca_6bFgemfr","verdict":"keep","reason":"选 C 可能源于把实验的重要性泛化为唯一方法；保留并非确认根因。","reviewedBy":"codex-cli"}
+{"id":"ca_NytYn4YF","series":1,"item":0,"option":"C","oldPrereq":"ca_ajPBNKAL","suggestedPrereq":"ca_ajPBNKAL","verdict":"keep","reason":"选 C 可能与对化学键类型及其与晶体分类的关系认识不足有关。","reviewedBy":"codex-cli"}
+{"id":"ca_dMkM7Cpf","series":1,"item":0,"option":"B","oldPrereq":"ca_YmpWwHNg","suggestedPrereq":"ca_YmpWwHNg","verdict":"keep","reason":"选 B 可能与未结合放热的能量变化判断平衡移动有关。","reviewedBy":"codex-cli"}
+{"id":"ca_eP4waVya","series":1,"item":0,"option":"A","oldPrereq":"ca_n4gPxEFM","suggestedPrereq":"ca_n4gPxEFM","verdict":"keep","reason":"选 A 可能与把化学式表示组成误认为也能唯一确定物质有关。","reviewedBy":"codex-cli"}
+{"id":"ca_SCseUjms","series":1,"item":0,"option":"D","oldPrereq":"ca_bp9ABZKt","suggestedPrereq":"ca_bp9ABZKt","verdict":"keep","reason":"选 D 可能与不了解需要借助实验手段研究结构有关。","reviewedBy":"codex-cli"}
+{"id":"ca_DXMGpylO","series":1,"item":0,"option":"A","oldPrereq":"ca_ABs9lGYz","suggestedPrereq":"ca_ABs9lGYz","verdict":"keep","reason":"选 A 认为反应中产生新原子，与原子重新组合的认识有关。","reviewedBy":"codex-cli"}
+{"id":"ca_6HgIK80I","series":2,"item":0,"option":"A","oldPrereq":"ca_S916gOui","suggestedPrereq":"ca_S916gOui","verdict":"keep","reason":"选 A 可能与未区分溶液中的溶质和未溶固体有关。","reviewedBy":"codex-cli"}
+{"id":"ca_57tMPKLH","series":1,"item":0,"option":"B","oldPrereq":"ca_JmcMFc5K","suggestedPrereq":"ca_JmcMFc5K","verdict":"keep","reason":"选 B 可能与对铝的氧化等性质及其影响了解不足有关。","reviewedBy":"codex-cli"}
+{"id":"ca_AlhgEsD5","series":1,"item":1,"option":"B","oldPrereq":"ca_yCRfwVo6","suggestedPrereq":"ca_yCRfwVo6","verdict":"keep","reason":"选 B 依赖主观感受，可能与缺少借助手段获取空气质量证据的认识有关。","reviewedBy":"codex-cli"}
+{"id":"ca_GyGnNjVP","series":1,"item":1,"option":"B","oldPrereq":"ca_5KUZWfRS","suggestedPrereq":"ca_5KUZWfRS","verdict":"keep","reason":"选 B 同时改变浓度和温度，与变量控制有关。","reviewedBy":"codex-cli"}
+{"id":"ca_CUf5ywuG","series":1,"item":1,"option":"A","oldPrereq":"ca_qdz7E5Jr","suggestedPrereq":"ca_qdz7E5Jr","verdict":"keep","reason":"选 A 的 2p 电子数与题给的 3 个不符，可能与核外电子数判断有关。","reviewedBy":"codex-cli"}
+{"id":"ca_UwXgCKL5","series":1,"item":0,"option":"D","oldPrereq":"ca_SVYuNN3R","suggestedPrereq":"ca_SVYuNN3R","verdict":"keep","reason":"选 D 将同族元素性质视为完全相同，可能与性质递变规律认识不足有关。","reviewedBy":"codex-cli"}
+{"id":"ca_EQK8Ec4u","series":1,"item":0,"option":"D","oldPrereq":"ca_nJcDGyz7","suggestedPrereq":"ca_nJcDGyz7","verdict":"keep","reason":"选 D 过度肯定结论，可能与分析数据并得出合理结论的能力有关。","reviewedBy":"codex-cli"}
+{"id":"ca_zWiSsqiF","series":1,"item":1,"option":"B","oldPrereq":"ca_MQ57rcRz","suggestedPrereq":"ca_MQ57rcRz","verdict":"keep","reason":"选 B 将水分子变化为原子，可能与分子和原子的区别认识不足有关。","reviewedBy":"codex-cli"}
+{"id":"ca_FN2vtkjA","series":1,"item":0,"option":"A","oldPrereq":"ca_MQ57rcRz","suggestedPrereq":"ca_MQ57rcRz","verdict":"keep","reason":"选 A 的电子数对应氯离子，可能与未分清原子和离子有关。","reviewedBy":"codex-cli"}
+{"id":"ca_3XR2XK9m","series":1,"item":0,"option":"A","oldPrereq":"ca_FREUUGu7","suggestedPrereq":"ca_nJcDGyz7","verdict":"replace","reason":"选 A 把浓度相等当作平衡证据，与分析条件并推理的能力有关；P3 的守恒和比例关系不能直接解释这一误判。","reviewedBy":"codex-cli"}
+{"id":"ca_bp9ABZKt","series":1,"item":0,"option":"A","oldPrereq":"ca_MQ57rcRz","suggestedPrereq":"ca_MQ57rcRz","verdict":"keep","reason":"选 A 混淆原子光谱与分子中化学键，可能与原子和分子的区别认识不足有关。","reviewedBy":"codex-cli"}
+{"id":"ca_Vq3j5ydh","series":1,"item":1,"option":"A","oldPrereq":"ca_Q69j9VSi","suggestedPrereq":"ca_Q69j9VSi","verdict":"keep","reason":"选 A 罗列数据却缺少实质分析，可能与基于数据分析推理的能力有关。","reviewedBy":"codex-cli"}
+{"id":"ca_52UDhbx5","series":1,"item":0,"option":"C","oldPrereq":"ca_ajPBNKAL","suggestedPrereq":"ca_ajPBNKAL","verdict":"keep","reason":"选 C 漏掉氢氧根内的共价键，与判断化学键类型有关。","reviewedBy":"codex-cli"}
+{"id":"ca_SVYuNN3R","series":1,"item":0,"option":"C","oldPrereq":"ca_JmcMFc5K","suggestedPrereq":"ca_JmcMFc5K","verdict":"keep","reason":"选 C 把钠、镁与冷水反应的剧烈程度写反，与辨识物质性质和现象有关。","reviewedBy":"codex-cli"}
+{"id":"ca_6J9gFzVR","series":1,"item":0,"option":"B","oldPrereq":"ca_ynNqkgVB","suggestedPrereq":"ca_ynNqkgVB","verdict":"keep","reason":"选 B 只观察和命名，可能与未分清证据和解释的关系有关。","reviewedBy":"codex-cli"}
+{"id":"ca_T2VYB3kz","series":1,"item":0,"option":"A","oldPrereq":"ca_zrGivNjk","suggestedPrereq":"ca_zrGivNjk","verdict":"keep","reason":"选 A 忽略处理产生的废水影响，可能与评价无机物转化方案的能力有关。","reviewedBy":"codex-cli"}
+{"id":"ca_BAUmaWmW","series":1,"item":1,"option":"C","oldPrereq":"ca_bhzy2pJ7","suggestedPrereq":"ca_bhzy2pJ7","verdict":"keep","reason":"C 用分子内 O—H 键解释沸点，可能与对微粒间作用力影响性质的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_EQK8Ec4u","series":1,"item":0,"option":"C","oldPrereq":"ca_VZcCZ4Ma","suggestedPrereq":"ca_VZcCZ4Ma","verdict":"keep","reason":"C 只列出现象和数据，可能反映未理清证据与结论的关系。","reviewedBy":"codex-cli"}
+{"id":"ca_fVMXMB6e","series":1,"item":0,"option":"B","oldPrereq":"ca_CPcH7FwR","suggestedPrereq":"ca_CPcH7FwR","verdict":"keep","reason":"B 是羧酸，与题给碳酸氢钠检验结果矛盾，可能涉及对检验试剂作用的理解。","reviewedBy":"codex-cli"}
+{"id":"ca_Mbap3QN3","series":1,"item":0,"option":"A","oldPrereq":"ca_awKKEAPV","suggestedPrereq":"ca_awKKEAPV","verdict":"keep","reason":"A 把 NaH 中氢的化合价判为 +1，直接涉及化合价分析。","reviewedBy":"codex-cli"}
+{"id":"ca_XzSugHSr","series":1,"item":0,"option":"C","oldPrereq":"ca_U9JKDdv4","suggestedPrereq":"ca_U9JKDdv4","verdict":"keep","reason":"C 写出二甲醚结构，可能与未从官能团区分其与乙醇的性质有关。","reviewedBy":"codex-cli"}
+{"id":"ca_QtBQtK7p","series":1,"item":0,"option":"B","oldPrereq":"ca_SgnHE5EY","suggestedPrereq":"ca_SgnHE5EY","verdict":"keep","reason":"B 把氯化钠的熔点归因于分子间作用力，可能与未按组成判断物质类别有关。","reviewedBy":"codex-cli"}
+{"id":"ca_ZvWyJgbC","series":1,"item":0,"option":"B","oldPrereq":"ca_Xj9y5FL2","suggestedPrereq":"ca_Xj9y5FL2","verdict":"keep","reason":"B 据环境代价主张全面停止煤化工，可能涉及对社会热点的综合价值判断。","reviewedBy":"codex-cli"}
+{"id":"ca_3sx8mstk","series":1,"item":0,"option":"D","oldPrereq":"ca_awKKEAPV","suggestedPrereq":"ca_awKKEAPV","verdict":"keep","reason":"D 将生成丙醇称为氧化，可能与未正确分析相关元素化合价变化有关。","reviewedBy":"codex-cli"}
+{"id":"ca_NmucLgyJ","series":1,"item":0,"option":"C","oldPrereq":"ca_H76eUtzw","suggestedPrereq":"ca_H76eUtzw","verdict":"keep","reason":"C 的方程式未配平，直接涉及化学方程式的正确书写。","reviewedBy":"codex-cli"}
+{"id":"ca_5pubmJDb","series":1,"item":0,"option":"A","oldPrereq":"ca_FN2vtkjA","suggestedPrereq":"ca_FN2vtkjA","verdict":"keep","reason":"A 误认为电子层数减少，可能与第三周期原子结构示意图的掌握有关。","reviewedBy":"codex-cli"}
+{"id":"ca_hcHmgHdA","series":1,"item":0,"option":"A","oldPrereq":"ca_jbt8Fpra","suggestedPrereq":"ca_jbt8Fpra","verdict":"keep","reason":"A 将单质与化合物的分类作为检验依据，可能与对组成分类作用的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_XzSugHSr","series":1,"item":0,"option":"A","oldPrereq":"ca_n4gPxEFM","suggestedPrereq":"ca_n4gPxEFM","verdict":"keep","reason":"A 沿用只能表示组成的分子式，可能与对化学式表征范围的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_BAUmaWmW","series":1,"item":1,"option":"A","oldPrereq":"ca_aHUYYMDq","suggestedPrereq":"ca_aHUYYMDq","verdict":"keep","reason":"A 称乙醇相对分子质量更大，可能与化学式的定量含义理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_PMTzGcMR","series":1,"item":1,"option":"A","oldPrereq":"ca_Nzxb9QjR","suggestedPrereq":"ca_Nzxb9QjR","verdict":"keep","reason":"A 将失电子的氧化反应写在阴极，可能与电极反应的共同规律理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_4Dt9XyuU","series":2,"item":0,"option":"B","oldPrereq":"ca_6J9gFzVR","suggestedPrereq":"ca_6J9gFzVR","verdict":"keep","reason":"B 将放热解释混入记录，可能反映对收集证据与作出解释的区分不足。","reviewedBy":"codex-cli"}
+{"id":"ca_S93d7kCi","series":1,"item":0,"option":"C","oldPrereq":"ca_KfNZCi9P","suggestedPrereq":"ca_KfNZCi9P","verdict":"keep","reason":"C 只描述模型的画法，未说明模型如何帮助解决化学问题。","reviewedBy":"codex-cli"}
+{"id":"ca_A3qme9Qk","series":1,"item":0,"option":"D","oldPrereq":"ca_U5i5eLDy","suggestedPrereq":"ca_U5i5eLDy","verdict":"keep","reason":"D 忽略同主族电子层数的变化，可能与周期和族对应的电子排布理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_cjhDTSVK","series":1,"item":1,"option":"B","oldPrereq":"ca_utE0MFBQ","suggestedPrereq":"ca_utE0MFBQ","verdict":"keep","reason":"B 将水说成由原子直接构成，可能涉及对物质构成粒子的理解。","reviewedBy":"codex-cli"}
+{"id":"ca_97wETXAC","series":2,"item":0,"option":"A","oldPrereq":"ca_utE0MFBQ","suggestedPrereq":null,"verdict":"clear","reason":"A 把电子置于原子之外，涉及原子内部结构；原标注的物质由微粒构成与此无直接关联。","reviewedBy":"codex-cli"}
+{"id":"ca_7fhZEcnJ","series":1,"item":0,"option":"B","oldPrereq":"ca_QJ7jXWkN","suggestedPrereq":"ca_2R7LhtrQ","verdict":"replace","reason":"B 将汞污染的主要危害归为土壤酸化，可能涉及对污染成因及其化学原理的理解；原标注的性质与用途关联较弱。","reviewedBy":"codex-cli"}
+{"id":"ca_TjwbrdAp","series":1,"item":1,"option":"B","oldPrereq":"ca_FNPm7vnE","suggestedPrereq":"ca_FNPm7vnE","verdict":"keep","reason":"B 错数了两种氨基酸的数量，直接涉及多肽水解产物的判断。","reviewedBy":"codex-cli"}
+{"id":"ca_KK23ZR5F","series":1,"item":0,"option":"C","oldPrereq":"ca_fbhZybhB","suggestedPrereq":"ca_fbhZybhB","verdict":"keep","reason":"C 将高铁和 5G 笼统归为化学成果，可能涉及对我国化学科技成果的辨识。","reviewedBy":"codex-cli"}
+{"id":"ca_YmpWwHNg","series":1,"item":0,"option":"B","oldPrereq":"ca_FREUUGu7","suggestedPrereq":"ca_FREUUGu7","verdict":"keep","reason":"B 将生成 2 mol 氨的热效应当作 1 mol，可能与比例换算有关。","reviewedBy":"codex-cli"}
+{"id":"ca_BXwRDXAt","series":1,"item":0,"option":"B","oldPrereq":"ca_gzXQNpBF","suggestedPrereq":"ca_gzXQNpBF","verdict":"keep","reason":"B 未正确拆分醋酸钠并保留了 Na⁺，可能与电离表示有关。","reviewedBy":"codex-cli"}
+{"id":"ca_52UDhbx5","series":1,"item":0,"option":"D","oldPrereq":"ca_ajPBNKAL","suggestedPrereq":"ca_ajPBNKAL","verdict":"keep","reason":"D 根据金属元素判定含离子键，可能与化学键类型判断有关。","reviewedBy":"codex-cli"}
+{"id":"ca_ehUgAQey","series":1,"item":0,"option":"C","oldPrereq":"ca_MQ57rcRz","suggestedPrereq":"ca_MQ57rcRz","verdict":"keep","reason":"C 将铁原子与铜离子结合，可能与原子、离子的区别和联系不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_HsUgLedz","series":1,"item":1,"option":"C","oldPrereq":"ca_zXBnCSke","suggestedPrereq":"ca_zXBnCSke","verdict":"keep","reason":"C 的氢谱不符合两组峰，可能与图谱判断结构有关。","reviewedBy":"codex-cli"}
+{"id":"ca_JrQGpMFf","series":1,"item":0,"option":"C","oldPrereq":"ca_MQ57rcRz","suggestedPrereq":"ca_MQ57rcRz","verdict":"keep","reason":"C 将 NaCl 当作极性分子，可能与分子和离子的区别不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_QQHUfuzD","series":1,"item":0,"option":"C","oldPrereq":"ca_MLEj65KJ","suggestedPrereq":null,"verdict":"clear","reason":"C 只考虑燃烧产物而忽略能耗，与原标注的类别和价态转化路径无直接关系。","reviewedBy":"codex-cli"}
+{"id":"ca_ZkDg9yZQ","series":1,"item":0,"option":"D","oldPrereq":"ca_SgnHE5EY","suggestedPrereq":"ca_SgnHE5EY","verdict":"keep","reason":"D 将氧化物 Fe₂O₃ 当作碱，可能与物质类别判断有关。","reviewedBy":"codex-cli"}
+{"id":"ca_NmucLgyJ","series":1,"item":0,"option":"D","oldPrereq":"ca_C5EpAHws","suggestedPrereq":"ca_C5EpAHws","verdict":"keep","reason":"D 生成 FeCl₂ 而非目标 FeCl₃，可能与预测反应产物有关。","reviewedBy":"codex-cli"}
+{"id":"ca_cjhDTSVK","series":1,"item":0,"option":"A","oldPrereq":"ca_utE0MFBQ","suggestedPrereq":"ca_utE0MFBQ","verdict":"keep","reason":"A 认为原子种类相同则分子相同，可能与物质的微粒构成认识有关。","reviewedBy":"codex-cli"}
+{"id":"ca_7hFBsWmW","series":1,"item":1,"option":"C","oldPrereq":"ca_aHpBjnx5","suggestedPrereq":"ca_aHpBjnx5","verdict":"keep","reason":"C 误认为升温使放热反应平衡正移，可能与反应限度和速率的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_QJ7jXWkN","series":1,"item":0,"option":"B","oldPrereq":"ca_zWiSsqiF","suggestedPrereq":"ca_zWiSsqiF","verdict":"keep","reason":"B 将活性炭净水归因于化学反应，可能与物理变化和化学变化的辨别有关。","reviewedBy":"codex-cli"}
+{"id":"ca_zWiSsqiF","series":1,"item":1,"option":"C","oldPrereq":"ca_MQ57rcRz","suggestedPrereq":"ca_MQ57rcRz","verdict":"keep","reason":"C 认为原子重组形成新原子，可能与原子和分子的区别不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_gzXQNpBF","series":1,"item":0,"option":"D","oldPrereq":"ca_awKKEAPV","suggestedPrereq":"ca_awKKEAPV","verdict":"keep","reason":"D 将硫酸根写成负一价，可能与由元素化合价推断离子电荷有关。","reviewedBy":"codex-cli"}
+{"id":"ca_V6wsULtb","series":1,"item":1,"option":"A","oldPrereq":"ca_YmpWwHNg","suggestedPrereq":"ca_YmpWwHNg","verdict":"keep","reason":"A 的数值对应正确结果但符号相反，可能与热效应的定量表征有关。","reviewedBy":"codex-cli"}
+{"id":"ca_Eqzizerj","series":1,"item":0,"option":"B","oldPrereq":"ca_JmcMFc5K","suggestedPrereq":"ca_zWiSsqiF","verdict":"replace","reason":"B 认为熔化时断裂共价键，更直接涉及物理变化的微观理解，而非物质性质辨识。","reviewedBy":"codex-cli"}
+{"id":"ca_kNu5WjAj","series":1,"item":0,"option":"D","oldPrereq":"ca_FREUUGu7","suggestedPrereq":"ca_H76eUtzw","verdict":"replace","reason":"D 将产生的气体误判为氢气，更直接涉及依据实验事实表示反应，而非比例关系。","reviewedBy":"codex-cli"}
+{"id":"ca_SVYuNN3R","series":1,"item":0,"option":"A","oldPrereq":"ca_qdz7E5Jr","suggestedPrereq":"ca_qdz7E5Jr","verdict":"keep","reason":"A 误称 Mg 核外电子数更少，可能与核电荷数和核外电子数的关系有关。","reviewedBy":"codex-cli"}
+{"id":"ca_e6279rGZ","series":1,"item":0,"option":"D","oldPrereq":"ca_kNu5WjAj","suggestedPrereq":"ca_hcHmgHdA","verdict":"replace","reason":"D 混淆吸附、软化和杀菌作用，更直接涉及依据物质性质分析净水问题。","reviewedBy":"codex-cli"}
+{"id":"ca_gzXQNpBF","series":1,"item":0,"option":"B","oldPrereq":"ca_H76eUtzw","suggestedPrereq":"ca_H76eUtzw","verdict":"keep","reason":"B 漏写 OH⁻ 的系数 2，可能与方程式书写时的守恒检查有关。","reviewedBy":"codex-cli"}
+{"id":"ca_UQtCZ8DA","series":1,"item":0,"option":"B","oldPrereq":"ca_UTpv58zj","suggestedPrereq":"ca_UTpv58zj","verdict":"keep","reason":"B 保留旁观离子 Na⁺，可能与选择简明表征方式有关。","reviewedBy":"codex-cli"}
+{"id":"ca_kDiSL5cH","series":1,"item":0,"option":"D","oldPrereq":"ca_PKQbVtPU","suggestedPrereq":"ca_PKQbVtPU","verdict":"keep","reason":"D 将 6% 按 60% 计算，可能与溶质质量分数计算有关。","reviewedBy":"codex-cli"}
+{"id":"ca_8iqi9UAg","series":1,"item":0,"option":"D","oldPrereq":"ca_SVYuNN3R","suggestedPrereq":"ca_SVYuNN3R","verdict":"keep","reason":"D 把氯端标为正极，可能与未能依据元素性质判断吸电子能力有关。","reviewedBy":"codex-cli"}
+{"id":"ca_QAHWcabp","series":1,"item":0,"option":"B","oldPrereq":"ca_bq79mwVM","suggestedPrereq":"ca_bq79mwVM","verdict":"keep","reason":"D以外的 B 对应硅的位置和最外层电子数，可能源于查找原子序数时对错行。","reviewedBy":"codex-cli"}
+{"id":"ca_9vftCFH5","series":1,"item":0,"option":"B","oldPrereq":"ca_JmcMFc5K","suggestedPrereq":"ca_JmcMFc5K","verdict":"keep","reason":"B 选择向酸性废水中加盐酸，可能与不清楚盐酸的性质有关。","reviewedBy":"codex-cli"}
+{"id":"ca_97xbjZpb","series":1,"item":0,"option":"D","oldPrereq":"ca_mkAKSHrX","suggestedPrereq":null,"verdict":"clear","reason":"D 的问题是断键后离去的粒子判断有误，P1 只涉及区分极性键与非极性键。","reviewedBy":"codex-cli"}
+{"id":"ca_9mTX4U9K","series":1,"item":0,"option":"D","oldPrereq":"ca_aHpBjnx5","suggestedPrereq":"ca_aHpBjnx5","verdict":"keep","reason":"D 认为温度不影响产率，可能反映未兼顾反应限度和快慢。","reviewedBy":"codex-cli"}
+{"id":"ca_4mzDtTAU","series":2,"item":0,"option":"D","oldPrereq":"ca_SXF4V2se","suggestedPrereq":"ca_SXF4V2se","verdict":"keep","reason":"D 恰好将正确顶点坐标的横、纵坐标颠倒，可能与坐标读写有关。","reviewedBy":"codex-cli"}
+{"id":"ca_niUiNXNC","series":1,"item":0,"option":"D","oldPrereq":"ca_S6ehSGKq","suggestedPrereq":"ca_S6ehSGKq","verdict":"keep","reason":"D 可由负数代入后的乘方和乘法运算出错得到，与有理数运算有关。","reviewedBy":"codex-cli"}
+{"id":"ca_YZ62yP2U","series":1,"item":0,"option":"D","oldPrereq":"ca_jZMpnDyA","suggestedPrereq":"ca_jZMpnDyA","verdict":"keep","reason":"D 将应相等的内错角判为互补，涉及平行线角关系的运用。","reviewedBy":"codex-cli"}
+{"id":"ca_qikVHL75","series":1,"item":0,"option":"D","oldPrereq":"ca_OHz7AOHA","suggestedPrereq":"ca_OHz7AOHA","verdict":"keep","reason":"D 将负斜率直线也判断为上升，涉及对一次函数图象变化的理解。","reviewedBy":"codex-cli"}
+{"id":"ca_z5thZXiz","series":1,"item":1,"option":"B","oldPrereq":"ca_9as97ZGM","suggestedPrereq":"ca_9as97ZGM","verdict":"keep","reason":"B 可由底面积误用 πr 得到，涉及圆面积公式的运用。","reviewedBy":"codex-cli"}
+{"id":"ca_MDZPX3pZ","series":1,"item":0,"option":"D","oldPrereq":"ca_kmat9amh","suggestedPrereq":"ca_kmat9amh","verdict":"keep","reason":"D 直接把 PC、PD 当作点到角两边的距离，可能未理解距离须为垂线段。","reviewedBy":"codex-cli"}
+{"id":"ca_TASj6WyU","series":1,"item":0,"option":"D","oldPrereq":"ca_mVsTNkkK","suggestedPrereq":"ca_mVsTNkkK","verdict":"keep","reason":"D 只改变分子却保留等号，可能与对等式两边同乘性质的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_CAMjw9by","series":2,"item":0,"option":"A","oldPrereq":"ca_2PgUWDZq","suggestedPrereq":"ca_2PgUWDZq","verdict":"keep","reason":"A 漏减正方形的直角，可能与未识别该角为 90° 有关。","reviewedBy":"codex-cli"}
+{"id":"ca_7VhGafE2","series":1,"item":0,"option":"C","oldPrereq":"ca_gYa9LYam","suggestedPrereq":"ca_gYa9LYam","verdict":"keep","reason":"C 等于长乘宽，可能是将面积与周长的含义混淆。","reviewedBy":"codex-cli"}
+{"id":"ca_aCGiaqar","series":1,"item":0,"option":"D","oldPrereq":"ca_aGhwyAyL","suggestedPrereq":"ca_aGhwyAyL","verdict":"keep","reason":"D 将第九位认作万位，可能与万位在数位顺序中的位置不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_8APpmP2c","series":1,"item":0,"option":"A","oldPrereq":"ca_nBJtiSmx","suggestedPrereq":"ca_nBJtiSmx","verdict":"keep","reason":"A 将等量增长的数据判断为对数增长，涉及不同函数增长速度的比较。","reviewedBy":"codex-cli"}
+{"id":"ca_fE7FPRLC","series":1,"item":0,"option":"C","oldPrereq":"ca_TsxeHsNk","suggestedPrereq":"ca_TsxeHsNk","verdict":"keep","reason":"C 对同位角使用同旁内角互补，可能是未分清角的位置关系。","reviewedBy":"codex-cli"}
+{"id":"ca_cRxCSPvS","series":1,"item":0,"option":"B","oldPrereq":"ca_maAjVk2r","suggestedPrereq":"ca_maAjVk2r","verdict":"keep","reason":"B 可能将平行四边形认成正方形，涉及平面图形特征的辨识。","reviewedBy":"codex-cli"}
+{"id":"ca_mbMXuixV","series":1,"item":0,"option":"B","oldPrereq":"ca_wsur2n7Y","suggestedPrereq":"ca_wsur2n7Y","verdict":"keep","reason":"B 将 AC 与 EF 配对，可能是对应顶点和对应边识别有误。","reviewedBy":"codex-cli"}
+{"id":"ca_E4RKmfQR","series":2,"item":0,"option":"B","oldPrereq":"ca_eqrLHCWe","suggestedPrereq":"ca_eqrLHCWe","verdict":"keep","reason":"B 可由 8−6 得到，可能是没有正确表达两只小船所需纸张的数量关系。","reviewedBy":"codex-cli"}
+{"id":"ca_mVsTNkkK","series":1,"item":0,"option":"A","oldPrereq":"ca_Rb3WmrqW","suggestedPrereq":"ca_Rb3WmrqW","verdict":"keep","reason":"A 漏乘含 x 的项，可能与对乘法分配律的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_BaQef34U","series":1,"item":0,"option":"D","oldPrereq":"ca_f4gwrVvk","suggestedPrereq":"ca_f4gwrVvk","verdict":"keep","reason":"D 没有排除 x=1，可能遗漏了分母不为零的条件。","reviewedBy":"codex-cli"}
+{"id":"ca_RQ2iqEuL","series":1,"item":0,"option":"B","oldPrereq":"ca_eqrLHCWe","suggestedPrereq":"ca_eqrLHCWe","verdict":"keep","reason":"B先减再乘，可能反映对生活情境中数量关系的表达不清；保留P1并非确诊。","reviewedBy":"codex-cli"}
+{"id":"ca_VU8gHXs3","series":1,"item":0,"option":"C","oldPrereq":"ca_FE7WAAKH","suggestedPrereq":"ca_FE7WAAKH","verdict":"keep","reason":"C把平行四边形当成轴对称图形，与P1的图形判断有关。","reviewedBy":"codex-cli"}
+{"id":"ca_7PfPi7Dv","series":1,"item":0,"option":"A","oldPrereq":"ca_DgcxFqFV","suggestedPrereq":"ca_DgcxFqFV","verdict":"keep","reason":"将3(x−1)误写成3x−1可得到−5，与P1的去括号法则直接相关。","reviewedBy":"codex-cli"}
+{"id":"ca_LdT8NSLM","series":1,"item":0,"option":"D","oldPrereq":"ca_7Ki7bP4v","suggestedPrereq":"ca_7Ki7bP4v","verdict":"keep","reason":"D用5−3求半径，可能没有运用P1的勾股定理求边长。","reviewedBy":"codex-cli"}
+{"id":"ca_xGmxAb8a","series":1,"item":0,"option":"A","oldPrereq":"ca_97QpJiUQ","suggestedPrereq":"ca_97QpJiUQ","verdict":"keep","reason":"A先精算再取近似数，可能反映P4中估算方法选择的问题。","reviewedBy":"codex-cli"}
+{"id":"ca_Waku2y9E","series":2,"item":0,"option":"C","oldPrereq":"ca_ztNAvSFg","suggestedPrereq":"ca_ztNAvSFg","verdict":"keep","reason":"C用米表示桌面面积，可能与P4对面积单位的理解不足有关。","reviewedBy":"codex-cli"}
+{"id":"ca_bZ7TdycC","series":1,"item":1,"option":"B","oldPrereq":"ca_f4gwrVvk","suggestedPrereq":"ca_f4gwrVvk","verdict":"keep","reason":"B忽略x=2使分母为零，与P1的分式有意义条件直接相关。","reviewedBy":"codex-cli"}
+{"id":"ca_7GwmFATu","series":1,"item":0,"option":"A","oldPrereq":"ca_Di3yM7FG","suggestedPrereq":"ca_Di3yM7FG","verdict":"keep","reason":"A没有依据同一记号判断载重相等，与P1的等量关系有关。","reviewedBy":"codex-cli"}
+{"id":"ca_ZpUcmKsg","series":1,"item":0,"option":"D","oldPrereq":"ca_K6cXunub","suggestedPrereq":"ca_K6cXunub","verdict":"keep","reason":"D可能由平方计算错误得出，与P1的乘方运算有关。","reviewedBy":"codex-cli"}
+{"id":"ca_z5thZXiz","series":1,"item":0,"option":"C","oldPrereq":"ca_x8EQvCyi","suggestedPrereq":"ca_x8EQvCyi","verdict":"keep","reason":"C只算侧面积，可能与P4中对圆柱展开图及两个底面的认识有关。","reviewedBy":"codex-cli"}
+{"id":"ca_VZxhfATb","series":1,"item":1,"option":"B","oldPrereq":"ca_wsur2n7Y","suggestedPrereq":"ca_wsur2n7Y","verdict":"keep","reason":"B只对应了B与F，其余顶点顺序有误，与P1识别对应边角有关。","reviewedBy":"codex-cli"}
+{"id":"ca_26TqD3kA","series":1,"item":1,"option":"C","oldPrereq":"ca_hsZ8jz4C","suggestedPrereq":"ca_hsZ8jz4C","verdict":"keep","reason":"C将28写成280，可能与P6对数位和数的写法的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_r2jfswmu","series":1,"item":0,"option":"B","oldPrereq":"ca_ukzubxSe","suggestedPrereq":"ca_ukzubxSe","verdict":"keep","reason":"B忽略人数，直接平均两个分数，与P1在情境中应用平均数有关。","reviewedBy":"codex-cli"}
+{"id":"ca_VaUcR8nz","series":1,"item":0,"option":"C","oldPrereq":"ca_LT7lyAS1","suggestedPrereq":"ca_LT7lyAS1","verdict":"keep","reason":"C将负中间项对应成加号，与P1对完全平方公式符号的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_MEXpr927","series":1,"item":0,"option":"A","oldPrereq":"ca_r2jfswmu","suggestedPrereq":"ca_r2jfswmu","verdict":"keep","reason":"A可由总均值未按人数加权而得到，与P1的加权平均数有关。","reviewedBy":"codex-cli"}
+{"id":"ca_ZfKJMjJm","series":1,"item":0,"option":"D","oldPrereq":"ca_K6cXunub","suggestedPrereq":"ca_K6cXunub","verdict":"keep","reason":"D的符号错误可能来自把(−1)²算成负数，与P2的乘方运算有关。","reviewedBy":"codex-cli"}
+{"id":"ca_ShpPNYa9","series":1,"item":0,"option":"B","oldPrereq":"ca_RT2y7vwn","suggestedPrereq":"ca_RT2y7vwn","verdict":"keep","reason":"B把前面看到的凸字形当成左视图，与P2的观察方向对应有关。","reviewedBy":"codex-cli"}
+{"id":"ca_kG8p4kX5","series":1,"item":0,"option":"D","oldPrereq":"ca_7VhGafE2","suggestedPrereq":"ca_7VhGafE2","verdict":"keep","reason":"D用两条邻边相乘，可能是将P5的长方形面积算法直接迁移到平行四边形。","reviewedBy":"codex-cli"}
+{"id":"ca_ON3Zt8MJ","series":1,"item":0,"option":"A","oldPrereq":"ca_m49djdHc","suggestedPrereq":"ca_m49djdHc","verdict":"keep","reason":"A借用对角线相等判定矩形，可能与P1的判定条件理解不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_Kwna3DN8","series":1,"item":1,"option":"B","oldPrereq":"ca_mAhw86Kn","suggestedPrereq":"ca_mAhw86Kn","verdict":"keep","reason":"B误用劣弧所对圆心角，可能与P1识别圆周角及其所对弧有关。","reviewedBy":"codex-cli"}
+{"id":"ca_BkfVckpj","series":1,"item":0,"option":"D","oldPrereq":"ca_kmat9amh","suggestedPrereq":"ca_kmat9amh","verdict":"keep","reason":"D把PA与垂线段PD等同，可能与P1对点到直线距离的认识有关。","reviewedBy":"codex-cli"}
+{"id":"ca_MYtgfxW4","series":1,"item":0,"option":"B","oldPrereq":"ca_HBtrliy3","suggestedPrereq":"ca_HBtrliy3","verdict":"keep","reason":"B仅凭图形外观判断直角，可能未能运用P1中矩形四个角都是直角的性质。","reviewedBy":"codex-cli"}
+{"id":"ca_98dKpV9V","series":1,"item":1,"option":"B","oldPrereq":"ca_YK9SqQvF","suggestedPrereq":"ca_YK9SqQvF","verdict":"keep","reason":"选B漏掉正副组长的顺序，可能与理解顺序有关；保留并非确诊。","reviewedBy":"codex-cli"}
+{"id":"ca_qSCFVPLu","series":1,"item":0,"option":"C","oldPrereq":"ca_PyRD5Ghx","suggestedPrereq":"ca_PyRD5Ghx","verdict":"keep","reason":"选C把亿位上的5解释为5个千万，涉及数位上的数值含义。","reviewedBy":"codex-cli"}
+{"id":"ca_QegVkVKt","series":1,"item":0,"option":"D","oldPrereq":"ca_LkPhwxU3","suggestedPrereq":"ca_LkPhwxU3","verdict":"keep","reason":"选D把腰上的高当成中线，可能与区分高线和中线有关。","reviewedBy":"codex-cli"}
+{"id":"ca_x7bwcn4T","series":1,"item":0,"option":"A","oldPrereq":"ca_i9aywprS","suggestedPrereq":"ca_i9aywprS","verdict":"keep","reason":"选A可能来自把18÷6算成2，涉及表内除法。","reviewedBy":"codex-cli"}
+{"id":"ca_cuTwCfBV","series":1,"item":0,"option":"C","oldPrereq":"ca_4mJFqABe","suggestedPrereq":"ca_4mJFqABe","verdict":"keep","reason":"选C只列出正面个数，可能与列举所有具体结果有关。","reviewedBy":"codex-cli"}
+{"id":"ca_77E6gBq3","series":1,"item":0,"option":"B","oldPrereq":"ca_i9aywprS","suggestedPrereq":"ca_i9aywprS","verdict":"keep","reason":"选B中的54可能来自把7×8算错，涉及表内乘法。","reviewedBy":"codex-cli"}
+{"id":"ca_wBxFcaY6","series":1,"item":0,"option":"A","oldPrereq":"ca_9VNasAem","suggestedPrereq":"ca_9VNasAem","verdict":"keep","reason":"选A可能是把乘法当加法，涉及四则运算的含义。","reviewedBy":"codex-cli"}
+{"id":"ca_tznPAsEp","series":1,"item":0,"option":"B","oldPrereq":"ca_TmxSnW4W","suggestedPrereq":"ca_TmxSnW4W","verdict":"keep","reason":"选B反映面积估测偏小，可能与缺少常见物体的长度参照有关。","reviewedBy":"codex-cli"}
+{"id":"ca_r5pwkeWJ","series":1,"item":0,"option":"B","oldPrereq":"ca_QqCETh82","suggestedPrereq":"ca_QqCETh82","verdict":"keep","reason":"选B只按颜色列结果并认为等可能，可能与列举具体结果有关。","reviewedBy":"codex-cli"}
+{"id":"ca_Waku2y9E","series":1,"item":1,"option":"A","oldPrereq":"ca_ztNAvSFg","suggestedPrereq":"ca_ztNAvSFg","verdict":"keep","reason":"选A用平方分米表示体积，可能与面积单位的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_2teD3iwJ","series":2,"item":0,"option":"B","oldPrereq":"ca_JwMDxxSD","suggestedPrereq":"ca_JwMDxxSD","verdict":"keep","reason":"选B随意调整圆规张开度，涉及作等于已知线段的长度。","reviewedBy":"codex-cli"}
+{"id":"ca_LeERyQrK","series":1,"item":0,"option":"B","oldPrereq":"ca_2Jjj9FEw","suggestedPrereq":"ca_2Jjj9FEw","verdict":"keep","reason":"选B可能来自错误理解涨价与利润的关系，涉及实际问题中的变量关系。","reviewedBy":"codex-cli"}
+{"id":"ca_27hEdUTL","series":2,"item":0,"option":"C","oldPrereq":"ca_XExq2fDq","suggestedPrereq":"ca_XExq2fDq","verdict":"keep","reason":"选C漏掉已有的50棵，可能与识别问题中的常量有关。","reviewedBy":"codex-cli"}
+{"id":"ca_DJE6yRRS","series":1,"item":0,"option":"D","oldPrereq":"ca_rjapWFfz","suggestedPrereq":"ca_khBk8JSQ","verdict":"replace","reason":"选D算对数值却用了长度单位，可能与面积计算中的单位理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_jv9PGBvU","series":1,"item":0,"option":"D","oldPrereq":"ca_kmat9amh","suggestedPrereq":"ca_kmat9amh","verdict":"keep","reason":"选D把斜线段当距离，可能与点到直线距离需取垂线段的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_wuucjwD4","series":1,"item":0,"option":"A","oldPrereq":"ca_x8EQvCyi","suggestedPrereq":"ca_x8EQvCyi","verdict":"keep","reason":"选A可能将圆锥与圆柱的两个圆形底面混淆，涉及对圆柱形态的认识。","reviewedBy":"codex-cli"}
+{"id":"ca_aWGE3cJk","series":1,"item":1,"option":"C","oldPrereq":"ca_73VT2CFt","suggestedPrereq":"ca_73VT2CFt","verdict":"keep","reason":"选C可能混淆东西方向，涉及以站立点为中心说明方向。","reviewedBy":"codex-cli"}
+{"id":"ca_xdeD3grN","series":1,"item":1,"option":"C","oldPrereq":"ca_6LbeLBvu","suggestedPrereq":"ca_6LbeLBvu","verdict":"keep","reason":"选C认为负数的平方根是负数，可能与平方根的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_yHpF8d4D","series":1,"item":0,"option":"C","oldPrereq":"ca_TmxSnW4W","suggestedPrereq":"ca_TmxSnW4W","verdict":"keep","reason":"选C把大树高度估为10厘米，涉及对常见物体长度的估测。","reviewedBy":"codex-cli"}
+{"id":"ca_raBjBCpp","series":1,"item":0,"option":"A","oldPrereq":"ca_7PfPi7Dv","suggestedPrereq":"ca_7PfPi7Dv","verdict":"keep","reason":"选A可能来自移项时符号出错，而解方程也需要正确移项。","reviewedBy":"codex-cli"}
+{"id":"ca_8tCroIx2","series":1,"item":0,"option":"A","oldPrereq":"ca_HBtrliy3","suggestedPrereq":"ca_HBtrliy3","verdict":"keep","reason":"选A否认正方形是矩形，可能与理解矩形的角及其分类关系有关。","reviewedBy":"codex-cli"}
+{"id":"ca_a57nnL9p","series":1,"item":1,"option":"C","oldPrereq":"ca_CAMjw9by","suggestedPrereq":"ca_CAMjw9by","verdict":"keep","reason":"选C可能因未求第三个角而错配对应顶点，涉及根据两角求第三角。","reviewedBy":"codex-cli"}
+{"id":"ca_b6a7ihBd","series":1,"item":0,"option":"C","oldPrereq":"ca_PvagbcfZ","suggestedPrereq":"ca_PvagbcfZ","verdict":"keep","reason":"选C将3放在千万位，可能与数位名称及位置不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_97QpJiUQ","series":2,"item":0,"option":"D","oldPrereq":"ca_E4RKmfQR","suggestedPrereq":"ca_E4RKmfQR","verdict":"keep","reason":"选D把排数和每排人数相加，可能与实际数量关系不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_VpkBv4gP","series":1,"item":0,"option":"B","oldPrereq":"ca_PAEzU2Ns","suggestedPrereq":"ca_PAEzU2Ns","verdict":"keep","reason":"选B要求每组恰好一半，可能忽略了频率在稳定值附近的随机波动。","reviewedBy":"codex-cli"}
+{"id":"ca_3rb6sZe6","series":2,"item":0,"option":"B","oldPrereq":"ca_2DxiqkBG","suggestedPrereq":"ca_2DxiqkBG","verdict":"keep","reason":"选57可能是没有找出其因数3和19，因而未识别它是合数。","reviewedBy":"codex-cli"}
+{"id":"ca_VZxhfATb","series":1,"item":1,"option":"D","oldPrereq":"ca_wsur2n7Y","suggestedPrereq":"ca_wsur2n7Y","verdict":"keep","reason":"选D未按已知对应边排列对应顶点，可能与对应关系识别不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_DErdDYzk","series":1,"item":0,"option":"B","oldPrereq":"ca_JBeHhr7S","suggestedPrereq":"ca_JBeHhr7S","verdict":"keep","reason":"选B直接求答案，可能与不能用步骤描述二分算法有关。","reviewedBy":"codex-cli"}
+{"id":"ca_cRxCSPvS","series":1,"item":0,"option":"D","oldPrereq":"ca_maAjVk2r","suggestedPrereq":"ca_maAjVk2r","verdict":"keep","reason":"选D未认出正方形，可能与平面图形特征认识不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_NIeVRoGG","series":1,"item":0,"option":"D","oldPrereq":"ca_kwyViDAz","suggestedPrereq":"ca_kwyViDAz","verdict":"keep","reason":"选D颠倒了求单价的除法顺序，可能与乘除法对应关系不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_Lv5MhzGB","series":1,"item":0,"option":"A","oldPrereq":"ca_eqrLHCWe","suggestedPrereq":"ca_eqrLHCWe","verdict":"keep","reason":"选A用时间除以路程，可能与路程、时间和速度的数量关系不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_aRafSeG9","series":1,"item":0,"option":"B","oldPrereq":"ca_LT7lyAS1","suggestedPrereq":"ca_LT7lyAS1","verdict":"keep","reason":"选B把平方和套用平方差公式，可能与公式理解不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_yyMBrshz","series":1,"item":1,"option":"A","oldPrereq":"ca_9VNasAem","suggestedPrereq":"ca_9VNasAem","verdict":"keep","reason":"选A把除数与被除数相乘，可能与除法运算含义不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_G6ppUEiz","series":1,"item":0,"option":"D","oldPrereq":"ca_KziUnadt","suggestedPrereq":"ca_KziUnadt","verdict":"keep","reason":"选D认为无法求第三个角，可能是没有运用三角形内角和。","reviewedBy":"codex-cli"}
+{"id":"ca_E5T6GHwe","series":1,"item":0,"option":"B","oldPrereq":"ca_t5Ls9MG6","suggestedPrereq":"ca_t5Ls9MG6","verdict":"keep","reason":"选B的结果可能来自组合数与排列数混用，计数方式不统一。","reviewedBy":"codex-cli"}
+{"id":"ca_e8CgbmJc","series":1,"item":0,"option":"D","oldPrereq":"ca_zGiyvwHS","suggestedPrereq":"ca_zGiyvwHS","verdict":"keep","reason":"选D将投中与未投中视为等可能，可能与判断事件可能性大小有关。","reviewedBy":"codex-cli"}
+{"id":"ca_26TqD3kA","series":2,"item":0,"option":"A","oldPrereq":"ca_hsZ8jz4C","suggestedPrereq":"ca_hsZ8jz4C","verdict":"keep","reason":"选A将十位商写在个位，可能与数位及位值认识不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_e5SbNrA5","series":1,"item":0,"option":"B","oldPrereq":"ca_YK9SqQvF","suggestedPrereq":"ca_E5xPj8rt","verdict":"replace","reason":"选B只说在数个数，直接涉及能否说明日常用品度量的是什么；P1的数数能力无法解释这一混淆。","reviewedBy":"codex-cli"}
+{"id":"ca_dHRMkNsY","series":1,"item":1,"option":"D","oldPrereq":"ca_VaUcR8nz","suggestedPrereq":"ca_VaUcR8nz","verdict":"keep","reason":"选D可能把含减号的完全平方看成含加号的形式，与公式掌握有关。","reviewedBy":"codex-cli"}
+{"id":"ca_z9uWrDmV","series":2,"item":0,"option":"D","oldPrereq":"ca_9VNasAem","suggestedPrereq":"ca_9VNasAem","verdict":"keep","reason":"选D可能把离开的人也加上，说明对加减法含义可能有混淆。","reviewedBy":"codex-cli"}
+{"id":"ca_NNEhwpJC","series":1,"item":0,"option":"D","oldPrereq":"ca_txZ6qq3t","suggestedPrereq":"ca_txZ6qq3t","verdict":"keep","reason":"选D可由把负数的平方误算成负数得到，与有理数乘方运算有关。","reviewedBy":"codex-cli"}
+{"id":"ca_fhGqFSMT","series":1,"item":0,"option":"B","oldPrereq":"ca_2PgUWDZq","suggestedPrereq":"ca_2PgUWDZq","verdict":"keep","reason":"选B把平角认作钝角，可能与钝角特征认识不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_3LZPjH8s","series":1,"item":0,"option":"B","oldPrereq":"ca_KziUnadt","suggestedPrereq":"ca_KziUnadt","verdict":"keep","reason":"选B只说明三角相等，可能没有运用内角和求出每个角的度数。","reviewedBy":"codex-cli"}
+{"id":"ca_yNQm93sv","series":1,"item":0,"option":"B","oldPrereq":"ca_KzK6qDmA","suggestedPrereq":"ca_KzK6qDmA","verdict":"keep","reason":"选B写错多个坐标符号，可能与用坐标描述位置的能力有关。","reviewedBy":"codex-cli"}
+{"id":"ca_CDHhskVi","series":1,"item":1,"option":"B","oldPrereq":"ca_MGricJDF","suggestedPrereq":"ca_MGricJDF","verdict":"keep","reason":"B 把分子、分母分别运算，可能与未掌握同分母分数加减及分数单位有关。","reviewedBy":"codex-cli"}
+{"id":"ca_6LbeLBvu","series":2,"item":0,"option":"A","oldPrereq":"ca_uKxKjXHr","suggestedPrereq":"ca_uKxKjXHr","verdict":"keep","reason":"A 将立方根写成平方根形式，可能与立方根的根式表示有关。","reviewedBy":"codex-cli"}
+{"id":"ca_LdT8NSLM","series":1,"item":0,"option":"C","oldPrereq":"ca_7Ki7bP4v","suggestedPrereq":"ca_7Ki7bP4v","verdict":"keep","reason":"C 把两条已知边的平方相加，可能与勾股定理中斜边的辨认和运用有关。","reviewedBy":"codex-cli"}
+{"id":"ca_L5zx25rS","series":1,"item":0,"option":"B","oldPrereq":"ca_2agwgxaY","suggestedPrereq":"ca_2agwgxaY","verdict":"keep","reason":"B 的概率数值与可能性大小的语言描述相反，可能与 P2 有关。","reviewedBy":"codex-cli"}
+{"id":"ca_2DxiqkBG","series":1,"item":0,"option":"C","oldPrereq":"ca_i9aywprS","suggestedPrereq":"ca_i9aywprS","verdict":"keep","reason":"C 漏掉因数 6，可能与未想到 6×6＝36 有关。","reviewedBy":"codex-cli"}
+{"id":"ca_5fCx8Y3a","series":1,"item":0,"option":"B","oldPrereq":"ca_Mg7hXjv8","suggestedPrereq":"ca_Mg7hXjv8","verdict":"keep","reason":"B 误认为函数一直减小且无最小值，可能与单调性和最小值的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_YdfHR7Pc","series":1,"item":0,"option":"B","oldPrereq":"ca_b6a7ihBd","suggestedPrereq":"ca_b6a7ihBd","verdict":"keep","reason":"B 漏读中间的零，可能与万以上数的读法有关。","reviewedBy":"codex-cli"}
+{"id":"ca_CAMjw9by","series":1,"item":0,"option":"B","oldPrereq":"ca_2PgUWDZq","suggestedPrereq":"ca_2PgUWDZq","verdict":"keep","reason":"B 把第三个角当作直角，可能与对直角特征的认识不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_MuNguAY3","series":1,"item":0,"option":"A","oldPrereq":"ca_G6ppUEiz","suggestedPrereq":"ca_G6ppUEiz","verdict":"keep","reason":"A 认为两个角互余仍无法判断，可能与未掌握所标注的判定有关。","reviewedBy":"codex-cli"}
+{"id":"ca_eRCZHBCG","series":1,"item":0,"option":"D","oldPrereq":"ca_eSqjTBku","suggestedPrereq":"ca_eSqjTBku","verdict":"keep","reason":"D 漏说第二段距离，可能与描述位置时遗漏距离要素有关。","reviewedBy":"codex-cli"}
+{"id":"ca_KhsLK92A","series":2,"item":0,"option":"B","oldPrereq":"ca_DA8CHPfB","suggestedPrereq":"ca_DA8CHPfB","verdict":"keep","reason":"B 把已知部分量再次乘以 2/3，可能与单位“1”的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_7VhGafE2","series":2,"item":0,"option":"D","oldPrereq":"ca_cem5VVVY","suggestedPrereq":"ca_cem5VVVY","verdict":"keep","reason":"D 只算了一条长与一条宽的和，可能与长方形周长计算有关。","reviewedBy":"codex-cli"}
+{"id":"ca_YhTDZjhW","series":1,"item":0,"option":"B","oldPrereq":"ca_JwMDxxSD","suggestedPrereq":"ca_JwMDxxSD","verdict":"keep","reason":"B 任取 C 点而未保证 AC 等于已知长度，可能与作等长线段有关。","reviewedBy":"codex-cli"}
+{"id":"ca_uNugsUZH","series":1,"item":0,"option":"B","oldPrereq":"ca_raBjBCpp","suggestedPrereq":"ca_raBjBCpp","verdict":"keep","reason":"B 把两个端点的取舍写反，可能与理解一元一次不等式解集有关。","reviewedBy":"codex-cli"}
+{"id":"ca_nMYCawbc","series":1,"item":0,"option":"D","oldPrereq":"ca_PyRD5Ghx","suggestedPrereq":"ca_PyRD5Ghx","verdict":"keep","reason":"D 将 0.03 和 0.3 标在同一处，可能与数位所表示的数值有关。","reviewedBy":"codex-cli"}
+{"id":"ca_yNQm93sv","series":1,"item":0,"option":"A","oldPrereq":"ca_KzK6qDmA","suggestedPrereq":"ca_KzK6qDmA","verdict":"keep","reason":"A 把 y 轴左侧的 B 点横坐标写为正数，可能与用坐标描述位置有关。","reviewedBy":"codex-cli"}
+{"id":"ca_trhRE2Vb","series":1,"item":0,"option":"A","oldPrereq":"ca_E4RKmfQR","suggestedPrereq":"ca_E4RKmfQR","verdict":"keep","reason":"A 把 x 与 y 的倍数关系写反，可能与表达数量关系有关。","reviewedBy":"codex-cli"}
+{"id":"ca_7GA5cZwn","series":2,"item":0,"option":"D","oldPrereq":"ca_XqaYvfEL","suggestedPrereq":"ca_XqaYvfEL","verdict":"keep","reason":"D 用折线连接不同小组的数据，可能与折线统计图的适用情境有关。","reviewedBy":"codex-cli"}
+{"id":"ca_2abB5TBc","series":1,"item":1,"option":"A","oldPrereq":"ca_xaJFEOfI","suggestedPrereq":"ca_xaJFEOfI","verdict":"keep","reason":"A 把直角写在 P 点，可能与直径所对圆周角的位置认识有关。","reviewedBy":"codex-cli"}
+{"id":"ca_DJE6yRRS","series":2,"item":0,"option":"D","oldPrereq":"ca_khBk8JSQ","suggestedPrereq":"ca_khBk8JSQ","verdict":"keep","reason":"D 只计入一行方砖，可能与用行、列计算矩形面积的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_PvagbcfZ","series":1,"item":0,"option":"C","oldPrereq":"ca_PyRD5Ghx","suggestedPrereq":"ca_PyRD5Ghx","verdict":"keep","reason":"C 把百万位说成百万，可能与区分数位名称和该数位表示的数值有关。","reviewedBy":"codex-cli"}
+{"id":"ca_khBk8JSQ","series":1,"item":1,"option":"A","oldPrereq":"ca_ztNAvSFg","suggestedPrereq":"ca_ztNAvSFg","verdict":"keep","reason":"A 相当于把 1 平方分米换算成 10 平方厘米，可能与面积单位的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_jQVMHu9D","series":1,"item":0,"option":"C","oldPrereq":"ca_HPgp6H9y","suggestedPrereq":"ca_HPgp6H9y","verdict":"keep","reason":"选C把两种可能性等同，可能与比较可能性大小的能力有关。","reviewedBy":"codex-cli"}
+{"id":"ca_b6a7ihBd","series":1,"item":1,"option":"A","oldPrereq":"ca_PvagbcfZ","suggestedPrereq":"ca_PvagbcfZ","verdict":"keep","reason":"选A去掉所有末尾零，可能与数位名称和分级认识不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_fhGqFSMT","series":1,"item":1,"option":"C","oldPrereq":"ca_2PgUWDZq","suggestedPrereq":"ca_2PgUWDZq","verdict":"keep","reason":"选直角可能与对直角特征认识不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_Q6Yi7Lbr","series":1,"item":1,"option":"C","oldPrereq":"ca_Zu1DWddH","suggestedPrereq":"ca_Zu1DWddH","verdict":"keep","reason":"选三线合一可能与不能判断这里是否具备等腰三角形条件有关。","reviewedBy":"codex-cli"}
+{"id":"ca_863pNnUc","series":2,"item":0,"option":"C","oldPrereq":"ca_9as97ZGM","suggestedPrereq":"ca_9as97ZGM","verdict":"keep","reason":"把直径当半径可能反映了应用圆的周长公式时对相关量认识不清。","reviewedBy":"codex-cli"}
+{"id":"ca_aGhwyAyL","series":1,"item":0,"option":"C","oldPrereq":"ca_hsZ8jz4C","suggestedPrereq":"ca_hsZ8jz4C","verdict":"keep","reason":"从左往右数数位可能与万以内数的数位认识不牢有关。","reviewedBy":"codex-cli"}
+{"id":"ca_MDZPX3pZ","series":1,"item":0,"option":"A","oldPrereq":"ca_kmat9amh","suggestedPrereq":"ca_kmat9amh","verdict":"keep","reason":"选OC=OD可能与不清楚点到角边的距离需要垂线段有关。","reviewedBy":"codex-cli"}
+{"id":"ca_6eLIhoVb","series":1,"item":1,"option":"A","oldPrereq":"ca_F9rkKeDv","suggestedPrereq":"ca_F9rkKeDv","verdict":"keep","reason":"选结果不一样可能由表内乘法或加法计算出错导致。","reviewedBy":"codex-cli"}
+{"id":"ca_QS1cF8jM","series":1,"item":0,"option":"B","oldPrereq":"ca_J2Xb7pEy","suggestedPrereq":"ca_J2Xb7pEy","verdict":"keep","reason":"选60 cm/s可能是将路程乘以时间，反映速度公式计算有误。","reviewedBy":"codex-cli"}
+{"id":"ca_YbQu3w5v","series":1,"item":0,"option":"B","oldPrereq":"ca_rkGWBs7Z","suggestedPrereq":"ca_rkGWBs7Z","verdict":"keep","reason":"把光线当成真实亮线可能与不理解光线是物理模型有关。","reviewedBy":"codex-cli"}
+{"id":"ca_Bh9zKT6q","series":1,"item":0,"option":"B","oldPrereq":"ca_dyA8AaVY","suggestedPrereq":"ca_dyA8AaVY","verdict":"keep","reason":"同时改变厚度和跨度可能与不会控制变量有关。","reviewedBy":"codex-cli"}
+{"id":"ca_dQgAvzw6","series":1,"item":0,"option":"A","oldPrereq":"ca_PE229aGa","suggestedPrereq":"ca_PE229aGa","verdict":"keep","reason":"认为发电与磁场无关可能与不清楚感应电流产生条件有关。","reviewedBy":"codex-cli"}
+{"id":"ca_9kM8LuFP","series":1,"item":0,"option":"D","oldPrereq":"ca_iAuEGqaE","suggestedPrereq":"ca_iAuEGqaE","verdict":"keep","reason":"逐点连成折线可能与不会用图像表达数据的整体规律有关。","reviewedBy":"codex-cli"}
+{"id":"ca_xrKziNnV","series":1,"item":0,"option":"B","oldPrereq":"ca_NVqHGnAa","suggestedPrereq":"ca_NVqHGnAa","verdict":"keep","reason":"直接记录电流可能与未正确使用电压表检查电压变化有关。","reviewedBy":"codex-cli"}
+{"id":"ca_W7fSQscv","series":1,"item":0,"option":"A","oldPrereq":"ca_tvL2PZ6Y","suggestedPrereq":"ca_tvL2PZ6Y","verdict":"keep","reason":"认为核电荷数不变可能与电荷守恒知识不能迁移到核反应有关。","reviewedBy":"codex-cli"}
+{"id":"ca_HhdN62na","series":1,"item":0,"option":"D","oldPrereq":"ca_8wFpeBRb","suggestedPrereq":"ca_8wFpeBRb","verdict":"keep","reason":"认为传播必须依靠介质可能与对电场的物质性认识不足有关。","reviewedBy":"codex-cli"}
+{"id":"ca_LCzH2MXj","series":1,"item":0,"option":"D","oldPrereq":"ca_HCnD4rJz","suggestedPrereq":"ca_HCnD4rJz","verdict":"keep","reason":"将速度误认为与轨道半径成反比，可能与不会用牛顿第二定律分析向心力有关。","reviewedBy":"codex-cli"}
+{"id":"ca_BB7heakW","series":1,"item":1,"option":"B","oldPrereq":"ca_RfWm4gKW","suggestedPrereq":"ca_RfWm4gKW","verdict":"keep","reason":"误判水平和竖直分速度的变化可能与不能按受力应用牛顿运动定律有关。","reviewedBy":"codex-cli"}
+{"id":"ca_L8SaSn3m","series":1,"item":0,"option":"B","oldPrereq":"ca_2wrALPUu","suggestedPrereq":"ca_2wrALPUu","verdict":"keep","reason":"误认为稀疏的表面层分子斥力占优，可能与分子间作用力的认识有关。","reviewedBy":"codex-cli"}
+{"id":"ca_8alDb665","series":1,"item":0,"option":"A","oldPrereq":"ca_UWuV4t2K","suggestedPrereq":"ca_UWuV4t2K","verdict":"keep","reason":"使用生活化名称选器材可能与对实验器材的认识和使用经验不足有关。","reviewedBy":"codex-cli"}
+{"id":"ca_M8FFDoSf","series":1,"item":0,"option":"A","oldPrereq":"ca_TcknU9qY","suggestedPrereq":"ca_TcknU9qY","verdict":"keep","reason":"认为实验只用于验证可能与对实验在物理研究中作用的认识不足有关。","reviewedBy":"codex-cli"}
+{"id":"ca_UWuV4t2K","series":1,"item":0,"option":"A","oldPrereq":"ca_YmdyV7Wz","suggestedPrereq":"ca_YmdyV7Wz","verdict":"keep","reason":"斜视游码读数可能与使用刻度类器材获取数据的基本方法不熟悉有关。","reviewedBy":"codex-cli"}
+{"id":"ca_kZTsngGk","series":1,"item":0,"option":"C","oldPrereq":"ca_UWuV4t2K","suggestedPrereq":"ca_UWuV4t2K","verdict":"keep","reason":"选C可能源于对测量器材用途的辨识不足，P1与器材使用有关。","reviewedBy":"codex-cli"}
+{"id":"ca_AXCnwENx","series":1,"item":0,"option":"C","oldPrereq":"ca_xwPiEkqA","suggestedPrereq":"ca_xwPiEkqA","verdict":"keep","reason":"选C可能源于对数据涨落及重复测量的分析不足，与P1有关。","reviewedBy":"codex-cli"}
+{"id":"ca_8T9ns3sz","series":1,"item":0,"option":"D","oldPrereq":"ca_xwPiEkqA","suggestedPrereq":"ca_xwPiEkqA","verdict":"keep","reason":"选D只描述趋势，可能与未充分分析数据并概括结论有关，保留P1。","reviewedBy":"codex-cli"}
+{"id":"ca_Q6giTZzN","series":1,"item":1,"option":"D","oldPrereq":"ca_xwPiEkqA","suggestedPrereq":"ca_xwPiEkqA","verdict":"keep","reason":"选D可能源于未结合实验误差分析数据并得出结论，保留P3。","reviewedBy":"codex-cli"}
+{"id":"ca_5uADSB3c","series":2,"item":0,"option":"A","oldPrereq":"ca_Mffis2aU","suggestedPrereq":"ca_Mffis2aU","verdict":"keep","reason":"选A可能将部分电压误认为总电压，与串联电压规律P2有关。","reviewedBy":"codex-cli"}
+{"id":"ca_HAhzqJtY","series":1,"item":1,"option":"A","oldPrereq":"ca_zyLVFWAQ","suggestedPrereq":"ca_zyLVFWAQ","verdict":"keep","reason":"选A可能反映对火线、零线及安全用电知识理解不足，保留P3。","reviewedBy":"codex-cli"}
+{"id":"ca_fkCGhTpV","series":1,"item":0,"option":"C","oldPrereq":"ca_kZTsngGk","suggestedPrereq":"ca_kZTsngGk","verdict":"keep","reason":"选C可能与实验方案缺少明确操作和观察指标有关，保留P1。","reviewedBy":"codex-cli"}
+{"id":"ca_gZ7cAsHi","series":1,"item":0,"option":"B","oldPrereq":"ca_zXUAWguj","suggestedPrereq":"ca_M8FFDoSf","verdict":"replace","reason":"选B忽视实验的检验作用，P3比仅涉及观察的原标注P2更直接。","reviewedBy":"codex-cli"}
+{"id":"ca_D9EyUddr","series":1,"item":0,"option":"B","oldPrereq":"ca_BCyjsvYp","suggestedPrereq":"ca_BCyjsvYp","verdict":"keep","reason":"选B可能与辨认导线中电流方向有困难有关，保留P1。","reviewedBy":"codex-cli"}
+{"id":"ca_RTbNDa62","series":1,"item":0,"option":"D","oldPrereq":"ca_njA7aD8K","suggestedPrereq":"ca_njA7aD8K","verdict":"keep","reason":"选D可能源于未理解光子能量与光强的区别，保留P2。","reviewedBy":"codex-cli"}
+{"id":"ca_SDrWX5uB","series":1,"item":0,"option":"D","oldPrereq":"ca_dyA8AaVY","suggestedPrereq":"ca_dyA8AaVY","verdict":"keep","reason":"选D对质量作出超出控制变量范围的结论，可能与P3有关。","reviewedBy":"codex-cli"}
+{"id":"ca_9tG7LZES","series":1,"item":0,"option":"B","oldPrereq":"ca_xwPiEkqA","suggestedPrereq":"ca_xwPiEkqA","verdict":"keep","reason":"选B可能源于未处理重力与质量的比值，保留P1。","reviewedBy":"codex-cli"}
+{"id":"ca_BB7heakW","series":1,"item":0,"option":"C","oldPrereq":"ca_Be824aaG","suggestedPrereq":"ca_Be824aaG","verdict":"keep","reason":"选C将速度方向指向圆心，可能与线速度方向的理解不足有关，保留P3。","reviewedBy":"codex-cli"}
+{"id":"ca_5uADSB3c","series":1,"item":0,"option":"C","oldPrereq":"ca_Mffis2aU","suggestedPrereq":"ca_Mffis2aU","verdict":"keep","reason":"选C可能来自误以为串联电压平均分配，保留P3。","reviewedBy":"codex-cli"}
+{"id":"ca_Q6giTZzN","series":1,"item":0,"option":"B","oldPrereq":"ca_snE68KGw","suggestedPrereq":"ca_snE68KGw","verdict":"keep","reason":"选B可能源于混淆平均速度和瞬时速度，与P5有关。","reviewedBy":"codex-cli"}
+{"id":"ca_MZDnpiMy","series":1,"item":0,"option":"A","oldPrereq":"ca_Be824aaG","suggestedPrereq":"ca_Be824aaG","verdict":"keep","reason":"选A可能混淆角频率与周期的关系，P3中的角速度知识与之相关。","reviewedBy":"codex-cli"}
+{"id":"ca_8KJJRe8d","series":1,"item":0,"option":"A","oldPrereq":"ca_uCvCDRbc","suggestedPrereq":"ca_uCvCDRbc","verdict":"keep","reason":"选A可能源于未理解多普勒效应中的频率变化，保留P1。","reviewedBy":"codex-cli"}
+{"id":"ca_DSB9GySP","series":1,"item":1,"option":"B","oldPrereq":"ca_ed95C8im","suggestedPrereq":"ca_ed95C8im","verdict":"keep","reason":"选B将两个方向的运动写反，可能与运动分解能力不足有关，保留P1。","reviewedBy":"codex-cli"}
+{"id":"ca_d2R4UDKQ","series":1,"item":0,"option":"D","oldPrereq":"ca_snE68KGw","suggestedPrereq":"ca_snE68KGw","verdict":"keep","reason":"选D可能误用匀变速运动位移公式中的加速度方向，保留P4。","reviewedBy":"codex-cli"}
+{"id":"ca_QebJvFJp","series":1,"item":1,"option":"D","oldPrereq":"ca_xe9s6FcL","suggestedPrereq":"ca_xe9s6FcL","verdict":"keep","reason":"选D可能误用同种电荷相斥的知识，保留P1。","reviewedBy":"codex-cli"}
+{"id":"ca_QJtySSKy","series":1,"item":0,"option":"A","oldPrereq":"ca_sCu9ZPCF","suggestedPrereq":"ca_sCu9ZPCF","verdict":"keep","reason":"选A可能误认为有摩擦时仍满足机械能守恒，保留P1。","reviewedBy":"codex-cli"}
+{"id":"ca_4gHnNEPy","series":1,"item":0,"option":"B","oldPrereq":"ca_xcTl8fJ8","suggestedPrereq":"ca_xcTl8fJ8","verdict":"keep","reason":"选B按性情而非食物分类，可能与动物食物分类依据的理解不足有关，保留P3。","reviewedBy":"codex-cli"}
+{"id":"ca_WybTdveM","series":1,"item":0,"option":"D","oldPrereq":"ca_6tAHqESA","suggestedPrereq":"ca_6tAHqESA","verdict":"keep","reason":"D 将空气说成白色，与描述空气颜色的能力有关，也可能涉及气味判断。","reviewedBy":"codex-cli"}
+{"id":"ca_SZzX4KAu","series":1,"item":1,"option":"C","oldPrereq":"ca_UAijUvVR","suggestedPrereq":"ca_UAijUvVR","verdict":"keep","reason":"C 否认力能使弹簧形变，与推力改变物体形状有关。","reviewedBy":"codex-cli"}
+{"id":"ca_W78UJjaF","series":1,"item":0,"option":"B","oldPrereq":"ca_vGVGOabh","suggestedPrereq":"ca_vGVGOabh","verdict":"keep","reason":"B 将不同种的鸟归为一个种群，与种群的同种生物条件有关。","reviewedBy":"codex-cli"}
+{"id":"ca_Hudo9H2v","series":1,"item":0,"option":"A","oldPrereq":"ca_vGVGOabh","suggestedPrereq":"ca_vGVGOabh","verdict":"keep","reason":"A 颠倒种群和群落的顺序，可能与对种群组成的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_1Gjv3P0f","series":1,"item":0,"option":"D","oldPrereq":"ca_rjapWFfz","suggestedPrereq":"ca_rjapWFfz","verdict":"keep","reason":"D 使用不同长度单位记录，可能与长度单位的选择有关。","reviewedBy":"codex-cli"}
+{"id":"ca_k4naq7dX","series":1,"item":0,"option":"B","oldPrereq":"ca_fPvUUdIp","suggestedPrereq":"ca_fPvUUdIp","verdict":"keep","reason":"B 将塑料皮夹在电池上，可能未认识到塑料是绝缘体。","reviewedBy":"codex-cli"}
+{"id":"ca_xqSiX5Yb","series":1,"item":0,"option":"C","oldPrereq":"ca_9A6ku4Wj","suggestedPrereq":"ca_9A6ku4Wj","verdict":"keep","reason":"C 将冬至说成白昼最长，可能与对公转和季节变化的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_8arcytcv","series":1,"item":0,"option":"C","oldPrereq":"ca_EqZ2ODBn","suggestedPrereq":"ca_EqZ2ODBn","verdict":"keep","reason":"C 选了当地老品种，可能忽略了调查对象的近年来新出现这一条件。","reviewedBy":"codex-cli"}
+{"id":"ca_FLKPbexT","series":1,"item":0,"option":"A","oldPrereq":"ca_fcC35IDz","suggestedPrereq":"ca_fcC35IDz","verdict":"keep","reason":"A 将珊瑚当成植物，与生物分类有关。","reviewedBy":"codex-cli"}
+{"id":"ca_irMGx4QN","series":1,"item":0,"option":"D","oldPrereq":"ca_HcYdNw54","suggestedPrereq":"ca_HcYdNw54","verdict":"keep","reason":"D 将发光发热选为化学变化，可能未依据是否产生新物质判断。","reviewedBy":"codex-cli"}
+{"id":"ca_6tAHqESA","series":1,"item":0,"option":"C","oldPrereq":"ca_znunDVjR","suggestedPrereq":"ca_znunDVjR","verdict":"keep","reason":"C 将空气说成蓝色，与空气无色的认识有关。","reviewedBy":"codex-cli"}
+{"id":"ca_N655s6Ey","series":1,"item":0,"option":"C","oldPrereq":"ca_AfmqQ4Xz","suggestedPrereq":"ca_AfmqQ4Xz","verdict":"keep","reason":"C 将小雨称为气候，可能与区分天气和气候的本质特征有关。","reviewedBy":"codex-cli"}
+{"id":"ca_6KH24Pe0","series":1,"item":0,"option":"C","oldPrereq":"ca_MOOdpO5B","suggestedPrereq":"ca_cYjGfI7O","verdict":"replace","reason":"C 将月球当成绕太阳转的行星，直接涉及月球是地球卫星的认识；地球是行星并不能直接解释此错项。","reviewedBy":"codex-cli"}
+{"id":"ca_Mjn8Jw8i","series":1,"item":0,"option":"C","oldPrereq":"ca_qN2X8D8S","suggestedPrereq":"ca_qN2X8D8S","verdict":"keep","reason":"C 的结果可能来自将氧气误写成 O，与正确书写化学式有关。","reviewedBy":"codex-cli"}
+{"id":"ca_W3docYiv","series":1,"item":0,"option":"A","oldPrereq":"ca_4kgzgZJv","suggestedPrereq":"ca_4kgzgZJv","verdict":"keep","reason":"A 将仍然存在的大熊猫说成已灭绝，与识别已灭绝生物有关。","reviewedBy":"codex-cli"}
+{"id":"ca_2e6tTVX3","series":2,"item":0,"option":"A","oldPrereq":"ca_GDSEwR8h","suggestedPrereq":"ca_GDSEwR8h","verdict":"keep","reason":"A 描述有机物分解和能量释放，可能混淆物质循环与能量流动。","reviewedBy":"codex-cli"}
+{"id":"ca_dMLMhxaH","series":1,"item":0,"option":"C","oldPrereq":"ca_PPD9R8XN","suggestedPrereq":"ca_PPD9R8XN","verdict":"keep","reason":"C 将花瓣和子房的发育结果说错，可能与对花的结构认识有关。","reviewedBy":"codex-cli"}
+{"id":"ca_3Su46zVA","series":2,"item":0,"option":"D","oldPrereq":"ca_wehvTaw9","suggestedPrereq":"ca_wehvTaw9","verdict":"keep","reason":"D 主张整体重做，可能与依据模型不足进行改进的能力有关。","reviewedBy":"codex-cli"}
+{"id":"ca_8arcytcv","series":2,"item":0,"option":"A","oldPrereq":"ca_EqZ2ODBn","suggestedPrereq":"ca_EqZ2ODBn","verdict":"keep","reason":"A 以受欢迎程度作为依据，可能忽略调查对象须为近年来新出现的品种。","reviewedBy":"codex-cli"}
+{"id":"ca_5CsGzZnU","series":2,"item":0,"option":"C","oldPrereq":"ca_jRe37vqz","suggestedPrereq":"ca_jRe37vqz","verdict":"keep","reason":"C 给氢气加系数 2 后原子数不守恒，与质量守恒及其微观本质有关。","reviewedBy":"codex-cli"}
+{"id":"ca_r38sLk9n","series":1,"item":0,"option":"C","oldPrereq":"ca_cYjGfI7O","suggestedPrereq":"ca_cYjGfI7O","verdict":"keep","reason":"C 说月球自己绕太阳转，可能未理解月球是地球的卫星。","reviewedBy":"codex-cli"}
+{"id":"ca_ZTMq83zD","series":1,"item":0,"option":"A","oldPrereq":"ca_iAaPtPBU","suggestedPrereq":"ca_iAaPtPBU","verdict":"keep","reason":"A 因椅子材料是木头而将其归为自然物，可能与识别人造物及其制造者有关。","reviewedBy":"codex-cli"}
+{"id":"ca_xmROhvzD","series":1,"item":0,"option":"D","oldPrereq":"ca_iUmSmYcB","suggestedPrereq":"ca_iUmSmYcB","verdict":"keep","reason":"D 将状态改变当作化学变化，可能与未掌握物理变化的特征有关。","reviewedBy":"codex-cli"}
+{"id":"ca_oAeZBU4s","series":1,"item":0,"option":"B","oldPrereq":"ca_tvr5zQit","suggestedPrereq":"ca_tvr5zQit","verdict":"keep","reason":"B 选了经济作物和珍稀植物，可能沿用了原标注中的调查对象。","reviewedBy":"codex-cli"}
+{"id":"ca_EbLtPDbe","series":1,"item":1,"option":"A","oldPrereq":"ca_znunDVjR","suggestedPrereq":null,"verdict":"clear","reason":"A 选水蒸气涉及空气成分，空气是否无色无味不能直接解释这一选择。","reviewedBy":"codex-cli"}
+{"id":"ca_W78UJjaF","series":1,"item":0,"option":"A","oldPrereq":"ca_vGVGOabh","suggestedPrereq":"ca_vGVGOabh","verdict":"keep","reason":"A 涉及两个公园，可能没有掌握种群须处于一定区域内。","reviewedBy":"codex-cli"}
+{"id":"ca_MUWE3HLD","series":1,"item":0,"option":"B","oldPrereq":"ca_RnSnMBnH","suggestedPrereq":"ca_RnSnMBnH","verdict":"keep","reason":"B 将矿物颗粒当作岩石碎块，可能与未分清岩石和矿物有关。","reviewedBy":"codex-cli"}
+{"id":"ca_iMLR8kt4","series":1,"item":0,"option":"D","oldPrereq":"ca_6jWjyXkf","suggestedPrereq":"ca_6jWjyXkf","verdict":"keep","reason":"D 把自然现象当作用途，可能与对水的重要性及其作用认识不足有关。","reviewedBy":"codex-cli"}
+{"id":"ca_6Uw4ec8R","series":1,"item":0,"option":"A","oldPrereq":"ca_ypSwnRdE","suggestedPrereq":"ca_ypSwnRdE","verdict":"keep","reason":"A 把水蒸气当成小水珠，可能与未分清水的气态和液态有关。","reviewedBy":"codex-cli"}
+{"id":"ca_5zkD6tUR","series":1,"item":0,"option":"A","oldPrereq":"ca_gBE67izk","suggestedPrereq":"ca_gBE67izk","verdict":"keep","reason":"A 误认为四季太阳高度相同，可能与对地球公转相关运动认识不足有关。","reviewedBy":"codex-cli"}
+{"id":"ca_m859i382","series":1,"item":0,"option":"C","oldPrereq":"ca_6Uw4ec8R","suggestedPrereq":"ca_6Uw4ec8R","verdict":"keep","reason":"C 以水溅起解释水珠，可能与未理解水蒸气遇冷液化有关。","reviewedBy":"codex-cli"}
+{"id":"ca_JPQfHP42","series":1,"item":0,"option":"C","oldPrereq":"ca_K6WAHfqt","suggestedPrereq":"ca_K6WAHfqt","verdict":"keep","reason":"C 将电灯的能量来源选为化学能，可能与对化学变化伴随能量转化的认识混淆有关。","reviewedBy":"codex-cli"}
+{"id":"ca_Qbmqwq34","series":1,"item":0,"option":"D","oldPrereq":"ca_HHj4V6az","suggestedPrereq":"ca_HHj4V6az","verdict":"keep","reason":"D 把打碎和拉长视为产生新物质，直接涉及原标注所述的形状变化。","reviewedBy":"codex-cli"}
+{"id":"ca_DXckPTEF","series":1,"item":0,"option":"B","oldPrereq":"ca_2v8Gu7th","suggestedPrereq":"ca_2v8Gu7th","verdict":"keep","reason":"B 所说的形状分组与实际两堆不符，可能与观察和比较不仔细有关。","reviewedBy":"codex-cli"}
+{"id":"ca_DsgznU5s","series":1,"item":0,"option":"C","oldPrereq":"ca_q0RxiAu7","suggestedPrereq":"ca_q0RxiAu7","verdict":"keep","reason":"C 把推和拉当作全部的力，可能是把原标注中的常见力误认为力的全部。","reviewedBy":"codex-cli"}
+{"id":"ca_ZmsvagWd","series":1,"item":1,"option":"C","oldPrereq":"ca_i3Y4yxsa","suggestedPrereq":"ca_i3Y4yxsa","verdict":"keep","reason":"C 认为夜间降温和晒干储存是为了增强光合作用，可能与不清楚光合作用的条件有关。","reviewedBy":"codex-cli"}
+{"id":"ca_AfmqQ4Xz","series":1,"item":0,"option":"D","oldPrereq":"ca_2v8Gu7th","suggestedPrereq":"ca_2v8Gu7th","verdict":"keep","reason":"D 未将蝙蝠与鲸、海豚归为一类，可能与缺少对其特征的观察比较有关。","reviewedBy":"codex-cli"}
+{"id":"ca_42hAzseP","series":2,"item":0,"option":"D","oldPrereq":"ca_eTa9g9HX","suggestedPrereq":"ca_eTa9g9HX","verdict":"keep","reason":"D 将发热的主要能量去向选为声音，可能与未识别热能有关。","reviewedBy":"codex-cli"}
+{"id":"ca_Hudo9H2v","series":1,"item":0,"option":"C","oldPrereq":"ca_vGVGOabh","suggestedPrereq":"ca_vGVGOabh","verdict":"keep","reason":"C 把池塘中同种鲤鱼称为群落，可能与未掌握种群的定义有关。","reviewedBy":"codex-cli"}
+{"id":"ca_VKU9hc8E","series":1,"item":0,"option":"B","oldPrereq":"ca_cvPPJHbz","suggestedPrereq":"ca_cvPPJHbz","verdict":"keep","reason":"B 同时改变水温和搅拌条件，可能与未认识到两者都是影响溶解快慢的因素有关。","reviewedBy":"codex-cli"}
+{"id":"ca_sBKyArTT","series":1,"item":0,"option":"A","oldPrereq":"ca_AfmqQ4Xz","suggestedPrereq":null,"verdict":"clear","reason":"A 只改变叶片外观而未解决发黄问题，候选中的分类、观察或建模能力均不能直接解释这一选择。","reviewedBy":"codex-cli"}
+{"id":"ca_fEA6ksyH","series":1,"item":0,"option":"A","oldPrereq":"ca_GDSEwR8h","suggestedPrereq":"ca_GDSEwR8h","verdict":"keep","reason":"A 否认信息传递的作用，可能与未掌握稳态调节中信息交流反馈的实例有关。","reviewedBy":"codex-cli"}
+{"id":"ca_k4JwNiQg","series":1,"item":0,"option":"D","oldPrereq":"ca_iMLR8kt4","suggestedPrereq":"ca_iMLR8kt4","verdict":"keep","reason":"D 选择空气而非水的内容，可能与对空气和水各自用途的认识混淆有关。","reviewedBy":"codex-cli"}
+{"id":"ca_SzWpbXLx","series":1,"item":0,"option":"C","oldPrereq":"ca_x8emHlDT","suggestedPrereq":"ca_x8emHlDT","verdict":"keep","reason":"C 把石头当成生物，直接涉及识别生物和非生物。","reviewedBy":"codex-cli"}
+{"id":"ca_DfGbmT4E","series":1,"item":0,"option":"D","oldPrereq":"ca_MGtxHfGu","suggestedPrereq":"ca_MGtxHfGu","verdict":"keep","reason":"选 D 认为慢滑小车没有能量，可能与不理解运动物体具有能量有关。","reviewedBy":"codex-cli"}
+{"id":"ca_x2UHx9VU","series":1,"item":0,"option":"D","oldPrereq":"ca_GRdtgs7G","suggestedPrereq":"ca_GRdtgs7G","verdict":"keep","reason":"选 D 把阳光和泥土列为小狗的基本需要，可能与混淆动植物生存需要有关。","reviewedBy":"codex-cli"}
+{"id":"ca_xrtQTMnS","series":1,"item":0,"option":"A","oldPrereq":"ca_rpnw2JgZ","suggestedPrereq":"ca_rpnw2JgZ","verdict":"keep","reason":"选 A 把地下水超采归为污染，可能与不理解资源短缺及其原因有关。","reviewedBy":"codex-cli"}
+{"id":"ca_0nSa2sri","series":2,"item":0,"option":"D","oldPrereq":"ca_vGVGOabh","suggestedPrereq":"ca_vGVGOabh","verdict":"keep","reason":"选 D 只记录蚂蚁数量，可能是将种群个体数误当作社群行为的证据。","reviewedBy":"codex-cli"}
+{"id":"ca_XUMJwfwU","series":1,"item":0,"option":"D","oldPrereq":"ca_56aNLr3O","suggestedPrereq":"ca_56aNLr3O","verdict":"keep","reason":"选 D 颠倒太阳系和银河系的包含关系，可能与不知道太阳是银河系中的恒星有关。","reviewedBy":"codex-cli"}
+{"id":"ca_MOOdpO5B","series":1,"item":0,"option":"D","oldPrereq":"ca_7khj08RT","suggestedPrereq":"ca_7khj08RT","verdict":"keep","reason":"选 D 把地球说成恒星，可能与尚未建立地球是行星的认识有关。","reviewedBy":"codex-cli"}
+{"id":"ca_3bZNHIV7","series":1,"item":1,"option":"C","oldPrereq":"ca_GDSEwR8h","suggestedPrereq":"ca_GDSEwR8h","verdict":"keep","reason":"选 C 认为能量也能循环，可能与混淆物质循环和能量流动有关。","reviewedBy":"codex-cli"}
+{"id":"ca_7LrflvaG","series":1,"item":0,"option":"A","oldPrereq":"ca_fPvUUdIp","suggestedPrereq":"ca_fPvUUdIp","verdict":"keep","reason":"选 A 认为导线不必需，可能与不理解导体的导电作用有关。","reviewedBy":"codex-cli"}
+{"id":"ca_DfGbmT4E","series":1,"item":0,"option":"C","oldPrereq":"ca_LvxTaNmP","suggestedPrereq":"ca_LvxTaNmP","verdict":"keep","reason":"选 C 把风能当作电风扇的能量来源，可能与不能区分能量形式有关。","reviewedBy":"codex-cli"}
+{"id":"ca_Np0vMe02","series":1,"item":0,"option":"D","oldPrereq":"ca_6JfUcXJK","suggestedPrereq":"ca_6JfUcXJK","verdict":"keep","reason":"选 D 把长出手脚当作生命起点，可能与不理解细胞是生命活动的基本单位有关。","reviewedBy":"codex-cli"}
+{"id":"ca_xcTl8fJ8","series":1,"item":0,"option":"C","oldPrereq":"ca_fcC35IDz","suggestedPrereq":"ca_fcC35IDz","verdict":"keep","reason":"选 C 把皮毛颜色当作分类依据，可能与分析分类依据的能力有关。","reviewedBy":"codex-cli"}
+{"id":"ca_qx7QmKrD","series":1,"item":1,"option":"C","oldPrereq":"ca_veuXDubK","suggestedPrereq":"ca_veuXDubK","verdict":"keep","reason":"选 C 用水面反射解释看到的鱼，可能与混淆反射现象和折射现象有关。","reviewedBy":"codex-cli"}
+{"id":"ca_jv53GyN7","series":1,"item":0,"option":"A","oldPrereq":"ca_2v8Gu7th","suggestedPrereq":"ca_2v8Gu7th","verdict":"keep","reason":"选 A 只提用力而未说明形状变化，可能与观察比较并表达变化有关。","reviewedBy":"codex-cli"}
+{"id":"ca_k4naq7dX","series":1,"item":0,"option":"A","oldPrereq":"ca_7LrflvaG","suggestedPrereq":"ca_7LrflvaG","verdict":"keep","reason":"选 A 忽略开关断开对电路的影响，可能与对电路元件及其作用的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_FQ9SdRvu","series":1,"item":1,"option":"C","oldPrereq":"ca_QS73GYLV","suggestedPrereq":"ca_QS73GYLV","verdict":"keep","reason":"选 C 把导热快解释为物体本身热，可能与不理解材料的导热性有关。","reviewedBy":"codex-cli"}
+{"id":"ca_UiNnyxGh","series":1,"item":0,"option":"C","oldPrereq":"ca_iRDXtzxf","suggestedPrereq":"ca_iRDXtzxf","verdict":"keep","reason":"选 C 只考虑受热实验，可能与对空气受热膨胀的认识不完整有关。","reviewedBy":"codex-cli"}
+{"id":"ca_McEtERgy","series":1,"item":0,"option":"B","oldPrereq":"ca_nhKNJpSn","suggestedPrereq":"ca_nhKNJpSn","verdict":"keep","reason":"选 B 只复述例子而忽略主线，可能与整本书阅读经验不足有关。","reviewedBy":"codex-cli"}
+{"id":"ca_0PmQ3XrM","series":1,"item":1,"option":"D","oldPrereq":"ca_152UB3Gh","suggestedPrereq":"ca_152UB3Gh","verdict":"keep","reason":"选 D 把嘎子的故事对应到另一部作品，可能与对《小兵张嘎》的认识有关。","reviewedBy":"codex-cli"}
+{"id":"ca_5DS8mPj4","series":2,"item":0,"option":"A","oldPrereq":"ca_GyQEdbby","suggestedPrereq":"ca_GyQEdbby","verdict":"keep","reason":"选 A 未辨别“鸟”和“乌”的字形，可能与常用汉字书写能力有关。","reviewedBy":"codex-cli"}
+{"id":"ca_KZrkVQQF","series":1,"item":0,"option":"A","oldPrereq":"ca_juSS9p65","suggestedPrereq":"ca_juSS9p65","verdict":"keep","reason":"选 A 遗漏具体时间和提前天数，可能与倾听时抓取并转述要点有关。","reviewedBy":"codex-cli"}
+{"id":"ca_hhpy4KUa","series":1,"item":0,"option":"D","oldPrereq":"ca_MbHhC0ud","suggestedPrereq":"ca_MbHhC0ud","verdict":"keep","reason":"选 D 逐一复述细节而未概括，可能与提取文本主要内容的能力有关。","reviewedBy":"codex-cli"}
+{"id":"ca_irEeQk5z","series":1,"item":0,"option":"C","oldPrereq":"ca_W7Ter2ps","suggestedPrereq":"ca_W7Ter2ps","verdict":"keep","reason":"选 C 把龙凤也解释为高洁坚韧，可能与对龙凤文化意象的认识有关。","reviewedBy":"codex-cli"}
+{"id":"ca_NRMPEUz6","series":1,"item":0,"option":"B","oldPrereq":"ca_ipAFj2JC","suggestedPrereq":"ca_ipAFj2JC","verdict":"keep","reason":"B只追问册数，可能未能运用材料判断借阅增长是否支持兴趣提高的推论。","reviewedBy":"codex-cli"}
+{"id":"ca_guSTydlN","series":1,"item":1,"option":"B","oldPrereq":"ca_wvs6gCpa","suggestedPrereq":"ca_wvs6gCpa","verdict":"keep","reason":"B选用流程图呈现数据，可能混淆了流程图与图表各自的用途。","reviewedBy":"codex-cli"}
+{"id":"ca_sTKBqAag","series":1,"item":0,"option":"A","oldPrereq":"ca_eee8hLj2","suggestedPrereq":"ca_eee8hLj2","verdict":"keep","reason":"A以多数人赞成为依据，可能未能结合实际事例支持观点。","reviewedBy":"codex-cli"}
+{"id":"ca_mNUbTAWd","series":1,"item":1,"option":"A","oldPrereq":"ca_ZR9h6Ecy","suggestedPrereq":"ca_ZR9h6Ecy","verdict":"keep","reason":"A把材料中的用词准确当作观点，可能未区分观点与材料。","reviewedBy":"codex-cli"}
+{"id":"ca_CMwpaYc8","series":1,"item":0,"option":"C","oldPrereq":"ca_V5mDAd7F","suggestedPrereq":"ca_V5mDAd7F","verdict":"keep","reason":"C只按顺序理解三条信息，可能未把握其中的因果和制约关系。","reviewedBy":"codex-cli"}
+{"id":"ca_uEOIgP8e","series":1,"item":0,"option":"D","oldPrereq":"ca_ndCKv0OV","suggestedPrereq":"ca_ndCKv0OV","verdict":"keep","reason":"D只关注事物特点是否准确，可能仍停留在清楚说明事物的前置要求上。","reviewedBy":"codex-cli"}
+{"id":"ca_eNn2EZFk","series":1,"item":0,"option":"B","oldPrereq":"ca_swmgn0LN","suggestedPrereq":"ca_swmgn0LN","verdict":"keep","reason":"B只选择询问身边的人，可能缺少按调查需要利用多种渠道的意识。","reviewedBy":"codex-cli"}
+{"id":"ca_e3hj0G3O","series":1,"item":0,"option":"D","oldPrereq":"ca_M7d6v5kv","suggestedPrereq":"ca_M7d6v5kv","verdict":"keep","reason":"D将美化误归为形容词，可能未借助词典等途径了解词义及用法。","reviewedBy":"codex-cli"}
+{"id":"ca_DB4zK6MC","series":1,"item":0,"option":"C","oldPrereq":"ca_sgKty3e2","suggestedPrereq":"ca_sgKty3e2","verdict":"keep","reason":"C的引文与对人物勤劳的评价不对应，可能与未理解作品语言和内涵有关。","reviewedBy":"codex-cli"}
+{"id":"ca_5P6VQtq5","series":2,"item":0,"option":"C","oldPrereq":"ca_9mV62ahn","suggestedPrereq":"ca_9mV62ahn","verdict":"keep","reason":"C行距不匀且书写缓慢，可能未掌握兼顾行款整齐和一定速度的要求。","reviewedBy":"codex-cli"}
+{"id":"ca_g8uDKxm7","series":1,"item":1,"option":"A","oldPrereq":"ca_152UB3Gh","suggestedPrereq":"ca_152UB3Gh","verdict":"keep","reason":"A将《可爱的中国》等归入社会主义先进文化，可能未掌握这些作品反映革命传统。","reviewedBy":"codex-cli"}
+{"id":"ca_KQVDenaS","series":1,"item":0,"option":"D","oldPrereq":"ca_QQVrIxV7","suggestedPrereq":"ca_QQVrIxV7","verdict":"keep","reason":"D只写目的而无活动步骤，可能与不会设计简单活动方案有关。","reviewedBy":"codex-cli"}
+{"id":"ca_P9gPDTGW","series":1,"item":0,"option":"C","oldPrereq":"ca_7HRfRGPQ","suggestedPrereq":"ca_7HRfRGPQ","verdict":"keep","reason":"C将《骆驼祥子》与《红岩》按旧社会题材归类，可能对革命文学的归类认识不清。","reviewedBy":"codex-cli"}
+{"id":"ca_BJiThwjS","series":1,"item":0,"option":"B","oldPrereq":"ca_152UB3Gh","suggestedPrereq":"ca_152UB3Gh","verdict":"keep","reason":"B选入反映革命传统的《闪闪的红星》，可能将熟悉的革命传统作品与指定书目混淆。","reviewedBy":"codex-cli"}
