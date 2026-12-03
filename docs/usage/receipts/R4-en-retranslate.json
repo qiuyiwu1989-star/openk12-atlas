@@ -1,0 +1,80 @@
+{
+  "batch": "R4-en-retranslate",
+  "sourceRevision": "74febc14f7b1fc733bef5cc243f02530bfd5cdbb",
+  "records": 60,
+  "usage": {
+    "input_tokens": 115179,
+    "cached_input_tokens": 8192,
+    "output_tokens": 3124
+  },
+  "calls": [
+    {
+      "call": "0/events1.jsonl",
+      "sha256": "e7927354c7a3dfee9a09b78b34d49f52c81b20ba9d0abfe0a29b8d2cccf714e5",
+      "usage": {
+        "input_tokens": 19365,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 530,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "call": "1/events1.jsonl",
+      "sha256": "a195a436e05113bc21250e4b072986e803f4c23fff38dda50cfb9895c864afe5",
+      "usage": {
+        "input_tokens": 19381,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 529,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "call": "2/events1.jsonl",
+      "sha256": "abb917a0c80d46bb69a34ce77ac4c587acd10a5b21243bdd0b6f2bd3a563dbb6",
+      "usage": {
+        "input_tokens": 19378,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 527,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "call": "3/events1.jsonl",
+      "sha256": "99a9bead912335ed9b97ea326435cc04dd2d60ed8b73660a4dcb6d328d1b00e4",
+      "usage": {
+        "input_tokens": 19374,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 509,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "call": "3/events2.jsonl",
+      "sha256": "dca5f5dc9e9c0dde87b82a41118f8cde9d593942167af7d97dcf7375a9957c15",
+      "usage": {
+        "input_tokens": 19374,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 517,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "call": "3/events3.jsonl",
+      "sha256": "73cadcfd36d02bc3793f4001602068996698c38b34831dbb69d1aee178826c62",
+      "usage": {
+        "input_tokens": 18307,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 512,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "totalTokens": 118303,
+  "method": "逐条按裁决及基线数据比对；直接模型调用用量取自 turn.completed，缓存输入包含在输入中。清单程序本身没有直接模型调用。"
+}
