@@ -1,0 +1,112 @@
+[
+ {
+  "lesson": "db24fae0e4-011",
+  "volume": "（根据2022年版课程标准修订）义务教育教科书·英语（PEP）四年级上册",
+  "currentUnit": "Unit 3 Places we live in",
+  "currentTitle": "Part C Project: Make a dream community mode",
+  "sourcePage": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=02736c70-9509-438f-8e16-2902feaf5ed8&catalogType=tchMaterial&subCatalog=dzjc",
+  "verifiedPages": [
+   {
+    "imageNumber": 5,
+    "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/02736c70-9509-438f-8e16-2902feaf5ed8.t/zh-CN/1756191650635/transcode/image/5.jpg",
+    "sha256": "e7500b22835e385d36ee90b707ed7c42a8308b5a5b2fce95f620fe8e320ed35a"
+   },
+   {
+    "imageNumber": 39,
+    "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/02736c70-9509-438f-8e16-2902feaf5ed8.t/zh-CN/1756191650635/transcode/image/39.jpg",
+    "sha256": "17924dab4c49dfca4671a6a5a8b327ee190be92c10eb2bb8de98c2dc8813d49a"
+   }
+  ],
+  "finding": "目录列出 Unit 3 Places we live in；印刷第 34 页的 C 部分项目标题以 model 结尾。",
+  "proposal": "保留册、单元和编号；课名末尾 mode 更正为 model。",
+  "status": "Codex 草稿·待审"
+ },
+ {
+  "lesson": "e4af7733eb-069",
+  "volume": "普通高中教科书·地理必修 第二册",
+  "currentUnit": "其他 / 旅游地理（旧版人教版选修三）",
+  "currentTitle": "旅游规划",
+  "sourcePage": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8452d2cf-1a23-4656-84b9-26616cbd2eff&catalogType=tchMaterial&subCatalog=dzjc",
+  "verifiedPages": [
+   {
+    "imageNumber": 4,
+    "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8452d2cf-1a23-4656-84b9-26616cbd2eff.t/zh-CN/1787023154905/transcode/image/4.jpg",
+    "sha256": "56c0b50a4bd6c2082e943840bbfef7597e69396b59a05492abab67e27b14dfcb"
+   },
+   {
+    "imageNumber": 5,
+    "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8452d2cf-1a23-4656-84b9-26616cbd2eff.t/zh-CN/1787023154905/transcode/image/5.jpg",
+    "sha256": "76574c9ef559880860c79dbe910ca06c36d129b4051bf3b013e89973830c7166"
+   }
+  ],
+  "finding": "两张目录页完整覆盖五章，从人口到环境与发展。旅游规划未列为本册课时。",
+  "proposal": "从本册正式课时映射中移出，作为平台旧版选修拓展资源保留来源。在旧版课名及页码经核实前不指定去向。",
+  "status": "Codex 草稿·待审"
+ },
+ {
+  "lesson": "f4a03788cd-046",
+  "volume": "普通高中教科书·语文选择性必修 下册",
+  "currentUnit": "高考复习",
+  "currentTitle": "诗歌鉴赏",
+  "sourcePage": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2de54e6d-1f82-4fdc-9f26-c94dfed9c5af&catalogType=tchMaterial&subCatalog=dzjc",
+  "verifiedPages": [
+   {
+    "imageNumber": 4,
+    "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/4.jpg",
+    "sha256": "11071db77657d751f0b015a4cefe4344ad6177bdec319f2243ea8085f2d63c6d"
+   },
+   {
+    "imageNumber": 5,
+    "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.t/zh-CN/1787023161945/transcode/image/5.jpg",
+    "sha256": "ac8607edd997b8fb3199c593b2b959116bc3eca54edfdab333d05660d7e70ea5"
+   }
+  ],
+  "finding": "本册目录列单元、具体篇目和古诗词诵读，未列名为高考复习的单元或名为诗歌鉴赏的课。",
+  "proposal": "从本册正式课时映射中移出，保留为跨篇目复习资源；不把通用标题直接分配给某一首诗。",
+  "status": "Codex 草稿·待审"
+ },
+ {
+  "lesson": "887a2ae397-040",
+  "volume": "普通高中教科书·数学（A版）选择性必修 第三册",
+  "currentUnit": "高考复习",
+  "currentTitle": "合理设元与解三角形",
+  "sourcePage": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ffaba6c3-497d-47b0-b91a-784f43625507&catalogType=tchMaterial&subCatalog=dzjc",
+  "verifiedPages": [
+   {
+    "imageNumber": 5,
+    "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ffaba6c3-497d-47b0-b91a-784f43625507.t/zh-CN/1787023175649/transcode/image/5.jpg",
+    "sha256": "5d987a840b4bd2e7e9a47de1b35c605e7ccdb360a38fd822067c142ee260f4da"
+   }
+  ],
+  "finding": "全册目录列第六章计数原理、第七章随机变量及其分布、第八章成对数据的统计分析；无解三角形复习课。",
+  "proposal": "移出本册正式课时映射，保留为复习资源。未核实与某一课的直接对应前，不改挂其他册。",
+  "status": "Codex 草稿·待审"
+ },
+ {
+  "lesson": "c8a8e8c2df-036",
+  "volume": "普通高中教科书·生物学选择性必修3 生物技术与工程",
+  "currentUnit": "第4章 生物技术的安全性与伦理问题 / 综合专题",
+  "currentTitle": "细胞的物质运输",
+  "sourcePage": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d12ff6b6-b6cd-444a-9749-4642aa350482&catalogType=tchMaterial&subCatalog=dzjc",
+  "verifiedPages": [
+   {
+    "imageNumber": 4,
+    "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d12ff6b6-b6cd-444a-9749-4642aa350482.t/zh-CN/1787023134102/transcode/image/4.jpg",
+    "sha256": "a795a9fb68334177bda6b602d7fc7c157cd4c57f7f9bac37009671e0e54ea525"
+   },
+   {
+    "imageNumber": 5,
+    "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d12ff6b6-b6cd-444a-9749-4642aa350482.t/zh-CN/1787023134102/transcode/image/5.jpg",
+    "sha256": "b940778a8dfd0d2cf6c8404b66d99c972263239b8adf28813453d5c8b78a834c"
+   },
+   {
+    "imageNumber": 6,
+    "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d12ff6b6-b6cd-444a-9749-4642aa350482.t/zh-CN/1787023134102/transcode/image/6.jpg",
+    "sha256": "11bf4a560cf077b0426d3a9bcecefcf89e37481eba5e6272ba65ded335905859"
+   }
+  ],
+  "finding": "本册目录第 4 章为生物技术的安全性与伦理问题，列出三个小节；细胞的物质运输未列为本章课时。",
+  "proposal": "移出本章正式课时映射，保留综合专题来源。若后续用作物质运输复习素材，单独建立资源关联。",
+  "status": "Codex 草稿·待审"
+ }
+]
