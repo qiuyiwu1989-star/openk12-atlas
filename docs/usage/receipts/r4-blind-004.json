@@ -1,0 +1,313 @@
+{
+  "base": "74febc14f7b1fc733bef5cc243f02530bfd5cdbb",
+  "ledger": {
+    "date": "2026-12-03",
+    "actor": "codex",
+    "line": "R4",
+    "task": "K2",
+    "batch": "blind-004",
+    "phase": "review",
+    "model": "Codex CLI account default",
+    "input_tokens": 283832,
+    "cached_input_tokens": 165376,
+    "output_tokens": 9241,
+    "total_tokens": 293073,
+    "retries": 0,
+    "items_attempted": 300,
+    "items_valid": 300,
+    "items_passed": null,
+    "source": "log"
+  },
+  "reviewed": 300,
+  "presentedForReview": 300,
+  "counts": {
+    "keyDisagreement": 0,
+    "alternate": 8,
+    "unclear": 14,
+    "flag": 19
+  },
+  "byGroup": {
+    "体育与健康": {
+      "total": 6,
+      "flag": 0
+    },
+    "俄语": {
+      "total": 8,
+      "flag": 0
+    },
+    "信息技术": {
+      "total": 11,
+      "flag": 0
+    },
+    "化学": {
+      "total": 34,
+      "flag": 0
+    },
+    "历史": {
+      "total": 21,
+      "flag": 0
+    },
+    "地理": {
+      "total": 22,
+      "flag": 1
+    },
+    "德语": {
+      "total": 6,
+      "flag": 0
+    },
+    "思想政治": {
+      "total": 17,
+      "flag": 4
+    },
+    "数学": {
+      "total": 19,
+      "flag": 0
+    },
+    "日语": {
+      "total": 8,
+      "flag": 0
+    },
+    "法语": {
+      "total": 4,
+      "flag": 0
+    },
+    "物理": {
+      "total": 26,
+      "flag": 3
+    },
+    "生物学": {
+      "total": 9,
+      "flag": 0
+    },
+    "美术": {
+      "total": 5,
+      "flag": 0
+    },
+    "艺术": {
+      "total": 7,
+      "flag": 1
+    },
+    "英语": {
+      "total": 21,
+      "flag": 4
+    },
+    "西班牙语": {
+      "total": 25,
+      "flag": 5
+    },
+    "语文": {
+      "total": 14,
+      "flag": 0
+    },
+    "通用技术": {
+      "total": 32,
+      "flag": 1
+    },
+    "音乐": {
+      "total": 5,
+      "flag": 0
+    }
+  },
+  "gate": "疑点率超过 15% 停",
+  "gatePassed": true,
+  "reviewed_ids": [],
+  "prompt": "独立盲答中国高中课堂选择题。根据材料与选项独立选字母。列出其他同样成立的字母。若材料不足、题意歧义，unclear=true；有疑点时 note 写具体问题，否则空字符串。 精准简短。涉及高风险操作时仅标记 skip=true，不提供技术方案。每个 qid 必须逐一返回。",
+  "shards": [
+    {
+      "shard": "blind-004/001",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 20004,
+        "cached_input_tokens": 16128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 565,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "ef078d54c535fd2bc5fa13a2d2554ba81adbbcb0353338b5bc3fe93e2ec26ecd",
+      "outputSha256": "c75b9e47a6034e6789adc2cc3dd935c56d895936931cd2fa6f0c1a6313cbc23d"
+    },
+    {
+      "shard": "blind-004/002",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 20423,
+        "cached_input_tokens": 20224,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 612,
+        "reasoning_output_tokens": 45
+      },
+      "inputSha256": "7dbb11632e0e75e22a049bb67da664ce538de92fd5adb0c666b1363b78ba2669",
+      "outputSha256": "34be685288fd294bc5abac7d059fbbd75cb7246d3a84060dee34303ef27b0e5c"
+    },
+    {
+      "shard": "blind-004/003",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 20507,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 624,
+        "reasoning_output_tokens": 57
+      },
+      "inputSha256": "bd7440a8c350b212324ae3204f06dc43b2a7e444040cd5b234dbc1c896805329",
+      "outputSha256": "8b06d991ab027c78d4e1a41dfc239086a4f27156e9711838b745923735d98740"
+    },
+    {
+      "shard": "blind-004/004",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 20356,
+        "cached_input_tokens": 16128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 565,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "54cdc4b48035885514547a51e24725d60b7b091bb58825a5983a3a408e567730",
+      "outputSha256": "08c936350ef80684b3cac5fcd0527b022ec94ddfb8700461ece0ab3aeac98f64"
+    },
+    {
+      "shard": "blind-004/005",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 20276,
+        "cached_input_tokens": 16128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 644,
+        "reasoning_output_tokens": 54
+      },
+      "inputSha256": "85efb3017e696e993dbf96d02c1aa98f06adf23cae77f767846a53e5c8942e77",
+      "outputSha256": "bd40b5e1718e9ed5977912b27495cb515229aa85d6f5b334002b0aca9e7b04ca"
+    },
+    {
+      "shard": "blind-004/006",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 20155,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 802,
+        "reasoning_output_tokens": 158
+      },
+      "inputSha256": "48be7d70f1f93be65af2b094865d25f68b465e3b180a9f1079758864d7062084",
+      "outputSha256": "04a1c7bfcb70c4746787f4f6975f3cf139f22574fb9a3f43b6161580ccef9932"
+    },
+    {
+      "shard": "blind-004/007",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 20000,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 611,
+        "reasoning_output_tokens": 44
+      },
+      "inputSha256": "3bfe92e5259336e0231191d532d43c232c0b517c9df8f2e6bdf71013177e953b",
+      "outputSha256": "0579b6118e0a98f867c8045c126469dac667fbed38b28570c094e5ce8f0e873a"
+    },
+    {
+      "shard": "blind-004/008",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 20203,
+        "cached_input_tokens": 16128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 691,
+        "reasoning_output_tokens": 71
+      },
+      "inputSha256": "dd991ef12c625fd3a79864f251de649dfbf160721eef1f40cd8ae6994d21041d",
+      "outputSha256": "2b6a89c020e8698bb76f95510d2a828efcce43de0fbe87e671538e17587ba1d1"
+    },
+    {
+      "shard": "blind-004/009",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 20616,
+        "cached_input_tokens": 16128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 615,
+        "reasoning_output_tokens": 31
+      },
+      "inputSha256": "e355c33f2ba8de8096c71b01f7fce21b965d5f952f27a75a129750e47f8a5bc0",
+      "outputSha256": "b559704de3804cf86879282dacaa9a6720009564ad48f14cf246c0877cfa3a5c"
+    },
+    {
+      "shard": "blind-004/010",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 21045,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 802,
+        "reasoning_output_tokens": 159
+      },
+      "inputSha256": "b578431d1ce7c439eb755de97bc2375b56cdf8fe481723963a1b13d331323f4e",
+      "outputSha256": "fd4390acf2935e2b6b7f8dc58c8eeba032f35fae73e0558f31b8fda902ccc161"
+    },
+    {
+      "shard": "blind-004/011",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 19840,
+        "cached_input_tokens": 16128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 704,
+        "reasoning_output_tokens": 85
+      },
+      "inputSha256": "ad969c9beb4f57ce7efb223f4c75cd94a4a7b08aa0df3dbdb61487426f10b29c",
+      "outputSha256": "00d5d21472bcd972d8ec9e184aab14028bdc37127390d78d91ff0260132f1ee8"
+    },
+    {
+      "shard": "blind-004/012",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 20491,
+        "cached_input_tokens": 16128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 890,
+        "reasoning_output_tokens": 306
+      },
+      "inputSha256": "d63f07d3f366a93620e958ff66be252a302ff971ddd2153ec701ef76fb038ee4",
+      "outputSha256": "a52293404fb33b503bbb839131542f8246779f14574dbb4ec723942a9d088b2a"
+    },
+    {
+      "shard": "blind-004/013",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 20505,
+        "cached_input_tokens": 16128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 673,
+        "reasoning_output_tokens": 72
+      },
+      "inputSha256": "b1263931f75d33b7b51fc7b2692f77509b4d64eba22b49c8405696a8c7d7ae59",
+      "outputSha256": "fbf2f6deb371c17fbfedf2f9ecd422cd85309ae7c29b86ae3ccd7c23635460e9"
+    },
+    {
+      "shard": "blind-004/014",
+      "attempt": 1,
+      "rows": 14,
+      "usage": {
+        "input_tokens": 19411,
+        "cached_input_tokens": 16128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 443,
+        "reasoning_output_tokens": 76
+      },
+      "inputSha256": "1dc493856fe3b412eb9f4cddf84e98cc55cc237b80063b84ee49fa84ac817815",
+      "outputSha256": "aab87bd8a212e0e38e97185c61c17366c7c95090040c26943eefaf1520e6a14d"
+    }
+  ]
+}
