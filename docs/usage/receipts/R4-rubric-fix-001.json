@@ -1,0 +1,47 @@
+{
+  "batch": "R4-rubric-fix-001",
+  "sourceRevision": "74febc14f7b1fc733bef5cc243f02530bfd5cdbb",
+  "records": 36,
+  "usage": {
+    "input_tokens": 66498,
+    "cached_input_tokens": 0,
+    "output_tokens": 5450
+  },
+  "calls": [
+    {
+      "call": "0/events1.jsonl",
+      "sha256": "763e46f0c3eb67771ac619ae4ee85d9e51af8c80af0ebb0b83457f051a63dc56",
+      "usage": {
+        "input_tokens": 22191,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1786,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "call": "1/events1.jsonl",
+      "sha256": "2d0ab39f308c337f4da750a26f70bdae3b8a89000df5de0a24e9eef45c1213f8",
+      "usage": {
+        "input_tokens": 21993,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1787,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "call": "2/events1.jsonl",
+      "sha256": "6da4eced89a52f4259b3897f95feaaf26243aed74036e654a836c564ac0ec498",
+      "usage": {
+        "input_tokens": 22314,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1877,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "totalTokens": 71948,
+  "method": "逐条按裁决及基线数据比对；直接模型调用用量取自 turn.completed，缓存输入包含在输入中。清单程序本身没有直接模型调用。"
+}
