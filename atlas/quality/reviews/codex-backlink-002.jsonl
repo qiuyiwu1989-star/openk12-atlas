@@ -13,7 +13,7 @@
 {"id":"ca_EQK8Ec4u","series":1,"item":0,"option":"D","oldPrereq":"ca_nJcDGyz7","suggestedPrereq":"ca_nJcDGyz7","verdict":"keep","reason":"选 D 过度肯定结论，可能与分析数据并得出合理结论的能力有关。","reviewedBy":"codex-cli"}
 {"id":"ca_zWiSsqiF","series":1,"item":1,"option":"B","oldPrereq":"ca_MQ57rcRz","suggestedPrereq":"ca_MQ57rcRz","verdict":"keep","reason":"选 B 将水分子变化为原子，可能与分子和原子的区别认识不足有关。","reviewedBy":"codex-cli"}
 {"id":"ca_FN2vtkjA","series":1,"item":0,"option":"A","oldPrereq":"ca_MQ57rcRz","suggestedPrereq":"ca_MQ57rcRz","verdict":"keep","reason":"选 A 的电子数对应氯离子，可能与未分清原子和离子有关。","reviewedBy":"codex-cli"}
-{"id":"ca_3XR2XK9m","series":1,"item":0,"option":"A","oldPrereq":"ca_FREUUGu7","suggestedPrereq":"ca_nJcDGyz7","verdict":"replace","reason":"选 A 把浓度相等当作平衡证据，与分析条件并推理的能力有关；P3 的守恒和比例关系不能直接解释这一误判。","reviewedBy":"codex-cli"}
+{"id":"ca_3XR2XK9m","series":1,"item":0,"option":"A","oldPrereq":"ca_FREUUGu7","suggestedPrereq":"ca_nJcDGyz7","verdict":"replace","reason":"选 A 把浓度相等当作平衡证据，与分析条件并推理的能力有关；ca_FREUUGu7 的守恒和比例关系不能直接解释这一误判。","reviewedBy":"codex-cli"}
 {"id":"ca_bp9ABZKt","series":1,"item":0,"option":"A","oldPrereq":"ca_MQ57rcRz","suggestedPrereq":"ca_MQ57rcRz","verdict":"keep","reason":"选 A 混淆原子光谱与分子中化学键，可能与原子和分子的区别认识不足有关。","reviewedBy":"codex-cli"}
 {"id":"ca_Vq3j5ydh","series":1,"item":1,"option":"A","oldPrereq":"ca_Q69j9VSi","suggestedPrereq":"ca_Q69j9VSi","verdict":"keep","reason":"选 A 罗列数据却缺少实质分析，可能与基于数据分析推理的能力有关。","reviewedBy":"codex-cli"}
 {"id":"ca_52UDhbx5","series":1,"item":0,"option":"C","oldPrereq":"ca_ajPBNKAL","suggestedPrereq":"ca_ajPBNKAL","verdict":"keep","reason":"选 C 漏掉氢氧根内的共价键，与判断化学键类型有关。","reviewedBy":"codex-cli"}
@@ -67,7 +67,7 @@
 {"id":"ca_8iqi9UAg","series":1,"item":0,"option":"D","oldPrereq":"ca_SVYuNN3R","suggestedPrereq":"ca_SVYuNN3R","verdict":"keep","reason":"D 把氯端标为正极，可能与未能依据元素性质判断吸电子能力有关。","reviewedBy":"codex-cli"}
 {"id":"ca_QAHWcabp","series":1,"item":0,"option":"B","oldPrereq":"ca_bq79mwVM","suggestedPrereq":"ca_bq79mwVM","verdict":"keep","reason":"D以外的 B 对应硅的位置和最外层电子数，可能源于查找原子序数时对错行。","reviewedBy":"codex-cli"}
 {"id":"ca_9vftCFH5","series":1,"item":0,"option":"B","oldPrereq":"ca_JmcMFc5K","suggestedPrereq":"ca_JmcMFc5K","verdict":"keep","reason":"B 选择向酸性废水中加盐酸，可能与不清楚盐酸的性质有关。","reviewedBy":"codex-cli"}
-{"id":"ca_97xbjZpb","series":1,"item":0,"option":"D","oldPrereq":"ca_mkAKSHrX","suggestedPrereq":null,"verdict":"clear","reason":"D 的问题是断键后离去的粒子判断有误，P1 只涉及区分极性键与非极性键。","reviewedBy":"codex-cli"}
+{"id":"ca_97xbjZpb","series":1,"item":0,"option":"D","oldPrereq":"ca_mkAKSHrX","suggestedPrereq":null,"verdict":"clear","reason":"D 的问题是断键后离去的粒子判断有误，ca_mkAKSHrX 只涉及区分极性键与非极性键。","reviewedBy":"codex-cli"}
 {"id":"ca_9mTX4U9K","series":1,"item":0,"option":"D","oldPrereq":"ca_aHpBjnx5","suggestedPrereq":"ca_aHpBjnx5","verdict":"keep","reason":"D 认为温度不影响产率，可能反映未兼顾反应限度和快慢。","reviewedBy":"codex-cli"}
 {"id":"ca_4mzDtTAU","series":2,"item":0,"option":"D","oldPrereq":"ca_SXF4V2se","suggestedPrereq":"ca_SXF4V2se","verdict":"keep","reason":"D 恰好将正确顶点坐标的横、纵坐标颠倒，可能与坐标读写有关。","reviewedBy":"codex-cli"}
 {"id":"ca_niUiNXNC","series":1,"item":0,"option":"D","oldPrereq":"ca_S6ehSGKq","suggestedPrereq":"ca_S6ehSGKq","verdict":"keep","reason":"D 可由负数代入后的乘方和乘法运算出错得到，与有理数运算有关。","reviewedBy":"codex-cli"}
@@ -86,28 +86,28 @@
 {"id":"ca_E4RKmfQR","series":2,"item":0,"option":"B","oldPrereq":"ca_eqrLHCWe","suggestedPrereq":"ca_eqrLHCWe","verdict":"keep","reason":"B 可由 8−6 得到，可能是没有正确表达两只小船所需纸张的数量关系。","reviewedBy":"codex-cli"}
 {"id":"ca_mVsTNkkK","series":1,"item":0,"option":"A","oldPrereq":"ca_Rb3WmrqW","suggestedPrereq":"ca_Rb3WmrqW","verdict":"keep","reason":"A 漏乘含 x 的项，可能与对乘法分配律的理解有关。","reviewedBy":"codex-cli"}
 {"id":"ca_BaQef34U","series":1,"item":0,"option":"D","oldPrereq":"ca_f4gwrVvk","suggestedPrereq":"ca_f4gwrVvk","verdict":"keep","reason":"D 没有排除 x=1，可能遗漏了分母不为零的条件。","reviewedBy":"codex-cli"}
-{"id":"ca_RQ2iqEuL","series":1,"item":0,"option":"B","oldPrereq":"ca_eqrLHCWe","suggestedPrereq":"ca_eqrLHCWe","verdict":"keep","reason":"B先减再乘，可能反映对生活情境中数量关系的表达不清；保留P1并非确诊。","reviewedBy":"codex-cli"}
-{"id":"ca_VU8gHXs3","series":1,"item":0,"option":"C","oldPrereq":"ca_FE7WAAKH","suggestedPrereq":"ca_FE7WAAKH","verdict":"keep","reason":"C把平行四边形当成轴对称图形，与P1的图形判断有关。","reviewedBy":"codex-cli"}
-{"id":"ca_7PfPi7Dv","series":1,"item":0,"option":"A","oldPrereq":"ca_DgcxFqFV","suggestedPrereq":"ca_DgcxFqFV","verdict":"keep","reason":"将3(x−1)误写成3x−1可得到−5，与P1的去括号法则直接相关。","reviewedBy":"codex-cli"}
-{"id":"ca_LdT8NSLM","series":1,"item":0,"option":"D","oldPrereq":"ca_7Ki7bP4v","suggestedPrereq":"ca_7Ki7bP4v","verdict":"keep","reason":"D用5−3求半径，可能没有运用P1的勾股定理求边长。","reviewedBy":"codex-cli"}
-{"id":"ca_xGmxAb8a","series":1,"item":0,"option":"A","oldPrereq":"ca_97QpJiUQ","suggestedPrereq":"ca_97QpJiUQ","verdict":"keep","reason":"A先精算再取近似数，可能反映P4中估算方法选择的问题。","reviewedBy":"codex-cli"}
-{"id":"ca_Waku2y9E","series":2,"item":0,"option":"C","oldPrereq":"ca_ztNAvSFg","suggestedPrereq":"ca_ztNAvSFg","verdict":"keep","reason":"C用米表示桌面面积，可能与P4对面积单位的理解不足有关。","reviewedBy":"codex-cli"}
-{"id":"ca_bZ7TdycC","series":1,"item":1,"option":"B","oldPrereq":"ca_f4gwrVvk","suggestedPrereq":"ca_f4gwrVvk","verdict":"keep","reason":"B忽略x=2使分母为零，与P1的分式有意义条件直接相关。","reviewedBy":"codex-cli"}
-{"id":"ca_7GwmFATu","series":1,"item":0,"option":"A","oldPrereq":"ca_Di3yM7FG","suggestedPrereq":"ca_Di3yM7FG","verdict":"keep","reason":"A没有依据同一记号判断载重相等，与P1的等量关系有关。","reviewedBy":"codex-cli"}
-{"id":"ca_ZpUcmKsg","series":1,"item":0,"option":"D","oldPrereq":"ca_K6cXunub","suggestedPrereq":"ca_K6cXunub","verdict":"keep","reason":"D可能由平方计算错误得出，与P1的乘方运算有关。","reviewedBy":"codex-cli"}
-{"id":"ca_z5thZXiz","series":1,"item":0,"option":"C","oldPrereq":"ca_x8EQvCyi","suggestedPrereq":"ca_x8EQvCyi","verdict":"keep","reason":"C只算侧面积，可能与P4中对圆柱展开图及两个底面的认识有关。","reviewedBy":"codex-cli"}
-{"id":"ca_VZxhfATb","series":1,"item":1,"option":"B","oldPrereq":"ca_wsur2n7Y","suggestedPrereq":"ca_wsur2n7Y","verdict":"keep","reason":"B只对应了B与F，其余顶点顺序有误，与P1识别对应边角有关。","reviewedBy":"codex-cli"}
-{"id":"ca_26TqD3kA","series":1,"item":1,"option":"C","oldPrereq":"ca_hsZ8jz4C","suggestedPrereq":"ca_hsZ8jz4C","verdict":"keep","reason":"C将28写成280，可能与P6对数位和数的写法的理解有关。","reviewedBy":"codex-cli"}
-{"id":"ca_r2jfswmu","series":1,"item":0,"option":"B","oldPrereq":"ca_ukzubxSe","suggestedPrereq":"ca_ukzubxSe","verdict":"keep","reason":"B忽略人数，直接平均两个分数，与P1在情境中应用平均数有关。","reviewedBy":"codex-cli"}
-{"id":"ca_VaUcR8nz","series":1,"item":0,"option":"C","oldPrereq":"ca_LT7lyAS1","suggestedPrereq":"ca_LT7lyAS1","verdict":"keep","reason":"C将负中间项对应成加号，与P1对完全平方公式符号的理解有关。","reviewedBy":"codex-cli"}
-{"id":"ca_MEXpr927","series":1,"item":0,"option":"A","oldPrereq":"ca_r2jfswmu","suggestedPrereq":"ca_r2jfswmu","verdict":"keep","reason":"A可由总均值未按人数加权而得到，与P1的加权平均数有关。","reviewedBy":"codex-cli"}
-{"id":"ca_ZfKJMjJm","series":1,"item":0,"option":"D","oldPrereq":"ca_K6cXunub","suggestedPrereq":"ca_K6cXunub","verdict":"keep","reason":"D的符号错误可能来自把(−1)²算成负数，与P2的乘方运算有关。","reviewedBy":"codex-cli"}
-{"id":"ca_ShpPNYa9","series":1,"item":0,"option":"B","oldPrereq":"ca_RT2y7vwn","suggestedPrereq":"ca_RT2y7vwn","verdict":"keep","reason":"B把前面看到的凸字形当成左视图，与P2的观察方向对应有关。","reviewedBy":"codex-cli"}
-{"id":"ca_kG8p4kX5","series":1,"item":0,"option":"D","oldPrereq":"ca_7VhGafE2","suggestedPrereq":"ca_7VhGafE2","verdict":"keep","reason":"D用两条邻边相乘，可能是将P5的长方形面积算法直接迁移到平行四边形。","reviewedBy":"codex-cli"}
-{"id":"ca_ON3Zt8MJ","series":1,"item":0,"option":"A","oldPrereq":"ca_m49djdHc","suggestedPrereq":"ca_m49djdHc","verdict":"keep","reason":"A借用对角线相等判定矩形，可能与P1的判定条件理解不清有关。","reviewedBy":"codex-cli"}
-{"id":"ca_Kwna3DN8","series":1,"item":1,"option":"B","oldPrereq":"ca_mAhw86Kn","suggestedPrereq":"ca_mAhw86Kn","verdict":"keep","reason":"B误用劣弧所对圆心角，可能与P1识别圆周角及其所对弧有关。","reviewedBy":"codex-cli"}
-{"id":"ca_BkfVckpj","series":1,"item":0,"option":"D","oldPrereq":"ca_kmat9amh","suggestedPrereq":"ca_kmat9amh","verdict":"keep","reason":"D把PA与垂线段PD等同，可能与P1对点到直线距离的认识有关。","reviewedBy":"codex-cli"}
-{"id":"ca_MYtgfxW4","series":1,"item":0,"option":"B","oldPrereq":"ca_HBtrliy3","suggestedPrereq":"ca_HBtrliy3","verdict":"keep","reason":"B仅凭图形外观判断直角，可能未能运用P1中矩形四个角都是直角的性质。","reviewedBy":"codex-cli"}
+{"id":"ca_RQ2iqEuL","series":1,"item":0,"option":"B","oldPrereq":"ca_eqrLHCWe","suggestedPrereq":"ca_eqrLHCWe","verdict":"keep","reason":"B先减再乘，可能反映对生活情境中数量关系的表达不清；保留ca_eqrLHCWe并非确诊。","reviewedBy":"codex-cli"}
+{"id":"ca_VU8gHXs3","series":1,"item":0,"option":"C","oldPrereq":"ca_FE7WAAKH","suggestedPrereq":"ca_FE7WAAKH","verdict":"keep","reason":"C把平行四边形当成轴对称图形，与ca_FE7WAAKH的图形判断有关。","reviewedBy":"codex-cli"}
+{"id":"ca_7PfPi7Dv","series":1,"item":0,"option":"A","oldPrereq":"ca_DgcxFqFV","suggestedPrereq":"ca_DgcxFqFV","verdict":"keep","reason":"将3(x−1)误写成3x−1可得到−5，与ca_DgcxFqFV的去括号法则直接相关。","reviewedBy":"codex-cli"}
+{"id":"ca_LdT8NSLM","series":1,"item":0,"option":"D","oldPrereq":"ca_7Ki7bP4v","suggestedPrereq":"ca_7Ki7bP4v","verdict":"keep","reason":"D用5−3求半径，可能没有运用ca_7Ki7bP4v的勾股定理求边长。","reviewedBy":"codex-cli"}
+{"id":"ca_xGmxAb8a","series":1,"item":0,"option":"A","oldPrereq":"ca_97QpJiUQ","suggestedPrereq":"ca_97QpJiUQ","verdict":"keep","reason":"A先精算再取近似数，可能反映ca_97QpJiUQ中估算方法选择的问题。","reviewedBy":"codex-cli"}
+{"id":"ca_Waku2y9E","series":2,"item":0,"option":"C","oldPrereq":"ca_ztNAvSFg","suggestedPrereq":"ca_ztNAvSFg","verdict":"keep","reason":"C用米表示桌面面积，可能与ca_ztNAvSFg对面积单位的理解不足有关。","reviewedBy":"codex-cli"}
+{"id":"ca_bZ7TdycC","series":1,"item":1,"option":"B","oldPrereq":"ca_f4gwrVvk","suggestedPrereq":"ca_f4gwrVvk","verdict":"keep","reason":"B忽略x=2使分母为零，与ca_f4gwrVvk的分式有意义条件直接相关。","reviewedBy":"codex-cli"}
+{"id":"ca_7GwmFATu","series":1,"item":0,"option":"A","oldPrereq":"ca_Di3yM7FG","suggestedPrereq":"ca_Di3yM7FG","verdict":"keep","reason":"A没有依据同一记号判断载重相等，与ca_Di3yM7FG的等量关系有关。","reviewedBy":"codex-cli"}
+{"id":"ca_ZpUcmKsg","series":1,"item":0,"option":"D","oldPrereq":"ca_K6cXunub","suggestedPrereq":"ca_K6cXunub","verdict":"keep","reason":"D可能由平方计算错误得出，与ca_K6cXunub的乘方运算有关。","reviewedBy":"codex-cli"}
+{"id":"ca_z5thZXiz","series":1,"item":0,"option":"C","oldPrereq":"ca_x8EQvCyi","suggestedPrereq":"ca_x8EQvCyi","verdict":"keep","reason":"C只算侧面积，可能与ca_x8EQvCyi中对圆柱展开图及两个底面的认识有关。","reviewedBy":"codex-cli"}
+{"id":"ca_VZxhfATb","series":1,"item":1,"option":"B","oldPrereq":"ca_wsur2n7Y","suggestedPrereq":"ca_wsur2n7Y","verdict":"keep","reason":"B只对应了B与F，其余顶点顺序有误，与ca_wsur2n7Y识别对应边角有关。","reviewedBy":"codex-cli"}
+{"id":"ca_26TqD3kA","series":1,"item":1,"option":"C","oldPrereq":"ca_hsZ8jz4C","suggestedPrereq":"ca_hsZ8jz4C","verdict":"keep","reason":"C将28写成280，可能与ca_hsZ8jz4C对数位和数的写法的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_r2jfswmu","series":1,"item":0,"option":"B","oldPrereq":"ca_ukzubxSe","suggestedPrereq":"ca_ukzubxSe","verdict":"keep","reason":"B忽略人数，直接平均两个分数，与ca_ukzubxSe在情境中应用平均数有关。","reviewedBy":"codex-cli"}
+{"id":"ca_VaUcR8nz","series":1,"item":0,"option":"C","oldPrereq":"ca_LT7lyAS1","suggestedPrereq":"ca_LT7lyAS1","verdict":"keep","reason":"C将负中间项对应成加号，与ca_LT7lyAS1对完全平方公式符号的理解有关。","reviewedBy":"codex-cli"}
+{"id":"ca_MEXpr927","series":1,"item":0,"option":"A","oldPrereq":"ca_r2jfswmu","suggestedPrereq":"ca_r2jfswmu","verdict":"keep","reason":"A可由总均值未按人数加权而得到，与ca_r2jfswmu的加权平均数有关。","reviewedBy":"codex-cli"}
+{"id":"ca_ZfKJMjJm","series":1,"item":0,"option":"D","oldPrereq":"ca_K6cXunub","suggestedPrereq":"ca_K6cXunub","verdict":"keep","reason":"D的符号错误可能来自把(−1)²算成负数，与ca_K6cXunub的乘方运算有关。","reviewedBy":"codex-cli"}
+{"id":"ca_ShpPNYa9","series":1,"item":0,"option":"B","oldPrereq":"ca_RT2y7vwn","suggestedPrereq":"ca_RT2y7vwn","verdict":"keep","reason":"B把前面看到的凸字形当成左视图，与ca_RT2y7vwn的观察方向对应有关。","reviewedBy":"codex-cli"}
+{"id":"ca_kG8p4kX5","series":1,"item":0,"option":"D","oldPrereq":"ca_7VhGafE2","suggestedPrereq":"ca_7VhGafE2","verdict":"keep","reason":"D用两条邻边相乘，可能是将ca_7VhGafE2的长方形面积算法直接迁移到平行四边形。","reviewedBy":"codex-cli"}
+{"id":"ca_ON3Zt8MJ","series":1,"item":0,"option":"A","oldPrereq":"ca_m49djdHc","suggestedPrereq":"ca_m49djdHc","verdict":"keep","reason":"A借用对角线相等判定矩形，可能与ca_m49djdHc的判定条件理解不清有关。","reviewedBy":"codex-cli"}
+{"id":"ca_Kwna3DN8","series":1,"item":1,"option":"B","oldPrereq":"ca_mAhw86Kn","suggestedPrereq":"ca_mAhw86Kn","verdict":"keep","reason":"B误用劣弧所对圆心角，可能与ca_mAhw86Kn识别圆周角及其所对弧有关。","reviewedBy":"codex-cli"}
+{"id":"ca_BkfVckpj","series":1,"item":0,"option":"D","oldPrereq":"ca_kmat9amh","suggestedPrereq":"ca_kmat9amh","verdict":"keep","reason":"D把PA与垂线段PD等同，可能与ca_kmat9amh对点到直线距离的认识有关。","reviewedBy":"codex-cli"}
+{"id":"ca_MYtgfxW4","series":1,"item":0,"option":"B","oldPrereq":"ca_HBtrliy3","suggestedPrereq":"ca_HBtrliy3","verdict":"keep","reason":"B仅凭图形外观判断直角，可能未能运用ca_HBtrliy3中矩形四个角都是直角的性质。","reviewedBy":"codex-cli"}
 {"id":"ca_98dKpV9V","series":1,"item":1,"option":"B","oldPrereq":"ca_YK9SqQvF","suggestedPrereq":"ca_YK9SqQvF","verdict":"keep","reason":"选B漏掉正副组长的顺序，可能与理解顺序有关；保留并非确诊。","reviewedBy":"codex-cli"}
 {"id":"ca_qSCFVPLu","series":1,"item":0,"option":"C","oldPrereq":"ca_PyRD5Ghx","suggestedPrereq":"ca_PyRD5Ghx","verdict":"keep","reason":"选C把亿位上的5解释为5个千万，涉及数位上的数值含义。","reviewedBy":"codex-cli"}
 {"id":"ca_QegVkVKt","series":1,"item":0,"option":"D","oldPrereq":"ca_LkPhwxU3","suggestedPrereq":"ca_LkPhwxU3","verdict":"keep","reason":"选D把腰上的高当成中线，可能与区分高线和中线有关。","reviewedBy":"codex-cli"}
@@ -145,7 +145,7 @@
 {"id":"ca_E5T6GHwe","series":1,"item":0,"option":"B","oldPrereq":"ca_t5Ls9MG6","suggestedPrereq":"ca_t5Ls9MG6","verdict":"keep","reason":"选B的结果可能来自组合数与排列数混用，计数方式不统一。","reviewedBy":"codex-cli"}
 {"id":"ca_e8CgbmJc","series":1,"item":0,"option":"D","oldPrereq":"ca_zGiyvwHS","suggestedPrereq":"ca_zGiyvwHS","verdict":"keep","reason":"选D将投中与未投中视为等可能，可能与判断事件可能性大小有关。","reviewedBy":"codex-cli"}
 {"id":"ca_26TqD3kA","series":2,"item":0,"option":"A","oldPrereq":"ca_hsZ8jz4C","suggestedPrereq":"ca_hsZ8jz4C","verdict":"keep","reason":"选A将十位商写在个位，可能与数位及位值认识不清有关。","reviewedBy":"codex-cli"}
-{"id":"ca_e5SbNrA5","series":1,"item":0,"option":"B","oldPrereq":"ca_YK9SqQvF","suggestedPrereq":"ca_E5xPj8rt","verdict":"replace","reason":"选B只说在数个数，直接涉及能否说明日常用品度量的是什么；P1的数数能力无法解释这一混淆。","reviewedBy":"codex-cli"}
+{"id":"ca_e5SbNrA5","series":1,"item":0,"option":"B","oldPrereq":"ca_YK9SqQvF","suggestedPrereq":"ca_E5xPj8rt","verdict":"replace","reason":"选B只说在数个数，直接涉及能否说明日常用品度量的是什么；ca_YK9SqQvF的数数能力无法解释这一混淆。","reviewedBy":"codex-cli"}
 {"id":"ca_dHRMkNsY","series":1,"item":1,"option":"D","oldPrereq":"ca_VaUcR8nz","suggestedPrereq":"ca_VaUcR8nz","verdict":"keep","reason":"选D可能把含减号的完全平方看成含加号的形式，与公式掌握有关。","reviewedBy":"codex-cli"}
 {"id":"ca_z9uWrDmV","series":2,"item":0,"option":"D","oldPrereq":"ca_9VNasAem","suggestedPrereq":"ca_9VNasAem","verdict":"keep","reason":"选D可能把离开的人也加上，说明对加减法含义可能有混淆。","reviewedBy":"codex-cli"}
 {"id":"ca_NNEhwpJC","series":1,"item":0,"option":"D","oldPrereq":"ca_txZ6qq3t","suggestedPrereq":"ca_txZ6qq3t","verdict":"keep","reason":"选D可由把负数的平方误算成负数得到，与有理数乘方运算有关。","reviewedBy":"codex-cli"}
@@ -155,7 +155,7 @@
 {"id":"ca_CDHhskVi","series":1,"item":1,"option":"B","oldPrereq":"ca_MGricJDF","suggestedPrereq":"ca_MGricJDF","verdict":"keep","reason":"B 把分子、分母分别运算，可能与未掌握同分母分数加减及分数单位有关。","reviewedBy":"codex-cli"}
 {"id":"ca_6LbeLBvu","series":2,"item":0,"option":"A","oldPrereq":"ca_uKxKjXHr","suggestedPrereq":"ca_uKxKjXHr","verdict":"keep","reason":"A 将立方根写成平方根形式，可能与立方根的根式表示有关。","reviewedBy":"codex-cli"}
 {"id":"ca_LdT8NSLM","series":1,"item":0,"option":"C","oldPrereq":"ca_7Ki7bP4v","suggestedPrereq":"ca_7Ki7bP4v","verdict":"keep","reason":"C 把两条已知边的平方相加，可能与勾股定理中斜边的辨认和运用有关。","reviewedBy":"codex-cli"}
-{"id":"ca_L5zx25rS","series":1,"item":0,"option":"B","oldPrereq":"ca_2agwgxaY","suggestedPrereq":"ca_2agwgxaY","verdict":"keep","reason":"B 的概率数值与可能性大小的语言描述相反，可能与 P2 有关。","reviewedBy":"codex-cli"}
+{"id":"ca_L5zx25rS","series":1,"item":0,"option":"B","oldPrereq":"ca_2agwgxaY","suggestedPrereq":"ca_2agwgxaY","verdict":"keep","reason":"B 的概率数值与可能性大小的语言描述相反，可能与 ca_2agwgxaY 有关。","reviewedBy":"codex-cli"}
 {"id":"ca_2DxiqkBG","series":1,"item":0,"option":"C","oldPrereq":"ca_i9aywprS","suggestedPrereq":"ca_i9aywprS","verdict":"keep","reason":"C 漏掉因数 6，可能与未想到 6×6＝36 有关。","reviewedBy":"codex-cli"}
 {"id":"ca_5fCx8Y3a","series":1,"item":0,"option":"B","oldPrereq":"ca_Mg7hXjv8","suggestedPrereq":"ca_Mg7hXjv8","verdict":"keep","reason":"B 误认为函数一直减小且无最小值，可能与单调性和最小值的理解有关。","reviewedBy":"codex-cli"}
 {"id":"ca_YdfHR7Pc","series":1,"item":0,"option":"B","oldPrereq":"ca_b6a7ihBd","suggestedPrereq":"ca_b6a7ihBd","verdict":"keep","reason":"B 漏读中间的零，可能与万以上数的读法有关。","reviewedBy":"codex-cli"}
@@ -196,28 +196,28 @@
 {"id":"ca_8alDb665","series":1,"item":0,"option":"A","oldPrereq":"ca_UWuV4t2K","suggestedPrereq":"ca_UWuV4t2K","verdict":"keep","reason":"使用生活化名称选器材可能与对实验器材的认识和使用经验不足有关。","reviewedBy":"codex-cli"}
 {"id":"ca_M8FFDoSf","series":1,"item":0,"option":"A","oldPrereq":"ca_TcknU9qY","suggestedPrereq":"ca_TcknU9qY","verdict":"keep","reason":"认为实验只用于验证可能与对实验在物理研究中作用的认识不足有关。","reviewedBy":"codex-cli"}
 {"id":"ca_UWuV4t2K","series":1,"item":0,"option":"A","oldPrereq":"ca_YmdyV7Wz","suggestedPrereq":"ca_YmdyV7Wz","verdict":"keep","reason":"斜视游码读数可能与使用刻度类器材获取数据的基本方法不熟悉有关。","reviewedBy":"codex-cli"}
-{"id":"ca_kZTsngGk","series":1,"item":0,"option":"C","oldPrereq":"ca_UWuV4t2K","suggestedPrereq":"ca_UWuV4t2K","verdict":"keep","reason":"选C可能源于对测量器材用途的辨识不足，P1与器材使用有关。","reviewedBy":"codex-cli"}
-{"id":"ca_AXCnwENx","series":1,"item":0,"option":"C","oldPrereq":"ca_xwPiEkqA","suggestedPrereq":"ca_xwPiEkqA","verdict":"keep","reason":"选C可能源于对数据涨落及重复测量的分析不足，与P1有关。","reviewedBy":"codex-cli"}
-{"id":"ca_8T9ns3sz","series":1,"item":0,"option":"D","oldPrereq":"ca_xwPiEkqA","suggestedPrereq":"ca_xwPiEkqA","verdict":"keep","reason":"选D只描述趋势，可能与未充分分析数据并概括结论有关，保留P1。","reviewedBy":"codex-cli"}
-{"id":"ca_Q6giTZzN","series":1,"item":1,"option":"D","oldPrereq":"ca_xwPiEkqA","suggestedPrereq":"ca_xwPiEkqA","verdict":"keep","reason":"选D可能源于未结合实验误差分析数据并得出结论，保留P3。","reviewedBy":"codex-cli"}
-{"id":"ca_5uADSB3c","series":2,"item":0,"option":"A","oldPrereq":"ca_Mffis2aU","suggestedPrereq":"ca_Mffis2aU","verdict":"keep","reason":"选A可能将部分电压误认为总电压，与串联电压规律P2有关。","reviewedBy":"codex-cli"}
-{"id":"ca_HAhzqJtY","series":1,"item":1,"option":"A","oldPrereq":"ca_zyLVFWAQ","suggestedPrereq":"ca_zyLVFWAQ","verdict":"keep","reason":"选A可能反映对火线、零线及安全用电知识理解不足，保留P3。","reviewedBy":"codex-cli"}
-{"id":"ca_fkCGhTpV","series":1,"item":0,"option":"C","oldPrereq":"ca_kZTsngGk","suggestedPrereq":"ca_kZTsngGk","verdict":"keep","reason":"选C可能与实验方案缺少明确操作和观察指标有关，保留P1。","reviewedBy":"codex-cli"}
-{"id":"ca_gZ7cAsHi","series":1,"item":0,"option":"B","oldPrereq":"ca_zXUAWguj","suggestedPrereq":"ca_M8FFDoSf","verdict":"replace","reason":"选B忽视实验的检验作用，P3比仅涉及观察的原标注P2更直接。","reviewedBy":"codex-cli"}
-{"id":"ca_D9EyUddr","series":1,"item":0,"option":"B","oldPrereq":"ca_BCyjsvYp","suggestedPrereq":"ca_BCyjsvYp","verdict":"keep","reason":"选B可能与辨认导线中电流方向有困难有关，保留P1。","reviewedBy":"codex-cli"}
-{"id":"ca_RTbNDa62","series":1,"item":0,"option":"D","oldPrereq":"ca_njA7aD8K","suggestedPrereq":"ca_njA7aD8K","verdict":"keep","reason":"选D可能源于未理解光子能量与光强的区别，保留P2。","reviewedBy":"codex-cli"}
-{"id":"ca_SDrWX5uB","series":1,"item":0,"option":"D","oldPrereq":"ca_dyA8AaVY","suggestedPrereq":"ca_dyA8AaVY","verdict":"keep","reason":"选D对质量作出超出控制变量范围的结论，可能与P3有关。","reviewedBy":"codex-cli"}
-{"id":"ca_9tG7LZES","series":1,"item":0,"option":"B","oldPrereq":"ca_xwPiEkqA","suggestedPrereq":"ca_xwPiEkqA","verdict":"keep","reason":"选B可能源于未处理重力与质量的比值，保留P1。","reviewedBy":"codex-cli"}
-{"id":"ca_BB7heakW","series":1,"item":0,"option":"C","oldPrereq":"ca_Be824aaG","suggestedPrereq":"ca_Be824aaG","verdict":"keep","reason":"选C将速度方向指向圆心，可能与线速度方向的理解不足有关，保留P3。","reviewedBy":"codex-cli"}
-{"id":"ca_5uADSB3c","series":1,"item":0,"option":"C","oldPrereq":"ca_Mffis2aU","suggestedPrereq":"ca_Mffis2aU","verdict":"keep","reason":"选C可能来自误以为串联电压平均分配，保留P3。","reviewedBy":"codex-cli"}
-{"id":"ca_Q6giTZzN","series":1,"item":0,"option":"B","oldPrereq":"ca_snE68KGw","suggestedPrereq":"ca_snE68KGw","verdict":"keep","reason":"选B可能源于混淆平均速度和瞬时速度，与P5有关。","reviewedBy":"codex-cli"}
-{"id":"ca_MZDnpiMy","series":1,"item":0,"option":"A","oldPrereq":"ca_Be824aaG","suggestedPrereq":"ca_Be824aaG","verdict":"keep","reason":"选A可能混淆角频率与周期的关系，P3中的角速度知识与之相关。","reviewedBy":"codex-cli"}
-{"id":"ca_8KJJRe8d","series":1,"item":0,"option":"A","oldPrereq":"ca_uCvCDRbc","suggestedPrereq":"ca_uCvCDRbc","verdict":"keep","reason":"选A可能源于未理解多普勒效应中的频率变化，保留P1。","reviewedBy":"codex-cli"}
-{"id":"ca_DSB9GySP","series":1,"item":1,"option":"B","oldPrereq":"ca_ed95C8im","suggestedPrereq":"ca_ed95C8im","verdict":"keep","reason":"选B将两个方向的运动写反，可能与运动分解能力不足有关，保留P1。","reviewedBy":"codex-cli"}
-{"id":"ca_d2R4UDKQ","series":1,"item":0,"option":"D","oldPrereq":"ca_snE68KGw","suggestedPrereq":"ca_snE68KGw","verdict":"keep","reason":"选D可能误用匀变速运动位移公式中的加速度方向，保留P4。","reviewedBy":"codex-cli"}
-{"id":"ca_QebJvFJp","series":1,"item":1,"option":"D","oldPrereq":"ca_xe9s6FcL","suggestedPrereq":"ca_xe9s6FcL","verdict":"keep","reason":"选D可能误用同种电荷相斥的知识，保留P1。","reviewedBy":"codex-cli"}
-{"id":"ca_QJtySSKy","series":1,"item":0,"option":"A","oldPrereq":"ca_sCu9ZPCF","suggestedPrereq":"ca_sCu9ZPCF","verdict":"keep","reason":"选A可能误认为有摩擦时仍满足机械能守恒，保留P1。","reviewedBy":"codex-cli"}
-{"id":"ca_4gHnNEPy","series":1,"item":0,"option":"B","oldPrereq":"ca_xcTl8fJ8","suggestedPrereq":"ca_xcTl8fJ8","verdict":"keep","reason":"选B按性情而非食物分类，可能与动物食物分类依据的理解不足有关，保留P3。","reviewedBy":"codex-cli"}
+{"id":"ca_kZTsngGk","series":1,"item":0,"option":"C","oldPrereq":"ca_UWuV4t2K","suggestedPrereq":"ca_UWuV4t2K","verdict":"keep","reason":"选C可能源于对测量器材用途的辨识不足，ca_UWuV4t2K与器材使用有关。","reviewedBy":"codex-cli"}
+{"id":"ca_AXCnwENx","series":1,"item":0,"option":"C","oldPrereq":"ca_xwPiEkqA","suggestedPrereq":"ca_xwPiEkqA","verdict":"keep","reason":"选C可能源于对数据涨落及重复测量的分析不足，与ca_xwPiEkqA有关。","reviewedBy":"codex-cli"}
+{"id":"ca_8T9ns3sz","series":1,"item":0,"option":"D","oldPrereq":"ca_xwPiEkqA","suggestedPrereq":"ca_xwPiEkqA","verdict":"keep","reason":"选D只描述趋势，可能与未充分分析数据并概括结论有关，保留ca_xwPiEkqA。","reviewedBy":"codex-cli"}
+{"id":"ca_Q6giTZzN","series":1,"item":1,"option":"D","oldPrereq":"ca_xwPiEkqA","suggestedPrereq":"ca_xwPiEkqA","verdict":"keep","reason":"选D可能源于未结合实验误差分析数据并得出结论，保留ca_xwPiEkqA。","reviewedBy":"codex-cli"}
+{"id":"ca_5uADSB3c","series":2,"item":0,"option":"A","oldPrereq":"ca_Mffis2aU","suggestedPrereq":"ca_Mffis2aU","verdict":"keep","reason":"选A可能将部分电压误认为总电压，与串联电压规律ca_Mffis2aU有关。","reviewedBy":"codex-cli"}
+{"id":"ca_HAhzqJtY","series":1,"item":1,"option":"A","oldPrereq":"ca_zyLVFWAQ","suggestedPrereq":"ca_zyLVFWAQ","verdict":"keep","reason":"选A可能反映对火线、零线及安全用电知识理解不足，保留ca_zyLVFWAQ。","reviewedBy":"codex-cli"}
+{"id":"ca_fkCGhTpV","series":1,"item":0,"option":"C","oldPrereq":"ca_kZTsngGk","suggestedPrereq":"ca_kZTsngGk","verdict":"keep","reason":"选C可能与实验方案缺少明确操作和观察指标有关，保留ca_kZTsngGk。","reviewedBy":"codex-cli"}
+{"id":"ca_gZ7cAsHi","series":1,"item":0,"option":"B","oldPrereq":"ca_zXUAWguj","suggestedPrereq":"ca_M8FFDoSf","verdict":"replace","reason":"选B忽视实验的检验作用，ca_M8FFDoSf比仅涉及观察的原标注ca_zXUAWguj更直接。","reviewedBy":"codex-cli"}
+{"id":"ca_D9EyUddr","series":1,"item":0,"option":"B","oldPrereq":"ca_BCyjsvYp","suggestedPrereq":"ca_BCyjsvYp","verdict":"keep","reason":"选B可能与辨认导线中电流方向有困难有关，保留ca_BCyjsvYp。","reviewedBy":"codex-cli"}
+{"id":"ca_RTbNDa62","series":1,"item":0,"option":"D","oldPrereq":"ca_njA7aD8K","suggestedPrereq":"ca_njA7aD8K","verdict":"keep","reason":"选D可能源于未理解光子能量与光强的区别，保留ca_njA7aD8K。","reviewedBy":"codex-cli"}
+{"id":"ca_SDrWX5uB","series":1,"item":0,"option":"D","oldPrereq":"ca_dyA8AaVY","suggestedPrereq":"ca_dyA8AaVY","verdict":"keep","reason":"选D对质量作出超出控制变量范围的结论，可能与ca_dyA8AaVY有关。","reviewedBy":"codex-cli"}
+{"id":"ca_9tG7LZES","series":1,"item":0,"option":"B","oldPrereq":"ca_xwPiEkqA","suggestedPrereq":"ca_xwPiEkqA","verdict":"keep","reason":"选B可能源于未处理重力与质量的比值，保留ca_xwPiEkqA。","reviewedBy":"codex-cli"}
+{"id":"ca_BB7heakW","series":1,"item":0,"option":"C","oldPrereq":"ca_Be824aaG","suggestedPrereq":"ca_Be824aaG","verdict":"keep","reason":"选C将速度方向指向圆心，可能与线速度方向的理解不足有关，保留ca_Be824aaG。","reviewedBy":"codex-cli"}
+{"id":"ca_5uADSB3c","series":1,"item":0,"option":"C","oldPrereq":"ca_Mffis2aU","suggestedPrereq":"ca_Mffis2aU","verdict":"keep","reason":"选C可能来自误以为串联电压平均分配，保留ca_Mffis2aU。","reviewedBy":"codex-cli"}
+{"id":"ca_Q6giTZzN","series":1,"item":0,"option":"B","oldPrereq":"ca_snE68KGw","suggestedPrereq":"ca_snE68KGw","verdict":"keep","reason":"选B可能源于混淆平均速度和瞬时速度，与ca_snE68KGw有关。","reviewedBy":"codex-cli"}
+{"id":"ca_MZDnpiMy","series":1,"item":0,"option":"A","oldPrereq":"ca_Be824aaG","suggestedPrereq":"ca_Be824aaG","verdict":"keep","reason":"选A可能混淆角频率与周期的关系，ca_Be824aaG中的角速度知识与之相关。","reviewedBy":"codex-cli"}
+{"id":"ca_8KJJRe8d","series":1,"item":0,"option":"A","oldPrereq":"ca_uCvCDRbc","suggestedPrereq":"ca_uCvCDRbc","verdict":"keep","reason":"选A可能源于未理解多普勒效应中的频率变化，保留ca_uCvCDRbc。","reviewedBy":"codex-cli"}
+{"id":"ca_DSB9GySP","series":1,"item":1,"option":"B","oldPrereq":"ca_ed95C8im","suggestedPrereq":"ca_ed95C8im","verdict":"keep","reason":"选B将两个方向的运动写反，可能与运动分解能力不足有关，保留ca_ed95C8im。","reviewedBy":"codex-cli"}
+{"id":"ca_d2R4UDKQ","series":1,"item":0,"option":"D","oldPrereq":"ca_snE68KGw","suggestedPrereq":"ca_snE68KGw","verdict":"keep","reason":"选D可能误用匀变速运动位移公式中的加速度方向，保留ca_snE68KGw。","reviewedBy":"codex-cli"}
+{"id":"ca_QebJvFJp","series":1,"item":1,"option":"D","oldPrereq":"ca_xe9s6FcL","suggestedPrereq":"ca_xe9s6FcL","verdict":"keep","reason":"选D可能误用同种电荷相斥的知识，保留ca_xe9s6FcL。","reviewedBy":"codex-cli"}
+{"id":"ca_QJtySSKy","series":1,"item":0,"option":"A","oldPrereq":"ca_sCu9ZPCF","suggestedPrereq":"ca_sCu9ZPCF","verdict":"keep","reason":"选A可能误认为有摩擦时仍满足机械能守恒，保留ca_sCu9ZPCF。","reviewedBy":"codex-cli"}
+{"id":"ca_4gHnNEPy","series":1,"item":0,"option":"B","oldPrereq":"ca_xcTl8fJ8","suggestedPrereq":"ca_xcTl8fJ8","verdict":"keep","reason":"选B按性情而非食物分类，可能与动物食物分类依据的理解不足有关，保留ca_xcTl8fJ8。","reviewedBy":"codex-cli"}
 {"id":"ca_WybTdveM","series":1,"item":0,"option":"D","oldPrereq":"ca_6tAHqESA","suggestedPrereq":"ca_6tAHqESA","verdict":"keep","reason":"D 将空气说成白色，与描述空气颜色的能力有关，也可能涉及气味判断。","reviewedBy":"codex-cli"}
 {"id":"ca_SZzX4KAu","series":1,"item":1,"option":"C","oldPrereq":"ca_UAijUvVR","suggestedPrereq":"ca_UAijUvVR","verdict":"keep","reason":"C 否认力能使弹簧形变，与推力改变物体形状有关。","reviewedBy":"codex-cli"}
 {"id":"ca_W78UJjaF","series":1,"item":0,"option":"B","oldPrereq":"ca_vGVGOabh","suggestedPrereq":"ca_vGVGOabh","verdict":"keep","reason":"B 将不同种的鸟归为一个种群，与种群的同种生物条件有关。","reviewedBy":"codex-cli"}
