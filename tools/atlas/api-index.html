@@ -515,7 +515,7 @@ console.log(hits.length, "个能力点含「分数」");</code></pre>
         <div class="oka-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h14M5 15h14M10 4L8 20M16 4l-2 16"/></svg>编号稳定</h3><p>编号发布后永不改变、永不复用。被替代的能力点保留原编号，标出 <code>deprecated</code> 和替代编号 <code>replacedBy</code>。</p></div>
         <div class="oka-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg>注明出处</h3><p>每个能力点都写明课标文件、页码和逐字原文。在产品里展示时，请一并展示出处。</p></div>
         <div class="oka-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>不含学生数据</h3><p>图谱只描述学习目标和一般规律，不包含任何学生数据，也不用于给学生打分、排名。</p></div>
-        <div class="oka-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5a3.5 3.5 0 1 0 0 5"/></svg>许可</h3><p id="lic">数据 CC BY 4.0（2.0 正式发布时生效；此前沿用 ODbL 1.0 + CC BY-SA 4.0）。代码 MIT，课标原文版权归教育部。</p></div>
+        <div class="oka-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5a3.5 3.5 0 1 0 0 5"/></svg>许可</h3><p id="lic">数据和文本 CC BY 4.0，注明出处即可使用。代码 Apache 2.0，课标原文版权归教育部。</p></div>
       </div>
     </div>
   </section>
@@ -566,7 +566,7 @@ console.log(hits.length, "个能力点含「分数」");</code></pre>
     </div>
     <div class="oka-footer__base">
       <span>AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定，请勿作为唯一依据。</span>
-      <span>数据 ODbL 1.0 · 文本 CC BY-SA 4.0（2.0 正式发布时拟改为 CC BY 4.0）· 代码 MIT · 课标原文版权归教育部</span>
+      <span>数据和文本 CC BY 4.0 · 代码 Apache 2.0 · 课标原文版权归教育部</span>
     </div>
   </div>
 </footer>
@@ -647,7 +647,7 @@ document.addEventListener('DOMContentLoaded', function () {
     set('live', O.fmt(i.capabilities.live)); set('rels', O.fmt(i.relations.total));
     set('subjects', i.subjects.length); set('version', i.version);
     if (i.note) $('#note').textContent = i.note.replace(/^当前为 AI 共创版：/, '');
-    if (i.license) $('#lic').textContent = i.license + '。代码 MIT，课标原文版权归教育部。';
+    if (i.license) $('#lic').textContent = i.license + '，注明出处即可使用。代码 Apache 2.0，课标原文版权归教育部。';
     i.subjects.forEach(function (s) { SLUG[s.name] = s.slug; });
     var subj = i.subjects.slice().sort(function (a, b) { return b.live - a.live; });
     $('#dsub').insertAdjacentHTML('beforeend', subj.map(function (s) { return '<option value="' + esc(s.name) + '">' + esc(s.name) + '（' + s.live + '）</option>'; }).join(''));

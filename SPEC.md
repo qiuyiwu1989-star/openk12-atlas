@@ -450,6 +450,8 @@ for (const [path, { sha256 }] of Object.entries(m.files)) {
 
 ## 8. 许可边界
 
+> 本节只说 1.x 数据集。2.0（`atlas/`）的数据和文本采用 CC BY 4.0，全部代码采用 Apache 2.0，见 [LICENSE](LICENSE)。
+
 以下表格照抄自 [README.md](README.md) 与 [PROVENANCE.md](PROVENANCE.md)，**逐字不改**：
 
 | 层 | 许可 |
@@ -459,8 +461,6 @@ for (const [path, { sha256 }] of Object.entries(m.files)) {
 | `provenance.srcText` 句子级课标引文 | **不属于本项目**，权利归教育部。按合理引用附带，可用一键剥离开关剥离 |
 | 课标 PDF 原件、诗文正文 | 不发 |
 | L2 编排层、L3 档案 | 不在本仓库 |
-
-补充自 [LICENSE](LICENSE)：**代码（`scripts/` 与 `tools/`）：MIT。**
 
 ### 关于 `provenance.srcText`
 

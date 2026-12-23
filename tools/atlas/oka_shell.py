@@ -63,7 +63,7 @@ FOOTER = '''<footer class="oka-footer">
     </div>
     <div class="oka-footer__base">
       <span>AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定，请勿作为唯一依据。</span>
-      <span>数据 ODbL 1.0 · 文本 CC BY-SA 4.0（2.0 正式发布时拟改为 CC BY 4.0）· 代码 MIT · 课标原文版权归教育部</span>
+      <span>数据和文本 CC BY 4.0 · 代码 Apache 2.0 · 课标原文版权归教育部</span>
     </div>
   </div>
 </footer>'''

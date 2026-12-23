@@ -1,11 +1,28 @@
-本仓库采用双许可：
+中国 K12 素养图谱 · OpenK12 Atlas —— 许可说明
+自 2.0 正式版起生效。
 
-- **数据库**（结构、ID、关系、清单）：Open Database License (ODbL) v1.0
-  全文见 https://opendatacommons.org/licenses/odbl/1-0/
+一、数据和文本：CC BY 4.0
+   2.0 的能力档案、关系、量规、诊断题、样例、教学建议、各类对照、评测集和文档
+   （atlas/、bench/v1/、docs/，以及 k12.chaoneng.net 的公开接口和下载包）。
+   可以商用、改编、再分发，条件是注明出处，并说明是否做过修改。
+   建议写法：超能教育，《中国 K12 素养图谱 · OpenK12 Atlas》，版本号，
+   https://k12.chaoneng.net ，CC BY 4.0。
+   全文：LICENSES/CC-BY-4.0.txt
 
-- **本项目撰写的文本**（statement / evidence / reason / 文档）：CC BY-SA 4.0
-  全文见 https://creativecommons.org/licenses/by-sa/4.0/
+二、代码：Apache License 2.0
+   apps/、web/、sdk/、mcp/、mcp-atlas/、tools/、scripts/、tests/、deploy/、schema/
+   里的程序和样式。
+   全文：LICENSES/Apache-2.0.txt
 
-- **课标原文**：不在本仓库，权利归中华人民共和国教育部。见 PROVENANCE.md
+三、不在以上授权范围内
+   · 课程标准、政策文件和其他官方文件的原文：权利归原发布机构。
+   · 教材的书名、目录和课名：权利归各出版社，这里只用来标明对应关系。
+   · 引用的外部框架（如 CASEL、PIRLS）的名称和原文：权利归各自机构。
+   · bench/fetch.py 拉取的外部题库：按各题库自己的许可，见 bench/README.md。
+   · web/design/fonts/ 里的 Mona Sans：SIL Open Font License 1.1。
+   · 各单位的名称和标识：本许可不授予商标权。
 
-- **代码**（scripts/ 与 tools/）：MIT
+四、1.x 数据集
+   已冻结的 1.x 数据（anchors/、edges/、lists/、mappings/、releases/）继续按原许可使用：
+   数据库 ODbL 1.0，自撰文本 CC BY-SA 4.0，见 PROVENANCE.md。
+   过去按 MIT 取得的代码版本，仍可按 MIT 使用。

@@ -257,7 +257,7 @@ def main():
             'download': BASE + '/download/',
             'path': BASE + '/paths/{id}.json',
         },
-        'license': '数据 CC BY 4.0（2.0 正式发布时生效；此前沿用 ODbL 1.0 + CC BY-SA 4.0）',
+        'license': '数据和文本 CC BY 4.0',
     })
     # 开发者中心页：引用 /assets/oka/ 设计系统，?v= 用 oka.css + oka.js 的内容哈希（与 deploy-home.sh 相同算法）
     design = os.path.join(ROOT, 'web', 'design')

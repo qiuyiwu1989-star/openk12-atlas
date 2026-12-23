@@ -78,7 +78,7 @@ anchors/ edges/ …      1.x 历史数据（已冻结，只读）
 
 ## 许可
 
-当前沿用 ODbL 1.0（数据库）+ CC BY-SA 4.0（内容）。2.0 正式发布起改为数据和文本 CC BY 4.0、代码 Apache 2.0（发布前仍按现行许可）。课标原文版权归原发布机构。
+2.0 的数据和文本采用 [CC BY 4.0](LICENSES/CC-BY-4.0.txt)，代码采用 [Apache 2.0](LICENSES/Apache-2.0.txt)：可以商用和改编，注明出处即可。课标原文版权归原发布机构。1.x 数据集继续按原许可（ODbL 1.0 + CC BY-SA 4.0）。范围和例外见 [LICENSE](LICENSE)。
 
 ## 致谢
 
