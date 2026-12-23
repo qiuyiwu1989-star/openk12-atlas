@@ -49,6 +49,19 @@
 .wb-tools { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .wb-print-intro { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: var(--oka-sp-5); }
 .wb-print-intro p { margin: 0; color: var(--oka-text-2); flex: 1 1 280px; }
+[hidden] { display:none !important; }
+.wb-modes { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px; }
+.wb-modes button[aria-pressed="true"] { color:white; background:var(--oka-primary); border-color:var(--oka-primary); }
+.wb-frame { width:100%; height:70vh; min-height:380px; display:block; border:0; }
+.wb-course-cap { margin-bottom:16px; }
+.wb-standalone-unit { display:none; }
+.wb-rating { display:grid; gap:10px; }
+.wb-rating button { display:grid; width:100%; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; cursor:pointer; text-align:start; font:inherit; color:var(--oka-text); background:var(--oka-surface); border:1px solid var(--oka-border); border-radius:var(--oka-r-md); padding:14px; }
+.wb-rating button[aria-pressed="true"], .oka-roster__btn[aria-pressed="true"] { border-color:var(--oka-primary); background:var(--oka-primary-soft); }
+.wb-rating span { display:block; white-space:pre-line; overflow-wrap:anywhere; }
+.wb-rating small { display:block; margin-top:5px; color:var(--oka-text-2); }
+.wb-rating b { display:block; }
+@media(max-width:600px) { .wb-rating button { grid-template-columns:1fr; gap:8px; } }
 </style>
 </head>
 <body>
@@ -65,6 +78,22 @@
     <p class="wb-standalone-unit"><a class="oka-btn" href="/apps/teacher/unit-tests/">进入单元前测与后测 <span class="oka-arrow">→</span></a></p>
   </div>
 
+  <nav class="wb-modes oka-noprint" id="wb-modes" aria-label="教师工具">
+    <button type="button" class="oka-btn" data-mode="lesson" aria-controls="wb-lesson">按教材备课</button>
+    <button type="button" class="oka-btn" data-mode="assessment" aria-controls="wb-assessment">单元前后测</button>
+    <button type="button" class="oka-btn" data-mode="grade" aria-controls="wb-grade">能力点备课与评分</button>
+  </nav>
+  <p id="wb-context" class="oka-meta-line" aria-live="polite" hidden></p>
+  <section id="wb-lesson" hidden>
+    <iframe class="wb-frame" title="课时备课包" id="lesson-frame"></iframe>
+    <button type="button" class="oka-btn oka-btn--primary" data-mode="assessment">进入前后测</button>
+  </section>
+  <section id="wb-assessment" hidden>
+    <iframe class="wb-frame" title="单元前后测" id="assessment-frame"></iframe>
+    <button type="button" class="oka-btn oka-btn--primary" data-mode="grade">按量规评作品</button>
+  </section>
+  <div id="wb-grade">
+  <label class="oka-field wb-course-cap" id="wb-target" hidden><span class="oka-field__label">本课要评分的能力点</span><select class="oka-select" id="wb-targets"></select></label>
   <nav class="wb-steps oka-noprint" aria-label="备课步骤">
     <ol class="oka-stepper" id="stepper">
       <li class="oka-stepper__item"><button class="oka-stepper__btn" type="button" data-go="1"><span class="oka-stepper__no">1</span><span class="oka-stepper__label">选能力点</span></button></li>
@@ -80,7 +109,7 @@
 
   <!-- 1 选能力点 -->
   <section class="wb-step" data-step="1" aria-labelledby="s1-h">
-    <div class="wb-step__head"><h2 class="oka-h2" id="s1-h">这节课要教哪一条？</h2><p>按学科、年级找，或者直接搜。已有三级量规的排在前面。</p></div>
+    <div class="wb-step__head"><h2 class="oka-h2" id="s1-h">这节课要教哪一条？</h2><p>按学科、年级找，或者直接搜。</p></div>
     <div class="oka-panel">
       <div class="oka-form-row">
         <label class="oka-field"><span class="oka-field__label">学科</span><span class="oka-select-wrap"><select class="oka-select" id="subject"><option value="">全部学科</option></select></span></label>
@@ -116,14 +145,14 @@
 
   <!-- 4 记录课堂证据 -->
   <section class="wb-step" data-step="4" aria-labelledby="s4-h">
-    <div class="wb-step__head"><h2 class="oka-h2" id="s4-h">课上点一下，记下这一次的表现</h2><p>先点这次落在哪一级，再点学生。同一名学生再点一次同一级就取消。</p></div>
+    <div class="wb-step__head"><h2 class="oka-h2" id="s4-h">课上点一下，记下这一次的表现</h2><p>先选学号，对照量规和样例为这份作品选一级，汇总会随之更新。</p></div>
     <div class="oka-alert" role="note" style="margin-bottom:var(--oka-sp-4)">
       <svg class="oka-alert__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
       <div><span class="oka-alert__title">记录只保存在这台设备的浏览器里，不会上传。</span><p>换设备或清理浏览器数据会丢失，下课后可以导出备份。建议用学号，不写全名。记的是这一次的表现，不是给孩子定性。</p></div>
     </div>
     <div class="oka-panel">
-      <div class="wb-class"><h3>① 这一次落在哪一级</h3><div class="oka-levelpick" id="e-levels" role="group" aria-label="选择这一次的表现"></div></div>
-      <div class="wb-class"><h3>② 点学生 <small id="e-roster-info"></small></h3>
+
+      <div class="wb-class"><h3>选择学号 <small id="e-roster-info"></small></h3>
         <div id="e-roster-setup" class="oka-hidden">
           <p class="oka-field__hint" style="margin-bottom:10px">先建一份学号名单（只存在本机）。</p>
           <div class="wb-roster-setup">
@@ -132,7 +161,7 @@
           </div>
         </div>
         <div class="oka-roster" id="e-roster" aria-label="学生学号"></div>
-        <div class="wb-last" id="e-last" aria-live="polite"><span class="wb-last__text oka-muted">点一个学号就会记下一条。</span></div>
+
         <details class="oka-disclosure oka-disclosure--plain" style="margin-top:8px"><summary>管理名单</summary><div class="oka-disclosure__body">
           <div class="wb-roster-setup">
             <label class="oka-field"><span class="oka-field__label">添加一名（学号或代号）</span><input class="oka-input" id="e-add-name" type="text" maxlength="12" placeholder="如 41 或 A3" autocomplete="off"></label>
@@ -140,7 +169,12 @@
             <button class="oka-btn oka-btn--ghost" id="e-reset-roster" type="button">重建名单</button>
           </div></div></details>
       </div>
-      <div class="wb-sum" id="e-sum"></div>
+      <div class="wb-class"><h3 id="e-rating-title">对照样例，给作品评分</h3>
+        <p class="oka-meta-line" id="e-sample-task"></p>
+        <div class="wb-rating" id="e-levels" role="group" aria-labelledby="e-rating-title"></div>
+      </div>
+      <div class="wb-last" id="e-last" aria-live="polite"></div>
+      <div class="wb-sum" id="e-sum" aria-live="polite"></div>
     </div>
     <details class="oka-disclosure" style="margin-top:var(--oka-sp-4)" id="e-all">
       <summary><span class="oka-disclosure__main"><span class="oka-disclosure__title">全部记录与导出</span><span class="oka-disclosure__meta" id="e-total"></span></span></summary>
@@ -168,11 +202,13 @@
     <button class="oka-btn oka-btn--primary" type="button" id="next">下一步</button>
   </div>
 </div>
+</div>
 </main>
 
 <!--#oka-footer-->
 <script src="/assets/oka/oka.js?v=__OKA_V__" defer></script>
 <script src="/apps/assets/atlas.js?v=__V__" defer></script>
+<script src="/apps/teacher/workbench.js?v=__V__" defer></script>
 <script src="/apps/teacher/teacher.js?v=__V__" defer></script>
 </body>
 </html>

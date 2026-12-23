@@ -7,10 +7,11 @@
   var KEY = 'ok12.teacher.v1';
   var db = OK.store.get(KEY, null) || {};
   db.version = 1; db.designs = db.designs || {}; db.records = db.records || []; db.roster = db.roster || [];
-  var index = null, cur = null, curRb = null, step = 1, brush = 0, last = null;
+  var index = null, cur = null, curRb = null, step = 1, student = null, last = null;
   var subjSel = $('#subject'), gradeSel = $('#grade'), q = $('#q');
   var STEPS = ['', '选能力点', '看量规', '设计任务', '记录课堂证据', '打印本课目标'];
   var storeOk = true;
+  const READY = ['AI 共创版·已交叉审定', 'AI 共创版·已按审定修订'];
 
   function save() {
     storeOk = OK.store.set(KEY, db);
@@ -40,6 +41,7 @@
     $('#bar-info').textContent = cur ? cur.statement : '先选一个能力点';
     if (n === 5) renderPaper();
     if (n === 4) renderRoster();
+    if (n === 1 && index) refresh();
     if (cur) history.replaceState(null, '', '?id=' + encodeURIComponent(cur.id) + (n !== 2 ? '&step=' + n : ''));
     if (!(opts && opts.noScroll)) {
       // 步骤条是吸顶的：滚到本步内容（第 2 步起是能力点摘要条）刚好露出在步骤条下面
@@ -101,19 +103,27 @@
   $('#recent-list').addEventListener('click', function (e) { var b = e.target.closest('[data-id]'); if (b) open(b.dataset.id, 2); });
 
   // ---------- 打开一个能力点 ----------
+  var openRun = 0;
   function open(id, toStep) {
+    var ticket = ++openRun;
     var box = $('#s2');
     box.innerHTML = OK.loading('正在读取能力点…');
     if (toStep) { cur = cur || { id: id, statement: '' }; }
     return OK.cap(id).then(function (c) {
-      cur = c; curRb = OK.rubric(c); brush = 0; last = null;
+      if (ticket !== openRun || $('#wb-grade').hidden) return;
+      if (!READY.includes(c.assess && c.assess.levelsStatus)) {
+        c = Object.assign({}, c, {assess: Object.assign({}, c.assess, {levels: [], pitfalls: [], levelsStatus: ''})});
+      }
+      if (c.samples && !READY.includes(c.samples.status)) c = Object.assign({}, c, {samples: null});
+      cur = c; curRb = OK.rubric(c); student = null; last = null;
       // 选择框跟着能力点走，回到第一步时列表就在附近
       if (index) index.subjects.forEach(function (s) { if (s.name === c.subject) subjSel.value = s.slug; });
       if (c.grades && c.grades.from && !q.value.trim()) gradeSel.value = String(c.grades.from);
-      renderCapbar(c); renderS2(c); renderDesign(c); renderLevels(); renderRecent();
+      renderCapbar(c); renderS2(c); renderDesign(c); renderLevels(); renderLast(); renderRecent();
       $$('#hits [data-id]').forEach(function (b) { if (b.dataset.id === id) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
       go(toStep || 2);
     }, function () {
+      if (ticket !== openRun || $('#wb-grade').hidden) return;
       cur = null;
       go(1, { noScroll: true });
       $('#count').innerHTML = '<span style="color:var(--oka-danger)">没有找到编号为 ' + esc(id) + ' 的能力点，请从下面重新选。</span>';
@@ -200,16 +210,26 @@
 
   // ---------- ④ 课堂证据 ----------
   function renderLevels() {
-    var L = OK.levelLabels(curRb);
+    var L = OK.levelLabels(curRb), sample = cur && cur.samples;
+    var assessed = student && todayOf(student);
+    $('#e-rating-title').textContent = student ? '给 ' + student + ' 号的作品评分' : '对照样例，给作品评分';
+    $('#e-sample-task').textContent = sample && sample.task ? '样例任务 · ' + sample.task : '这条能力点的样例作答尚未收录。';
     $('#e-levels').innerHTML = [1, 2, 3].map(function (n) {
-      return '<button class="oka-levelpick__btn" type="button" data-lv="' + n + '" aria-pressed="' + (brush === n) + '">' + OK.meter(n) +
-        '<b>' + esc(L[n]) + '</b><small>第 ' + n + ' 级</small></button>';
+      var level = curRb && curRb.levels.find(function (r) { return r.level === n; });
+      var row = sample && sample.answers && sample.answers.find(function (a) { return a.level === n; });
+      return '<button type="button" data-lv="' + n + '" aria-pressed="' + Boolean(assessed && assessed.level === n) + '">' +
+        '<span><b>第 ' + n + ' 级 · ' + esc(L[n]) + '</b>' + esc(level ? level.text : '这一级的描述还在准备中。') + '</span>' +
+        '<span><b>样例作答</b>' + esc(row ? row.answer : '暂缺') + '</span></button>';
     }).join('');
   }
   $('#e-levels').addEventListener('click', function (e) {
-    var b = e.target.closest('[data-lv]'); if (!b) return;
-    brush = +b.dataset.lv;
-    $$('#e-levels [data-lv]').forEach(function (x) { x.setAttribute('aria-pressed', String(+x.dataset.lv === brush)); });
+    var b = e.target.closest('[data-lv]'); if (!b || !cur) return;
+    if (!student) {
+      OK.toast('请先选择作品所属的学号');
+      ($('#e-roster [data-stu]') || $('#e-n')).focus(); return;
+    }
+    recordLevel(student, +b.dataset.lv);
+    $('#e-levels [data-lv="' + b.dataset.lv + '"]').focus({preventScroll:true});
   });
   function todayOf(stu) {
     var t = OK.today();
@@ -222,14 +242,15 @@
   function renderRoster() {
     if (!cur) return;
     var empty = !db.roster.length;
+    if (!db.roster.includes(student)) student = null;
     $('#e-roster-setup').classList.toggle('oka-hidden', !empty);
     $('#e-roster-info').textContent = empty ? '' : '共 ' + db.roster.length + ' 人';
     $('#e-roster').innerHTML = db.roster.map(function (s) {
       var r = todayOf(s);
-      return '<button class="oka-roster__btn' + (r ? ' is-set' : '') + '" type="button" data-stu="' + esc(s) + '" aria-label="' + esc(s) + ' 号' + (r ? '，今天已记第 ' + r.level + ' 级' : '') + '">' +
+      return '<button class="oka-roster__btn' + (r ? ' is-set' : '') + '" type="button" data-stu="' + esc(s) + '" aria-pressed="' + (student === s) + '" aria-label="' + esc(s) + ' 号' + (r ? '，今天已记第 ' + r.level + ' 级' : '') + '">' +
         '<span>' + esc(s) + '</span>' + OK.meter(r ? r.level : 0, 'sm') + '</button>';
     }).join('');
-    renderSum();
+    renderLevels(); renderSum();
   }
   function pad(n, w) { n = String(n); while (n.length < w) n = '0' + n; return n; }
   $('#e-n').addEventListener('input', function () { var n = Math.max(1, Math.min(80, +this.value || 0)); $('#e-gen').textContent = '生成 ' + pad(1, String(n).length < 2 ? 2 : String(n).length) + ' 到 ' + pad(n, 2) + ' 号'; });
@@ -250,27 +271,28 @@
   });
   $('#e-roster').addEventListener('click', function (e) {
     var b = e.target.closest('[data-stu]'); if (!b || !cur) return;
-    if (!brush) { OK.toast('先在上面点一下这次落在哪一级'); $('#e-levels').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); return; }
-    var stu = b.dataset.stu, r = todayOf(stu), L = OK.levelLabels(curRb);
-    if (r && r.level === brush) {
-      db.records = db.records.filter(function (x) { return x !== r; });
-      last = { undo: { type: 'add', rec: r }, text: stu + ' 号 · 已取消今天的记录' };
-    } else if (r) {
-      last = { undo: { type: 'level', rec: r, level: r.level }, rec: r, text: stu + ' 号 · 改为「' + L[brush] + '」' };
-      r.level = brush;
+    student = b.dataset.stu;
+    last = null;
+    renderRoster(); renderLast();
+    $('#e-levels [data-lv]').focus();
+  });
+  function recordLevel(stu, level) {
+    var r = todayOf(stu), L = OK.levelLabels(curRb);
+    if (r && r.level === level) { OK.toast('这个等级已经记下了'); return; }
+    if (r) {
+      last = { undo: { type: 'level', rec: r, level: r.level }, rec: r, text: stu + ' 号 · 改为「' + L[level] + '」' };
+      r.level = level;
     } else {
       r = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), capId: cur.id, statement: cur.statement, subject: cur.subject, grades: cur.grades,
-        student: stu, level: brush, note: '', date: OK.today() };
+        student: stu, level: level, note: '', date: OK.today() };
       db.records.push(r);
-      last = { undo: { type: 'del', rec: r }, rec: r, text: stu + ' 号 · 「' + L[brush] + '」已记下' };
+      last = { undo: { type: 'del', rec: r }, rec: r, text: stu + ' 号 · 「' + L[level] + '」已记下' };
     }
     save(); renderRoster(); renderLast();
-    var nb = $('#e-roster [data-stu="' + stu.replace(/"/g, '\\"') + '"]');
-    if (nb) { nb.classList.add('is-flash'); setTimeout(function () { nb.classList.remove('is-flash'); }, 350); }
-  });
+  }
   function renderLast() {
     var box = $('#e-last');
-    if (!last) { box.innerHTML = '<span class="wb-last__text oka-muted">点一个学号就会记下一条。</span>'; return; }
+    if (!last) { box.innerHTML = '<span class="wb-last__text oka-muted">点选等级后，记录会保存在本机。</span>'; return; }
     var pits = cur ? OK.pitfalls(cur) : [];
     box.innerHTML = '<span class="wb-last__text">' + esc(last.text) + (last.rec && last.rec.note ? '<br><span class="oka-small oka-muted">备注：' + esc(last.rec.note) + '</span>' : '') + '</span>' +
       (last.rec ? '<button class="oka-btn oka-btn--sm" type="button" data-act="note">加一句备注</button>' : '') +
@@ -362,20 +384,34 @@
     return OK.isId(id) ? id : null;
   }
   window.addEventListener('hashchange', function () { var h = decodeURIComponent(location.hash.slice(1)); if (OK.isId(h)) open(h, 2); });
-  // 带编号打开时先显示「正在打开」，不闪第一步的列表
-  if (idFromUrl()) { $('[data-step="2"]').classList.add('is-on'); $('#s2').innerHTML = OK.loading('正在打开能力点…'); $('#step-now').textContent = '正在打开能力点…'; }
-  else go(1, { noScroll: true });
-  renderRecent();
-  OK.api('index.json').then(function (data) {
-    index = data;
-    index.subjects.forEach(function (s) { subjSel.insertAdjacentHTML('beforeend', '<option value="' + esc(s.slug) + '">' + esc(s.name) + '</option>'); });
-    var p = new URLSearchParams(location.search), id = idFromUrl();
-    subjSel.value = p.get('subject') || 'chinese';
-    gradeSel.value = p.get('grade') || '5';
-    if (p.get('q')) q.value = p.get('q');
-    if (id) {
-      var s = +p.get('step');
-      open(id, s >= 2 && s <= 5 ? s : 2).then(list);
-    } else list();
-  }, function () { $('#count').textContent = '读取图谱失败，请稍后刷新。'; });
+  var ready, gradeRun = 0;
+  function loadWorkbench() {
+    if (!ready) ready = OK.api('index.json').then(function (result) {
+      index = result;
+      index.subjects.forEach(function (s) { subjSel.add(new Option(s.name, s.slug)); });
+      var p = new URLSearchParams(location.search);
+      subjSel.value = p.get('subject') || 'chinese';
+      gradeSel.value = p.get('grade') || '5';
+      if (p.get('q')) q.value = p.get('q');
+      renderRecent();
+    }).catch(function (err) { ready = null; throw err; });
+    return ready;
+  }
+  window.openTeacherWorkbench(async function (target, fromLesson) {
+    var seq = ++gradeRun, p = new URLSearchParams(location.search);
+    var id = target || (fromLesson ? null : idFromUrl());
+    var n = target ? 4 : Number(p.get('step')) || 2;
+    try {
+      await loadWorkbench();
+      if (seq !== gradeRun || $('#wb-grade').hidden) return;
+      if (fromLesson && !id) cur = null;
+      if (id && (!cur || cur.id !== id)) await open(id, n);
+      else go(id ? n : 1, { noScroll: true });
+
+    } catch (err) {
+      if (seq !== gradeRun || $('#wb-grade').hidden) return;
+      go(1, {noScroll:true});
+      $('#count').textContent = '读取图谱失败。请再点一次「能力点备课与评分」重试。';
+    }
+  });
 })();
