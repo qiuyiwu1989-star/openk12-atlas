@@ -20,6 +20,7 @@
 .lesson-material ul, .lesson-material ol { margin: 6px 0; padding-left: 1.6em; }
 .lesson-material p { margin: 6px 0; }
 .lesson-levels { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+.lesson-acts { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
 .lesson-level { background: var(--oka-surface-2); padding: 12px; border-radius: var(--oka-r-md); }
 .lesson-level b { color: var(--oka-primary); }
 .lesson-question { margin-top: 14px; }
@@ -27,7 +28,7 @@
 .lesson-ref { display: inline-block; margin-top: 12px; }
 @media (max-width: 720px) {
   #selectors { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
-  .lesson-levels { grid-template-columns: 1fr; }
+  .lesson-levels, .lesson-acts { grid-template-columns: 1fr; }
   .lesson-print { text-align: start; }
 }
 @media (max-width: 460px) {

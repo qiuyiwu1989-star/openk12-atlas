@@ -182,6 +182,16 @@
     return `<details class="lesson-question"><summary>${label} · ${items.length} 题</summary>${items.join('')}</details>`;
   }
 
+  // 课堂活动：对准量规哪一级、做什么、盯哪个卡点、准备什么。没有审定内容的能力点不显示这一段。
+  function activities(cap, rubric) {
+    const rows = cap.teaching?.activities || [];
+    if (!rows.length) return '';
+    const label = n => rubric?.levels.find(level => level.level === n)?.label || '';
+    return section('课堂活动', '<div class="lesson-acts">' + rows.map(a => `<div class="lesson-level">
+      <b>对准第 ${esc(a.level)} 级${label(a.level) ? ' · ' + esc(label(a.level)) : ''}</b><p>${esc(a.activity)}</p>
+      <p class="lesson-meta">盯住卡点：${esc(a.pitfall)}</p><p class="lesson-meta">准备：${esc(a.materials)}</p></div>`).join('') + '</div>');
+  }
+
   function materials(cap) {
     const rubric = OK.rubric(cap);
     const levels = rubric?.levels.map(level => `<div class="lesson-level"><b>${esc(level.label)}</b><p>${esc(level.text)}</p></div>`);
@@ -191,6 +201,7 @@
     const pre = OK.sortPre(cap.prerequisites);
     return section('学到什么程度算会', levels?.length ? '<div class="lesson-levels">' + levels.join('') + '</div>' : quiet('暂无三级量规。')) +
       section('常见卡点', pitfalls.length ? list(pitfalls.map(esc)) : quiet('暂无卡点说明。')) +
+      activities(cap, rubric) +
       section('课堂小诊断', questions('第一套', cap.diagnostics, cap) + questions('第二套', cap.diagnostics2, cap)) +
       section('样例作答', sample ? '<p><b>任务</b>　' + esc(sample.task) + '</p>' +
         list(sample.answers.map(a => `<b>第 ${esc(a.level)} 级</b>　${esc(a.answer)}<p class="lesson-meta">${esc(a.why)}</p>`)) : quiet('暂无作答样例。')) +
