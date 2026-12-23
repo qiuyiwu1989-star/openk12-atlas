@@ -9,6 +9,7 @@
 <!--#oka-icon-->
 <link rel="stylesheet" href="/assets/oka/oka.css?v=__OKA_V__">
 <link rel="stylesheet" href="/apps/assets/apps.css?v=__V__">
+<link rel="stylesheet" href="/apps/monitoring/report.css?v=__V__">
 <style>
 .mt-controls .oka-field--wide { flex: 3 1 300px; }
 .mt-desc { margin: 12px 0 0; }
@@ -43,9 +44,27 @@
   <div class="oka-pagehead">
     <div class="oka-pagehead__tags"><span class="oka-tag oka-tag--ai">AI 共创版</span><span class="oka-tag">不读取学生数据</span></div>
     <h1 class="oka-h1">监测结果翻译器</h1>
-    <p class="oka-lede">监测报告说某个维度偏弱，下节课从哪里下手？选维度和年级，按「对应能力点 → 先补哪个前置 → 用哪一级量规反馈 → 教学建议」的顺序给出答案。</p>
+    <p class="oka-lede">把报告中的薄弱指标对到教材课时，选一道诊断题，用同一份量规讨论下一步怎么教。</p>
   </div>
 
+  <form class="oka-panel" id="input-form">
+    <h2 class="oka-panel__title">录入监测指标</h2>
+    <div class="oka-form-row">
+      <label class="oka-field"><span class="oka-field__label">监测领域</span><select class="oka-select" id="area" required></select></label>
+      <label class="oka-field"><span class="oka-field__label">年级</span><select class="oka-select" id="input-grade"></select></label>
+      <label class="oka-field oka-field--wide"><span class="oka-field__label">薄弱指标</span><input class="oka-input" id="indicator" required placeholder="如：作出评价、一次函数"></label>
+      <button class="oka-btn oka-btn--primary" id="add" disabled>加入报告</button>
+    </div>
+    <div class="rep-import"><label class="oka-btn oka-btn--sm rep-file">从 CSV 追加指标 <input type="file" id="csv" accept=".csv,text/csv" disabled></label><button type="button" class="oka-btn oka-btn--sm" id="template">下载 CSV 示例</button></div>
+    <p class="oka-small oka-muted">CSV 表头为「监测领域、年级、薄弱指标」，每行一个指标。文件只在当前页面读取。</p>
+    <div class="oka-chips" id="cases"><button class="oka-chip" type="button" data-case="reading">五年级阅读 · 作出评价</button><button class="oka-chip" type="button" data-case="math">八年级数学 · 一次函数</button></div>
+    <p role="status" id="report-status"></p>
+  </form>
+  <section aria-labelledby="report-title"><div class="mt-bar"><h2 id="report-title">教研改进建议</h2>
+    <div class="oka-row"><label id="batches" hidden>打印范围 <select id="batch"></select></label><button class="oka-btn" type="button" id="print" disabled>打印建议</button></div></div>
+    <div id="report"></div>
+  </section>
+  <details class="oka-disclosure rep-explore" id="explore"><summary>浏览全部监测维度与前置能力链</summary><div class="oka-disclosure__body">
   <div class="oka-panel mt-controls">
     <div class="oka-form-row">
       <label class="oka-field oka-field--wide"><span class="oka-field__label">哪个维度偏弱</span><span class="oka-select-wrap"><select class="oka-select" id="dim"></select></span></label>
@@ -63,6 +82,7 @@
   </div>
   <div id="out"></div>
 
+  </div></details>
   <div class="mt-notes">
     <div class="oka-alert oka-alert--warn"><svg class="oka-alert__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17.5h.01"/></svg>
       <div><span class="oka-alert__title">这是 AI 共创版的建议，需要教研组判断。</span><p>能力点、前置关系、量规和教学建议都由规则从图谱里拼出来，没有经过教研审定，也不针对任何具体学生。用不用、怎么用，由教研组和老师决定。</p></div></div>
@@ -71,9 +91,11 @@
 </div>
 </main>
 
+<div id="print-report"></div>
 <!--#oka-footer-->
 <script src="/assets/oka/oka.js?v=__OKA_V__" defer></script>
 <script src="/apps/assets/atlas.js?v=__V__" defer></script>
+<script type="module" src="/apps/monitoring/report.js?v=__V__"></script>
 <script src="/apps/monitoring/monitoring.js?v=__V__" defer></script>
 </body>
 </html>
