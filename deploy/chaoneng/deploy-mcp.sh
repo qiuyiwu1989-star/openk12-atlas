@@ -44,8 +44,7 @@ done
 cp mcp-atlas/deploy/k12-atlas-mcp.service mcp-atlas/deploy/nginx-http.conf mcp-atlas/deploy/nginx-snippet.conf "$ST/conf/"
 cp tools/atlas/api-index.html "$ST/conf/"
 N=$(find "$ST/pkg" -type f | wc -l | tr -d ' ')
-"${SSH[@]}" "$H" "mkdir -p ~/k12-atlas-mcp-staging"
-rsync -az --delete -e "${SSH[*]}" "$ST/" "$H":k12-atlas-mcp-staging/
+deploy/chaoneng/upload_dir.sh "$ST" k12-atlas-mcp-staging
 R=$("${SSH[@]}" "$H" "find ~/k12-atlas-mcp-staging/pkg -type f | wc -l")
 [ "$R" = "$N" ] || { echo "✗ 远端文件数 $R ≠ 本地 $N"; exit 1; }
 echo "  $N 个文件"

@@ -25,8 +25,7 @@ python3 tools/atlas/check_public.py build/atlas-api/v1/download/tables
 python3 tools/atlas/check_subject_tables.py build/atlas-api/v1/download/tables
 
 echo "── 2. 上传（$N 个文件）"
-"${SSH[@]}" "$H" "mkdir -p ~/k12-atlas-staging/api"
-rsync -az --delete -e "${SSH[*]}" build/atlas-api/ "$H":k12-atlas-staging/api/
+deploy/chaoneng/upload_dir.sh build/atlas-api k12-atlas-staging/api
 R=$("${SSH[@]}" "$H" "find ~/k12-atlas-staging/api -type f | wc -l")
 [ "$R" = "$N" ] || { echo "✗ 远端文件数 $R ≠ 本地 $N"; exit 1; }
 
