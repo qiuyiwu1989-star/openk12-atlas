@@ -41,7 +41,8 @@ echo "── 3. 切换"
 
 echo "── 4. 外网核验"
 fail=0
-for u in /api/ /api/v1/index.json /api/v1/capabilities/ca_26TqD3kA.json /api/v1/subjects/math.json /api/v1/grades/5.json /api/v1/search.json /api/v1/download/relations.jsonl; do
+for u in /api/ /api/v1/index.json /api/v1/capabilities/ca_26TqD3kA.json /api/v1/subjects/math.json /api/v1/grades/5.json /api/v1/search.json /api/v1/download/relations.jsonl \
+         /api/v1/monitoring.json /api/v1/paths/ca_3uHyEjN5.json /api/v1/download/tables/index.json /api/v1/download/tables/math.xlsx; do
   c=$(curl -s -o /dev/null -w '%{http_code} %{content_type}' --max-time 40 "https://k12.chaoneng.net$u"); printf '  %-42s %s\n' "$u" "$c"
   [[ "$c" == 200* ]] || fail=1
 done

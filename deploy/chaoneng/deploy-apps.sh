@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# deploy-apps.sh —— 把四个应用发布到 https://k12.chaoneng.net/apps/
+# deploy-apps.sh —— 把各个应用发布到 https://k12.chaoneng.net/apps/
 #
 # 1. 本机：打包（tools/atlas/build_apps.py → build/atlas-apps/apps，含量规、监测框架、成长档案示例、学伴追问库草稿；
 #    顶栏页脚取自 web/design/index.html，设计系统 /assets/oka/ 由 deploy-home.sh 发布）
@@ -77,7 +77,7 @@ REMOTE
 
 echo "── 5. 外网核验"
 fail=0
-for u in /apps/ /apps/teacher/ /apps/monitoring/ /apps/portfolio/ /apps/companion/ \
+for u in /apps/ /apps/teacher/ /apps/monitoring/ /apps/path/ /apps/portfolio/ /apps/companion/ \
          /apps/assets/apps.css /apps/assets/atlas.js /apps/data/rubrics.json /apps/data/monitoring.json /apps/data/portfolio.json /apps/data/probes.json; do
   c=$(curl -s -o /dev/null -w '%{http_code} %{content_type}' --max-time 40 "https://k12.chaoneng.net$u"); printf '  %-32s %s\n' "$u" "$c"
   [[ "$c" == 200* ]] || fail=1

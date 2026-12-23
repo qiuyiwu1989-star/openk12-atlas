@@ -183,7 +183,7 @@
     <div class="oka-container">
       <p class="hero__badge"><span class="oka-tag oka-tag--ai">AI 共创版</span><span class="hero__badge-text">开放的公共图谱，欢迎共建</span><a class="oka-btn oka-btn--ghost oka-btn--sm" href="#join">参与共建 →</a></p>
       <h1>把国家课程标准，<span class="nb">拆成孩子<em>能做到的一件件事</em></span></h1>
-      <p class="oka-lede">查一个能力点，可以看到课标出处、学会的表现，以及学习它需要的前置知识。</p>
+      <p class="oka-lede">查一个能力点，就能看到课标出处、学会的样子，和之前要先会什么。</p>
       <nav class="hero__paths" aria-label="选择图谱入口">
         <a class="oka-btn oka-btn--primary" href="/atlas/">能力档案</a>
         <a class="oka-btn" href="/apps/teacher/">老师工作台</a>
@@ -219,8 +219,8 @@
         <div class="oka-stat"><span class="oka-stat__value" data-k="caps">—</span><span class="oka-stat__label">在用能力点</span><span class="oka-stat__note">小学到高中</span></div>
         <div class="oka-stat"><span class="oka-stat__value" data-k="subjects">—</span><span class="oka-stat__label">学科</span><span class="oka-stat__note">义务教育和普通高中</span></div>
         <div class="oka-stat"><span class="oka-stat__value" data-k="rels">—</span><span class="oka-stat__label">前后关系</span><span class="oka-stat__note">其中必须先会 <span data-k="hard">—</span> 条</span></div>
-        <div class="oka-stat"><span class="oka-stat__value" data-k="rubrics">—</span><span class="oka-stat__label">三级量规</span><span class="oka-stat__note">义务段数学、语文</span></div>
-        <div class="oka-stat"><span class="oka-stat__value"><span data-k="vols">—</span><small>册</small></span><span class="oka-stat__label">教材已对上</span><span class="oka-stat__note"><span data-k="chapters">—</span> 个单元或章</span></div>
+        <div class="oka-stat"><span class="oka-stat__value" data-k="rubrics">—</span><span class="oka-stat__label">三级量规</span><span class="oka-stat__note">每个能力点都有</span></div>
+        <div class="oka-stat"><span class="oka-stat__value"><span data-k="vols">—</span><small>册</small></span><span class="oka-stat__label">教材已对上</span><span class="oka-stat__note"><span data-k="lessons">—</span> 课对到能力点</span></div>
         <div class="oka-stat"><span class="oka-stat__value"><span data-k="overall">—</span><small>%</small></span><span class="oka-stat__label">2.0 总进度</span><div class="oka-progress oka-progress--sm stat-progress" role="progressbar" aria-label="2.0 总进度" aria-valuemin="0" aria-valuemax="100"><div class="oka-progress__bar" style="--v:0%"></div></div></div>
       </div>
       <div class="stats-note"><span>数字实时读取自 <a href="/api/v1/index.json">开放接口</a> 和 <a href="/atlas/status/">2.0 进度看板</a><span data-k="updated"></span><span data-k="apiError"></span><span data-k="statusError"></span></span><a href="https://github.com/qiuyiwu1989-star/openk12-atlas/tree/main/docs/releases/2.0-candidate/">2.0 候选说明 · 目标 2026 年 12 月 31 日</a></div>
@@ -454,9 +454,8 @@
     if (d.relations) { set('rels', fmt(d.relations.total)); set('hard', fmt(d.relations.hard)); }
   }).catch(function () { set('apiError', ' · 接口计数暂不可用'); });
   fetch('/atlas/status/status.json').then(function (r) { return r.ok ? r.json() : Promise.reject(); }).then(function (s) {
-    var g = {}; (s.goals || []).forEach(function (x) { g[x.code] = x.current || ''; });
-    var m = /(\d+)\s*册、(\d+)\s*个单元/.exec(g.G3 || ''); if (m) { set('vols', m[1]); set('chapters', m[2]); }
-    m = /量规\s*(\d+)\s*\/\s*(\d+)/.exec(g.G5 || ''); if (m) set('rubrics', fmt(+m[1]));
+    var f = s.facts || {};
+    if (typeof f.rubrics === 'number') { set('rubrics', fmt(f.rubrics)); set('vols', fmt(f.volumes)); set('lessons', fmt(f.lessons)); }
     if (typeof s.overall === 'number') {
       set('overall', s.overall);
       var p = $('.stat-progress'); p.setAttribute('aria-valuenow', s.overall); p.firstElementChild.style.setProperty('--v', s.overall + '%');

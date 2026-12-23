@@ -134,11 +134,12 @@ outlets = [
     ('教师工作台', '/apps/teacher/', os.path.isdir(os.path.join(ROOT, 'apps', 'teacher'))),
     ('监测结果翻译器', '/apps/monitoring/', os.path.isdir(os.path.join(ROOT, 'apps', 'monitoring'))),
     ('成长档案示例', '/apps/portfolio/', os.path.isdir(os.path.join(ROOT, 'apps', 'portfolio'))),
+    ('学习路径图', '/apps/path/', os.path.isdir(os.path.join(ROOT, 'apps', 'path'))),
     ('学伴接入说明', '/apps/companion/', os.path.isdir(os.path.join(ROOT, 'apps', 'companion'))),
     ('课标评测集', 'GitHub bench/v1', os.path.isdir(os.path.join(ROOT, 'bench', 'v1'))),
 ]
 on = sum(1 for _, _, ok in outlets if ok)
-goal('G7', '出口和应用上线', '网页、标错、接口、AI 工具、四个应用、评测集',
+goal('G7', '出口和应用上线', '网页、标错、接口、AI 工具、五个应用、评测集',
      '%d / %d 已上线：%s' % (on, len(outlets), '、'.join(n for n, _, ok in outlets if ok)), pct(on, len(outlets)))
 
 # G8 质量和共建
@@ -150,10 +151,17 @@ goal('G8', '质量和共建', '50 条标准答案；一致率下限 ≥ 80% 后�
      '标准答案%s；交叉审定批次 %d' % ('已交回' if gold else '待负责人审（页面已就绪）', len(reviews)), g8,
      '白皮书初稿已完成，待负责人确认')
 
+# 首页用的几个总数：只数已审定、在用的
+READY = ('AI 共创版·已交叉审定', 'AI 共创版·已按审定修订')
+linked = {r['lesson'] for r in rows(os.path.join(A, 'mappings', 'lesson-capabilities.jsonl')) if r.get('status') in READY and r.get('caps')}
+lessons = [r for r in rows(os.path.join(A, 'textbooks', 'lessons.jsonl')) if r['id'] in linked]
+facts = {'rubrics': sum(1 for c in live if c['assess'].get('levels') and c['assess'].get('levelsStatus') in READY),
+         'volumes': len({r['ebook_id'] for r in lessons}), 'lessons': len(lessons)}
+
 now = datetime.datetime.now().strftime('%Y-%m-%d %H:%M')
 overall = round(sum(g['progress'] for g in goals) / len(goals), 1)
 os.makedirs(DST, exist_ok=True)
-json.dump({'generatedAt': now, 'overall': overall, 'goals': goals}, open(os.path.join(DST, 'status.json'), 'w', encoding='utf-8'),
+json.dump({'generatedAt': now, 'overall': overall, 'facts': facts, 'goals': goals}, open(os.path.join(DST, 'status.json'), 'w', encoding='utf-8'),
           ensure_ascii=False, indent=1)
 
 E = html.escape

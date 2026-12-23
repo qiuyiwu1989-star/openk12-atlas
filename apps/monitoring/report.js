@@ -9,7 +9,9 @@ const capLink = (id, label) => '<a href="' + atlasUrl(id) + '">' + esc(label) + 
 const subject = row => row.area === '阅读' || row.area === '语文阅读' ? '语文' : row.area;
 const list = arr => '<ul>' + arr.map(x=>'<li>'+esc(x)+'</li>').join('') + '</ul>';
 function lessonText(l) {
-  return [l.publisher, l.volume, l.unit, l.title].filter(Boolean).join(' · ');
+  // 书名里的「（根据…修订）义务教育教科书」对备课没有用，只留学科和册次
+  const book = (l.volume || '').replace(/^（[^）]*）/, '').replace(/^(义务教育|普通高中)教科书\s*·?\s*/, '');
+  return [l.publisher, book, l.unit, l.title].filter(Boolean).join(' · ');
 }
 function materials(c, gr) {
   const rubric = ready.includes(c.assess?.levelsStatus) ? OK.rubric(c) : null;

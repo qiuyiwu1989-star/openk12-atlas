@@ -264,6 +264,18 @@ paths:
             application/x-ndjson:
               schema: {type: string}
               x-line-schema: {$ref: '#/components/schemas/SampleRecord'}
+  /download/teaching.jsonl:
+    get:
+      operationId: downloadTeaching
+      summary: 下载已审教学建议
+      description: UTF-8 JSON Lines，每个非空行是一个 TeachingRecord 对象。目前先覆盖部分小学数学能力点。
+      responses:
+        '200':
+          description: 下载已审教学建议
+          content:
+            application/x-ndjson:
+              schema: {type: string}
+              x-line-schema: {$ref: '#/components/schemas/TeachingRecord'}
   /download/lessons.zip:
     get:
       operationId: downloadLessonArchive
@@ -681,12 +693,35 @@ components:
         title: {type: string}
         kind: {type: string}
         page: {type: string}
+    Teaching:
+      type: object
+      required: [activities, status]
+      properties:
+        activities:
+          type: array
+          minItems: 1
+          items:
+            type: object
+            required: [activity, level, pitfall, materials]
+            properties:
+              activity: {type: string, description: 课堂活动}
+              level: {type: integer, minimum: 1, maximum: 3, description: 对准量规的第几级}
+              pitfall: {type: [string, 'null'], description: 针对的常见卡点}
+              materials: {type: [string, 'null'], description: 需要准备的材料}
+        status: {type: string}
+    TeachingRecord:
+      allOf:
+      - {$ref: '#/components/schemas/Teaching'}
+      - type: object
+        required: [id]
+        properties:
+          id: {$ref: '#/components/schemas/CapabilityId'}
     Capability:
       allOf:
       - {$ref: '#/components/schemas/CapabilityRecord'}
       - type: object
-        required: [prerequisites, next, related, companion, diagnostics, diagnostics2, samples, lessons, en, searchTerms,
-          version]
+        required: [prerequisites, next, related, companion, diagnostics, diagnostics2, teaching, samples, lessons, en,
+          searchTerms, version]
         properties:
           prerequisites:
             type: array
@@ -708,6 +743,10 @@ components:
           diagnostics2:
             anyOf:
             - {$ref: '#/components/schemas/Diagnostics'}
+            - {type: 'null'}
+          teaching:
+            anyOf:
+            - {$ref: '#/components/schemas/Teaching'}
             - {type: 'null'}
           samples:
             anyOf:
