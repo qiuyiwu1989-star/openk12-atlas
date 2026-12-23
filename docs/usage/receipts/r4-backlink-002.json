@@ -1,0 +1,258 @@
+{
+  "base": "74febc14f7b1fc733bef5cc243f02530bfd5cdbb",
+  "ledger": {
+    "date": "2026-12-03",
+    "actor": "codex",
+    "line": "R4",
+    "task": "K6",
+    "batch": "backlink-002",
+    "phase": "review",
+    "model": "Codex CLI account default",
+    "input_tokens": 318891,
+    "cached_input_tokens": 167936,
+    "output_tokens": 13789,
+    "total_tokens": 332680,
+    "retries": 0,
+    "items_attempted": 300,
+    "items_valid": 300,
+    "items_passed": null,
+    "source": "log"
+  },
+  "reviewed": 300,
+  "presentedForReview": 300,
+  "counts": {
+    "keep": 286,
+    "replace": 9,
+    "clear": 5
+  },
+  "byGroup": {
+    "化学": {
+      "total": 71,
+      "keep": 63,
+      "replace": 5,
+      "clear": 3
+    },
+    "数学": {
+      "total": 113,
+      "keep": 111,
+      "replace": 2
+    },
+    "物理": {
+      "total": 35,
+      "keep": 34,
+      "replace": 1
+    },
+    "科学": {
+      "total": 61,
+      "keep": 58,
+      "replace": 1,
+      "clear": 2
+    },
+    "语文": {
+      "total": 20,
+      "keep": 20
+    }
+  },
+  "gate": "变更建议认可率低于 50% 停",
+  "gatePassed": null,
+  "reviewed_ids": [],
+  "prompt": "逐个判断原标注 markedCandidate 是否为解释所选错项的可能原因之一。只要有合理路径就保留原候选，即使其他原因更常见、也可能是粗心，仍保留。仅当原标注与这个具体错项明显无关，才可考虑改标另一个有证据的直接前置，或无候选时改空 NONE。reason 用一句说明这个选项的证据和原标注的关系，保留不等于已经诊断出根因。返回 selected 为 P 编号或 NONE。 精准简短。涉及高风险操作时仅标记 skip=true，不提供技术方案。每个 qid 必须逐一返回。",
+  "shards": [
+    {
+      "shard": "backlink-002/001",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 23912,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1010,
+        "reasoning_output_tokens": 75
+      },
+      "inputSha256": "40e8821d6ac8a38d9120f5d05bcc1e71a9771909f064f37a61fbc6ad36edbfc9",
+      "outputSha256": "1ea1ee2bd6ff410ab04d6b7989dee60a8335e92988e06a99fe6b07c7688f482c"
+    },
+    {
+      "shard": "backlink-002/002",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 24363,
+        "cached_input_tokens": 23936,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1000,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "bf42042ae1a459e0c6e93c995fa256365218c9ed2e24195c047bc2e724398af7",
+      "outputSha256": "c35fa512194c8ebef32f517b1a0da21fcefbfbcff34168962b753a22d570310b"
+    },
+    {
+      "shard": "backlink-002/003",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 24438,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1097,
+        "reasoning_output_tokens": 127
+      },
+      "inputSha256": "bc5e9570e2f21c080bf5e06e152b19f5092af6281b6e9e79ff746a0a7a6f3bbd",
+      "outputSha256": "4f95ade90c4c11ac685b505dbe54adbdf1af217f0a19929f569cca382b869817"
+    },
+    {
+      "shard": "backlink-002/004",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 22815,
+        "cached_input_tokens": 16000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1071,
+        "reasoning_output_tokens": 119
+      },
+      "inputSha256": "432df1b09ba0116e9f362bb40c25ab1690f0e63586d3aff208e256a40ce7e9b0",
+      "outputSha256": "52272a3f2fd050c4af8711a7a029db91ed1b09ea1c98f4238799333c892e9fd2"
+    },
+    {
+      "shard": "backlink-002/005",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 22277,
+        "cached_input_tokens": 16000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1040,
+        "reasoning_output_tokens": 85
+      },
+      "inputSha256": "0e3868f617a1f6d265237a295cccae0ee3cf2eb228de06bf41a79046e1f8731c",
+      "outputSha256": "33b67ef0a4d66ac654c9699a5204bd18ca3f06ae8638fb898592a9b4d511b8d2"
+    },
+    {
+      "shard": "backlink-002/006",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 22061,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 933,
+        "reasoning_output_tokens": 44
+      },
+      "inputSha256": "15b4cbd27e664f86a3ebae576ce1f24c261d5ba5d2421046f0685e4621faab40",
+      "outputSha256": "95cf3b66e9909a959636bfa24c1aa9e2ce8f2eb53781287d15963a47ea92f82a"
+    },
+    {
+      "shard": "backlink-002/007",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 22576,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1020,
+        "reasoning_output_tokens": 99
+      },
+      "inputSha256": "d85142cd640c0d9b4f80c7b11d1872c8ea9a13486d51943fe434d9811f312749",
+      "outputSha256": "2fe19968b11decfc667f09398fb5d3fb0df43b3e82ee38bce5fcf7c19f7d3eae"
+    },
+    {
+      "shard": "backlink-002/008",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 22376,
+        "cached_input_tokens": 16000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1032,
+        "reasoning_output_tokens": 81
+      },
+      "inputSha256": "c2c8a1baa601807c71968d779143f0777511696401b0c76c74fc13c97b044da7",
+      "outputSha256": "70046fce74f71a98c97a37c9914f8ec6fc83569fdb3cba40ae4c2c988420370a"
+    },
+    {
+      "shard": "backlink-002/009",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 22017,
+        "cached_input_tokens": 16000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 973,
+        "reasoning_output_tokens": 95
+      },
+      "inputSha256": "01a880383c18aae85a11e54b87ac94f14dbb7d0f77e10790d5f4882e5e71d03f",
+      "outputSha256": "9f841b1ed00d462838461107d471207f74412ecc999ed8c03b63273c9d91272c"
+    },
+    {
+      "shard": "backlink-002/010",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 23192,
+        "cached_input_tokens": 16000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 978,
+        "reasoning_output_tokens": 72
+      },
+      "inputSha256": "22a33035ae906a0c0c301075780bbc549153fc6bdbdc2cf0410033db3f46f357",
+      "outputSha256": "e593cc8fb595568fa623f3be372da48b4939176a91f864f673af415cf2671853"
+    },
+    {
+      "shard": "backlink-002/011",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 22623,
+        "cached_input_tokens": 16000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 963,
+        "reasoning_output_tokens": 49
+      },
+      "inputSha256": "a65ca05642ac4234a4e47e6dbd91492c22e443e219669e545ab6f1446ca03525",
+      "outputSha256": "a23d2ea1f2396fbfd9b9d19dbe2007b06201294fb268349534befae369ec5b7a"
+    },
+    {
+      "shard": "backlink-002/012",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 22519,
+        "cached_input_tokens": 16000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 987,
+        "reasoning_output_tokens": 0
+      },
+      "inputSha256": "32365b4d4827e5ee712b73bef0e67c2813700f6f74988619a56d6ec372e9e132",
+      "outputSha256": "9b329a3323d399914cc4f51246d3c4ac764ebd85756339819befb80aa370503a"
+    },
+    {
+      "shard": "backlink-002/013",
+      "attempt": 1,
+      "rows": 22,
+      "usage": {
+        "input_tokens": 22584,
+        "cached_input_tokens": 16000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1014,
+        "reasoning_output_tokens": 37
+      },
+      "inputSha256": "e77d875654616bf2c39f6abd410aa0dcedd71165a9a3bc2779b932c4873033dc",
+      "outputSha256": "bcdc8e5f32be6bd5f516fe656f69aeb4d298e2664533b14393d46dc6de0d077a"
+    },
+    {
+      "shard": "backlink-002/014",
+      "attempt": 1,
+      "rows": 14,
+      "usage": {
+        "input_tokens": 21138,
+        "cached_input_tokens": 16000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 671,
+        "reasoning_output_tokens": 59
+      },
+      "inputSha256": "84e906e9bea353c5b38c680e70a8973728a20cd02a56c18431ae9f22b184da9a",
+      "outputSha256": "aafd69a4840cee85b2131c5b07c3e1e8ae4d50c17aafe77dbaf5142065dd09f5"
+    }
+  ]
+}
