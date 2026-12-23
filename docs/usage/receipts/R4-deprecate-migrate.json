@@ -1,0 +1,13 @@
+{
+  "batch": "R4-deprecate-migrate",
+  "sourceRevision": "74febc14f7b1fc733bef5cc243f02530bfd5cdbb",
+  "records": 30,
+  "usage": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0
+  },
+  "calls": [],
+  "totalTokens": 0,
+  "method": "逐条按裁决及基线数据比对；直接模型调用用量取自 turn.completed，缓存输入包含在输入中。清单程序本身没有直接模型调用。"
+}
