@@ -26,16 +26,20 @@
 .hero__try { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin: 16px auto 0; font-size: var(--oka-fs-sm); color: var(--oka-text-3); }
 .chip { font: inherit; font-size: var(--oka-fs-sm); color: var(--oka-text-2); background: var(--oka-surface); border: 1px solid var(--oka-border); border-radius: var(--oka-r-full); padding: 3px 12px; cursor: pointer; transition: border-color .15s, color .15s; }
 .chip:hover { border-color: var(--oka-primary-line); color: var(--oka-primary); }
-.hero__ctas { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+/* Direct paths remain available with JavaScript disabled. */
+.hero__paths { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; max-width: 780px; margin: 26px auto 0; }
+.hero__paths a { min-height: 46px; padding: 8px; justify-content: center; }
+@media (max-width: 620px) {
+  .hero__paths { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 18px; }
+  .hero__paths a:first-child { grid-column: 1 / -1; }
+}
 @media (max-width: 600px) {
-  .hero { padding: 40px 0 36px; text-align: left; }
+  .hero { padding: 22px 0 32px; text-align: left; }
   .hero h1 { font-size: 27px; line-height: 1.35; }
   .hero__badge-text { display: none; }
   .hero .oka-lede { font-size: 16px; margin-top: 14px; }
   .hero__search { margin-top: 24px; }
   .hero__try { justify-content: flex-start; }
-  .hero__ctas { justify-content: flex-start; }
-  .hero__ctas .oka-btn { flex: 1 1 auto; }
   .hero__badge { margin-bottom: 16px; }
 }
 
@@ -179,7 +183,14 @@
     <div class="oka-container">
       <p class="hero__badge"><span class="oka-tag oka-tag--ai">AI 共创版</span><span class="hero__badge-text">开放的公共图谱，欢迎共建</span><a class="oka-btn oka-btn--ghost oka-btn--sm" href="#join">参与共建 →</a></p>
       <h1>把国家课程标准，<span class="nb">拆成孩子<em>能做到的一件件事</em></span></h1>
-      <p class="oka-lede">每个能力点都写清楚：学到什么程度算会，学之前要先会什么，出自课标哪一页。教材、发展规律和监测对到同一套编号上，教、学、评说同一种话。</p>
+      <p class="oka-lede">查一个能力点，可以看到课标出处、学会的表现，以及学习它需要的前置知识。</p>
+      <nav class="hero__paths" aria-label="选择图谱入口">
+        <a class="oka-btn oka-btn--primary" href="/atlas/">能力档案</a>
+        <a class="oka-btn" href="/apps/teacher/">老师工作台</a>
+        <a class="oka-btn" href="/apps/companion/">学生学伴</a>
+        <a class="oka-btn" href="/apps/monitoring/">区域教研</a>
+        <a class="oka-btn" href="/api/">开发者</a>
+      </nav>
       <form class="hero__search" action="/atlas/" role="search" onsubmit="return false">
         <div class="oka-search oka-search--lg" data-oka-search data-oka-search-limit="8">
           <label class="oka-sr" for="q">搜索能力点</label>
@@ -198,10 +209,6 @@
         <button class="chip" type="button">标点符号</button>
         <button class="chip" type="button">加减法</button>
       </div>
-      <div class="hero__ctas">
-        <a class="oka-btn oka-btn--primary oka-btn--lg" href="/atlas/">按学科和年级浏览</a>
-        <a class="oka-btn oka-btn--lg" href="#about">这张图谱是什么</a>
-      </div>
     </div>
   </section>
 
@@ -209,14 +216,14 @@
   <section class="stats-wrap" aria-label="图谱现在有多少内容">
     <div class="oka-container">
       <div class="oka-stats">
-        <div class="oka-stat"><span class="oka-stat__value" data-k="caps">6,559</span><span class="oka-stat__label">在用能力点</span><span class="oka-stat__note">小学到高中</span></div>
-        <div class="oka-stat"><span class="oka-stat__value" data-k="subjects">25</span><span class="oka-stat__label">学科</span><span class="oka-stat__note">义务教育和普通高中</span></div>
-        <div class="oka-stat"><span class="oka-stat__value" data-k="rels">6,867</span><span class="oka-stat__label">前后关系</span><span class="oka-stat__note">其中必须先会 <span data-k="hard">668</span> 条</span></div>
-        <div class="oka-stat"><span class="oka-stat__value" data-k="rubrics">848</span><span class="oka-stat__label">三级量规</span><span class="oka-stat__note">义务段数学、语文</span></div>
-        <div class="oka-stat"><span class="oka-stat__value"><span data-k="vols">21</span><small>册</small></span><span class="oka-stat__label">教材已对上</span><span class="oka-stat__note"><span data-k="chapters">171</span> 个单元或章</span></div>
-        <div class="oka-stat"><span class="oka-stat__value"><span data-k="overall">88.8</span><small>%</small></span><span class="oka-stat__label">2.0 总进度</span><div class="oka-progress oka-progress--sm stat-progress" role="progressbar" aria-label="2.0 总进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88.8"><div class="oka-progress__bar" style="--v:88.8%"></div></div></div>
+        <div class="oka-stat"><span class="oka-stat__value" data-k="caps">—</span><span class="oka-stat__label">在用能力点</span><span class="oka-stat__note">小学到高中</span></div>
+        <div class="oka-stat"><span class="oka-stat__value" data-k="subjects">—</span><span class="oka-stat__label">学科</span><span class="oka-stat__note">义务教育和普通高中</span></div>
+        <div class="oka-stat"><span class="oka-stat__value" data-k="rels">—</span><span class="oka-stat__label">前后关系</span><span class="oka-stat__note">其中必须先会 <span data-k="hard">—</span> 条</span></div>
+        <div class="oka-stat"><span class="oka-stat__value" data-k="rubrics">—</span><span class="oka-stat__label">三级量规</span><span class="oka-stat__note">义务段数学、语文</span></div>
+        <div class="oka-stat"><span class="oka-stat__value"><span data-k="vols">—</span><small>册</small></span><span class="oka-stat__label">教材已对上</span><span class="oka-stat__note"><span data-k="chapters">—</span> 个单元或章</span></div>
+        <div class="oka-stat"><span class="oka-stat__value"><span data-k="overall">—</span><small>%</small></span><span class="oka-stat__label">2.0 总进度</span><div class="oka-progress oka-progress--sm stat-progress" role="progressbar" aria-label="2.0 总进度" aria-valuemin="0" aria-valuemax="100"><div class="oka-progress__bar" style="--v:0%"></div></div></div>
       </div>
-      <div class="stats-note"><span>数字实时读取自 <a href="/api/v1/index.json">开放接口</a> 和 <a href="/atlas/status/">2.0 进度看板</a><span data-k="updated"></span></span><span>目标：12 月 31 日发布 2.0</span></div>
+      <div class="stats-note"><span>数字实时读取自 <a href="/api/v1/index.json">开放接口</a> 和 <a href="/atlas/status/">2.0 进度看板</a><span data-k="updated"></span><span data-k="apiError"></span><span data-k="statusError"></span></span><a href="https://github.com/qiuyiwu1989-star/openk12-atlas/tree/main/docs/releases/2.0-candidate/">2.0 候选说明 · 目标 2026 年 12 月 31 日</a></div>
     </div>
   </section>
 
@@ -440,12 +447,12 @@
   function $(s) { return document.querySelector(s); }
   function set(k, v) { [].forEach.call(document.querySelectorAll('[data-k="' + k + '"]'), function (el) { el.textContent = v; }); }
   function fmt(n) { return typeof n === 'number' ? n.toLocaleString('zh-CN') : n; }
-  // 实时数字：失败就保留页面上写好的数字
+  // 未取得来源数据时保留占位符，零值也是有效计数。
   fetch('/api/v1/index.json').then(function (r) { return r.ok ? r.json() : Promise.reject(); }).then(function (d) {
-    if (d.capabilities && d.capabilities.live) set('caps', fmt(d.capabilities.live));
-    if (d.subjects && d.subjects.length) set('subjects', d.subjects.length);
+    if (d.capabilities && typeof d.capabilities.live === 'number') set('caps', fmt(d.capabilities.live));
+    if (Array.isArray(d.subjects)) set('subjects', d.subjects.length);
     if (d.relations) { set('rels', fmt(d.relations.total)); set('hard', fmt(d.relations.hard)); }
-  }).catch(function () {});
+  }).catch(function () { set('apiError', ' · 接口计数暂不可用'); });
   fetch('/atlas/status/status.json').then(function (r) { return r.ok ? r.json() : Promise.reject(); }).then(function (s) {
     var g = {}; (s.goals || []).forEach(function (x) { g[x.code] = x.current || ''; });
     var m = /(\d+)\s*册、(\d+)\s*个单元/.exec(g.G3 || ''); if (m) { set('vols', m[1]); set('chapters', m[2]); }
@@ -455,7 +462,7 @@
       var p = $('.stat-progress'); p.setAttribute('aria-valuenow', s.overall); p.firstElementChild.style.setProperty('--v', s.overall + '%');
     }
     if (s.generatedAt) set('updated', ' · 更新于 ' + s.generatedAt.slice(5, 10).replace('-', ' 月 ') + ' 日');
-  }).catch(function () {});
+  }).catch(function () { set('statusError', ' · 看板计数暂不可用'); });
   // 「试试」：填进搜索框并即时出结果
   [].forEach.call(document.querySelectorAll('.hero__try .chip'), function (b) {
     b.addEventListener('click', function () {
