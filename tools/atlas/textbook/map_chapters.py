@@ -34,7 +34,7 @@ TEXTBOOKS = [('数学', 'math', 'atlas/textbooks/pep-math.json', ['math'], 'exac
 OUT = os.path.join(ROOT, 'atlas', 'mappings', 'textbook-chapters.jsonl')
 REVIEWS = [os.path.join(HERE, f) for f in ('review.json', 'review-zj-science.json', 'review-chinese.json')]
 # 泛化的主题活动能力点：可以挂，但不计入覆盖统计
-GENERIC = {'ca_qgb8gyYh', 'ca_WgCehUEC', 'ca_GhgVOL6i'}
+GENERIC = {'ca_qgb8gyYh', 'ca_WgCehUEC'}
 
 STOP = set('认识 解决问题 整理和复习 整理与复习 复习与关联 问题 实际问题 简单 应用 意义 性质 概念 及其 关系 计算 '
            '读法 写法 读法和写法 方法 简单应用 小讲堂 总复习 数学活动 小结 选学 设计 制作 探索 生活 我的 '

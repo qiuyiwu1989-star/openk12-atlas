@@ -620,7 +620,7 @@
   "pep-chinese-2026-g5a-u8": {
    "keep": {
     "ca_MbHhC0ud": "medium",
-    "ca_2PSeTyQj": "low",
+    "ca_zgsfpp5t": "low",
     "ca_kbzQXaJB": "low"
    },
    "note": "要素：梳理信息把握要点；分段表述突出重点"
@@ -710,7 +710,7 @@
   },
   "pep-chinese-2026-g6a-u3": {
    "keep": {
-    "ca_2PSeTyQj": "medium",
+    "ca_zgsfpp5t": "medium",
     "ca_MbHhC0ud": "medium"
    },
    "note": "阅读策略单元（有目的地阅读）"
@@ -737,7 +737,7 @@
     "ca_bt57QKdS": "high",
     "ca_eN25zcF8": "high",
     "ca_sdP5RiWr": "medium",
-    "ca_2PSeTyQj": "low"
+    "ca_zgsfpp5t": "low"
    },
    "note": "古诗《浪淘沙（其一）》《江南春》《书湖阴先生壁》按篇目对上；学写倡议书"
   },
@@ -794,7 +794,7 @@
    "keep": {
     "ca_wfwq5QCr": "high",
     "ca_sdP5RiWr": "medium",
-    "ca_2PSeTyQj": "low"
+    "ca_zgsfpp5t": "low"
    },
    "note": "要素：用具体事例说明观点；写科幻故事；口语交际「辩论」"
   },
@@ -842,14 +842,14 @@
   "pep-chinese-2024-g7a-u3": {
    "keep": {
     "ca_bcFGLLQH": "high",
-    "ca_63WQf5pd": "medium",
+    "ca_hTPxJPYj": "medium",
     "ca_hhpy4KUa": "medium"
    },
    "note": "要素：默读，把握文章中心和主要内容；《论语》十二章按篇目对上"
   },
   "pep-chinese-2024-g7a-x1": {
    "keep": {
-    "ca_pV6oK7k2": "high",
+    "ca_vLBGjWyv": "high",
     "ca_ZrSbtGS6": "high",
     "ca_b4VQQPpD": "medium",
     "ca_vMXiLmzt": "medium"
@@ -863,7 +863,7 @@
   },
   "pep-chinese-2024-g7a-u4": {
    "keep": {
-    "ca_63WQf5pd": "high",
+    "ca_hTPxJPYj": "high",
     "ca_FP8BngRb": "low"
    },
    "note": "要素：默读，勾画标注，理清作者思路"
@@ -872,7 +872,7 @@
    "keep": {
     "ca_FP8BngRb": "medium",
     "ca_DKSfFXti": "medium",
-    "ca_WVk3SK7E": "low"
+    "ca_hqaAnBWy": "low"
    },
    "note": "活动·探究（人与动物）"
   },
@@ -886,7 +886,7 @@
   },
   "pep-chinese-2024-g7a-x3": {
    "keep": {
-    "ca_pV6oK7k2": "high"
+    "ca_vLBGjWyv": "high"
    },
    "note": "整本书阅读《西游记》"
   },
@@ -900,7 +900,7 @@
    "keep": {
     "ca_DKSfFXti": "high",
     "ca_sQszGrR4": "medium",
-    "ca_63WQf5pd": "low"
+    "ca_hTPxJPYj": "low"
    },
    "note": "要素：精读，把握人物特点"
   },
@@ -915,14 +915,13 @@
   "pep-chinese-2024-g7b-u3": {
    "keep": {
     "ca_DKSfFXti": "medium",
-    "ca_uEOIgP8e": "medium",
-    "ca_pbRBNCGi": "medium"
+    "ca_uEOIgP8e": "medium"
    },
    "note": "要素：熟读精思，从详略安排等把握文章特点"
   },
   "pep-chinese-2024-g7b-x1": {
    "keep": {
-    "ca_pV6oK7k2": "high"
+    "ca_vLBGjWyv": "high"
    },
    "note": "整本书阅读《骆驼祥子》"
   },
@@ -954,7 +953,7 @@
   },
   "pep-chinese-2024-g7b-x3": {
    "keep": {
-    "ca_pV6oK7k2": "high"
+    "ca_vLBGjWyv": "high"
    },
    "note": "整本书阅读《钢铁是怎样炼成的》"
   },
@@ -986,17 +985,14 @@
    "keep": {
     "ca_DKSfFXti": "medium",
     "ca_N6kuHVHw": "medium",
-    "ca_63WQf5pd": "low"
+    "ca_hTPxJPYj": "low"
    },
    "note": "回忆性散文与传记",
    "gap": "「传记」文体没有专门能力点"
   },
   "pep-chinese-2025-g8a-x1": {
    "keep": {
-    "ca_0PmQ3XrM": "high",
-    "ca_7HRfRGPQ": "high",
-    "ca_BJiThwjS": "medium",
-    "ca_P9gPDTGW": "medium"
+    "ca_0PmQ3XrM": "high"
    },
    "note": "整本书阅读《红星照耀中国》"
   },
@@ -1028,17 +1024,14 @@
   },
   "pep-chinese-2025-g8a-x3": {
    "keep": {
-    "ca_0PmQ3XrM": "high",
-    "ca_7HRfRGPQ": "high",
-    "ca_BJiThwjS": "medium",
-    "ca_P9gPDTGW": "medium"
+    "ca_0PmQ3XrM": "high"
    },
    "note": "整本书阅读《红岩》"
   },
   "pep-chinese-2025-g8a-u5": {
    "keep": {
     "ca_eqGZSd3m": "medium",
-    "ca_63WQf5pd": "medium"
+    "ca_hTPxJPYj": "medium"
    },
    "note": "说明性文章：要素是提取整合信息、把握说明对象的特征",
    "gap": "「说明方法」「说明对象的特征」在第四学段没有专门能力点"
@@ -1074,7 +1067,7 @@
    "keep": {
     "ca_eqGZSd3m": "medium",
     "ca_ipAFj2JC": "medium",
-    "ca_63WQf5pd": "medium",
+    "ca_hTPxJPYj": "medium",
     "ca_6kLb5kYy": "low"
    },
    "note": "事理说明文"
@@ -1113,7 +1106,7 @@
    "keep": {
     "ca_DKSfFXti": "medium",
     "ca_5vWXdeJP": "medium",
-    "ca_63WQf5pd": "medium"
+    "ca_hTPxJPYj": "medium"
    },
    "note": "游记单元"
   },

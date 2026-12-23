@@ -32,7 +32,7 @@
 {"from": "ca_rjapWFfz", "to": "ca_2UwMjnnU", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 二年级上册 · 厘米和米", "toAt": "人教版 数学 五年级上册 · 图形的运动"}
 {"from": "ca_gaUfR85Z", "to": "ca_2ZLNp4bn", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·数学（A版）必修 第二册 · 10.1.3古典概型", "toAt": "普通高中教科书·数学（A版）必修 第二册 · 10.2 事件的相互独立性"}
 {"from": "ca_x6MgBB6Y", "to": "ca_2abB5TBc", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 八年级上册 · 轴对称", "toAt": "人教版 数学 九年级上册 · 直线与圆的位置关系"}
-{"from": "ca_xaJFEOfI", "to": "ca_2abB5TBc", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 九年级上册 · 圆", "toAt": "人教版 数学 九年级上册 · 直线与圆的位置关系"}
+{"from": "ca_er4da4jH", "to": "ca_2abB5TBc", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 九年级上册 · 圆", "toAt": "人教版 数学 九年级上册 · 直线与圆的位置关系"}
 {"from": "ca_5KUZWfRS", "to": "ca_2ackYFAd", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·化学九年级上册 · 课题1 燃料的燃烧", "toAt": "普通高中教科书·化学必修 第二册 · 探究性实验设计的一般思路"}
 {"from": "ca_ynNqkgVB", "to": "ca_2ackYFAd", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·化学九年级上册 · 课题2 化学实验与科学探究", "toAt": "普通高中教科书·化学必修 第二册 · 探究性实验设计的一般思路"}
 {"from": "ca_F9rkKeDv", "to": "ca_2cp77aYv", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 一年级上册 · 5以内数的认识和加、减法", "toAt": "人教版 数学 一年级下册 · 100以内的笔算加、减法"}
@@ -43,7 +43,7 @@
 {"from": "ca_9cd64r5L", "to": "ca_2m7rR7UU", "verdict": "印证", "strength": "hard", "fromAt": "普通高中教科书·数学（A版）必修 第一册 · 3.1.2函数的表示法", "toAt": "普通高中教科书·数学（A版）选择性必修 第二册 · 5.3.1函数的单调性"}
 {"from": "ca_Mg7hXjv8", "to": "ca_2m7rR7UU", "verdict": "印证", "strength": "hard", "fromAt": "普通高中教科书·数学（A版）必修 第一册 · 5.4.2正弦、余弦函数的性质", "toAt": "普通高中教科书·数学（A版）选择性必修 第二册 · 5.3.1函数的单调性"}
 {"from": "ca_pgXiycdV", "to": "ca_2mKMEG42", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 九年级上册 · 圆", "toAt": "人教版 数学 九年级上册 · 圆"}
-{"from": "ca_xaJFEOfI", "to": "ca_2mKMEG42", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 九年级上册 · 圆", "toAt": "人教版 数学 九年级上册 · 圆"}
+{"from": "ca_er4da4jH", "to": "ca_2mKMEG42", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 九年级上册 · 圆", "toAt": "人教版 数学 九年级上册 · 圆"}
 {"from": "ca_Nz7PKtqj", "to": "ca_2mVTrPT6", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·信息技术必修1 数据与计算 · 2.1.2 用计算机解决问题的过程", "toAt": "普通高中教科书·信息技术选择性必修4 人工智能初步 · 2.5.3　深度学习及软硬件平台"}
 {"from": "ca_kFWQbELQ", "to": "ca_2mVTrPT6", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·信息技术必修2 信息系统与社会 · 3.3.2　开发简易的电子邮件客户端", "toAt": "普通高中教科书·信息技术选择性必修4 人工智能初步 · 2.5.3　深度学习及软硬件平台"}
 {"from": "ca_4upk1o6y", "to": "ca_2mlwZphg", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·中国历史八年级上册 · 第1课 鸦片战争", "toAt": "（根据2022年版课程标准修订）义务教育教科书·中国历史八年级上册 · 第2课 第二次鸦片战争"}
@@ -78,7 +78,6 @@
 {"from": "ca_yHpF8d4D", "to": "ca_3UBKZZbU", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 三年级上册 · 毫米、分米和千米", "toAt": "人教版 数学 三年级上册 · 毫米、分米和千米"}
 {"from": "ca_om7Ilykz", "to": "ca_3bZNHIV7", "verdict": "印证", "strength": "soft", "fromAt": "浙教版 科学 九年级上册 · 能源及其利用", "toAt": "浙教版 科学 九年级下册 · 生物与环境"}
 {"from": "ca_vGVGOabh", "to": "ca_3bZNHIV7", "verdict": "同单元", "strength": "soft", "fromAt": "浙教版 科学 九年级下册 · 生物与环境", "toAt": "浙教版 科学 九年级下册 · 生物与环境"}
-{"from": "ca_7GA5cZwn", "to": "ca_3cDyBTte", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 五年级下册 · 折线统计图", "toAt": "人教版 数学 五年级下册 · 折线统计图"}
 {"from": "ca_cAq3pYiK", "to": "ca_3cDyBTte", "verdict": "印证", "strength": "hard", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·数学三年级下册 · 收集并记录数据", "toAt": "义务教育教科书·数学五年级下册 · 单式折线统计图"}
 {"from": "ca_mcsy9V8v", "to": "ca_3cDyBTte", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 四年级上册 · 条形统计图", "toAt": "人教版 数学 五年级下册 · 折线统计图"}
 {"from": "ca_vQgMrPTN", "to": "ca_3cDyBTte", "verdict": "同单元", "strength": "hard", "fromAt": "人教版 数学 五年级下册 · 折线统计图", "toAt": "人教版 数学 五年级下册 · 折线统计图"}
@@ -184,13 +183,10 @@
 {"from": "ca_SVYuNN3R", "to": "ca_5pubmJDb", "verdict": "同单元", "strength": "soft", "fromAt": "普通高中教科书·化学必修 第一册 · 第二节 元素周期律", "toAt": "普通高中教科书·化学必修 第一册 · 第二节 元素周期律"}
 {"from": "ca_awKKEAPV", "to": "ca_5pubmJDb", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·化学九年级上册 · 课题3 物质组成的表示", "toAt": "普通高中教科书·化学必修 第一册 · 第二节 元素周期律"}
 {"from": "ca_qdz7E5Jr", "to": "ca_5pubmJDb", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·化学九年级上册 · 课题2 原子结构", "toAt": "普通高中教科书·化学必修 第一册 · 第二节 元素周期律"}
-{"from": "ca_47gaCvYg", "to": "ca_5uADSB3c", "verdict": "同单元", "strength": "hard", "fromAt": "人教版 物理 九年级全一册 · 欧姆定律", "toAt": "人教版 物理 九年级全一册 · 欧姆定律"}
 {"from": "ca_LS2fUq9k", "to": "ca_5uADSB3c", "verdict": "印证", "strength": "soft", "fromAt": "人教版 物理 九年级全一册 · 电流和电路", "toAt": "人教版 物理 九年级全一册 · 欧姆定律"}
 {"from": "ca_Mffis2aU", "to": "ca_5uADSB3c", "verdict": "印证", "strength": "soft", "fromAt": "人教版 物理 九年级全一册 · 电压 电阻", "toAt": "人教版 物理 九年级全一册 · 欧姆定律"}
 {"from": "ca_CS4zA2qi", "to": "ca_5vWXdeJP", "verdict": "印证", "strength": "soft", "fromAt": "人教版 语文 八年级上册 · ", "toAt": "人教版 语文 八年级下册 · "}
 {"from": "ca_9QYLicS7", "to": "ca_5vjTCnv4", "verdict": "倒序", "strength": "hard", "fromAt": "普通高中教科书·数学（A版）必修 第二册 · 平面向量的综合问题", "toAt": "普通高中教科书·数学（A版）必修 第二册 · 6.3.5平面向量数量积的坐标表示"}
-{"from": "ca_TSILelvD", "to": "ca_63WQf5pd", "verdict": "印证", "strength": "soft", "fromAt": "人教版 语文 七年级上册 · ", "toAt": "人教版 语文 七年级上册 · "}
-{"from": "ca_uEOIgP8e", "to": "ca_63WQf5pd", "verdict": "倒序", "strength": "soft", "fromAt": "人教版 语文 七年级下册 · ", "toAt": "人教版 语文 七年级上册 · "}
 {"from": "ca_HstkLLzR", "to": "ca_655X43Fx", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 八年级下册 · 函数", "toAt": "人教版 数学 八年级下册 · 函数"}
 {"from": "ca_REHb6AYZ", "to": "ca_65E4dcG5", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·通用技术必修 技术与设计1 · 1.3 材料的选择与规划", "toAt": "普通高中教科书·通用技术 选择性必修3 工程设计基础 · 第 3 节  可制造性工程设计"}
 {"from": "ca_Ev6YMTGs", "to": "ca_65tXsYAd", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·地理选择性必修1 自然地理基础 · 第一节 自然环境的整体性", "toAt": "普通高中教科书·地理选择性必修3 资源、环境与国家安全 · 第一节 自然环境的服务功能"}
@@ -202,7 +198,7 @@
 {"from": "ca_y5VbqdFc", "to": "ca_6AsrGVfb", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·生物学必修2 遗传与进化 · 二 受精作用", "toAt": "普通高中教科书·生物学必修2 遗传与进化 · 一 种群基因组成的变化"}
 {"from": "ca_fjEjz2Di", "to": "ca_6B8UUvLx", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 九年级下册 · 锐角三角函数", "toAt": "人教版 数学 九年级下册 · 锐角三角函数"}
 {"from": "ca_LdT8NSLM", "to": "ca_6DKH5KJ9", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 九年级上册 · 直线与圆的位置关系", "toAt": "人教版 数学 九年级上册 · 直线与圆的位置关系"}
-{"from": "ca_fBz2WcR2", "to": "ca_6DjtDMMP", "verdict": "倒序", "strength": "soft", "fromAt": "普通高中教科书·信息技术选择性必修6 开源硬件项目设计 · 1.4.2　培养实践能力", "toAt": "普通高中教科书·信息技术选择性必修6 开源硬件项目设计 · 1.3.3　模块与复用"}
+{"from": "ca_fBz2WcR2", "to": "ca_6DjtDMMP", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·信息技术选择性必修5 三维设计与创意 · 1.1.3　三维设计的一般过程", "toAt": "普通高中教科书·信息技术选择性必修6 开源硬件项目设计 · 1.3.3　模块与复用"}
 {"from": "ca_30iu3eBm", "to": "ca_6HgIK80I", "verdict": "同单元", "strength": "soft", "fromAt": "浙教版 科学 八年级上册 · 水与人类", "toAt": "浙教版 科学 八年级上册 · 水与人类"}
 {"from": "ca_S916gOui", "to": "ca_6HgIK80I", "verdict": "同单元", "strength": "soft", "fromAt": "浙教版 科学 八年级上册 · 水与人类", "toAt": "浙教版 科学 八年级上册 · 水与人类"}
 {"from": "ca_JHBE9uu4", "to": "ca_6LbeLBvu", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 七年级下册 · 实数", "toAt": "人教版 数学 七年级下册 · 实数"}
@@ -245,10 +241,7 @@
 {"from": "ca_8P0DWG97", "to": "ca_72e2QWgi", "verdict": "同单元", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·道德与法治一年级下册 · 第 14 课  光 荣 的 少 先 队", "toAt": "（根据2022年版课程标准修订）义务教育教科书·道德与法治一年级下册 · 第 14 课  光 荣 的 少 先 队"}
 {"from": "ca_gQK8FkcK", "to": "ca_73VT2CFt", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 三年级上册 · 线和角", "toAt": "人教版 数学 四年级上册 · 寻找宝藏"}
 {"from": "ca_i9aywprS", "to": "ca_77E6gBq3", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 二年级上册 · 1～6的表内乘法", "toAt": "人教版 数学 五年级下册 · 因数和倍数"}
-{"from": "ca_8nj8xC9P", "to": "ca_7AbztAgh", "verdict": "倒序", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书•英语 九年级上册 · Section B How can we get better at learning?", "toAt": "（根据2022年版课程标准修订）义务教育教科书·英语八年级上册 · Section B How can we make good plans?"}
 {"from": "ca_2Ti6m4km", "to": "ca_7BQtknDQ", "verdict": "同单元", "strength": "soft", "fromAt": "浙教版 科学 八年级上册 · 电路探秘", "toAt": "浙教版 科学 八年级上册 · 电路探秘"}
-{"from": "ca_XqaYvfEL", "to": "ca_7GA5cZwn", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 五年级下册 · 折线统计图", "toAt": "人教版 数学 五年级下册 · 折线统计图"}
-{"from": "ca_vQgMrPTN", "to": "ca_7GA5cZwn", "verdict": "同单元", "strength": "hard", "fromAt": "人教版 数学 五年级下册 · 折线统计图", "toAt": "人教版 数学 五年级下册 · 折线统计图"}
 {"from": "ca_Di3yM7FG", "to": "ca_7GwmFATu", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 三年级上册 · 曹冲称象的故事", "toAt": "人教版 数学 三年级上册 · 曹冲称象的故事"}
 {"from": "ca_wPZ9yHl9", "to": "ca_7J6zuftI", "verdict": "同单元", "strength": "soft", "fromAt": "浙教版 科学 七年级上册 · 丰富多彩的生命世界", "toAt": "浙教版 科学 七年级上册 · 丰富多彩的生命世界"}
 {"from": "ca_9gEhktFd", "to": "ca_7PfPi7Dv", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 七年级上册 · 整式的加减", "toAt": "人教版 数学 七年级上册 · 一元一次方程"}
@@ -318,7 +311,6 @@
 {"from": "ca_rSWk7cMW", "to": "ca_8hPuC52W", "verdict": "倒序", "strength": "soft", "fromAt": "普通高中教科书·化学必修 第一册 · 第一节 钠及其化合物", "toAt": "普通高中教科书·化学必修 第一册 · 第二节 离子反应"}
 {"from": "ca_aZFBQdz2", "to": "ca_8j4wQEUf", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 六年级上册 · 百分数", "toAt": "人教版 数学 六年级下册 · 生活与百分数"}
 {"from": "ca_84tSVY77", "to": "ca_8mKJdNNP", "verdict": "倒序", "strength": "soft", "fromAt": "普通高中教科书·通用技术 选择性必修3 工程设计基础 · 第 1 节  决策与评价", "toAt": "普通高中教科书·通用技术必修 技术与设计1 · 1.5 编写设计说明"}
-{"from": "ca_FtJHz5pg", "to": "ca_8nj8xC9P", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·英语八年级上册 · Section B How can we make good plans?", "toAt": "（根据2022年版课程标准修订）义务教育教科书•英语 九年级上册 · Section B How can we get better at learning?"}
 {"from": "ca_PWus3vBn", "to": "ca_8ptTZD59", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·生物学七年级上册 · 第三节　动物细胞", "toAt": "普通高中教科书·生物学必修1 分子与细胞 · 第2节 主动运输与胞吞、胞吐"}
 {"from": "ca_PWus3vBn", "to": "ca_8ssxsWsR", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·生物学七年级上册 · 第三节　动物细胞", "toAt": "普通高中教科书·生物学必修1 分子与细胞 · 第3节 细胞呼吸的原理和应用"}
 {"from": "ca_HBtrliy3", "to": "ca_8tCroIx2", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 八年级下册 · 四边形", "toAt": "人教版 数学 八年级下册 · 四边形"}
@@ -429,8 +421,7 @@
 {"from": "ca_Be824aaG", "to": "ca_BEVAY9pE", "verdict": "印证", "strength": "hard", "fromAt": "普通高中教科书·物理必修 第二册 · 1.圆周运动", "toAt": "普通高中教科书·物理选择性必修 第一册 · 1.波的形成"}
 {"from": "ca_HCnD4rJz", "to": "ca_BEVAY9pE", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·物理必修 第二册 · 2.向心力", "toAt": "普通高中教科书·物理选择性必修 第一册 · 1.波的形成"}
 {"from": "ca_3RPTQTea", "to": "ca_BEYAAVuQ", "verdict": "同单元", "strength": "hard", "fromAt": "人教版 物理 八年级上册 · 声现象", "toAt": "人教版 物理 八年级上册 · 声现象"}
-{"from": "ca_0PmQ3XrM", "to": "ca_BJiThwjS", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 语文 八年级上册 · ", "toAt": "人教版 语文 八年级上册 · "}
-{"from": "ca_Ehwr5KJ5", "to": "ca_BJiThwjS", "verdict": "印证", "strength": "soft", "fromAt": "人教版 语文 四年级下册 · ", "toAt": "人教版 语文 八年级上册 · "}
+{"from": "ca_Ehwr5KJ5", "to": "ca_0PmQ3XrM", "verdict": "印证", "strength": "soft", "fromAt": "人教版 语文 四年级下册 · ", "toAt": "人教版 语文 八年级上册 · "}
 {"from": "ca_tmtysh6f", "to": "ca_BMiax3bs", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·生物学八年级上册 · 第二节  生态系统的结构和功能", "toAt": "普通高中教科书·生物学选择性必修2 生物与环境 · 第1节 群落的结构"}
 {"from": "ca_WntuBkDM", "to": "ca_BNWQmqDN", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 六年级下册 · 比例", "toAt": "人教版 数学 六年级下册 · 比例"}
 {"from": "ca_Sgpv2UWw", "to": "ca_BPPdAzia", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·信息技术选择性必修3 数据管理与分析 · 1.2.3　数据分析及其基本过程", "toAt": "普通高中教科书·信息技术选择性必修3 数据管理与分析 · 4.1.1　数据分析的工具"}
@@ -514,6 +505,7 @@
 {"from": "ca_jbt8Fpra", "to": "ca_DB8Ucfs9", "verdict": "印证", "strength": "soft", "fromAt": "浙教版 科学 七年级下册 · 物质的微观结构", "toAt": "浙教版 科学 八年级上册 · 水与人类"}
 {"from": "ca_n4gPxEFM", "to": "ca_DB8Ucfs9", "verdict": "印证", "strength": "soft", "fromAt": "浙教版 科学 七年级下册 · 物质的微观结构", "toAt": "浙教版 科学 八年级上册 · 水与人类"}
 {"from": "ca_UWuV4t2K", "to": "ca_DE8Xtuxm", "verdict": "印证", "strength": "soft", "fromAt": "人教版 物理 八年级上册 · 物态变化", "toAt": "人教版 物理 八年级上册 · 质量与密度"}
+{"from": "ca_5uADSB3c", "to": "ca_DH9jb4Q3", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·物理九年级全一册 · 第2节 欧姆定律", "toAt": "普通高中教科书·物理必修 第三册 · 4.串联电路和并联电路"}
 {"from": "ca_F9rkKeDv", "to": "ca_DJE6yRRS", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 一年级上册 · 5以内数的认识和加、减法", "toAt": "人教版 数学 三年级下册 · 图形的面积"}
 {"from": "ca_khBk8JSQ", "to": "ca_DJE6yRRS", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 三年级下册 · 图形的面积", "toAt": "人教版 数学 三年级下册 · 图形的面积"}
 {"from": "ca_rjapWFfz", "to": "ca_DJE6yRRS", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 二年级上册 · 厘米和米", "toAt": "人教版 数学 三年级下册 · 图形的面积"}
@@ -595,7 +587,6 @@
 {"from": "ca_PyRD5Ghx", "to": "ca_Frd9SZA4", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 一年级上册 · 11～20的认识", "toAt": "人教版 数学 五年级下册 · 分数的意义和性质"}
 {"from": "ca_YK9SqQvF", "to": "ca_Frd9SZA4", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 一年级上册 · 数学游戏", "toAt": "人教版 数学 五年级下册 · 分数的意义和性质"}
 {"from": "ca_tUKZPC5e", "to": "ca_Frd9SZA4", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 一年级上册 · 5以内数的认识和加、减法", "toAt": "人教版 数学 五年级下册 · 分数的意义和性质"}
-{"from": "ca_zDWZ5UXm", "to": "ca_Frd9SZA4", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 五年级下册 · 分数的意义和性质", "toAt": "人教版 数学 五年级下册 · 分数的意义和性质"}
 {"from": "ca_yxrepRwC", "to": "ca_FvHaV7QE", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·数学（A版）必修 第二册 · 9.2.3总体集中趋势的估计", "toAt": "普通高中教科书·数学（A版）选择性必修 第三册 · 8.1.2样本相关系数"}
 {"from": "ca_77E6gBq3", "to": "ca_FvgZ8m6u", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 五年级下册 · 因数和倍数", "toAt": "人教版 数学 五年级下册 · 因数和倍数"}
 {"from": "ca_wShrL7c5", "to": "ca_FxVJxAEG", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 七年级上册 · 整式的加减", "toAt": "人教版 数学 七年级上册 · 整式的加减"}
@@ -607,7 +598,7 @@
 {"from": "ca_2v8Gu7th", "to": "ca_GMHHbYEW", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·科学一年级上册 · 3.怎样学科学", "toAt": "（根据2022年版课程标准修订）义务教育教科书·科学五年级上册 · 眼睛怎样看到物体"}
 {"from": "ca_VkCQ8rcq", "to": "ca_GNNaQ6Wm", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 七年级下册 · 二元一次方程组", "toAt": "人教版 数学 八年级下册 · 一次函数"}
 {"from": "ca_7J6zuftI", "to": "ca_GRw9UYL6", "verdict": "印证", "strength": "soft", "fromAt": "浙教版 科学 七年级上册 · 丰富多彩的生命世界", "toAt": "浙教版 科学 八年级下册 · 人体的系统"}
-{"from": "ca_FUQK5YQ2", "to": "ca_GSLmVafS", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·信息技术选择性必修2 网络基础 · 1.1.1 计算机网络", "toAt": "普通高中教科书·信息技术选择性必修2 网络基础 · 1.2.3 按拓扑结构分类"}
+{"from": "ca_FUQK5YQ2", "to": "ca_GSLmVafS", "verdict": "倒序", "strength": "soft", "fromAt": "普通高中教科书·信息技术选择性必修2 网络基础 · 1.1.1 计算机网络", "toAt": "普通高中教科书·信息技术必修2 信息系统与社会 · 3.2.4　网络拓扑"}
 {"from": "ca_jbzdqPpy", "to": "ca_GUZvsvMD", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·中国历史八年级上册 · 第10课 帝制复辟与军阀割据", "toAt": "普通高中教科书·历史必修 中外历史纲要（上） · 第19课 北洋军阀统治时期的政治、经济与文化"}
 {"from": "ca_awKKEAPV", "to": "ca_GVxLaCas", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·化学九年级上册 · 课题3 物质组成的表示", "toAt": "普通高中教科书·化学必修 第一册 · 第三节 氧化还原反应"}
 {"from": "ca_7kLqBssk", "to": "ca_GWi7Q7wr", "verdict": "倒序", "strength": "hard", "fromAt": "普通高中教科书·物理选择性必修 第二册 · 2.磁场对运动电荷的作用力", "toAt": "普通高中教科书·物理选择性必修 第二册 · 1.磁场对通电导线的作用力"}
@@ -666,6 +657,8 @@
 {"from": "ca_pOb30KtA", "to": "ca_Hsx3xeDg", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 六年级上册 · 圆", "toAt": "人教版 数学 七年级上册 · 几何图形初步"}
 {"from": "ca_vGVGOabh", "to": "ca_Hudo9H2v", "verdict": "倒序", "strength": "soft", "fromAt": "浙教版 科学 九年级下册 · 生物与环境", "toAt": "浙教版 科学 七年级下册 · 生物的结构与生殖"}
 {"from": "ca_dHRMkNsY", "to": "ca_HuvRTsJ6", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 九年级上册 · 一元二次方程", "toAt": "人教版 数学 九年级上册 · 二次函数"}
+{"from": "ca_TmxSnW4W", "to": "ca_qN8BFAbQ", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 二年级上册 · 厘米和米", "toAt": "人教版 数学 三年级上册 · 曹冲称象的故事"}
+{"from": "ca_rjapWFfz", "to": "ca_qN8BFAbQ", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 二年级上册 · 厘米和米", "toAt": "人教版 数学 三年级上册 · 曹冲称象的故事"}
 {"from": "ca_TbfL76Pw", "to": "ca_JCU7PUSb", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·语文三年级上册 · 1 大青树下的小学", "toAt": "（根据2022年版课程标准修订）义务教育教科书·语文五年级上册 · 1 桂花雨"}
 {"from": "ca_FNN6E4cJ", "to": "ca_JGxXsL7V", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 物理 九年级全一册 · 内能", "toAt": "人教版 物理 九年级全一册 · 内能"}
 {"from": "ca_K6cXunub", "to": "ca_JHBE9uu4", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 七年级上册 · 有理数的运算", "toAt": "人教版 数学 七年级下册 · 实数"}
@@ -772,7 +765,6 @@
 {"from": "ca_CLymqGRK", "to": "ca_MQCrMQfj", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书•艺术•音乐（简谱）（赵季平，杜永寿）七年级上册 · 第一单元 祖国颂歌", "toAt": "（根据2022年版课程标准修订）义务教育教科书•艺术•音乐（简谱）（赵季平，杜永寿）七年级上册 · 第四单元 亚洲弦歌"}
 {"from": "ca_NBdvkmXC", "to": "ca_MQCrMQfj", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书•艺术•音乐（简谱）（赵季平，杜永寿）七年级上册 · 第二单元 缤纷舞曲", "toAt": "（根据2022年版课程标准修订）义务教育教科书•艺术•音乐（简谱）（赵季平，杜永寿）七年级上册 · 第四单元 亚洲弦歌"}
 {"from": "ca_SxrKsY92", "to": "ca_MQCrMQfj", "verdict": "倒序", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书•艺术•音乐（简谱）（赵季平，杜永寿）七年级下册 · 欣赏 灯火里的中国", "toAt": "（根据2022年版课程标准修订）义务教育教科书•艺术•音乐（简谱）（赵季平，杜永寿）七年级上册 · 第四单元 亚洲弦歌"}
-{"from": "ca_HBtrliy3", "to": "ca_MYtgfxW4", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 八年级下册 · 四边形", "toAt": "人教版 数学 八年级下册 · 四边形"}
 {"from": "ca_Be824aaG", "to": "ca_MZDnpiMy", "verdict": "印证", "strength": "hard", "fromAt": "普通高中教科书·物理必修 第二册 · 1.圆周运动", "toAt": "普通高中教科书·物理选择性必修 第一册 · 1.简谐运动"}
 {"from": "ca_HCnD4rJz", "to": "ca_MZDnpiMy", "verdict": "印证", "strength": "hard", "fromAt": "普通高中教科书·物理必修 第二册 · 2.向心力", "toAt": "普通高中教科书·物理选择性必修 第一册 · 1.简谐运动"}
 {"from": "ca_snE68KGw", "to": "ca_MZDnpiMy", "verdict": "印证", "strength": "hard", "fromAt": "普通高中教科书·物理必修 第一册 · 2.匀变速直线运动的速度与时间的关系", "toAt": "普通高中教科书·物理选择性必修 第一册 · 1.简谐运动"}
@@ -845,8 +837,6 @@
 {"from": "ca_om7Ilykz", "to": "ca_ORQRjrr8", "verdict": "印证", "strength": "soft", "fromAt": "浙教版 科学 九年级上册 · 能源及其利用", "toAt": "浙教版 科学 九年级下册 · 演化的自然"}
 {"from": "ca_Zu1DWddH", "to": "ca_OuWqaIiJ", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 八年级上册 · 轴对称", "toAt": "人教版 数学 八年级下册 · 四边形"}
 {"from": "ca_cugDS6rc", "to": "ca_OuWqaIiJ", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 八年级下册 · 四边形", "toAt": "人教版 数学 八年级下册 · 四边形"}
-{"from": "ca_7HRfRGPQ", "to": "ca_P9gPDTGW", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 语文 八年级上册 · ", "toAt": "人教版 语文 八年级上册 · "}
-{"from": "ca_BJiThwjS", "to": "ca_P9gPDTGW", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 语文 八年级上册 · ", "toAt": "人教版 语文 八年级上册 · "}
 {"from": "ca_PWus3vBn", "to": "ca_PJrBf6c3", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·生物学七年级上册 · 第三节　动物细胞", "toAt": "普通高中教科书·生物学必修1 分子与细胞 · 第3节 细胞的衰老和死亡"}
 {"from": "ca_S2i2J2m5", "to": "ca_PJrBf6c3", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·生物学必修1 分子与细胞 · 第2节 细胞器之间的分工合作", "toAt": "普通高中教科书·生物学必修1 分子与细胞 · 第3节 细胞的衰老和死亡"}
 {"from": "ca_JHBE9uu4", "to": "ca_PK2Y4RU8", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 七年级下册 · 实数", "toAt": "人教版 数学 八年级下册 · 二次根式"}
@@ -961,7 +951,7 @@
 {"from": "ca_n8YfbeyL", "to": "ca_RuXqv5Ku", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·通用技术必修 技术与设计2 · 2.1  结构与稳定性", "toAt": "普通高中教科书·通用技术 选择性必修7 职业技术基础 · 第 3 节 信息管理"}
 {"from": "ca_wEynS6cK", "to": "ca_RuXqv5Ku", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·通用技术必修 技术与设计1 · 2.1 金属加工技术", "toAt": "普通高中教科书·通用技术 选择性必修7 职业技术基础 · 第 3 节 信息管理"}
 {"from": "ca_7J6zuftI", "to": "ca_RzSTXDfr", "verdict": "印证", "strength": "soft", "fromAt": "浙教版 科学 七年级上册 · 丰富多彩的生命世界", "toAt": "浙教版 科学 九年级上册 · 生命的起源与进化"}
-{"from": "ca_47gaCvYg", "to": "ca_S2BcwvEb", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 物理 九年级全一册 · 欧姆定律", "toAt": "人教版 物理 九年级全一册 · 欧姆定律"}
+{"from": "ca_5uADSB3c", "to": "ca_S2BcwvEb", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 物理 九年级全一册 · 欧姆定律", "toAt": "人教版 物理 九年级全一册 · 欧姆定律"}
 {"from": "ca_NVqHGnAa", "to": "ca_S2BcwvEb", "verdict": "印证", "strength": "hard", "fromAt": "人教版 物理 九年级全一册 · 电压 电阻", "toAt": "人教版 物理 九年级全一册 · 欧姆定律"}
 {"from": "ca_RxkprRz8", "to": "ca_S2BcwvEb", "verdict": "印证", "strength": "soft", "fromAt": "人教版 物理 九年级全一册 · 电流和电路", "toAt": "人教版 物理 九年级全一册 · 欧姆定律"}
 {"from": "ca_rttaRHmh", "to": "ca_S2BcwvEb", "verdict": "印证", "strength": "soft", "fromAt": "人教版 物理 九年级全一册 · 电流和电路", "toAt": "人教版 物理 九年级全一册 · 欧姆定律"}
@@ -1022,7 +1012,6 @@
 {"from": "ca_SXF4V2se", "to": "ca_TJT4DH28", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 七年级下册 · 平面直角坐标系", "toAt": "人教版 数学 九年级下册 · 相似"}
 {"from": "ca_9qKembgt", "to": "ca_TRZAHH2A", "verdict": "倒序", "strength": "soft", "fromAt": "选择性必修5 影视与数字媒体艺术实践 · 第4课 影评写作的理智与情感", "toAt": "必修1 艺术与生活 · 第4课 寄情乐舞"}
 {"from": "ca_3cDyBTte", "to": "ca_TRfX2NeE", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 五年级下册 · 折线统计图", "toAt": "人教版 数学 七年级下册 · 综合与实践 白昼时长规律的探究"}
-{"from": "ca_7GA5cZwn", "to": "ca_TRfX2NeE", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 五年级下册 · 折线统计图", "toAt": "人教版 数学 七年级下册 · 综合与实践 白昼时长规律的探究"}
 {"from": "ca_HfLHR4pT", "to": "ca_TRfX2NeE", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 四年级上册 · 条形统计图", "toAt": "人教版 数学 七年级下册 · 综合与实践 白昼时长规律的探究"}
 {"from": "ca_qRtVPjsA", "to": "ca_TRfX2NeE", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 五年级下册 · 折线统计图", "toAt": "人教版 数学 七年级下册 · 综合与实践 白昼时长规律的探究"}
 {"from": "ca_vQgMrPTN", "to": "ca_TRfX2NeE", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 五年级下册 · 折线统计图", "toAt": "人教版 数学 七年级下册 · 综合与实践 白昼时长规律的探究"}
@@ -1103,7 +1092,6 @@
 {"from": "ca_G6ppUEiz", "to": "ca_Vbi4kGKF", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 八年级上册 · 三角形", "toAt": "人教版 数学 九年级上册 · 圆"}
 {"from": "ca_er4da4jH", "to": "ca_Vbi4kGKF", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 九年级上册 · 圆", "toAt": "人教版 数学 九年级上册 · 圆"}
 {"from": "ca_mfkqXvbL", "to": "ca_Vbi4kGKF", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 九年级上册 · 圆", "toAt": "人教版 数学 九年级上册 · 圆"}
-{"from": "ca_xaJFEOfI", "to": "ca_Vbi4kGKF", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 九年级上册 · 圆", "toAt": "人教版 数学 九年级上册 · 圆"}
 {"from": "ca_krUhrSfy", "to": "ca_Vcu3jXKJ", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·地理必修 第一册 · 第一节 大气的组成和垂直分层", "toAt": "普通高中教科书·地理必修 第一册 · 第二节 大气受热过程和大气运动"}
 {"from": "ca_H76eUtzw", "to": "ca_VhYRcmQ4", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·化学九年级上册 · 课题2  化学方程式", "toAt": "普通高中教科书·化学选择性必修1 化学反应原理 · 第一节 反应热"}
 {"from": "ca_awKKEAPV", "to": "ca_VhYRcmQ4", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·化学九年级上册 · 课题3 物质组成的表示", "toAt": "普通高中教科书·化学选择性必修1 化学反应原理 · 第一节 反应热"}
@@ -1394,7 +1382,6 @@
 {"from": "ca_7YTuNVqa", "to": "ca_dBcVRyZK", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·信息技术必修1 数据与计算 · 1.1.2 认识信息", "toAt": "普通高中教科书·信息技术选择性必修1 数据与数据结构 · 3.1.3　线性表的应用"}
 {"from": "ca_huN6GL6s", "to": "ca_dBcVRyZK", "verdict": "倒序", "strength": "soft", "fromAt": "普通高中教科书·信息技术选择性必修3 数据管理与分析 · 3.3.1　结构化查询语言", "toAt": "普通高中教科书·信息技术选择性必修1 数据与数据结构 · 3.1.3　线性表的应用"}
 {"from": "ca_Ngy2VFXH", "to": "ca_dGkKLp8r", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·英语必修 第二册 · 3.Discovering Useful Structures", "toAt": "普通高中教科书·英语必修 第二册 · 3.Discovering Useful Structures"}
-{"from": "ca_gy2dHvjs", "to": "ca_dGkKLp8r", "verdict": "倒序", "strength": "soft", "fromAt": "普通高中教科书·英语选择性必修 第三册 · 3.Learning About Language (2): Structures", "toAt": "普通高中教科书·英语必修 第二册 · 3.Discovering Useful Structures"}
 {"from": "ca_VaUcR8nz", "to": "ca_dHRMkNsY", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 八年级上册 · 因式分解", "toAt": "人教版 数学 九年级上册 · 一元二次方程"}
 {"from": "ca_PPD9R8XN", "to": "ca_dMLMhxaH", "verdict": "同单元", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·科学七年级下册 · 第3节 植物的生殖与发育", "toAt": "（根据2022年版课程标准修订）义务教育教科书·科学七年级下册 · 第3节 植物的生殖与发育"}
 {"from": "ca_PE229aGa", "to": "ca_dQgAvzw6", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 物理 九年级全一册 · 电与磁", "toAt": "人教版 物理 九年级全一册 · 电与磁"}
@@ -1441,11 +1428,10 @@
 {"from": "ca_YK9SqQvF", "to": "ca_eqrLHCWe", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 一年级上册 · 数学游戏", "toAt": "人教版 数学 一年级下册 · 数量间的加减关系"}
 {"from": "ca_G6ppUEiz", "to": "ca_er4da4jH", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 八年级上册 · 三角形", "toAt": "人教版 数学 九年级上册 · 圆"}
 {"from": "ca_pOb30KtA", "to": "ca_er4da4jH", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 六年级上册 · 圆", "toAt": "人教版 数学 九年级上册 · 圆"}
-{"from": "ca_xaJFEOfI", "to": "ca_er4da4jH", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 九年级上册 · 圆", "toAt": "人教版 数学 九年级上册 · 圆"}
 {"from": "ca_aWGE3cJk", "to": "ca_euHBPae6", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 四年级上册 · 寻找宝藏", "toAt": "人教版 数学 六年级下册 · 比例"}
 {"from": "ca_H76eUtzw", "to": "ca_f6Z8kJrp", "verdict": "同单元", "strength": "soft", "fromAt": "浙教版 科学 八年级下册 · 我们呼吸的空气", "toAt": "浙教版 科学 八年级下册 · 我们呼吸的空气"}
 {"from": "ca_MQ57rcRz", "to": "ca_f6Z8kJrp", "verdict": "印证", "strength": "soft", "fromAt": "浙教版 科学 七年级下册 · 物质的微观结构", "toAt": "浙教版 科学 八年级下册 · 我们呼吸的空气"}
-{"from": "ca_LMsezsGN", "to": "ca_fBz2WcR2", "verdict": "倒序", "strength": "soft", "fromAt": "普通高中教科书·信息技术选择性必修6 开源硬件项目设计 · 2.4.2　不断迭代的3D打印机", "toAt": "普通高中教科书·信息技术选择性必修6 开源硬件项目设计 · 1.4.2　培养实践能力"}
+{"from": "ca_LMsezsGN", "to": "ca_fBz2WcR2", "verdict": "倒序", "strength": "soft", "fromAt": "普通高中教科书·信息技术选择性必修6 开源硬件项目设计 · 2.4.2　不断迭代的3D打印机", "toAt": "普通高中教科书·信息技术选择性必修5 三维设计与创意 · 1.1.3　三维设计的一般过程"}
 {"from": "ca_TsxeHsNk", "to": "ca_fE7FPRLC", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 七年级下册 · 相交线与平行线", "toAt": "人教版 数学 七年级下册 · 相交线与平行线"}
 {"from": "ca_JpJngc3c", "to": "ca_fEA6ksyH", "verdict": "倒序", "strength": "soft", "fromAt": "浙教版 科学 九年级下册 · 人的健康", "toAt": "浙教版 科学 九年级上册 · 生命的稳态与调节"}
 {"from": "ca_UWZhaThx", "to": "ca_fEA6ksyH", "verdict": "同单元", "strength": "soft", "fromAt": "浙教版 科学 九年级上册 · 生命的稳态与调节", "toAt": "浙教版 科学 九年级上册 · 生命的稳态与调节"}
@@ -1500,15 +1486,12 @@
 {"from": "ca_6dxHus6c", "to": "ca_gezPWryU", "verdict": "倒序", "strength": "soft", "fromAt": "选择性必修1 美术创意实践 · 第2课 情趣盎然的中国花鸟画", "toAt": "必修2 艺术与文化（下册） · 第4课 网上艺术活动"}
 {"from": "ca_CaBqfZUy", "to": "ca_gf4QcH38", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·数学（A版）必修 第二册 · 6.2.1向量的加法运算", "toAt": "普通高中教科书·数学（A版）选择性必修 第一册 · 1.1.1空间向量及其线性运算"}
 {"from": "ca_UWuV4t2K", "to": "ca_gmyh3nd3", "verdict": "印证", "strength": "soft", "fromAt": "人教版 物理 八年级上册 · 物态变化", "toAt": "人教版 物理 八年级上册 · 质量与密度"}
-{"from": "ca_6eLIhoVb", "to": "ca_gp69U1k0", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 二年级上册 · 1～6的表内乘法", "toAt": "人教版 数学 三年级下册 · 长方形和正方形"}
-{"from": "ca_rjapWFfz", "to": "ca_gp69U1k0", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 二年级上册 · 厘米和米", "toAt": "人教版 数学 三年级下册 · 长方形和正方形"}
-{"from": "ca_vPWdAUPC", "to": "ca_gp69U1k0", "verdict": "倒序", "strength": "soft", "fromAt": "人教版 数学 三年级下册 · 图形的面积", "toAt": "人教版 数学 三年级下册 · 长方形和正方形"}
+{"from": "ca_6eLIhoVb", "to": "ca_7VhGafE2", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 二年级上册 · 1～6的表内乘法", "toAt": "人教版 数学 三年级下册 · 长方形和正方形"}
+{"from": "ca_vPWdAUPC", "to": "ca_7VhGafE2", "verdict": "倒序", "strength": "soft", "fromAt": "人教版 数学 三年级下册 · 图形的面积", "toAt": "人教版 数学 三年级下册 · 长方形和正方形"}
 {"from": "ca_BYSzYD2K", "to": "ca_gp8xHmZP", "verdict": "印证", "strength": "soft", "fromAt": "人教版 物理 八年级上册 · 开启科学探索之旅", "toAt": "人教版 物理 八年级上册 · 光现象"}
 {"from": "ca_gaUfR85Z", "to": "ca_gprSSmXk", "verdict": "同单元", "strength": "hard", "fromAt": "普通高中教科书·数学（A版）必修 第二册 · 10.1.3古典概型", "toAt": "普通高中教科书·数学（A版）必修 第二册 · 10.1.3古典概型"}
 {"from": "ca_UAijUvVR", "to": "ca_gscUD1zB", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·科学二年级上册 · 7.推力和拉力", "toAt": "（根据2022年版课程标准修订）义务教育教科书·科学四年级上册 · 声音的变化"}
 {"from": "ca_uEOIgP8e", "to": "ca_guSTydlN", "verdict": "印证", "strength": "soft", "fromAt": "人教版 语文 七年级下册 · ", "toAt": "人教版 语文 七年级下册 · "}
-{"from": "ca_Ngy2VFXH", "to": "ca_gy2dHvjs", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·英语必修 第二册 · 3.Discovering Useful Structures", "toAt": "普通高中教科书·英语选择性必修 第三册 · 3.Learning About Language (2): Structures"}
-{"from": "ca_xMPjr3zt", "to": "ca_gy2dHvjs", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·英语必修 第二册 · 3.Discovering Useful Structures", "toAt": "普通高中教科书·英语选择性必修 第三册 · 3.Learning About Language (2): Structures"}
 {"from": "ca_H76eUtzw", "to": "ca_gzXQNpBF", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·化学九年级上册 · 课题2  化学方程式", "toAt": "普通高中教科书·化学必修 第一册 · 第二节 离子反应"}
 {"from": "ca_awKKEAPV", "to": "ca_gzXQNpBF", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·化学九年级上册 · 课题3 物质组成的表示", "toAt": "普通高中教科书·化学必修 第一册 · 第二节 离子反应"}
 {"from": "ca_rSWk7cMW", "to": "ca_gzXQNpBF", "verdict": "倒序", "strength": "soft", "fromAt": "普通高中教科书·化学必修 第一册 · 第一节 钠及其化合物", "toAt": "普通高中教科书·化学必修 第一册 · 第二节 离子反应"}
@@ -1581,7 +1564,6 @@
 {"from": "ca_97QpJiUQ", "to": "ca_jAMXcyrq", "verdict": "倒序", "strength": "soft", "fromAt": "人教版 数学 三年级上册 · 多位数乘一位数", "toAt": "人教版 数学 三年级上册 · 曹冲称象的故事"}
 {"from": "ca_skPgpj3L", "to": "ca_jAMXcyrq", "verdict": "倒序", "strength": "hard", "fromAt": "人教版 数学 四年级上册 · 多位数乘两位数", "toAt": "人教版 数学 三年级上册 · 曹冲称象的故事"}
 {"from": "ca_RzSTXDfr", "to": "ca_jGQ6erCL", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·生物学七年级上册 · 第四节　细胞的生活", "toAt": "普通高中教科书·生物学选择性必修3 生物技术与工程 · 第3节 基因工程的应用"}
-{"from": "ca_gy2dHvjs", "to": "ca_jJZsdwud", "verdict": "倒序", "strength": "soft", "fromAt": "普通高中教科书·英语选择性必修 第三册 · 3.Learning About Language (2): Structures", "toAt": "普通高中教科书·英语必修 第二册 · 3.Discovering Useful Structures"}
 {"from": "ca_xMPjr3zt", "to": "ca_jJZsdwud", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·英语必修 第二册 · 3.Discovering Useful Structures", "toAt": "普通高中教科书·英语必修 第二册 · 3.Discovering Useful Structures"}
 {"from": "ca_tRGYRKuH", "to": "ca_jKuYY4d7", "verdict": "倒序", "strength": "soft", "fromAt": "普通高中教科书·英语选择性必修 第四册 · Unit 4  Sharing", "toAt": "普通高中教科书·英语必修 第三册 · 3.Discovering Useful Structures"}
 {"from": "ca_z2f4UFRi", "to": "ca_jKuYY4d7", "verdict": "倒序", "strength": "soft", "fromAt": "普通高中教科书·英语选择性必修 第一册 · 3.Learning About Language (2): Structures", "toAt": "普通高中教科书·英语必修 第三册 · 3.Discovering Useful Structures"}
@@ -1627,7 +1609,7 @@
 {"from": "ca_FE7WAAKH", "to": "ca_kNHcD7yL", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 四年级下册 · 图形的运动（二）", "toAt": "人教版 数学 八年级上册 · 轴对称"}
 {"from": "ca_BPPdAzia", "to": "ca_kQFty6Zd", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·信息技术选择性必修3 数据管理与分析 · 4.1.1　数据分析的工具", "toAt": "普通高中教科书·信息技术选择性必修6 开源硬件项目设计 · 2.1.1　设计工具"}
 {"from": "ca_Jpe34cpB", "to": "ca_kQFty6Zd", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·信息技术选择性必修2 网络基础 · 3.2.1 网络资源简介", "toAt": "普通高中教科书·信息技术选择性必修6 开源硬件项目设计 · 2.1.1　设计工具"}
-{"from": "ca_fBz2WcR2", "to": "ca_kQFty6Zd", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·信息技术选择性必修6 开源硬件项目设计 · 1.4.2　培养实践能力", "toAt": "普通高中教科书·信息技术选择性必修6 开源硬件项目设计 · 2.1.1　设计工具"}
+{"from": "ca_fBz2WcR2", "to": "ca_kQFty6Zd", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·信息技术选择性必修5 三维设计与创意 · 1.1.3　三维设计的一般过程", "toAt": "普通高中教科书·信息技术选择性必修6 开源硬件项目设计 · 2.1.1　设计工具"}
 {"from": "ca_RkBRKKkW", "to": "ca_kUF2QeXW", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·通用技术 选择性必修4 现代家政技术 · 1.2  家政的意义", "toAt": "普通高中教科书·通用技术 选择性必修8 技术与职业探索 · 第 1 节 技术进步与就业发展"}
 {"from": "ca_Be824aaG", "to": "ca_kVAY6gAr", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·物理必修 第二册 · 1.圆周运动", "toAt": "普通高中教科书·物理选择性必修 第一册 · 2.波的描述"}
 {"from": "ca_MZDnpiMy", "to": "ca_kVAY6gAr", "verdict": "印证", "strength": "hard", "fromAt": "普通高中教科书·物理选择性必修 第一册 · 1.简谐运动", "toAt": "普通高中教科书·物理选择性必修 第一册 · 2.波的描述"}
@@ -1658,7 +1640,6 @@
 {"from": "ca_r4hvyjyX", "to": "ca_l3Knq2wo", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 二年级上册 · 1～6的表内乘法", "toAt": "人教版 数学 二年级上册 · 1～6的表内除法"}
 {"from": "ca_SD35szK8", "to": "ca_lrnGX7N8", "verdict": "同单元", "strength": "soft", "fromAt": "浙教版 科学 九年级上册 · 生命的起源与进化", "toAt": "浙教版 科学 九年级上册 · 生命的起源与进化"}
 {"from": "ca_xIMHmtWO", "to": "ca_lrnGX7N8", "verdict": "同单元", "strength": "soft", "fromAt": "浙教版 科学 九年级上册 · 生命的起源与进化", "toAt": "浙教版 科学 九年级上册 · 生命的起源与进化"}
-{"from": "ca_gy2dHvjs", "to": "ca_m2ZsrLKv", "verdict": "倒序", "strength": "soft", "fromAt": "普通高中教科书·英语选择性必修 第三册 · 3.Learning About Language (2): Structures", "toAt": "普通高中教科书·英语必修 第二册 · 3.Discovering Useful Structures"}
 {"from": "ca_OuWqaIiJ", "to": "ca_m49djdHc", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 八年级下册 · 四边形", "toAt": "人教版 数学 八年级下册 · 四边形"}
 {"from": "ca_7Ki7bP4v", "to": "ca_m9g8eztg", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 八年级下册 · 勾股定理", "toAt": "人教版 数学 九年级下册 · 锐角三角函数"}
 {"from": "ca_DGQ5e238", "to": "ca_mNUbTAWd", "verdict": "倒序", "strength": "soft", "fromAt": "人教版 语文 九年级上册 · ", "toAt": "人教版 语文 八年级下册 · "}
@@ -1755,9 +1736,8 @@
 {"from": "ca_5SfRXAUU", "to": "ca_pTkbtuJj", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·通用技术必修 技术与设计2 · 2.2  控制系统的基本组成与工作过程", "toAt": "普通高中教科书·通用技术 选择性必修2 机器人设计与制作 · 第 1 节  路径规划和运动控制的概念和功能"}
 {"from": "ca_MZDnpiMy", "to": "ca_pYXLc9Uv", "verdict": "印证", "strength": "hard", "fromAt": "普通高中教科书·物理选择性必修 第一册 · 1.简谐运动", "toAt": "普通高中教科书·物理选择性必修 第二册 · 1.交变电流"}
 {"from": "ca_dv8A5JYF", "to": "ca_pYXLc9Uv", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·物理必修 第三册 · 3.实验：电池电动势和内阻的测量", "toAt": "普通高中教科书·物理选择性必修 第二册 · 1.交变电流"}
-{"from": "ca_uEOIgP8e", "to": "ca_pbRBNCGi", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 语文 七年级下册 · ", "toAt": "人教版 语文 七年级下册 · "}
 {"from": "ca_pOb30KtA", "to": "ca_pgXiycdV", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 六年级上册 · 圆", "toAt": "人教版 数学 九年级上册 · 圆"}
-{"from": "ca_xaJFEOfI", "to": "ca_pgXiycdV", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 九年级上册 · 圆", "toAt": "人教版 数学 九年级上册 · 圆"}
+{"from": "ca_er4da4jH", "to": "ca_pgXiycdV", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 九年级上册 · 圆", "toAt": "人教版 数学 九年级上册 · 圆"}
 {"from": "ca_SXF4V2se", "to": "ca_pquByJcu", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 七年级下册 · 平面直角坐标系", "toAt": "人教版 数学 八年级下册 · 一次函数"}
 {"from": "ca_SpgKS6cN", "to": "ca_pquByJcu", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 六年级下册 · 比例", "toAt": "人教版 数学 八年级下册 · 一次函数"}
 {"from": "ca_lrnGX7N8", "to": "ca_q0fisxt4", "verdict": "同单元", "strength": "soft", "fromAt": "浙教版 科学 九年级上册 · 生命的起源与进化", "toAt": "浙教版 科学 九年级上册 · 生命的起源与进化"}
@@ -1997,9 +1977,6 @@
 {"from": "ca_wEynS6cK", "to": "ca_xXaub7ux", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·通用技术必修 技术与设计1 · 2.1 金属加工技术", "toAt": "普通高中教科书·通用技术必修 技术与设计2 · 3.1  结构设计应考虑的主要因素"}
 {"from": "ca_GRw9UYL6", "to": "ca_xXrhPE4z", "verdict": "同单元", "strength": "soft", "fromAt": "浙教版 科学 八年级下册 · 人体的系统", "toAt": "浙教版 科学 八年级下册 · 人体的系统"}
 {"from": "ca_urzapefU", "to": "ca_xY5z6FVZ", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 八年级下册 · 四边形", "toAt": "人教版 数学 八年级下册 · 四边形"}
-{"from": "ca_G6ppUEiz", "to": "ca_xaJFEOfI", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 八年级上册 · 三角形", "toAt": "人教版 数学 九年级上册 · 圆"}
-{"from": "ca_HBtrliy3", "to": "ca_xaJFEOfI", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 八年级下册 · 四边形", "toAt": "人教版 数学 九年级上册 · 圆"}
-{"from": "ca_pOb30KtA", "to": "ca_xaJFEOfI", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 六年级上册 · 圆", "toAt": "人教版 数学 九年级上册 · 圆"}
 {"from": "ca_uTA4aUpf", "to": "ca_xcWzBu9R", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·通用技术 选择性必修4 现代家政技术 · 1.3  家庭理财的效率", "toAt": "普通高中教科书·通用技术 选择性必修4 现代家政技术 · 1.5  家庭财产管理方案"}
 {"from": "ca_6LbeLBvu", "to": "ca_xdeD3grN", "verdict": "同单元", "strength": "hard", "fromAt": "人教版 数学 七年级下册 · 实数", "toAt": "人教版 数学 七年级下册 · 实数"}
 {"from": "ca_CwMkkn3y", "to": "ca_xdeD3grN", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 四年级上册 · 多位数乘两位数", "toAt": "人教版 数学 七年级下册 · 实数"}
@@ -2080,10 +2057,7 @@
 {"from": "ca_YK9SqQvF", "to": "ca_z9uWrDmV", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 一年级上册 · 数学游戏", "toAt": "人教版 数学 一年级上册 · 6～10的认识和加、减法"}
 {"from": "ca_SD35szK8", "to": "ca_zA8p6mbL", "verdict": "同单元", "strength": "soft", "fromAt": "浙教版 科学 九年级上册 · 生命的起源与进化", "toAt": "浙教版 科学 九年级上册 · 生命的起源与进化"}
 {"from": "ca_xIMHmtWO", "to": "ca_zA8p6mbL", "verdict": "同单元", "strength": "soft", "fromAt": "浙教版 科学 九年级上册 · 生命的起源与进化", "toAt": "浙教版 科学 九年级上册 · 生命的起源与进化"}
-{"from": "ca_PvagbcfZ", "to": "ca_zDWZ5UXm", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 四年级上册 · 万以上数的认识", "toAt": "人教版 数学 五年级下册 · 分数的意义和性质"}
-{"from": "ca_PyRD5Ghx", "to": "ca_zDWZ5UXm", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 一年级上册 · 11～20的认识", "toAt": "人教版 数学 五年级下册 · 分数的意义和性质"}
-{"from": "ca_b6a7ihBd", "to": "ca_zDWZ5UXm", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 四年级上册 · 万以上数的认识", "toAt": "人教版 数学 五年级下册 · 分数的意义和性质"}
-{"from": "ca_hsZ8jz4C", "to": "ca_zDWZ5UXm", "verdict": "印证", "strength": "hard", "fromAt": "人教版 数学 二年级下册 · 万以内数的认识", "toAt": "人教版 数学 五年级下册 · 分数的意义和性质"}
+{"from": "ca_PyRD5Ghx", "to": "ca_3uHyEjN5", "verdict": "印证", "strength": "soft", "fromAt": "人教版 数学 一年级上册 · 11～20的认识", "toAt": "人教版 数学 五年级下册 · 分数的意义和性质"}
 {"from": "ca_QqCETh82", "to": "ca_zGiyvwHS", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 数学 五年级上册 · 可能性", "toAt": "人教版 数学 五年级上册 · 可能性"}
 {"from": "ca_aZFBQdz2", "to": "ca_zGiyvwHS", "verdict": "倒序", "strength": "soft", "fromAt": "人教版 数学 六年级上册 · 百分数", "toAt": "人教版 数学 五年级上册 · 可能性"}
 {"from": "ca_cAq3pYiK", "to": "ca_zGiyvwHS", "verdict": "印证", "strength": "hard", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·数学三年级下册 · 收集并记录数据", "toAt": "（根据2022年版课程标准修订）义务教育教科书 · 数学五年级上册 · 可能性的逆向实验"}
@@ -2097,6 +2071,7 @@
 {"from": "ca_jbt8Fpra", "to": "ca_zWiSsqiF", "verdict": "印证", "strength": "soft", "fromAt": "浙教版 科学 七年级下册 · 物质的微观结构", "toAt": "浙教版 科学 七年级下册 · 物质的特性"}
 {"from": "ca_BYSzYD2K", "to": "ca_zXUAWguj", "verdict": "同单元", "strength": "soft", "fromAt": "人教版 物理 八年级上册 · 开启科学探索之旅", "toAt": "人教版 物理 八年级上册 · 开启科学探索之旅"}
 {"from": "ca_jmyp2pYV", "to": "ca_zZdYc8ZT", "verdict": "同单元", "strength": "soft", "fromAt": "普通高中教科书·化学必修 第二册 · 第二节 化学品的合理使用", "toAt": "普通高中教科书·化学必修 第二册 · 第二节 化学品的合理使用"}
+{"from": "ca_MbHhC0ud", "to": "ca_zgsfpp5t", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·语文五年级上册 · 16 金字塔", "toAt": "（根据2022年版课程标准修订）义务教育教科书·语文六年级上册 · 12*故宫博物院"}
 {"from": "ca_6hEX7FF6", "to": "ca_zsBJLMMu", "verdict": "同单元", "strength": "soft", "fromAt": "普通高中教科书·通用技术必修 技术与设计2 · 2.2  流程的优化", "toAt": "普通高中教科书·通用技术必修 技术与设计2 · 2.2  流程的优化"}
 {"from": "ca_PFbTB4jq", "to": "ca_zsBJLMMu", "verdict": "印证", "strength": "soft", "fromAt": "普通高中教科书·通用技术必修 技术与设计2 · 1.1　流程的含义及特点", "toAt": "普通高中教科书·通用技术必修 技术与设计2 · 2.2  流程的优化"}
 {"from": "ca_BVd9yLg4", "to": "ca_ztGAW7fw", "verdict": "印证", "strength": "soft", "fromAt": "（根据2022年版课程标准修订）义务教育教科书·美术八年级上册 · 第 2 课 封面设计", "toAt": "（根据2022年版课程标准修订）义务教育教科书·美术八年级下册 · 第2课 温馨居室"}
