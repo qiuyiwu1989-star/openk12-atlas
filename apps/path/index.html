@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN" class="oka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>学习路径图 · 中国 K12 素养图谱</title>
+<meta name="description" content="从一个目标往前看，查找要先会的能力点、教材顺序和课堂诊断题。">
+<!--#oka-icon-->
+<link rel="stylesheet" href="/assets/oka/oka.css?v=__OKA_V__">
+<link rel="stylesheet" href="/apps/assets/apps.css?v=__V__">
+<link rel="stylesheet" href="/apps/path/path.css?v=__V__">
+</head>
+<body>
+<a class="oka-skip" href="#main">跳到正文</a>
+<!--#oka-header-->
+<main id="main" class="oka-main"><div class="oka-container">
+<ol class="oka-breadcrumb oka-noprint"><li><a href="/">首页</a></li><li><a href="/apps/">应用</a></li><li aria-current="page">学习路径图</li></ol>
+<header class="oka-pagehead">
+  <h1 class="oka-h1">学习路径图</h1>
+  <p class="oka-lede oka-noprint">从想学会的一件事出发，看看之前要先会什么。点开能力点，就能查看诊断题。</p>
+</header>
+<section class="oka-card path-picker oka-noprint" aria-label="选择目标能力点">
+  <label for="query">查找学习目标</label>
+  <input type="search" class="oka-input" id="query" placeholder="输入说法或能力点编号" autocomplete="off">
+  <div id="hits" hidden></div>
+  <div class="examples"><span>试一试</span>
+    <button type="button" data-target="ca_3uHyEjN5">比较分数大小</button>
+    <button type="button" data-target="ca_3Vt6cKcs">利用太阳辨认方向</button>
+  </div>
+</section>
+<p class="path-note">前置关系为 AI 共创版，尚未全部经第三方审定。可结合教材和学生的实际作答调整学习顺序。</p>
+<p id="status" role="status"></p>
+<div class="path-layout" id="layout" hidden>
+  <section class="oka-card path-map" aria-labelledby="map-title">
+    <header><h2 class="oka-h3" id="map-title">前置路线</h2><button type="button" class="oka-btn oka-noprint" id="print-map">打印路线图</button></header>
+    <p class="path-count" id="count"></p>
+    <div id="tree"></div>
+  </section>
+  <aside class="oka-card path-info" id="info" aria-label="所选能力点的诊断题"></aside>
+</div>
+<noscript>请开启 JavaScript 以查看学习路径图。</noscript>
+</div></main>
+<!--#oka-footer-->
+<script src="/assets/oka/oka.js?v=__OKA_V__" defer></script>
+<script src="/apps/assets/atlas.js?v=__V__" defer></script>
+<script src="/apps/path/path.js?v=__V__" defer></script>
+</body></html>
