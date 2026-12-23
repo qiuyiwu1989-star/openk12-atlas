@@ -236,6 +236,9 @@ def main():
                     if r.get('status') in READY:
                         fh.write(json.dumps(r, ensure_ascii=False) + '\n')
 
+    from subject_tables import build_subject_tables
+    put('download/tables/index.json', build_subject_tables(V1, subjects, manifest['version'], READY))
+
     put('index.json', {
         'name': manifest['name'], 'version': manifest['version'], 'status': manifest['status'],
         'note': '当前为 AI 共创版：由团队与 AI 共同起草和复核，尚未经过教研审定，请勿作为唯一依据。',
@@ -244,6 +247,7 @@ def main():
         'endpoints': {
             'monitoring': BASE + '/monitoring.json',
             'capability': BASE + '/capabilities/{id}.json',
+            'tables': BASE + '/download/tables/index.json',
             'subject': BASE + '/subjects/{slug}.json',
             'grade': BASE + '/grades/{1-12}.json',
             'lessons': BASE + '/lessons/index.json',
