@@ -91,6 +91,8 @@ def build_rubrics(arg, caps, warn):
                 if r.get('id') not in caps or len(lv) != 3 or r.get('status') not in PUBLIC:  # 草稿、待审不打包
                     skipped += 1
                     continue
+                if caps[r['id']]['status']['deprecated']:
+                    continue
                 items[r['id']] = {'levels': [{'level': int(x.get('level', i + 1)), 'label': x.get('label', ''),
                                               'text': x.get('text', '')} for i, x in enumerate(lv)],
                                   'pitfalls': [p for p in (r.get('pitfalls') or []) if isinstance(p, str)],
@@ -257,7 +259,7 @@ def build_monitoring(arg, caps, warn):
             fws = parse_frameworks(fj, mr)
             for fw in fws:
                 for it in fw['items']:
-                    it['caps'] = [x for x in it['caps'] if x in caps]
+                    it['caps'] = [x for x in it['caps'] if x in caps and not caps[x]['status']['deprecated']]
             fws = [fw for fw in fws if any(it['caps'] for it in fw['items'])]
             if fws:
                 source = os.path.relpath(d, ROOT)
